@@ -4227,6 +4227,8 @@ cost-popover-today = [!! Ţôđàÿ !!]
 cost-popover-all-time-undated = [!! Àľľ ţïṁë, ïñçľüđïñĝ üñđàţëđ üšàĝë !!]
 cost-popover-estimate = [!! Ëšţïṁàţëđ àţ ÀÞÏ ŕàţëš !!]
 cost-popover-rates-source = [!! Ŕàţëš ƒŕôṁ models.dev, üþđàţëđ { $date }. !!]
+cost-popover-owner = { $provider } { $profile }
+cost-popover-other-owner = [!! Ôţħëŕ !!]
 
 settings-search-entry-experimental-feature-flags-workspace-mentions-label = [!! Ŵôŕķšþàçë ṁëñţïôñš !!]
 
