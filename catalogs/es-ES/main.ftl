@@ -615,6 +615,8 @@ section-value-merged = Fusionado
 section-value-no-checks = Sin cheques
 section-value-no-decision = Sin decisión
 section-value-no-pr = No hay solicitud de revisión
+section-value-no-pull-request = Sin pull request
+section-value-no-merge-request = Sin merge request
 section-value-open = Abierto
 section-value-passing = pasando
 section-value-pending = Pendiente
@@ -937,6 +939,9 @@ settings-updates-ready = Actualización lista: { $version }
 settings-updates-check-failed = Error en la comprobación de actualización: { $error }
 toast-update-apply-failed-title = No se pudo aplicar la actualización
 toast-update-apply-failed = No se pudo aplicar la actualización: { $error }
+toast-update-apply-failed-no-space = No hay suficiente espacio libre en el disco para instalar la actualización. Libera espacio e inténtalo de nuevo.
+toast-update-apply-failed-permission = super.engineering no tiene permiso para escribir en la carpeta donde está instalado. Muévelo a tu carpeta Aplicaciones o pide acceso a un administrador e inténtalo de nuevo.
+toast-update-apply-failed-read-only = super.engineering se está ejecutando desde una ubicación de solo lectura, así que no puede actualizarse. Muévelo a tu carpeta Aplicaciones, ábrelo desde allí e inténtalo de nuevo.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1277,7 +1282,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } repos
 }
 shared-parent-git-all-repos = Todos · { $repos }
-shared-parent-git-menu-tooltip = Acciones de Git para los repos secundarios
 shared-parent-git-unavailable-title = No se pudieron abrir estos repos
 shared-context-choose-projects-to-run = Elige proyectos para dirigir
 shared-context-run-count = Ejecuta { $selected } de { $total }
@@ -1503,6 +1507,7 @@ pr-changes-requested = Cambios solicitados
 pr-branch-behind-base = La rama está detrás de la base
 pr-ready-for-review = Listo para la revisión
 pr-ready-to-merge = Listos para fusionarse
+pr-auto-merge = Fusión automática
 pr-awaiting-review = Pendiente de revisión
 pr-merge-blocked = Bloqueado de fusión
 git-updating = Actualizando...
@@ -1594,7 +1599,7 @@ focus-working-empty-hint = Los agentes en ejecución aparecen aquí
 focus-section-settled = Descartados
 focus-done-empty = Nada descartado
 focus-done-empty-hint = Las tarjetas que descartes esperan aquí
-focus-status-approval = Requiere aprobación
+focus-status-approval = Te necesita
 focus-status-review = Listo
 focus-status-draft = Borrador
 focus-action-pin = Fijar
@@ -1637,23 +1642,13 @@ focus-options-collapse-working = Contraer los chats en curso
 focus-options-done-window-header = Descartados en
 focus-shared-badge = Compartido
 focus-shared-all-repos = Todos los repositorios
+focus-shared-repos-of = { $count } de { $total }
 focus-shared-repos-count = { $count ->
     [one] 1 repositorio
     [many] { $count } repositorios
    *[other] { $count } repositorios
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/1 repositorio
-    [many] { $checked_out }/{ $total } repositorios
-   *[other] { $checked_out }/{ $total } repositorios
-}
-focus-shared-repos-header = Repositorios secundarios
 focus-shared-add-repo = Añadir
-focus-shared-open-pr-count = { $count ->
-    [one] 1 PR
-    [many] { $count } PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = Más herramientas
 focus-mode-show-focus = Mostrar Mesa de trabajo
 focus-mode-show-worktrees = Mostrar árboles de trabajo
@@ -1699,9 +1694,9 @@ toast-switch-failed = El interruptor falló
 toast-switch-branch-failed = No se ha cambiado de rama: { $error }
 toast-rename-branch-failed = No se ha cambiado el nombre de la sucursal: { $details }
 toast-post-cleanup-hook-failed = Fallo del gancho tras la limpieza
-toast-child-repository-not-found = Recuperación infantil '{ $name }' no encontrada
+toast-child-repository-not-found = No se encontró el repo '{ $name }'
 toast-branch-switch-main-only = La conmutación de ramas solo se soporta en el árbol de trabajo principal
-toast-shared-no-child-repositories = Este espacio de trabajo compartido no tiene repositorios hijos.
+toast-shared-no-child-repositories = Este espacio de trabajo compartido no tiene repos.
 toast-selected-worktree-not-found = Árbol de trabajo seleccionado no encontrado.
 toast-project-not-found = Proyecto no encontrado.
 toast-worktree-not-found = Árbol de trabajo no encontrado.
@@ -3268,6 +3263,28 @@ tool-picker-open-as-chat = Abrir en el chat
 file-tree-symbolic-link = Vínculo simbólico
 file-tree-symlink-target = Symlink → { $target }
 pr-checks-failed = Las comprobaciones han fallado
+pr-shared-checks-failing = Comprobaciones fallidas
+pr-short-failing = { $count } fallidas
+pr-short-failing-plain = Fallido
+pr-short-comments =
+    { $count ->
+        [one] { $count } comentario
+       *[other] { $count } comentarios
+    }
+pr-short-comments-plain = Comentarios
+pr-short-revise = Corregir
+pr-short-running = En curso
+pr-short-review = Revisión
+pr-short-ready = Listo
+pr-short-behind = Desactualizado
+pr-short-blocked = Bloqueado
+pr-short-update = Actualizar
+pr-short-uncommitted = Sin confirmar
+pr-short-unpushed = Sin enviar
+pr-short-no-changes = Sin cambios
+pr-short-no-pr = Sin PR
+pr-short-no-mr = Sin MR
+pr-shared-unresolved-comments = Comentarios sin resolver
 pr-checks-failing-count =
     { $count ->
         [one] { $count } comprobación fallida
@@ -3584,6 +3601,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Árboles 
 settings-search-entry-general-behavior-link-previews-description = Obtener el título, el resumen y la imagen de un sitio al pasar el cursor por un enlace. El sitio ve tu dirección IP.
 settings-search-entry-general-behavior-link-previews-label = Mostrar vistas previas de enlaces
 shared-parent-git-pill-label = { $action } en { $targets }
+shared-parent-git-menu-tooltip = Acciones de Git para cada repo
 status-card-branch = Rama
 status-card-checks-passed = { $count ->
     [one] { $count } superado
