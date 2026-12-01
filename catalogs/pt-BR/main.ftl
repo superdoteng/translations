@@ -167,6 +167,61 @@ browser-start-this-worktree = Esta árvore de trabalho
 browser-start-pull-request = Pull request
 browser-start-merge-request = Merge request
 browser-start-repository = Repositório
+browser-import-signins = Importar logins…
+browser-import-signins-for = Importar logins para { $site }…
+browser-import-title = Importar logins
+browser-import-lede = Copie os cookies de outro navegador uma única vez. Alguns sites vão pedir que você faça login de novo.
+browser-import-finding = Procurando navegadores…
+browser-import-no-browsers = Nenhum navegador para importar foi encontrado neste Mac.
+browser-import-last-used = Usado por último
+browser-import-not-supported = Ainda não é compatível. Faça login diretamente aqui.
+browser-import-key-unknown = A chave de cookies deste navegador ainda não pode ser lida. Faça login diretamente aqui.
+browser-import-list-failed = Não foi possível ler os cookies de { $browser }. Feche { $browser } e tente novamente.
+browser-import-nothing = Nenhum destes sites pôde ser lido por completo em { $browser }, então nada foi alterado.
+browser-import-store-failed = O navegador integrado não conseguiu receber os cookies de { $browser }, então nada foi alterado.
+browser-import-replace-note = Os cookies já salvos aqui para estes sites serão substituídos.
+browser-import-record-failed = Não foi possível registrar a importação, então nada foi importado de { $browser }.
+browser-import-store-timeout = O navegador integrado não confirmou a importação de { $browser }. Tente novamente.
+browser-import-search-sites = Pesquisar sites
+browser-import-reading = Lendo { $browser }…
+browser-import-no-sites = Nenhum site correspondente
+browser-import-replaces = Substitui os cookies salvos aqui
+browser-import-google = Fazer login no Google aqui
+browser-import-select-all = Selecionar tudo
+browser-import-sites = { $count ->
+    [one] Importar 1 site
+   *[other] Importar { $count } sites
+}
+browser-import-prime-title = O macOS pode pedir sua senha
+browser-import-prime-body = { $browser } criptografa seus cookies. Para lê-los uma vez, o macOS pode perguntar se o super.engineering pode usar a chave de { $browser } no seu chaveiro. Digite a senha do seu Mac e escolha Permitir. Nada sai deste Mac.
+browser-import-agents = { $count ->
+    [one] Agentes podem controlar o navegador em 1 espaço de trabalho. Eles poderão usar estes logins, assim como os agentes de qualquer espaço de trabalho que você permitir depois.
+   *[other] Agentes podem controlar o navegador em { $count } espaços de trabalho. Eles poderão usar estes logins, assim como os agentes de qualquer espaço de trabalho que você permitir depois.
+}
+browser-import-one-time = Cópia única. Sair aqui também pode encerrar sua sessão em { $browser }.
+browser-import-back-label = Voltar
+browser-import-continue = Continuar
+browser-import-importing = Importando de { $browser }…
+browser-import-denied = A chave de { $browser } não foi compartilhada, então nada foi importado.
+browser-import-key-missing = { $browser } ainda não tem uma chave de cookies. Abra { $browser } uma vez e tente novamente.
+browser-import-failed = Não foi possível ler os cookies de { $browser }, então nada foi importado.
+browser-import-try-again = Tentar novamente
+browser-import-close = Fechar
+browser-import-done = { $count ->
+    [one] Cookies de 1 site importados de { $browser }
+   *[other] Cookies de { $count } sites importados de { $browser }
+}
+browser-import-done-detail = Alguns cookies não puderam ser lidos. Esses sites podem pedir que você faça login.
+browser-import-done-skipped = { $count ->
+    [one] 1 site não pôde ser lido por completo e ficou como estava.
+   *[other] { $count } sites não puderam ser lidos por completo e ficaram como estavam.
+}
+browser-import-reload = Recarregar
+browser-import-offer-title = Traga seus logins de { $browser }
+browser-import-offer-title-any = Traga seus logins de outro navegador
+browser-import-offer-body = Copie os cookies uma vez e depois escolha os sites.
+browser-import-offer-button = Importar…
+browser-import-offer-dismiss = Não mostrar novamente
 browser-nothing-title = { $host } não está em execução
 browser-nothing-lede = Esta página abre aqui quando o servidor iniciar.
 browser-nothing-starting = Esta página abre quando estiver pronta.
@@ -5197,12 +5252,21 @@ settings-search-section-links = Links
 settings-section-tabs = Abas
 settings-search-section-tabs = Abas
 settings-section-agent-control = Controle de agentes
+settings-section-imported-sign-ins = Logins importados
 settings-search-section-agent-control = Controle de agentes
 settings-section-usage-meter = Medidor de uso
 settings-search-section-usage-meter = Medidor de uso
 settings-browser-agent-control-intro = A maioria dos comandos se browser somente leitura funciona sem aprovação, exceto a leitura de cookies e de corpos de respostas de rede. Ativar um espaço de trabalho concede aos agentes permissão permanente para clicar, digitar, navegar, executar scripts e ler cookies nas abas do navegador desse espaço de trabalho até que seja revogada.
 settings-browser-agent-control-empty = Nenhum espaço de trabalho ainda.
 settings-browser-agent-control-workspace-description = Permitir que agentes controlem as abas do navegador em { $workspace }.
+settings-browser-imported-description = Sites cujos cookies você copiou de outro navegador. Remover encerra sua sessão nesse site aqui. Para importar, escolha Importar logins… no menu ⋯ de uma aba do navegador.
+settings-browser-imported-empty = Nada importado ainda.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, 1 site, { $date }
+   *[other] { $browser } { $profile }, { $count } sites, { $date }
+}
+settings-browser-imported-remove = Remover
+settings-browser-imported-remove-all = Remover tudo
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Permitir que agentes controlem o navegador
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Gerencie quais espaços de trabalho concedem aos agentes permissão permanente para clicar, digitar, navegar e executar scripts nas abas do navegador.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Ative o acesso móvel para que seus celulares pareados possam se conectar a este Mac.

@@ -166,6 +166,61 @@ browser-start-this-worktree = Worktree ini
 browser-start-pull-request = Pull request
 browser-start-merge-request = Merge request
 browser-start-repository = Repositori
+browser-import-signins = Impor login…
+browser-import-signins-for = Impor login untuk { $site }…
+browser-import-title = Impor login
+browser-import-lede = Salin cookie sekali dari browser lain. Beberapa situs akan meminta Anda masuk lagi.
+browser-import-finding = Mencari browser…
+browser-import-no-browsers = Tidak ada browser untuk diimpor di Mac ini.
+browser-import-last-used = Terakhir digunakan
+browser-import-not-supported = Belum didukung. Masuk langsung di sini.
+browser-import-key-unknown = Kunci cookie browser ini belum dapat dibaca. Masuk langsung di sini.
+browser-import-list-failed = Cookie { $browser } tidak dapat dibaca. Tutup { $browser } lalu coba lagi.
+browser-import-nothing = Tidak satu pun situs ini dapat dibaca sepenuhnya dari { $browser }, jadi tidak ada yang berubah.
+browser-import-store-failed = Browser bawaan tidak dapat menerima cookie dari { $browser }, jadi tidak ada yang berubah.
+browser-import-replace-note = Cookie yang sudah tersimpan di sini untuk situs-situs ini akan diganti.
+browser-import-record-failed = Impor tidak dapat dicatat, jadi tidak ada yang diimpor dari { $browser }.
+browser-import-store-timeout = Browser bawaan tidak mengonfirmasi impor dari { $browser }. Coba lagi.
+browser-import-search-sites = Cari situs
+browser-import-reading = Membaca { $browser }…
+browser-import-no-sites = Tidak ada situs yang cocok
+browser-import-replaces = Mengganti cookie yang tersimpan di sini
+browser-import-google = Masuk ke Google di sini
+browser-import-select-all = Pilih semua
+browser-import-sites = { $count ->
+    [one] Impor 1 situs
+   *[other] Impor { $count } situs
+}
+browser-import-prime-title = macOS mungkin meminta kata sandi Anda
+browser-import-prime-body = { $browser } mengenkripsi cookie-nya. Untuk membacanya sekali, macOS mungkin menanyakan apakah super.engineering boleh menggunakan kunci { $browser } di keychain Anda. Masukkan kata sandi Mac Anda lalu pilih Izinkan. Tidak ada yang keluar dari Mac ini.
+browser-import-agents = { $count ->
+    [one] Agen dapat mengendalikan browser di 1 ruang kerja. Mereka akan dapat menggunakan login ini, begitu pula agen di ruang kerja mana pun yang Anda izinkan nanti.
+   *[other] Agen dapat mengendalikan browser di { $count } ruang kerja. Mereka akan dapat menggunakan login ini, begitu pula agen di ruang kerja mana pun yang Anda izinkan nanti.
+}
+browser-import-one-time = Salinan satu kali. Keluar di sini mungkin juga membuat Anda keluar di { $browser }.
+browser-import-back-label = Kembali
+browser-import-continue = Lanjutkan
+browser-import-importing = Mengimpor dari { $browser }…
+browser-import-denied = Kunci { $browser } tidak dibagikan, jadi tidak ada yang diimpor.
+browser-import-key-missing = { $browser } belum memiliki kunci cookie. Buka { $browser } sekali, lalu coba lagi.
+browser-import-failed = Cookie { $browser } tidak dapat dibaca, jadi tidak ada yang diimpor.
+browser-import-try-again = Coba lagi
+browser-import-close = Tutup
+browser-import-done = { $count ->
+    [one] Cookie untuk 1 situs diimpor dari { $browser }
+   *[other] Cookie untuk { $count } situs diimpor dari { $browser }
+}
+browser-import-done-detail = Beberapa cookie tidak dapat dibaca. Situs tersebut mungkin meminta Anda masuk.
+browser-import-done-skipped = { $count ->
+    [one] 1 situs tidak dapat dibaca sepenuhnya dan dibiarkan seperti semula.
+   *[other] { $count } situs tidak dapat dibaca sepenuhnya dan dibiarkan seperti semula.
+}
+browser-import-reload = Muat ulang
+browser-import-offer-title = Bawa login Anda dari { $browser }
+browser-import-offer-title-any = Bawa login Anda dari browser lain
+browser-import-offer-body = Salin cookie sekali, lalu pilih situsnya.
+browser-import-offer-button = Impor…
+browser-import-offer-dismiss = Jangan tampilkan lagi
 browser-nothing-title = { $host } tidak berjalan
 browser-nothing-lede = Halaman ini terbuka di sini saat server dimulai.
 browser-nothing-starting = Halaman ini terbuka saat sudah siap.
@@ -5048,12 +5103,21 @@ settings-search-section-links = Tautan
 settings-section-tabs = Tab
 settings-search-section-tabs = Tab
 settings-section-agent-control = Kontrol agen
+settings-section-imported-sign-ins = Login yang diimpor
 settings-search-section-agent-control = Kontrol agen
 settings-section-usage-meter = Meteran penggunaan
 settings-search-section-usage-meter = Meteran penggunaan
 settings-browser-agent-control-intro = Sebagian besar perintah se browser baca-saja berfungsi tanpa persetujuan, kecuali membaca cookie dan isi respons jaringan. Mengaktifkan sebuah ruang kerja memberi agen izin tetap untuk mengklik, mengetik, bernavigasi, menjalankan skrip, dan membaca cookie di tab browser ruang kerja tersebut sampai dicabut.
 settings-browser-agent-control-empty = Belum ada ruang kerja.
 settings-browser-agent-control-workspace-description = Izinkan agen mengendalikan tab browser di { $workspace }.
+settings-browser-imported-description = Situs yang cookie-nya Anda salin dari browser lain. Hapus akan membuat Anda keluar dari situs tersebut di sini. Untuk mengimpor, pilih Impor login… dari menu ⋯ di tab browser.
+settings-browser-imported-empty = Belum ada yang diimpor.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, 1 situs, { $date }
+   *[other] { $browser } { $profile }, { $count } situs, { $date }
+}
+settings-browser-imported-remove = Hapus
+settings-browser-imported-remove-all = Hapus semua
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Izinkan agen mengendalikan browser
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Kelola ruang kerja mana yang memberi agen izin tetap untuk mengklik, mengetik, bernavigasi, dan menjalankan skrip di tab browser.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Aktifkan akses seluler agar ponsel yang telah dipasangkan dapat terhubung ke Mac ini.

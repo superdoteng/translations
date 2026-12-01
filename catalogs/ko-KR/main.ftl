@@ -176,6 +176,57 @@ browser-start-this-worktree = 이 워크트리
 browser-start-pull-request = 풀 리퀘스트
 browser-start-merge-request = 머지 리퀘스트
 browser-start-repository = 저장소
+browser-import-signins = 로그인 정보 가져오기…
+browser-import-signins-for = { $site } 로그인 정보 가져오기…
+browser-import-title = 로그인 정보 가져오기
+browser-import-lede = 다른 브라우저에서 쿠키를 한 번 복사합니다. 일부 사이트는 다시 로그인을 요청합니다.
+browser-import-finding = 브라우저를 찾는 중…
+browser-import-no-browsers = 이 Mac에서 가져올 수 있는 브라우저를 찾지 못했습니다.
+browser-import-last-used = 최근 사용
+browser-import-not-supported = 아직 지원되지 않습니다. 여기에서 직접 로그인하세요.
+browser-import-key-unknown = 이 브라우저의 쿠키 키는 아직 읽을 수 없습니다. 여기에서 직접 로그인하세요.
+browser-import-list-failed = { $browser } 브라우저의 쿠키를 읽지 못했습니다. { $browser } 브라우저를 종료한 뒤 다시 시도하세요.
+browser-import-nothing = { $browser } 브라우저에서 완전히 읽을 수 있는 사이트가 없어 아무것도 변경하지 않았습니다.
+browser-import-store-failed = 앱 내 브라우저가 { $browser } 브라우저의 쿠키를 받지 못해 아무것도 변경하지 않았습니다.
+browser-import-replace-note = 이 사이트들에 대해 여기에 이미 저장된 쿠키는 대체됩니다.
+browser-import-record-failed = 가져오기를 기록하지 못해 { $browser } 브라우저에서 아무것도 가져오지 않았습니다.
+browser-import-store-timeout = 앱 내 브라우저에서 { $browser } 가져오기 완료를 확인하지 못했습니다. 다시 시도하세요.
+browser-import-search-sites = 사이트 검색
+browser-import-reading = { $browser } 읽는 중…
+browser-import-no-sites = 일치하는 사이트 없음
+browser-import-replaces = 여기에 저장된 쿠키를 대체합니다
+browser-import-google = 여기에서 Google에 로그인
+browser-import-select-all = 모두 선택
+browser-import-sites = { $count ->
+   *[other] 사이트 { $count }개 가져오기
+}
+browser-import-prime-title = macOS에서 비밀번호를 물어볼 수 있습니다
+browser-import-prime-body = { $browser } 브라우저는 쿠키를 암호화합니다. 이를 한 번 읽기 위해 macOS가 super.engineering이 키체인에 있는 { $browser } 키를 사용해도 되는지 물어볼 수 있습니다. Mac 비밀번호를 입력하고 허용을 선택하세요. 어떤 데이터도 이 Mac 밖으로 나가지 않습니다.
+browser-import-agents = { $count ->
+   *[other] 워크스페이스 { $count }개에서 에이전트가 브라우저를 제어할 수 있습니다. 이 에이전트들과 앞으로 허용하는 워크스페이스의 에이전트도 이 로그인 정보를 사용할 수 있게 됩니다.
+}
+browser-import-one-time = 한 번만 복사합니다. 여기에서 로그아웃하면 { $browser } 브라우저에서도 로그아웃될 수 있습니다.
+browser-import-back-label = 뒤로
+browser-import-continue = 계속
+browser-import-importing = { $browser } 브라우저에서 가져오는 중…
+browser-import-denied = { $browser } 키가 공유되지 않아 아무것도 가져오지 않았습니다.
+browser-import-key-missing = { $browser } 브라우저에 아직 쿠키 키가 없습니다. { $browser } 브라우저를 한 번 연 다음 다시 시도하세요.
+browser-import-failed = { $browser } 브라우저의 쿠키를 읽지 못해 아무것도 가져오지 않았습니다.
+browser-import-try-again = 다시 시도
+browser-import-close = 닫기
+browser-import-done = { $count ->
+   *[other] { $browser } 브라우저에서 사이트 { $count }개의 쿠키를 가져왔습니다
+}
+browser-import-done-detail = 일부 쿠키를 읽지 못했습니다. 해당 사이트에서 로그인을 요청할 수 있습니다.
+browser-import-done-skipped = { $count ->
+   *[other] 사이트 { $count }개는 완전히 읽지 못해 그대로 두었습니다.
+}
+browser-import-reload = 새로고침
+browser-import-offer-title = { $browser } 브라우저의 로그인 정보 가져오기
+browser-import-offer-title-any = 다른 브라우저의 로그인 정보 가져오기
+browser-import-offer-body = 쿠키를 한 번 복사한 다음 가져올 사이트를 선택하세요.
+browser-import-offer-button = 가져오기…
+browser-import-offer-dismiss = 다시 표시하지 않기
 browser-nothing-title = { $host } 서버가 실행되고 있지 않습니다
 browser-nothing-lede = 서버가 시작되면 이 페이지가 여기에서 열립니다.
 browser-nothing-starting = 준비되면 이 페이지가 열립니다.
@@ -5356,12 +5407,20 @@ settings-search-section-links = 링크
 settings-section-tabs = 탭
 settings-search-section-tabs = 탭
 settings-section-agent-control = 에이전트 제어
+settings-section-imported-sign-ins = 가져온 로그인 정보
 settings-search-section-agent-control = 에이전트 제어
 settings-section-usage-meter = 사용량 미터
 settings-search-section-usage-meter = 사용량 미터
 settings-browser-agent-control-intro = 쿠키와 네트워크 응답 본문 읽기를 제외하면 대부분의 읽기 전용 se browser 명령은 승인 없이 작동합니다. 워크스페이스를 활성화하면 취소할 때까지 에이전트에게 해당 워크스페이스의 브라우저 탭에서 클릭, 입력, 이동, 스크립트 실행, 쿠키 읽기를 할 수 있는 상시 권한이 부여됩니다.
 settings-browser-agent-control-empty = 아직 워크스페이스가 없습니다.
 settings-browser-agent-control-workspace-description = 에이전트가 { $workspace }의 브라우저 탭을 제어하도록 허용합니다.
+settings-browser-imported-description = 다른 브라우저에서 쿠키를 복사해 온 사이트입니다. 제거하면 여기에서 해당 사이트의 로그인이 해제됩니다. 가져오려면 브라우저 탭의 ⋯ 메뉴에서 “로그인 정보 가져오기…”를 선택하세요.
+settings-browser-imported-empty = 아직 가져온 항목이 없습니다.
+settings-browser-imported-record = { $count ->
+   *[other] { $browser } { $profile }, 사이트 { $count }개, { $date }
+}
+settings-browser-imported-remove = 제거
+settings-browser-imported-remove-all = 모두 제거
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = 에이전트의 브라우저 제어 허용
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = 브라우저 탭에서 클릭, 입력, 이동, 스크립트 실행을 할 수 있는 상시 권한을 에이전트에게 부여할 워크스페이스를 관리합니다.
 settings-search-entry-mobile-mobile-access-mobile-access-description = 모바일 접근을 켜면 페어링된 휴대폰이 이 Mac에 연결할 수 있습니다.

@@ -166,6 +166,65 @@ browser-start-this-worktree = עץ העבודה הזה
 browser-start-pull-request = בקשת משיכה
 browser-start-merge-request = בקשת מיזוג
 browser-start-repository = מאגר
+browser-import-signins = ייבוא התחברויות…
+browser-import-signins-for = ייבוא התחברויות עבור ⁨{ $site }⁩…
+browser-import-title = ייבוא התחברויות
+browser-import-lede = העתקה חד־פעמית של עוגיות מדפדפן אחר. אתרים מסוימים יבקשו ממך להתחבר שוב.
+browser-import-finding = מחפש דפדפנים…
+browser-import-no-browsers = לא נמצא ב־Mac הזה דפדפן שאפשר לייבא ממנו.
+browser-import-last-used = שימוש אחרון
+browser-import-not-supported = עדיין לא נתמך. יש להתחבר ישירות כאן.
+browser-import-key-unknown = עדיין אי אפשר לקרוא את מפתח העוגיות שלו. יש להתחבר ישירות כאן.
+browser-import-list-failed = לא ניתן היה לקרוא את העוגיות של { $browser }. סגור את { $browser } ונסה שוב.
+browser-import-nothing = אף אחד מהאתרים האלה לא נקרא במלואו מ־{ $browser }, ולכן שום דבר לא השתנה.
+browser-import-store-failed = הדפדפן המובנה לא הצליח לקבל את העוגיות מ־{ $browser }, ולכן שום דבר לא השתנה.
+browser-import-replace-note = עוגיות שכבר שמורות כאן עבור האתרים האלה יוחלפו.
+browser-import-record-failed = לא ניתן היה לתעד את הייבוא, ולכן שום דבר לא יובא מ־{ $browser }.
+browser-import-store-timeout = הדפדפן המובנה לא אישר את הייבוא מ־{ $browser }. נסה שוב.
+browser-import-search-sites = חיפוש אתרים
+browser-import-reading = קורא את { $browser }…
+browser-import-no-sites = אין אתרים תואמים
+browser-import-replaces = מחליף עוגיות ששמורות כאן
+browser-import-google = התחבר ל־Google כאן
+browser-import-select-all = בחר הכול
+browser-import-sites = { $count ->
+    [one] ייבוא אתר אחד
+    [two] ייבוא שני אתרים
+   *[other] ייבוא { $count } אתרים
+}
+browser-import-prime-title = ייתכן ש־macOS יבקש את הסיסמה שלך
+browser-import-prime-body = הדפדפן { $browser } מצפין את העוגיות שלו. כדי לקרוא אותן פעם אחת, ייתכן ש־macOS ישאל אם super.engineering רשאי להשתמש במפתח של { $browser } במחזיק המפתחות שלך. הזן את סיסמת ה־Mac שלך ובחר ״אפשר״. שום דבר לא יוצא מה־Mac הזה.
+browser-import-agents = { $count ->
+    [one] סוכנים יכולים לשלוט בדפדפן בסביבת עבודה אחת. הם יוכלו להשתמש בהתחברויות האלה, וכך גם סוכנים בכל סביבת עבודה שתאפשר בהמשך.
+    [two] סוכנים יכולים לשלוט בדפדפן בשתי סביבות עבודה. הם יוכלו להשתמש בהתחברויות האלה, וכך גם סוכנים בכל סביבת עבודה שתאפשר בהמשך.
+   *[other] סוכנים יכולים לשלוט בדפדפן ב־{ $count } סביבות עבודה. הם יוכלו להשתמש בהתחברויות האלה, וכך גם סוכנים בכל סביבת עבודה שתאפשר בהמשך.
+}
+browser-import-one-time = העתקה חד־פעמית. התנתקות כאן עלולה לנתק אותך גם ב־{ $browser }.
+browser-import-back-label = חזרה
+browser-import-continue = המשך
+browser-import-importing = מייבא מ־{ $browser }…
+browser-import-denied = המפתח של { $browser } לא שותף, ולכן שום דבר לא יובא.
+browser-import-key-missing = ל־{ $browser } עדיין אין מפתח עוגיות. פתח את { $browser } פעם אחת ונסה שוב.
+browser-import-failed = לא ניתן היה לקרוא את העוגיות של { $browser }, ולכן שום דבר לא יובא.
+browser-import-try-again = נסה שוב
+browser-import-close = סגור
+browser-import-done = { $count ->
+    [one] יובאו עוגיות של אתר אחד מ־{ $browser }
+    [two] יובאו עוגיות של שני אתרים מ־{ $browser }
+   *[other] יובאו עוגיות של { $count } אתרים מ־{ $browser }
+}
+browser-import-done-detail = לא ניתן היה לקרוא חלק מהעוגיות. ייתכן שהאתרים האלה יבקשו ממך להתחבר.
+browser-import-done-skipped = { $count ->
+    [one] אתר אחד לא נקרא במלואו ונשאר כפי שהיה.
+    [two] שני אתרים לא נקראו במלואם ונשארו כפי שהיו.
+   *[other] { $count } אתרים לא נקראו במלואם ונשארו כפי שהיו.
+}
+browser-import-reload = טעינה מחדש
+browser-import-offer-title = הבא את ההתחברויות שלך מ־{ $browser }
+browser-import-offer-title-any = הבא את ההתחברויות שלך מדפדפן אחר
+browser-import-offer-body = העתקה חד־פעמית של עוגיות, ואז בחירת האתרים.
+browser-import-offer-button = ייבוא…
+browser-import-offer-dismiss = אל תציג שוב
 browser-nothing-title = { $host } לא פועל
 browser-nothing-lede = הדף ייפתח כאן כשהשרת יתחיל לפעול.
 browser-nothing-starting = הדף ייפתח כשיהיה מוכן.
@@ -5246,12 +5305,22 @@ settings-search-section-links = קישורים
 settings-section-tabs = לשוניות
 settings-search-section-tabs = לשוניות
 settings-section-agent-control = שליטת סוכנים
+settings-section-imported-sign-ins = התחברויות מיובאות
 settings-search-section-agent-control = שליטת סוכנים
 settings-section-usage-meter = מד שימוש
 settings-search-section-usage-meter = מד שימוש
 settings-browser-agent-control-intro = רוב פקודות ⁨se browser⁩ לקריאה בלבד עובדות ללא אישור, מלבד קריאת עוגיות וגופי תגובות רשת. הפעלה של סביבת עבודה מעניקה לסוכנים הרשאה קבועה ללחוץ, להקליד, לנווט, להריץ סקריפטים ולקרוא עוגיות בלשוניות הדפדפן של אותה סביבת עבודה, עד לביטול ההרשאה.
 settings-browser-agent-control-empty = עדיין אין סביבות עבודה.
 settings-browser-agent-control-workspace-description = אפשר לסוכנים לשלוט בלשוניות הדפדפן ב־{ $workspace }.
+settings-browser-imported-description = אתרים שהעוגיות שלהם הועתקו מדפדפן אחר. ״הסרה״ מנתקת אותך מהאתר הזה כאן. כדי לייבא, בחר ״ייבוא התחברויות…״ מתפריט ⋯ בלשונית דפדפן.
+settings-browser-imported-empty = עדיין לא יובא דבר.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, אתר אחד, { $date }
+    [two] { $browser } { $profile }, שני אתרים, { $date }
+   *[other] { $browser } { $profile }, { $count } אתרים, { $date }
+}
+settings-browser-imported-remove = הסרה
+settings-browser-imported-remove-all = הסרת הכול
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = אפשר לסוכנים לשלוט בדפדפן
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = נהל אילו סביבות עבודה מעניקות לסוכנים הרשאה קבועה ללחוץ, להקליד, לנווט ולהריץ סקריפטים בלשוניות הדפדפן.
 settings-search-entry-mobile-mobile-access-mobile-access-description = הפעל גישה מהנייד כדי שהטלפונים המצומדים שלך יוכלו להתחבר ל־Mac הזה.

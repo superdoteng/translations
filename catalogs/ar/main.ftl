@@ -159,6 +159,77 @@ browser-start-this-worktree = شجرة العمل هذه
 browser-start-pull-request = طلب سحب
 browser-start-merge-request = طلب دمج
 browser-start-repository = المستودع
+browser-import-signins = استيراد تسجيلات الدخول…
+browser-import-signins-for = استيراد تسجيلات الدخول لموقع ⁨{ $site }⁩…
+browser-import-title = استيراد تسجيلات الدخول
+browser-import-lede = انسخ ملفات تعريف الارتباط مرة واحدة من متصفح آخر. ستطلب منك بعض المواقع تسجيل الدخول مجددًا.
+browser-import-finding = جارٍ البحث عن المتصفحات…
+browser-import-no-browsers = لم يُعثر على جهاز Mac هذا على متصفح يمكن الاستيراد منه.
+browser-import-last-used = آخر استخدام
+browser-import-not-supported = غير مدعوم بعد. سجّل الدخول هنا مباشرةً.
+browser-import-key-unknown = يتعذّر قراءة مفتاح ملفات تعريف الارتباط الخاص به حتى الآن. سجّل الدخول هنا مباشرةً.
+browser-import-list-failed = تعذّرت قراءة ملفات تعريف الارتباط من { $browser }. أغلق { $browser } وأعد المحاولة.
+browser-import-nothing = تعذّرت قراءة أي من هذه المواقع بالكامل من { $browser }، لذا لم يتغير شيء.
+browser-import-store-failed = تعذّر على المتصفح المدمج استلام ملفات تعريف الارتباط من { $browser }، لذا لم يتغير شيء.
+browser-import-replace-note = ستُستبدل ملفات تعريف الارتباط المحفوظة هنا مسبقًا لهذه المواقع.
+browser-import-record-failed = تعذّر تسجيل عملية الاستيراد، لذا لم يُستورد أي شيء من { $browser }.
+browser-import-store-timeout = لم يؤكد المتصفح المدمج الاستيراد من { $browser }. أعد المحاولة.
+browser-import-search-sites = البحث في المواقع
+browser-import-reading = جارٍ قراءة { $browser }…
+browser-import-no-sites = لا توجد مواقع مطابقة
+browser-import-replaces = يستبدل ملفات تعريف الارتباط المحفوظة هنا
+browser-import-google = سجّل الدخول إلى Google هنا
+browser-import-select-all = تحديد الكل
+browser-import-sites = { $count ->
+    [zero] استيراد { $count } موقع
+    [one] استيراد موقع واحد
+    [two] استيراد موقعين
+    [few] استيراد { $count } مواقع
+    [many] استيراد { $count } موقعًا
+   *[other] استيراد { $count } موقع
+}
+browser-import-prime-title = قد يطلب macOS كلمة المرور
+browser-import-prime-body = يشفّر { $browser } ملفات تعريف الارتباط الخاصة به. لقراءتها مرة واحدة، قد يسألك macOS عمّا إذا كان بإمكان super.engineering استخدام مفتاح { $browser } في سلسلة المفاتيح. أدخل كلمة مرور جهاز Mac واختر «سماح». لا يغادر أي شيء جهاز Mac هذا.
+browser-import-agents = { $count ->
+    [zero] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [one] يمكن للوكلاء التحكم في المتصفح في مساحة عمل واحدة. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [two] يمكن للوكلاء التحكم في المتصفح في مساحتَي عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [few] يمكن للوكلاء التحكم في المتصفح في { $count } مساحات عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [many] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+   *[other] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+}
+browser-import-one-time = نسخة لمرة واحدة. قد يؤدي تسجيل الخروج هنا إلى تسجيل خروجك من { $browser } أيضًا.
+browser-import-back-label = رجوع
+browser-import-continue = متابعة
+browser-import-importing = جارٍ الاستيراد من { $browser }…
+browser-import-denied = لم تتم مشاركة مفتاح { $browser }، لذا لم يُستورد أي شيء.
+browser-import-key-missing = لا يملك { $browser } مفتاحًا لملفات تعريف الارتباط بعد. افتح { $browser } مرة واحدة، ثم أعد المحاولة.
+browser-import-failed = تعذّرت قراءة ملفات تعريف الارتباط من { $browser }، لذا لم يُستورد أي شيء.
+browser-import-try-again = إعادة المحاولة
+browser-import-close = إغلاق
+browser-import-done = { $count ->
+    [zero] تم استيراد ملفات تعريف الارتباط لـ{ $count } موقع من { $browser }
+    [one] تم استيراد ملفات تعريف الارتباط لموقع واحد من { $browser }
+    [two] تم استيراد ملفات تعريف الارتباط لموقعين من { $browser }
+    [few] تم استيراد ملفات تعريف الارتباط لـ{ $count } مواقع من { $browser }
+    [many] تم استيراد ملفات تعريف الارتباط لـ{ $count } موقعًا من { $browser }
+   *[other] تم استيراد ملفات تعريف الارتباط لـ{ $count } موقع من { $browser }
+}
+browser-import-done-detail = تعذّرت قراءة بعض ملفات تعريف الارتباط. قد تطلب منك تلك المواقع تسجيل الدخول.
+browser-import-done-skipped = { $count ->
+    [zero] تعذّرت قراءة { $count } موقع بالكامل، فتُركت كما هي.
+    [one] تعذّرت قراءة موقع واحد بالكامل، فتُرك كما هو.
+    [two] تعذّرت قراءة موقعين بالكامل، فتُركا كما هما.
+    [few] تعذّرت قراءة { $count } مواقع بالكامل، فتُركت كما هي.
+    [many] تعذّرت قراءة { $count } موقعًا بالكامل، فتُركت كما هي.
+   *[other] تعذّرت قراءة { $count } موقع بالكامل، فتُركت كما هي.
+}
+browser-import-reload = إعادة تحميل
+browser-import-offer-title = انقل تسجيلات الدخول من { $browser }
+browser-import-offer-title-any = انقل تسجيلات الدخول من متصفح آخر
+browser-import-offer-body = انسخ ملفات تعريف الارتباط مرة واحدة، ثم اختر المواقع.
+browser-import-offer-button = استيراد…
+browser-import-offer-dismiss = عدم الإظهار مجددًا
 browser-nothing-title = { $host } لا يعمل
 browser-nothing-lede = تُفتح هذه الصفحة هنا عند بدء الخادم.
 browser-nothing-starting = تُفتح هذه الصفحة عندما تصبح جاهزة.
@@ -5531,12 +5602,25 @@ settings-search-section-links = الروابط
 settings-section-tabs = علامات التبويب
 settings-search-section-tabs = علامات التبويب
 settings-section-agent-control = تحكم الوكلاء
+settings-section-imported-sign-ins = تسجيلات الدخول المستوردة
 settings-search-section-agent-control = تحكم الوكلاء
 settings-section-usage-meter = مقياس الاستخدام
 settings-search-section-usage-meter = مقياس الاستخدام
 settings-browser-agent-control-intro = تعمل معظم أوامر ⁨se browser⁩ للقراءة فقط دون موافقة، باستثناء قراءة ملفات تعريف الارتباط ومحتوى استجابات الشبكة. يمنح تفعيل مساحة عمل الوكلاءَ إذنًا دائمًا بالنقر والكتابة والتنقل وتشغيل النصوص البرمجية وقراءة ملفات تعريف الارتباط في علامات تبويب المتصفح لتلك المساحة حتى يُسحب الإذن.
 settings-browser-agent-control-empty = لا مساحات عمل بعد.
 settings-browser-agent-control-workspace-description = السماح للوكلاء بالتحكم في علامات تبويب المتصفح في { $workspace }.
+settings-browser-imported-description = مواقع نسختَ ملفات تعريف الارتباط الخاصة بها من متصفح آخر. يؤدي زر «إزالة» إلى تسجيل خروجك من ذلك الموقع هنا. للاستيراد، اختر «استيراد تسجيلات الدخول…» من قائمة ⋯ في علامة تبويب المتصفح.
+settings-browser-imported-empty = لم يُستورد أي شيء بعد.
+settings-browser-imported-record = { $count ->
+    [zero] { $browser } { $profile }، { $count } موقع، { $date }
+    [one] { $browser } { $profile }، موقع واحد، { $date }
+    [two] { $browser } { $profile }، موقعان، { $date }
+    [few] { $browser } { $profile }، { $count } مواقع، { $date }
+    [many] { $browser } { $profile }، { $count } موقعًا، { $date }
+   *[other] { $browser } { $profile }، { $count } موقع، { $date }
+}
+settings-browser-imported-remove = إزالة
+settings-browser-imported-remove-all = إزالة الكل
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = السماح للوكلاء بالتحكم في المتصفح
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = إدارة مساحات العمل التي تمنح الوكلاء إذنًا دائمًا بالنقر والكتابة والتنقل وتشغيل النصوص البرمجية في علامات تبويب المتصفح.
 settings-search-entry-mobile-mobile-access-mobile-access-description = فعّل الوصول عبر الهاتف لتتمكن هواتفك المقترنة من الاتصال بجهاز Mac هذا.
