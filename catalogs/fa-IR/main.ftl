@@ -1413,6 +1413,20 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = موقتاً متوقف
 chat-agent-wait-lead-paused = { $model } موقتاً متوقف است
 chat-agent-wait-stop-confirm-kept = کار انجام‌شده تا اینجا حفظ می‌شود
+chat-agent-wait-stop-confirm-lead = { $model } ادامه نمی‌دهد
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] یکی اینجا فهرست نشده
+   *[other] { $count } اینجا فهرست نشده‌اند
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] یکی در ورک‌تری دیگر
+   *[other] { $count } در ورک‌تری‌های دیگر
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] توقف یک عامل ممکن نشد
+   *[other] توقف { $count } عامل ممکن نشد
+}
+chat-agent-wait-stop-mark-tooltip = با تأیید شما متوقف می‌شود
 chat-agent-wait-keeps-running = همچنان در حال اجرا
 chat-agent-wait-stopping = { $count ->
     [one] در حال توقف یک عامل…
@@ -1690,6 +1704,9 @@ toast-no-managed-directory = هیچ دایرکتوری مدیریت شده ای 
 toast-no-workspace-repositories = هیچ مخزن فضای کاری پیدا نشد.
 toast-pull-child-worktree-not-found = درخت کاری کودک پیدا نشد.
 toast-no-new-repositories = هیچ مخزن جدیدی پیدا نشد.
+toast-shared-folder-not-git-title = مخزن Git نیست
+toast-shared-folder-not-git-message = { $path } هیچ مخزن Git ندارد. فضاهای کاری «زمینه مشترک» به مخزن‌های Git یا پوشه‌ای که آن‌ها را در خود دارد نیاز دارند. ابتدا «git init» را در آن اجرا کنید، یا آن را به‌عنوان پروژه به یک فضای کاری «پروژه های فردی» اضافه کنید.
+toast-shared-folder-scan-failed = جستجوی مخزن‌های Git در { $path } ممکن نشد: { $error }
 toast-project-already-in-workspace = پروژه همین حالا هم در این فضای کاری است.
 toast-project-already-added = پروژه قبلا اضافه شده است
 toast-remove-project-before-cloning = قبل از کلون کردن مجدد، پروژه موجود را به طور صریح حذف کنید.

@@ -1411,6 +1411,20 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = रुका हुआ
 chat-agent-wait-lead-paused = { $model } रुका हुआ है
 chat-agent-wait-stop-confirm-kept = अब तक का काम बना रहेगा
+chat-agent-wait-stop-confirm-lead = { $model } आगे नहीं बढ़ेगा
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] { $count } यहाँ सूची में नहीं है
+   *[other] { $count } यहाँ सूची में नहीं हैं
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] { $count } दूसरे वर्कट्री में
+   *[other] { $count } दूसरे वर्कट्री में
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] { $count } एजेंट को रोका नहीं जा सका
+   *[other] { $count } एजेंटों को रोका नहीं जा सका
+}
+chat-agent-wait-stop-mark-tooltip = पुष्टि करने पर रुकेगा
 chat-agent-wait-keeps-running = चलता रहेगा
 chat-agent-wait-stopping = { $count ->
     [one] { $count } एजेंट रोका जा रहा है…
@@ -1688,6 +1702,9 @@ toast-no-managed-directory = कोई प्रबंधित निर्द�
 toast-no-workspace-repositories = कोई कार्यस्थान रिपॉजिटरी नहीं मिली.
 toast-pull-child-worktree-not-found = चाइल्ड वर्कट्री नहीं मिला।
 toast-no-new-repositories = कोई नया रिपॉजिटरी नहीं मिला।
+toast-shared-folder-not-git-title = Git रिपॉजिटरी नहीं है
+toast-shared-folder-not-git-message = { $path } में कोई Git रिपॉजिटरी नहीं है। साझा संदर्भ कार्यक्षेत्रों के लिए Git रिपॉजिटरी या उन्हें रखने वाला फ़ोल्डर ज़रूरी है। पहले इसमें “git init” चलाएँ, या इसे किसी व्यक्तिगत परियोजनाएं कार्यक्षेत्र में प्रोजेक्ट के रूप में जोड़ें।
+toast-shared-folder-scan-failed = { $path } में Git रिपॉजिटरी नहीं खोजी जा सकीं: { $error }
 toast-project-already-in-workspace = प्रोजेक्ट पहले से ही इस कार्यस्थान में है।
 toast-project-already-added = परियोजना पहले ही जोड़ी जा चुकी है
 toast-remove-project-before-cloning = मौजूदा प्रोजेक्ट को फिर से क्लोन करने से पहले उसे स्पष्ट रूप से हटा दें।

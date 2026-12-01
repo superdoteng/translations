@@ -1411,6 +1411,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = বিরতিতে
 chat-agent-wait-lead-paused = { $model } বিরতিতে আছে
 chat-agent-wait-stop-confirm-kept = এ পর্যন্ত করা কাজ থেকে যাবে
+chat-agent-wait-stop-confirm-lead = { $model } চালিয়ে যাবে না
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count }টি এখানে তালিকায় নেই
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count }টি অন্য ওয়ার্কট্রিতে
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] { $count }টি এজেন্ট থামানো যায়নি
+}
+chat-agent-wait-stop-mark-tooltip = নিশ্চিত করলে থেমে যাবে
 chat-agent-wait-keeps-running = চলতেই থাকবে
 chat-agent-wait-stopping = { $count ->
    *[other] { $count }টি এজেন্ট থামানো হচ্ছে…
@@ -1685,6 +1696,9 @@ toast-no-managed-directory = কোনও পরিচালিত ডিরে�
 toast-no-workspace-repositories = কোনও কর্মক্ষেত্রের সংগ্রহস্থল খুঁজে পাওয়া যায়নি।
 toast-pull-child-worktree-not-found = চাইল্ড ওয়ার্কট্রি খুঁজে পাওয়া যায়নি।
 toast-no-new-repositories = নতুন কোনো সংগ্রহস্থল খুঁজে পাওয়া যায়নি।
+toast-shared-folder-not-git-title = Git রিপোজিটরি নয়
+toast-shared-folder-not-git-message = { $path } ফোল্ডারে কোনো Git রিপোজিটরি নেই। শেয়ার করা প্রসঙ্গ ওয়ার্কস্পেসের জন্য Git রিপোজিটরি বা সেগুলো আছে এমন একটি ফোল্ডার দরকার। আগে এতে “git init” চালান, অথবা এটিকে কোনো স্বতন্ত্র প্রকল্প ওয়ার্কস্পেসে প্রকল্প হিসেবে যোগ করুন।
+toast-shared-folder-scan-failed = { $path } ফোল্ডারে Git রিপোজিটরি খোঁজা যায়নি: { $error }
 toast-project-already-in-workspace = প্রকল্পটি ইতিমধ্যে এই কর্মক্ষেত্রে রয়েছে।
 toast-project-already-added = প্রকল্প ইতিমধ্যে যোগ করা হয়েছে
 toast-remove-project-before-cloning = বিদ্যমান প্রকল্পটি আবার ক্লোন করার আগে স্পষ্টভাবে অপসারণ করুন।

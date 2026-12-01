@@ -1410,6 +1410,18 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = Duraklatıldı
 chat-agent-wait-lead-paused = { $model } duraklatıldı
 chat-agent-wait-stop-confirm-kept = Şimdiye kadar yapılan iş korunur
+chat-agent-wait-stop-confirm-lead = { $model } devam etmeyecek
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } tanesi burada listelenmiyor
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] 1 tanesi başka bir çalışma ağacında
+   *[other] { $count } tanesi diğer çalışma ağaçlarında
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] { $count } ajan durdurulamadı
+}
+chat-agent-wait-stop-mark-tooltip = Onayladığınızda durur
 chat-agent-wait-keeps-running = Çalışmaya devam eder
 chat-agent-wait-stopping = { $count ->
    *[other] { $count } ajan durduruluyor…
@@ -1684,6 +1696,9 @@ toast-no-managed-directory = Yönetilen dizin bulunamadı.
 toast-no-workspace-repositories = Çalışma alanı deposu bulunamadı.
 toast-pull-child-worktree-not-found = Çocuk çalışma ağacı bulunamadı.
 toast-no-new-repositories = Yeni bir depo bulunamadı.
+toast-shared-folder-not-git-title = Git deposu değil
+toast-shared-folder-not-git-message = { $path } içinde Git deposu yok. Paylaşılan Bağlam çalışma alanları, Git depoları ya da bunları içeren bir klasör gerektirir. Önce içinde “git init” çalıştırın veya onu bir Bireysel Projeler çalışma alanına proje olarak ekleyin.
+toast-shared-folder-scan-failed = { $path } içinde Git depoları aranamadı: { $error }
 toast-project-already-in-workspace = Proje zaten bu çalışma alanında yer alıyor.
 toast-project-already-added = Proje zaten eklendi
 toast-remove-project-before-cloning = Mevcut projeyi tekrar klonlamadan önce açıkça kaldırın.

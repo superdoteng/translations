@@ -1444,6 +1444,23 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = Приостановлено
 chat-agent-wait-lead-paused = { $model } на паузе
 chat-agent-wait-stop-confirm-kept = Сделанное сохранится
+chat-agent-wait-stop-confirm-lead = { $model } не продолжит
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] { $count } не показан здесь
+   *[other] { $count } не показаны здесь
+}
+chat-agent-wait-stop-remote = { $count ->
+    [1] 1 в другом рабочем дереве
+   *[other] { $count } в других рабочих деревьях
+}
+chat-agent-wait-stop-failed = { $count ->
+    [1] Не удалось остановить 1 агента
+    [one] Не удалось остановить { $count } агента
+    [few] Не удалось остановить { $count } агента
+    [many] Не удалось остановить { $count } агентов
+   *[other] Не удалось остановить { $count } агента
+}
+chat-agent-wait-stop-mark-tooltip = Остановится после подтверждения
 chat-agent-wait-keeps-running = Продолжит работу
 chat-agent-wait-stopping = { $count ->
     [one] Остановка { $count } агента…
@@ -1731,6 +1748,9 @@ toast-no-managed-directory = Управляемый каталог не найд
 toast-no-workspace-repositories = Репозитории рабочего пространства не найдены.
 toast-pull-child-worktree-not-found = Детское рабочее дерево не найдено.
 toast-no-new-repositories = Новых хранилищ не было найдено.
+toast-shared-folder-not-git-title = Не репозиторий Git
+toast-shared-folder-not-git-message = В { $path } нет репозитория Git. Рабочим пространствам с общим контекстом нужны репозитории Git или папка, в которой они есть. Сначала выполните в ней «git init» или добавьте её как проект в рабочее пространство «Индивидуальные проекты».
+toast-shared-folder-scan-failed = Не удалось найти репозитории Git в { $path }: { $error }
 toast-project-already-in-workspace = Проект уже находится в этом рабочем пространстве.
 toast-project-already-added = Проект уже добавлен
 toast-remove-project-before-cloning = Удалите существующий проект прямо перед повторным клонированием.
