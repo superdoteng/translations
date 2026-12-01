@@ -1597,6 +1597,10 @@ focus-action-settle-all = Tümünü kapat
 focus-action-add-to-workbench = Çalışma Masasına ekle
 focus-action-mark-done-in-workbench = Çalışma Masasından kapat
 focus-action-restore = Çalışma Masasına geri yükle
+focus-action-stop-agents = { $count ->
+    [one] Durdur
+   *[other] { $count } ajanı durdur
+}
 focus-notice-chat-added = Sohbet Çalışma Masasına eklendi
 focus-notice-worktree-added = Çalışma ağacı Çalışma Masasına eklendi
 focus-notice-chat-removed = Sohbet Çalışma Masasından kaldırıldı
@@ -2858,7 +2862,7 @@ checks-summary-failing = { $failing } { $total } kontrolün başarısız olması
 checks-summary-action-required = { $required } gerekli işlemler { $completed } kontroller tamamlandı
 checks-summary-passing-with-skipped = Tüm kontroller geçti ({ $skipped } atlandı)
 checks-summary-all-passing = Tüm kontroller geçiyor
-checks-summary-passing = { $passing } { $total } geçtiği kontrol
+checks-summary-passing = { $total } kontrolden { $passing } tanesi geçti
 palette-search-commands = Komut ara...
 palette-search-anything = Bir şey ara...
 palette-search-worktrees = Çalışma ağaçları ara...
@@ -3245,7 +3249,7 @@ hover-card-no-review-request =
         [gitlab] Birleştirme talebi yok
        *[other] Pull request yok
     }
-hover-card-checks-running = Denetimler çalışıyor, { $passed } / { $total }
+hover-card-checks-running = Kontroller çalışıyor, { $total } kontrolden { $passed } tanesi geçti
 hover-card-more-running = { $count } tane daha çalışıyor
 hover-card-stopping = Durduruluyor
 hover-card-main-checkout = Ana çalışma kopyası

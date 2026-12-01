@@ -1653,6 +1653,10 @@ focus-action-settle-all = [!! Đïšṁïšš àľľ !!]
 focus-action-add-to-workbench = [!! Àđđ ţô Ŵôŕķþëñçħ !!]
 focus-action-mark-done-in-workbench = [!! Đïšṁïšš ƒŕôṁ Ŵôŕķþëñçħ !!]
 focus-action-restore = [!! Ŕëšţôŕë ţô Ŵôŕķþëñçħ !!]
+focus-action-stop-agents = { $count ->
+    [one] [!! Šţôþ !!]
+   *[other] [!! Šţôþ { $count } àĝëñţš !!]
+}
 focus-notice-chat-added = [!! Àđđëđ çħàţ ţô Ŵôŕķþëñçħ !!]
 focus-notice-worktree-added = [!! Àđđëđ ŵôŕķţŕëë ţô Ŵôŕķþëñçħ !!]
 focus-notice-chat-removed = [!! Ŕëṁôṽëđ çħàţ ƒŕôṁ Ŵôŕķþëñçħ !!]
@@ -3416,7 +3420,7 @@ hover-card-no-review-request =
         [gitlab] [!! Ñô ṁëŕĝë ŕëǫüëšţ !!]
        *[other] [!! Ñô þüľľ ŕëǫüëšţ !!]
     }
-hover-card-checks-running = [!! Çħëçķš ŕüññïñĝ, { $passed } ôƒ { $total } !!]
+hover-card-checks-running = [!! Çħëçķš ŕüññïñĝ, { $passed } ôƒ { $total } þàššïñĝ !!]
 hover-card-more-running = [!! { $count } ṁôŕë ŕüññïñĝ !!]
 hover-card-stopping = [!! Šţôþþïñĝ !!]
 hover-card-main-checkout = [!! Ṁàïñ çħëçķôüţ !!]

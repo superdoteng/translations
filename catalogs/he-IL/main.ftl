@@ -1622,6 +1622,10 @@ focus-action-settle-all = דחה הכול
 focus-action-add-to-workbench = הוסף ללוח העבודה
 focus-action-mark-done-in-workbench = דחה מלוח העבודה
 focus-action-restore = החזר ללוח העבודה
+focus-action-stop-agents = { $count ->
+    [one] עצירה
+   *[other] עצירת { $count } סוכנים
+}
 focus-notice-chat-added = הצ׳אט נוסף ללוח העבודה
 focus-notice-worktree-added = עץ העבודה נוסף ללוח העבודה
 focus-notice-chat-removed = הצ׳אט הוסר מלוח העבודה
@@ -2913,7 +2917,7 @@ checks-summary-failing = { $failing } הבדיקות { $total } נכשלות
 checks-summary-action-required = { $required } פעולות נדרשות, { $completed } הבדיקות הושלמו
 checks-summary-passing-with-skipped = כל הבדיקות עברו ({ $skipped } נדלגו)
 checks-summary-all-passing = כל הבדיקות עברו
-checks-summary-passing = { $passing } { $total } הצ'קים עוברים
+checks-summary-passing = { $passing } מתוך { $total } בדיקות עברו
 palette-search-commands = חפש פקודות...
 palette-search-anything = חפש כל דבר...
 palette-search-worktrees = חפש עצי עבודה...
@@ -3320,7 +3324,7 @@ hover-card-no-review-request =
         [gitlab] אין בקשת מיזוג
        *[other] אין בקשת משיכה
     }
-hover-card-checks-running = בדיקות רצות, { $passed } מתוך { $total }
+hover-card-checks-running = בדיקות רצות, { $passed } מתוך { $total } עברו
 hover-card-more-running = עוד { $count } פועלים
 hover-card-stopping = עוצר
 hover-card-main-checkout = עותק ראשי

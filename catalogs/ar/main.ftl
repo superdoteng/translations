@@ -1666,6 +1666,10 @@ focus-action-settle-all = استبعاد الكل
 focus-action-add-to-workbench = إضافة إلى منضدة العمل
 focus-action-mark-done-in-workbench = استبعاد من منضدة العمل
 focus-action-restore = استعادة إلى منضدة العمل
+focus-action-stop-agents = { $count ->
+    [one] إيقاف
+   *[other] إيقاف { $count } من الوكلاء
+}
 focus-notice-chat-added = أُضيفت المحادثة إلى منضدة العمل
 focus-notice-worktree-added = أُضيفت شجرة العمل إلى منضدة العمل
 focus-notice-chat-removed = أُزيلت المحادثة من منضدة العمل
@@ -2999,7 +3003,7 @@ checks-summary-failing = { $failing } فحوصات { $total } تفشل
 checks-summary-action-required = { $required } الإجراءات المطلوبة، { $completed } اكتملت الفحوصات
 checks-summary-passing-with-skipped = جميع الفحوصات اجتازت ({ $skipped } تم تخطيها)
 checks-summary-all-passing = جميع الفحوصات تمر
-checks-summary-passing = { $passing } { $total } الاختبارات اجتازت
+checks-summary-passing = اجتاز { $passing } من { $total } من الفحوصات
 palette-search-commands = ابحث عن الأوامر...
 palette-search-anything = ابحث عن أي شيء...
 palette-search-worktrees = ابحث عن أشجار العمل...
@@ -3164,7 +3168,7 @@ hover-card-no-review-request =
         [gitlab] لا يوجد طلب دمج
        *[other] لا يوجد طلب سحب
     }
-hover-card-checks-running = عمليات التحقق قيد التشغيل، { $passed } من { $total }
+hover-card-checks-running = الفحوصات قيد التشغيل، اجتاز { $passed } من { $total }
 hover-card-more-running = { $count } أخرى قيد التشغيل
 hover-card-stopping = جارٍ الإيقاف
 hover-card-main-checkout = النسخة الرئيسية

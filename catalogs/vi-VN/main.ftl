@@ -1591,6 +1591,10 @@ focus-action-settle-all = Bỏ qua tất cả
 focus-action-add-to-workbench = Thêm vào Bàn làm việc
 focus-action-mark-done-in-workbench = Bỏ qua khỏi Bàn làm việc
 focus-action-restore = Khôi phục vào Bàn làm việc
+focus-action-stop-agents = { $count ->
+    [one] Dừng
+   *[other] Dừng { $count } tác nhân
+}
 focus-notice-chat-added = Đã thêm cuộc trò chuyện vào Bàn làm việc
 focus-notice-worktree-added = Đã thêm cây làm việc vào Bàn làm việc
 focus-notice-chat-removed = Đã xóa cuộc trò chuyện khỏi Bàn làm việc
@@ -2851,7 +2855,7 @@ checks-summary-failing = { $failing } kiểm tra { $total } thất bại
 checks-summary-action-required = { $required } hành động cần thiết, { $completed } kiểm tra hoàn tất
 checks-summary-passing-with-skipped = Tất cả các kiểm tra đều vượt qua ({ $skipped } bỏ qua)
 checks-summary-all-passing = Tất cả các kiểm tra đều được thông qua
-checks-summary-passing = { $passing } lần kiểm tra { $total } vượt qua
+checks-summary-passing = { $passing }/{ $total } kiểm tra đạt
 palette-search-commands = Tìm lệnh...
 palette-search-anything = Tìm kiếm bất cứ thứ gì...
 palette-search-worktrees = Tìm kiếm cây làm việc...
@@ -3238,7 +3242,7 @@ hover-card-no-review-request =
         [gitlab] Không có yêu cầu hợp nhất
        *[other] Không có yêu cầu kéo
     }
-hover-card-checks-running = Đang chạy kiểm tra, { $passed }/{ $total }
+hover-card-checks-running = Đang chạy kiểm tra, { $passed }/{ $total } đạt
 hover-card-more-running = Thêm { $count } đang chạy
 hover-card-stopping = Đang dừng
 hover-card-main-checkout = Bản checkout chính
