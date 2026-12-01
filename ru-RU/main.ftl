@@ -167,6 +167,69 @@ browser-start-this-worktree = Это рабочее дерево
 browser-start-pull-request = Pull request
 browser-start-merge-request = Запрос на слияние
 browser-start-repository = Репозиторий
+browser-import-signins = Импортировать входы в аккаунты…
+browser-import-signins-for = Импортировать входы для { $site }…
+browser-import-title = Импорт входов в аккаунты
+browser-import-lede = Однократно скопируйте cookie из другого браузера. Некоторые сайты попросят войти снова.
+browser-import-finding = Поиск браузеров…
+browser-import-no-browsers = На этом Mac не найден браузер, из которого можно импортировать.
+browser-import-last-used = Последний использованный
+browser-import-not-supported = Пока не поддерживается. Войдите прямо здесь.
+browser-import-key-unknown = Ключ cookie этого браузера пока не удаётся прочитать. Войдите прямо здесь.
+browser-import-list-failed = Не удалось прочитать cookie { $browser }. Закройте { $browser } и повторите попытку.
+browser-import-nothing = Ни один из этих сайтов не удалось полностью прочитать из { $browser }, поэтому ничего не изменилось.
+browser-import-store-failed = Встроенному браузеру не удалось принять cookie из { $browser }, поэтому ничего не изменилось.
+browser-import-replace-note = Cookie, уже сохранённые здесь для этих сайтов, будут заменены.
+browser-import-record-failed = Не удалось записать импорт, поэтому из { $browser } ничего не импортировано.
+browser-import-store-timeout = Встроенный браузер не подтвердил импорт из { $browser }. Повторите попытку.
+browser-import-search-sites = Поиск сайтов
+browser-import-reading = Чтение { $browser }…
+browser-import-no-sites = Нет подходящих сайтов
+browser-import-replaces = Заменит cookie, сохранённые здесь
+browser-import-google = Войти в Google здесь
+browser-import-select-all = Выбрать все
+browser-import-sites = { $count ->
+    [one] Импортировать { $count } сайт
+    [few] Импортировать { $count } сайта
+    [many] Импортировать { $count } сайтов
+   *[other] Импортировать { $count } сайта
+}
+browser-import-prime-title = macOS может запросить пароль
+browser-import-prime-body = { $browser } шифрует свои cookie. Чтобы однократно прочитать их, macOS может спросить, можно ли super.engineering использовать ключ { $browser } из вашей связки ключей. Введите пароль от Mac и выберите «Разрешить». Ничто не покидает этот Mac.
+browser-import-agents = { $count ->
+    [one] Агенты могут управлять браузером в { $count } рабочем пространстве. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+    [few] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+    [many] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+   *[other] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+}
+browser-import-one-time = Однократная копия. Если выйти из аккаунта здесь, вы можете выйти из него и в { $browser }.
+browser-import-back-label = Назад
+browser-import-continue = Продолжить
+browser-import-importing = Импорт из { $browser }…
+browser-import-denied = Доступ к ключу { $browser } не предоставлен, поэтому ничего не импортировано.
+browser-import-key-missing = У { $browser } ещё нет ключа cookie. Откройте { $browser } один раз и повторите попытку.
+browser-import-failed = Не удалось прочитать cookie { $browser }, поэтому ничего не импортировано.
+browser-import-try-again = Повторить
+browser-import-close = Закрыть
+browser-import-done = { $count ->
+    [one] Импортированы cookie из { $browser }: { $count } сайт
+    [few] Импортированы cookie из { $browser }: { $count } сайта
+    [many] Импортированы cookie из { $browser }: { $count } сайтов
+   *[other] Импортированы cookie из { $browser }: { $count } сайта
+}
+browser-import-done-detail = Некоторые cookie не удалось прочитать. Эти сайты могут попросить вас войти.
+browser-import-done-skipped = { $count ->
+    [one] { $count } сайт не удалось прочитать полностью, он оставлен без изменений.
+    [few] { $count } сайта не удалось прочитать полностью, они оставлены без изменений.
+    [many] { $count } сайтов не удалось прочитать полностью, они оставлены без изменений.
+   *[other] { $count } сайта не удалось прочитать полностью, они оставлены без изменений.
+}
+browser-import-reload = Перезагрузить
+browser-import-offer-title = Перенесите входы в аккаунты из { $browser }
+browser-import-offer-title-any = Перенесите входы в аккаунты из другого браузера
+browser-import-offer-body = Однократно скопируйте cookie, затем выберите сайты.
+browser-import-offer-button = Импортировать…
+browser-import-offer-dismiss = Больше не показывать
 browser-nothing-title = { $host } не запущен
 browser-nothing-lede = Страница откроется здесь, когда сервер запустится.
 browser-nothing-starting = Страница откроется, когда будет готова.
@@ -5399,12 +5462,23 @@ settings-search-section-links = Ссылки
 settings-section-tabs = Вкладки
 settings-search-section-tabs = Вкладки
 settings-section-agent-control = Управление агентами
+settings-section-imported-sign-ins = Импортированные входы
 settings-search-section-agent-control = Управление агентами
 settings-section-usage-meter = Индикатор использования
 settings-search-section-usage-meter = Индикатор использования
 settings-browser-agent-control-intro = Большинство команд se browser только для чтения работают без одобрения, кроме чтения cookie и тел сетевых ответов. Включение для рабочего пространства даёт агентам постоянное право нажимать, вводить текст, переходить по страницам, выполнять скрипты и читать cookie во вкладках браузера этого рабочего пространства, пока разрешение не отозвано.
 settings-browser-agent-control-empty = Пока нет рабочих пространств.
 settings-browser-agent-control-workspace-description = Разрешить агентам управлять вкладками браузера в { $workspace }.
+settings-browser-imported-description = Сайты, cookie которых вы скопировали из другого браузера. «Удалить» выполняет выход из такого сайта здесь. Чтобы импортировать, выберите «Импортировать входы в аккаунты…» в меню ⋯ вкладки браузера.
+settings-browser-imported-empty = Пока ничего не импортировано.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, { $count } сайт, { $date }
+    [few] { $browser } { $profile }, { $count } сайта, { $date }
+    [many] { $browser } { $profile }, { $count } сайтов, { $date }
+   *[other] { $browser } { $profile }, { $count } сайта, { $date }
+}
+settings-browser-imported-remove = Удалить
+settings-browser-imported-remove-all = Удалить все
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Разрешить агентам управлять браузером
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Выберите, в каких рабочих пространствах агенты получают постоянное право нажимать, вводить текст, переходить по страницам и выполнять скрипты во вкладках браузера.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Включите мобильный доступ, чтобы сопряжённые телефоны могли подключаться к этому Mac.

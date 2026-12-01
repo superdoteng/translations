@@ -166,6 +166,61 @@ browser-start-this-worktree = یہ ورک ٹری
 browser-start-pull-request = پل ریکویسٹ
 browser-start-merge-request = مرج ریکویسٹ
 browser-start-repository = ریپوزٹری
+browser-import-signins = سائن اِنز درآمد کریں…
+browser-import-signins-for = ⁨{ $site }⁩ کے سائن اِنز درآمد کریں…
+browser-import-title = سائن اِنز درآمد کریں
+browser-import-lede = کسی دوسرے براؤزر سے کوکیز ایک بار کاپی کریں۔ کچھ سائٹس آپ سے دوبارہ سائن اِن کرنے کو کہیں گی۔
+browser-import-finding = براؤزرز تلاش کیے جا رہے ہیں…
+browser-import-no-browsers = اس Mac پر درآمد کے لیے کوئی براؤزر نہیں ملا۔
+browser-import-last-used = آخری بار استعمال ہوا
+browser-import-not-supported = ابھی معاون نہیں۔ براہِ راست یہیں سائن اِن کریں۔
+browser-import-key-unknown = اس کی کوکی کلید ابھی پڑھی نہیں جا سکتی۔ براہِ راست یہیں سائن اِن کریں۔
+browser-import-list-failed = { $browser } کی کوکیز پڑھی نہیں جا سکیں۔ { $browser } بند کریں اور دوبارہ کوشش کریں۔
+browser-import-nothing = ان میں سے کوئی بھی سائٹ { $browser } سے پوری طرح پڑھی نہیں جا سکی، اس لیے کچھ نہیں بدلا۔
+browser-import-store-failed = بلٹ اِن براؤزر { $browser } سے کوکیز نہیں لے سکا، اس لیے کچھ نہیں بدلا۔
+browser-import-replace-note = ان سائٹس کی جو کوکیز پہلے سے یہاں محفوظ ہیں، وہ بدل دی جائیں گی۔
+browser-import-record-failed = درآمد کا ریکارڈ نہیں رکھا جا سکا، اس لیے { $browser } سے کچھ درآمد نہیں ہوا۔
+browser-import-store-timeout = بلٹ اِن براؤزر نے { $browser } سے درآمد کی تصدیق نہیں کی۔ دوبارہ کوشش کریں۔
+browser-import-search-sites = سائٹس تلاش کریں
+browser-import-reading = { $browser } پڑھا جا رہا ہے…
+browser-import-no-sites = کوئی مماثل سائٹ نہیں
+browser-import-replaces = یہاں محفوظ کوکیز کی جگہ لے گا
+browser-import-google = یہیں Google میں سائن اِن کریں
+browser-import-select-all = سبھی کو منتخب کریں
+browser-import-sites = { $count ->
+    [one] ایک سائٹ درآمد کریں
+   *[other] { $count } سائٹس درآمد کریں
+}
+browser-import-prime-title = macOS آپ کا پاس ورڈ مانگ سکتا ہے
+browser-import-prime-body = { $browser } اپنی کوکیز کو انکرپٹ کرتا ہے۔ انہیں ایک بار پڑھنے کے لیے macOS پوچھ سکتا ہے کہ کیا super.engineering آپ کی کی چین میں { $browser } کی کلید استعمال کر سکتا ہے۔ اپنا Mac پاس ورڈ درج کریں اور ”Allow“ چنیں۔ کچھ بھی اس Mac سے باہر نہیں جاتا۔
+browser-import-agents = { $count ->
+    [one] ایجنٹس ایک ورک اسپیس میں براؤزر کنٹرول کر سکتے ہیں۔ وہ یہ سائن اِنز استعمال کر سکیں گے، اور بعد میں آپ جس بھی ورک اسپیس کو اجازت دیں اس کے ایجنٹس بھی۔
+   *[other] ایجنٹس { $count } ورک اسپیسز میں براؤزر کنٹرول کر سکتے ہیں۔ وہ یہ سائن اِنز استعمال کر سکیں گے، اور بعد میں آپ جس بھی ورک اسپیس کو اجازت دیں اس کے ایجنٹس بھی۔
+}
+browser-import-one-time = ایک بار کی کاپی۔ یہاں سائن آؤٹ کرنے سے آپ { $browser } میں بھی سائن آؤٹ ہو سکتے ہیں۔
+browser-import-back-label = واپس
+browser-import-continue = جاری رکھیں
+browser-import-importing = { $browser } سے درآمد ہو رہا ہے…
+browser-import-denied = { $browser } کی کلید شیئر نہیں کی گئی، اس لیے کچھ درآمد نہیں ہوا۔
+browser-import-key-missing = { $browser } کی ابھی کوئی کوکی کلید نہیں ہے۔ ایک بار { $browser } کھولیں، پھر دوبارہ کوشش کریں۔
+browser-import-failed = { $browser } کی کوکیز پڑھی نہیں جا سکیں، اس لیے کچھ درآمد نہیں ہوا۔
+browser-import-try-again = دوبارہ کوشش کریں
+browser-import-close = بند کریں
+browser-import-done = { $count ->
+    [one] { $browser } سے ایک سائٹ کی کوکیز درآمد ہو گئیں
+   *[other] { $browser } سے { $count } سائٹس کی کوکیز درآمد ہو گئیں
+}
+browser-import-done-detail = کچھ کوکیز پڑھی نہیں جا سکیں۔ وہ سائٹس آپ سے سائن اِن کرنے کو کہہ سکتی ہیں۔
+browser-import-done-skipped = { $count ->
+    [one] ایک سائٹ پوری طرح پڑھی نہیں جا سکی اور جیسی تھی ویسی ہی چھوڑ دی گئی۔
+   *[other] { $count } سائٹس پوری طرح پڑھی نہیں جا سکیں اور جیسی تھیں ویسی ہی چھوڑ دی گئیں۔
+}
+browser-import-reload = ری لوڈ
+browser-import-offer-title = اپنے سائن اِنز { $browser } سے لائیں
+browser-import-offer-title-any = اپنے سائن اِنز کسی دوسرے براؤزر سے لائیں
+browser-import-offer-body = کوکیز ایک بار کاپی کریں، پھر سائٹس چنیں۔
+browser-import-offer-button = درآمد کریں…
+browser-import-offer-dismiss = دوبارہ نہ دکھائیں
 browser-nothing-title = { $host } نہیں چل رہا
 browser-nothing-lede = سرور شروع ہونے پر یہ صفحہ یہیں کھلے گا۔
 browser-nothing-starting = تیار ہونے پر یہ صفحہ کھلے گا۔
@@ -5525,12 +5580,21 @@ settings-search-section-links = لنکس
 settings-section-tabs = ٹیبز
 settings-search-section-tabs = ٹیبز
 settings-section-agent-control = ایجنٹ کنٹرول
+settings-section-imported-sign-ins = درآمد شدہ سائن اِنز
 settings-search-section-agent-control = ایجنٹ کنٹرول
 settings-section-usage-meter = استعمال میٹر
 settings-search-section-usage-meter = استعمال میٹر
 settings-browser-agent-control-intro = صرف پڑھنے والی زیادہ تر ⁨se browser⁩ کمانڈز منظوری کے بغیر کام کرتی ہیں، سوائے کوکیز اور نیٹ ورک جوابات کی باڈیز پڑھنے کے۔ کسی ورک اسپیس کو فعال کرنے سے ایجنٹس کو مستقل اجازت مل جاتی ہے کہ وہ واپس لیے جانے تک اس ورک اسپیس کے براؤزر ٹیبز میں کلک، ٹائپ، نیویگیٹ، اسکرپٹس چلائیں اور کوکیز پڑھیں۔
 settings-browser-agent-control-empty = ابھی کوئی ورک اسپیس نہیں۔
 settings-browser-agent-control-workspace-description = ایجنٹس کو { $workspace } میں براؤزر ٹیبز کنٹرول کرنے دیں۔
+settings-browser-imported-description = وہ سائٹس جن کی کوکیز آپ نے کسی دوسرے براؤزر سے کاپی کیں۔ ”ہٹائیں“ آپ کو یہاں اس سائٹ سے سائن آؤٹ کر دیتا ہے۔ درآمد کرنے کے لیے کسی براؤزر ٹیب کے ⋯ مینو سے ”سائن اِنز درآمد کریں…“ چنیں۔
+settings-browser-imported-empty = ابھی کچھ درآمد نہیں ہوا۔
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }، ایک سائٹ، { $date }
+   *[other] { $browser } { $profile }، { $count } سائٹس، { $date }
+}
+settings-browser-imported-remove = ہٹائیں
+settings-browser-imported-remove-all = سب ہٹائیں
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = ایجنٹس کو براؤزر کنٹرول کرنے دیں
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = منتخب کریں کہ کون سی ورک اسپیسز ایجنٹس کو براؤزر ٹیبز میں کلک، ٹائپ، نیویگیٹ اور اسکرپٹس چلانے کی مستقل اجازت دیتی ہیں۔
 settings-search-entry-mobile-mobile-access-mobile-access-description = موبائل رسائی آن کریں تاکہ آپ کے جوڑے گئے فون اس Mac سے جڑ سکیں۔

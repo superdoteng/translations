@@ -193,6 +193,57 @@ browser-start-this-worktree = 此工作树
 browser-start-pull-request = 拉取请求
 browser-start-merge-request = 合并请求
 browser-start-repository = 仓库
+browser-import-signins = 导入登录信息…
+browser-import-signins-for = 导入 { $site } 的登录信息…
+browser-import-title = 导入登录信息
+browser-import-lede = 从其他浏览器一次性复制 Cookie。部分网站会要求你重新登录。
+browser-import-finding = 正在查找浏览器…
+browser-import-no-browsers = 在这台 Mac 上未找到可从中导入的浏览器。
+browser-import-last-used = 最近使用
+browser-import-not-supported = 暂不支持。请直接在此登录。
+browser-import-key-unknown = 暂时无法读取其 Cookie 密钥。请直接在此登录。
+browser-import-list-failed = 无法读取 { $browser } 的 Cookie。请退出 { $browser } 后重试。
+browser-import-nothing = 无法从 { $browser } 完整读取其中任何网站，因此未做任何更改。
+browser-import-store-failed = 应用内浏览器无法接收来自 { $browser } 的 Cookie，因此未做任何更改。
+browser-import-replace-note = 此处已为这些网站保存的 Cookie 将被替换。
+browser-import-record-failed = 无法记录此次导入，因此未从 { $browser } 导入任何内容。
+browser-import-store-timeout = 应用内浏览器未确认来自 { $browser } 的导入。请重试。
+browser-import-search-sites = 搜索网站
+browser-import-reading = 正在读取 { $browser }…
+browser-import-no-sites = 没有匹配的网站
+browser-import-replaces = 将替换此处保存的 Cookie
+browser-import-google = 在此登录 Google
+browser-import-select-all = 全选
+browser-import-sites = { $count ->
+   *[other] 导入 { $count } 个网站
+}
+browser-import-prime-title = macOS 可能会要求输入密码
+browser-import-prime-body = { $browser } 会加密其 Cookie。为了一次性读取这些 Cookie，macOS 可能会询问是否允许 super.engineering 使用你钥匙串中的 { $browser } 密钥。请输入你的 Mac 密码并选择“允许”。任何数据都不会离开这台 Mac。
+browser-import-agents = { $count ->
+   *[other] 智能体可以控制 { $count } 个工作区中的浏览器。它们将能够使用这些登录信息，你以后允许的任何工作区中的智能体也是如此。
+}
+browser-import-one-time = 一次性复制。在此退出登录可能也会让你在 { $browser } 中退出登录。
+browser-import-back-label = 返回
+browser-import-continue = 继续
+browser-import-importing = 正在从 { $browser } 导入…
+browser-import-denied = { $browser } 的密钥未被共享，因此未导入任何内容。
+browser-import-key-missing = { $browser } 还没有 Cookie 密钥。请先打开一次 { $browser }，然后重试。
+browser-import-failed = 无法读取 { $browser } 的 Cookie，因此未导入任何内容。
+browser-import-try-again = 重试
+browser-import-close = 关闭
+browser-import-done = { $count ->
+   *[other] 已从 { $browser } 导入 { $count } 个网站的 Cookie
+}
+browser-import-done-detail = 部分 Cookie 无法读取。这些网站可能会要求你登录。
+browser-import-done-skipped = { $count ->
+   *[other] { $count } 个网站无法完整读取，已保持原样。
+}
+browser-import-reload = 重新加载
+browser-import-offer-title = 导入你在 { $browser } 中的登录信息
+browser-import-offer-title-any = 导入你在其他浏览器中的登录信息
+browser-import-offer-body = 一次性复制 Cookie，然后选择要导入的网站。
+browser-import-offer-button = 导入…
+browser-import-offer-dismiss = 不再显示
 browser-nothing-title = { $host } 未运行
 browser-nothing-lede = 服务器启动后，此页面会在这里打开。
 browser-nothing-starting = 准备就绪后会打开此页面。
@@ -5392,12 +5443,20 @@ settings-search-section-links = 链接
 settings-section-tabs = 标签页
 settings-search-section-tabs = 标签页
 settings-section-agent-control = 智能体控制
+settings-section-imported-sign-ins = 已导入的登录信息
 settings-search-section-agent-control = 智能体控制
 settings-section-usage-meter = 使用量指示器
 settings-search-section-usage-meter = 使用量指示器
 settings-browser-agent-control-intro = 大多数只读 se browser 命令无需批准即可运行，但读取 Cookie 和网络响应正文除外。为某个工作区启用后，智能体将持续获得在该工作区浏览器标签页中点击、输入、导航、运行脚本和读取 Cookie 的权限，直到被撤销。
 settings-browser-agent-control-empty = 暂无工作区。
 settings-browser-agent-control-workspace-description = 允许智能体控制 { $workspace } 中的浏览器标签页。
+settings-browser-imported-description = 你从其他浏览器复制了 Cookie 的网站。移除后，你将在此处退出该网站的登录。要导入，请在浏览器标签页的 ⋯ 菜单中选择“导入登录信息…”。
+settings-browser-imported-empty = 尚未导入任何内容。
+settings-browser-imported-record = { $count ->
+   *[other] { $browser } { $profile }，{ $count } 个网站，{ $date }
+}
+settings-browser-imported-remove = 移除
+settings-browser-imported-remove-all = 全部移除
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = 允许智能体控制浏览器
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = 管理哪些工作区授予智能体在浏览器标签页中点击、输入、导航和运行脚本的持续权限。
 settings-search-entry-mobile-mobile-access-mobile-access-description = 开启移动端访问，让已配对的手机可以连接到此 Mac。
