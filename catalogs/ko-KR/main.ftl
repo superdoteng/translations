@@ -152,6 +152,19 @@ browser-consent-title = “{ $workspace_name }”에서 에이전트가 브라�
 browser-consent-asked-by-agent = 에이전트
 browser-consent-asked-by-worktree = “{ $caller_label }”에서 작업 중인 에이전트
 browser-consent-description = 이 워크스페이스의 브라우저 탭에서 se browser { $spelling } 실행 요청을 받았습니다(요청: { $asked_by }). 허용하면 이 명령뿐 아니라 앞으로의 모든 act 명령에 대해 이 워크스페이스의 모든 에이전트에게 상시 권한이 부여되어, 로그인된 세션을 포함해 열려 있는 어떤 페이지에서든 클릭, 입력, 이동, 스크립트 실행을 할 수 있습니다. 대부분의 읽기 전용 명령은 승인이 필요 없지만, 쿠키 값을 읽으려면 승인이 필요합니다. 이 권한은 워크스페이스에 계속 유지되며 설정 › 브라우저 › 에이전트 제어에서 언제든 취소할 수 있습니다.
+antigravity-orchestration-consent-title = 다른 에이전트가 Antigravity를 실행하도록 허용할까요?
+antigravity-orchestration-consent-body = { $caller } 측에서 { $command } 명령으로 Antigravity 세션을 시작하려고 합니다.
+antigravity-orchestration-consent-caller-default = 다른 에이전트
+antigravity-orchestration-consent-fact-app-title = super.engineering이 하는 일
+antigravity-orchestration-consent-fact-app-body = Google 공식 agy / agy acp 바이너리를 로컬에서 실행하며, OAuth 토큰을 추출하거나 프록시하거나 수정하지 않습니다.
+antigravity-orchestration-consent-fact-terms-title = 이 안내를 표시하는 이유
+antigravity-orchestration-consent-fact-terms-body = Google의 개인용 Antigravity 약관은 개인 Google OAuth 요금제에서 서드파티 도구 사용을 폭넓게 제한하며, 자동화된 반복 실행이나 여러 계정 사용으로 계정이 정지된 사례가 있습니다.
+antigravity-orchestration-consent-fact-safer-title = 오케스트레이션을 위한 더 안전한 설정
+antigravity-orchestration-consent-fact-safer-body = 주 개인 Google 계정 대신 GEMINI_API_KEY, Google Cloud Pay-As-You-Go 또는 Gemini Enterprise(ADC)를 사용하세요.
+antigravity-orchestration-consent-terms-link = Google Antigravity 약관
+antigravity-orchestration-consent-risk-note = API 키 또는 ADC 인증이 감지되면 자동으로 건너뜁니다. 개인 OAuth에서 사용할 경우 위험은 사용자 본인이 부담합니다.
+antigravity-orchestration-consent-dont-show-again = 다시 표시하지 않기
+antigravity-orchestration-consent-confirm = Antigravity 실행
 browser-back = 뒤로
 browser-forward = 앞으로
 browser-reload = 새로고침
@@ -1074,6 +1087,9 @@ settings-updates-current-version-label = 현재 버전
 settings-updates-installed = 설치됨
 settings-updates-status-label = 업데이트 상태
 settings-updates-package-managed = 패키지 관리자를 통해 업데이트됩니다
+settings-updates-install = 설치
+settings-updates-needs-install = 이 super.engineering 사본은 설치되지 않아 업데이트되지 않습니다. 설치하면 계속 업데이트를 받을 수 있으며 시작 메뉴와 바탕 화면에 바로 가기가 추가됩니다.
+settings-updates-install-failed = super.engineering을 설치할 수 없습니다: { $error }
 settings-ai-inherited = 상속됨
 settings-ai-search-models-placeholder = 모델 검색…
 settings-ai-search-providers-placeholder = 제공자 검색…
@@ -2606,6 +2622,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 완료되면 { $model } 모델이 이어서 작업합니다
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] 에이전트 { $count }개가 완료되면 { $model } 모델이 이어서 작업합니다
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] 보고 { $count }건이 도착하면 { $model } 모델이 이어서 작업합니다
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } 에이전트가 응답을 기다립니다
    *[other] 에이전트 { $count }개가 응답을 기다립니다
@@ -2621,9 +2643,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 일시 중지됨
-chat-agent-wait-paused-both = 일시 중지됨 · { $finished }개 완료, { $working }개 작업 중
-chat-agent-wait-paused-finished = 일시 중지됨 · { $finished }개 완료
-chat-agent-wait-paused-working = 일시 중지됨 · { $working }개 작업 중
+chat-agent-wait-lead-paused = { $model } 모델 일시 중지됨
+chat-agent-wait-stop-confirm-kept = 지금까지의 작업은 유지됩니다
+chat-agent-wait-keeps-running = 계속 실행됨
+chat-agent-wait-stopping = { $count ->
+   *[other] 에이전트 { $count }개 중지 중…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] 결과 { $finished }개 대기 중, { $working }개 아직 작업 중
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] 결과 { $finished }개 대기 중
+}
+chat-agent-wait-held-working = { $working }개 아직 작업 중
 chat-background-work-wait-caption = 백그라운드 작업이 끝나면 { $model } 모델이 이어서 작업합니다
 chat-worked-for = { $duration } 동안 작업함
 chat-worked = 작업함
@@ -2829,14 +2861,22 @@ focus-page-empty = 워크벤치가 비어 있습니다
 focus-page-empty-filtered = 일치하는 항목 없음
 focus-page-empty-all-working = 모두 실행 중입니다
 focus-page-new = 새 기능
+focus-seed-notice-text = 최근 채팅
+focus-seed-notice-keep = 유지
+focus-seed-notice-start-fresh = 새로 시작
+focus-start-empty-title = 빈 워크벤치로 시작할까요?
+focus-start-empty-body = 워크벤치의 채팅은 닫은 항목으로 이동합니다. 언제든지 그곳에서 다시 가져올 수 있습니다.
 focus-section-active = 워크벤치
 focus-section-pinned = 고정됨
 focus-section-working = 실행 중
 focus-working-empty = 실행 중인 항목 없음
+focus-working-empty-hint = 실행 중인 에이전트가 여기에 표시됩니다
 focus-section-settled = 닫은 항목
 focus-done-empty = 닫은 항목 없음
+focus-done-empty-hint = 닫은 카드는 여기에 보관됩니다
 focus-status-approval = 승인 필요
 focus-status-review = 준비됨
+focus-status-draft = 초안
 focus-action-pin = 고정
 focus-action-unpin = 고정 해제
 focus-action-settle = 닫기
@@ -2874,7 +2914,7 @@ focus-options-layout-header = 레이아웃
 focus-options-flat = 평면(최신순)
 focus-options-by-project = 프로젝트별로 그룹화
 focus-options-collapse-working = 실행 중인 채팅 접기
-focus-options-window-header = 활성 기간
+focus-options-done-window-header = 닫은 기간
 focus-shared-badge = 공유
 focus-shared-all-repos = 모든 저장소
 focus-shared-repos-count = { $count ->
@@ -3148,6 +3188,7 @@ workspace-expand-tab-rail = 탭 막대 펼치기
 workspace-collapse-tab-rail = 탭 막대 접기
 workspace-launched-agents-header = 시작한 에이전트
 workspace-launched-by = { $tab_title }에서 시작함
+workspace-automation-run = { $automation } 자동화로 실행됨
 workspace-open-launched-tab = 탭으로 열기
 notification-launched-agent-title = { $title } · { $parent }에서
 launched-agents-summary = { $state ->
@@ -3992,6 +4033,10 @@ input-choose-any = 원하는 항목 선택
 launched-agent-stopped-app-closed = 앱이 닫혀 중지됨
 chat-time-today = 오늘 { $time }
 chat-time-yesterday = 어제 { $time }
+chat-automation-ran-today = { $automation } 자동화가 { $time }에 실행함
+chat-automation-ran-yesterday = { $automation } 자동화가 어제 { $time }에 실행함
+chat-automation-ran-earlier = { $automation } 자동화가 { $time }에 실행함
+chat-automation-open = 자동화
 chat-permission-fallback = 이 계정에서는 { $model }에 { $mode } 모드를 사용할 수 없습니다.
 chat-permission-fallback-asks = { $provider }에서 작업 전에 승인을 요청합니다.
 chat-permission-fallback-uses = { $provider }에서 대신 { $mode } 모드를 사용합니다.

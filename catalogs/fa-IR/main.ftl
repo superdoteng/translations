@@ -945,6 +945,9 @@ settings-updates-current-version-label = نسخه فعلی
 settings-updates-installed = نصب شده است
 settings-updates-status-label = به روز رسانی وضعیت
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = نصب
+settings-updates-needs-install = این نسخه از super.engineering نصب نشده است، بنابراین به‌روزرسانی نمی‌شود. برای دریافت به‌روزرسانی‌ها آن را نصب کنید؛ میان‌برهایی در منوی Start و دسکتاپ هم ساخته می‌شود.
+settings-updates-install-failed = نصب super.engineering ممکن نشد: { $error }
 settings-ai-inherited = به ارث رسیده است
 settings-ai-search-models-placeholder = جستجوی مدل های ...
 settings-ai-action-column = اقدام
@@ -1384,6 +1387,14 @@ chat-agent-wait-caption =
         [one] { $model } پس از پایان کار آن ادامه می‌دهد
        *[other] { $model } پس از پایان کار آن‌ها ادامه می‌دهد
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } پس از پایان کار یک عامل ادامه می‌دهد
+   *[other] { $model } پس از پایان کار { $count } عامل ادامه می‌دهد
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } پس از رسیدن یک گزارش ادامه می‌دهد
+   *[other] { $model } پس از رسیدن { $count } گزارش ادامه می‌دهد
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } به شما نیاز دارد
    *[other] { $count } عامل به شما نیاز دارند
@@ -1400,9 +1411,22 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = موقتاً متوقف
-chat-agent-wait-paused-both = موقتاً متوقف · { $finished } پایان‌یافته، { $working } در حال کار
-chat-agent-wait-paused-finished = موقتاً متوقف · { $finished } پایان‌یافته
-chat-agent-wait-paused-working = موقتاً متوقف · { $working } در حال کار
+chat-agent-wait-lead-paused = { $model } موقتاً متوقف است
+chat-agent-wait-stop-confirm-kept = کار انجام‌شده تا اینجا حفظ می‌شود
+chat-agent-wait-keeps-running = همچنان در حال اجرا
+chat-agent-wait-stopping = { $count ->
+    [one] در حال توقف یک عامل…
+   *[other] در حال توقف { $count } عامل…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] یک نتیجه در انتظار، { $working } همچنان در حال کار
+   *[other] { $finished } نتیجه در انتظار، { $working } همچنان در حال کار
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] یک نتیجه در انتظار
+   *[other] { $finished } نتیجه در انتظار
+}
+chat-agent-wait-held-working = { $working } همچنان در حال کار
 chat-background-work-wait-caption = { $model } پس از پایان کار پس‌زمینه ادامه می‌دهد
 chat-worked-for = کار کرد برای { $duration }
 chat-worked = کار کرد
@@ -1538,14 +1562,22 @@ focus-page-empty = میز کار خالی است
 focus-page-empty-filtered = مورد مطابقی نیست
 focus-page-empty-all-working = همه‌چیز در حال کار است
 focus-page-new = قابلیت جدید
+focus-seed-notice-text = گفت‌وگوهای اخیر شما
+focus-seed-notice-keep = نگه داشتن
+focus-seed-notice-start-fresh = شروع از نو
+focus-start-empty-title = با میز کار خالی شروع شود؟
+focus-start-empty-body = گفت‌وگوهای میز کار به ردشده منتقل می‌شوند. می‌توانید هر کدام را از آنجا برگردانید.
 focus-section-active = میز کار
 focus-section-pinned = پین‌شده
 focus-section-working = در حال کار
 focus-working-empty = چیزی در حال کار نیست
+focus-working-empty-hint = عامل‌های در حال اجرا اینجا نشان داده می‌شوند
 focus-section-settled = ردشده
 focus-done-empty = چیزی رد نشده است
+focus-done-empty-hint = کارت‌هایی که رد می‌کنید اینجا می‌مانند
 focus-status-approval = نیاز به تأیید
 focus-status-review = آماده
+focus-status-draft = پیش‌نویس
 focus-action-pin = پین کردن
 focus-action-unpin = برداشتن پین
 focus-action-settle = رد کردن
@@ -1583,7 +1615,7 @@ focus-options-layout-header = چیدمان
 focus-options-flat = ساده (بر اساس تازگی)
 focus-options-by-project = گروه‌بندی بر اساس پروژه
 focus-options-collapse-working = بستن گفت‌وگوهای در حال کار
-focus-options-window-header = فعال در بازهٔ
+focus-options-done-window-header = ردشده در بازهٔ
 focus-shared-badge = مشترک
 focus-shared-all-repos = همهٔ مخزن‌ها
 focus-shared-repos-count = { $count ->
@@ -2584,6 +2616,7 @@ workspace-expand-tab-rail = باز کردن نوار زبانه‌ها
 workspace-collapse-tab-rail = جمع کردن نوار زبانه‌ها
 workspace-launched-agents-header = عامل‌های اجراشده
 workspace-launched-by = اجراشده توسط { $tab_title }
+workspace-automation-run = اجراشده توسط { $automation }
 workspace-open-launched-tab = باز کردن به‌صورت برگه
 notification-launched-agent-title = { $title } · از { $parent }
 launched-agents-summary = { $state ->
@@ -3500,6 +3533,19 @@ browser-consent-title = به عامل‌ها اجازه می‌دهید مرور
 browser-consent-asked-by-agent = یک عامل
 browser-consent-asked-by-worktree = عاملی که در «{ $caller_label }» کار می‌کند
 browser-consent-description = { $asked_by } درخواست اجرای ⁨se browser { $spelling }⁩ را در زبانهٔ مرورگر این فضای کاری داده است. با موافقت شما، همهٔ عامل‌های این فضای کاری برای این فرمان و تمام فرمان‌های ⁨act⁩ آینده، نه فقط این مورد، اجازهٔ دائمی کلیک، تایپ، پیمایش و اجرای اسکریپت در هر صفحهٔ باز، از جمله نشست‌های واردشده به حساب، خواهند داشت. بیشتر فرمان‌های فقط‌خواندنی به تأیید نیاز ندارند، اما خواندن مقادیر کوکی نیاز دارد. این اجازه برای فضای کاری ذخیره می‌شود و هر زمان از تنظیمات › مرورگر › کنترل عامل‌ها قابل لغو است.
+antigravity-orchestration-consent-title = به عامل دیگری اجازهٔ اجرای Antigravity داده شود؟
+antigravity-orchestration-consent-body = { $caller } می‌خواهد یک نشست Antigravity را از طریق { $command } شروع کند.
+antigravity-orchestration-consent-caller-default = عاملی دیگر
+antigravity-orchestration-consent-fact-app-title = super.engineering چه می‌کند
+antigravity-orchestration-consent-fact-app-body = فایل اجرایی رسمی agy / agy acp از Google را به‌صورت محلی اجرا می‌کند، بدون استخراج، پراکسی یا تغییر توکن‌های OAuth.
+antigravity-orchestration-consent-fact-terms-title = چرا این را گوشزد می‌کنیم
+antigravity-orchestration-consent-fact-terms-body = شرایط مصرف‌کنندهٔ Antigravity از Google استفاده از ابزارهای شخص ثالث را در طرح‌های OAuth شخصی Google به‌طور گسترده محدود می‌کند و حلقه‌های خودکار یا استفاده از چند حساب به تعلیق حساب‌ها منجر شده است.
+antigravity-orchestration-consent-fact-safer-title = راه‌اندازی امن‌تر برای هماهنگ‌سازی عامل‌ها
+antigravity-orchestration-consent-fact-safer-body = به‌جای حساب شخصی اصلی Google از GEMINI_API_KEY، Google Cloud Pay-As-You-Go یا Gemini Enterprise (ADC) استفاده کنید.
+antigravity-orchestration-consent-terms-link = شرایط Google Antigravity
+antigravity-orchestration-consent-risk-note = اگر احراز هویت با کلید API یا ADC شناسایی شود، به‌طور خودکار نادیده گرفته می‌شود. استفاده با OAuth شخصی با مسئولیت خودتان است.
+antigravity-orchestration-consent-dont-show-again = این را دیگر نشان نده
+antigravity-orchestration-consent-confirm = اجرای Antigravity
 browser-new-chats = گفت‌وگوی جدید
 palette-no-matching-files-index-incomplete = فایل منطبقی نیست (نمایه ناقص است: این ورک‌تری از سقف پویش فایل فراتر می‌رود)
 update-ready-title = به‌روزرسانی آماده است
@@ -3908,6 +3954,10 @@ settings-ai-thinking-unavailable = این مدل سطوح تفکر قابل‌ت
 chat-message-tokens-not-reported = گزارش نشده
 chat-time-today = امروز { $time }
 chat-time-yesterday = دیروز { $time }
+chat-automation-ran-today = { $automation } این را در { $time } اجرا کرد
+chat-automation-ran-yesterday = { $automation } این را دیروز در { $time } اجرا کرد
+chat-automation-ran-earlier = { $automation } این را در { $time } اجرا کرد
+chat-automation-open = خودکارسازی‌ها
 chat-permission-fallback = { $mode } برای { $model } در این حساب در دسترس نیست.
 chat-permission-fallback-asks = { $provider } پیش از اقدام اجازه می‌گیرد.
 chat-permission-fallback-uses = { $provider } در عوض از { $mode } استفاده می‌کند.

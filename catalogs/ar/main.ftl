@@ -971,6 +971,9 @@ settings-updates-current-version-label = الإصدار الحالي
 settings-updates-installed = تم التثبيت
 settings-updates-status-label = تحديث الحالة
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = تثبيت
+settings-updates-needs-install = هذه النسخة من super.engineering غير مثبتة، لذا لا يتم تحديثها. ثبّتها لمواصلة تلقي التحديثات، مع اختصارات في قائمة ابدأ وعلى سطح المكتب.
+settings-updates-install-failed = تعذّر تثبيت super.engineering: { $error }
 settings-ai-inherited = موروثة
 settings-ai-search-models-placeholder = نماذج البحث...
 settings-ai-action-column = العمل
@@ -1412,6 +1415,20 @@ chat-agent-wait-caption =
         [two] يتابع { $model } عندما ينتهيان
        *[other] يتابع { $model } عندما ينتهون
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] يتابع { $model } عندما ينتهي وكيل واحد
+    [two] يتابع { $model } عندما ينتهي وكيلان
+    [few] يتابع { $model } عندما ينتهي { $count } وكلاء
+    [many] يتابع { $model } عندما ينتهي { $count } وكيلًا
+   *[other] يتابع { $model } عندما ينتهي { $count } وكيل
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] يتابع { $model } عندما يصل تقرير واحد
+    [two] يتابع { $model } عندما يصل تقريران
+    [few] يتابع { $model } عندما تصل { $count } تقارير
+    [many] يتابع { $model } عندما يصل { $count } تقريرًا
+   *[other] يتابع { $model } عندما يصل { $count } تقرير
+}
 chat-agent-wait-needs-input = { $count ->
     [zero] لا وكلاء يحتاجون إليك
     [one] { $agent } يحتاج إليك
@@ -1441,9 +1458,31 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = متوقف مؤقتًا
-chat-agent-wait-paused-both = متوقف مؤقتًا · المنتهية: { $finished }، قيد العمل: { $working }
-chat-agent-wait-paused-finished = متوقف مؤقتًا · المنتهية: { $finished }
-chat-agent-wait-paused-working = متوقف مؤقتًا · قيد العمل: { $working }
+chat-agent-wait-lead-paused = { $model } متوقف مؤقتًا
+chat-agent-wait-stop-confirm-kept = يُحتفظ بالعمل المنجز حتى الآن
+chat-agent-wait-keeps-running = يستمر في العمل
+chat-agent-wait-stopping = { $count ->
+    [one] جارٍ إيقاف وكيل واحد…
+    [two] جارٍ إيقاف وكيلين…
+    [few] جارٍ إيقاف { $count } وكلاء…
+    [many] جارٍ إيقاف { $count } وكيلًا…
+   *[other] جارٍ إيقاف { $count } وكيل…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] نتيجة واحدة في الانتظار، { $working } قيد العمل
+    [two] نتيجتان في الانتظار، { $working } قيد العمل
+    [few] { $finished } نتائج في الانتظار، { $working } قيد العمل
+    [many] { $finished } نتيجةً في الانتظار، { $working } قيد العمل
+   *[other] { $finished } نتيجة في الانتظار، { $working } قيد العمل
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] نتيجة واحدة في الانتظار
+    [two] نتيجتان في الانتظار
+    [few] { $finished } نتائج في الانتظار
+    [many] { $finished } نتيجةً في الانتظار
+   *[other] { $finished } نتيجة في الانتظار
+}
+chat-agent-wait-held-working = { $working } قيد العمل
 chat-background-work-wait-caption = يتابع { $model } عند انتهاء العمل في الخلفية
 chat-worked-for = عمل لمدة { $duration }
 chat-worked = عمل
@@ -1579,14 +1618,22 @@ focus-page-empty = منضدة العمل فارغة
 focus-page-empty-filtered = لا عناصر مطابقة
 focus-page-empty-all-working = كل شيء قيد العمل
 focus-page-new = ميزة جديدة
+focus-seed-notice-text = محادثاتك الأخيرة
+focus-seed-notice-keep = إبقاء
+focus-seed-notice-start-fresh = البدء من جديد
+focus-start-empty-title = البدء بمنضدة عمل فارغة؟
+focus-start-empty-body = تنتقل المحادثات الموجودة في منضدة العمل إلى المستبعدة. يمكنك استعادة أيٍّ منها من هناك.
 focus-section-active = منضدة العمل
 focus-section-pinned = المثبّتة
 focus-section-working = قيد العمل
 focus-working-empty = لا شيء قيد العمل
+focus-working-empty-hint = يظهر الوكلاء قيد التشغيل هنا
 focus-section-settled = المستبعدة
 focus-done-empty = لا شيء مستبعد
+focus-done-empty-hint = تنتظر هنا البطاقات التي تستبعدها
 focus-status-approval = بحاجة إلى موافقة
 focus-status-review = جاهز
+focus-status-draft = مسودة
 focus-action-pin = تثبيت
 focus-action-unpin = إلغاء التثبيت
 focus-action-settle = استبعاد
@@ -1624,7 +1671,7 @@ focus-options-layout-header = التصميم
 focus-options-flat = مسطّح (حسب الأحدث)
 focus-options-by-project = التجميع حسب المشروع
 focus-options-collapse-working = طي المحادثات قيد العمل
-focus-options-window-header = نشطة خلال
+focus-options-done-window-header = مستبعدة خلال
 focus-shared-badge = مشتركة
 focus-shared-all-repos = كل المستودعات
 focus-shared-repos-count = { $count ->
@@ -2641,6 +2688,7 @@ workspace-expand-tab-rail = توسيع شريط علامات التبويب
 workspace-collapse-tab-rail = طي شريط علامات التبويب
 workspace-launched-agents-header = الوكلاء الذين تم تشغيلهم
 workspace-launched-by = بدأه { $tab_title }
+workspace-automation-run = شغّله { $automation }
 workspace-open-launched-tab = فتح كعلامة تبويب
 notification-launched-agent-title = { $title } · من { $parent }
 launched-agents-summary = { $state ->
@@ -3752,6 +3800,19 @@ browser-consent-title = السماح للوكلاء بالتحكم في المت
 browser-consent-asked-by-agent = وكيل
 browser-consent-asked-by-worktree = وكيل يعمل في «{ $caller_label }»
 browser-consent-description = طلب { $asked_by } تشغيل ⁨se browser { $spelling }⁩ في علامة تبويب المتصفح لمساحة العمل هذه. تمنح الموافقة جميع وكلاء مساحة العمل إذنًا دائمًا — لهذا الأمر وكل أوامر ⁨act⁩ المستقبلية، وليس لهذا الأمر وحده — للنقر والكتابة والتنقل وتشغيل النصوص البرمجية على أي صفحة مفتوحة، بما فيها الجلسات المسجّل دخولها. لا تحتاج معظم أوامر القراءة فقط إلى موافقة، لكن قراءة قيم ملفات تعريف الارتباط تحتاج إليها. يبقى الإذن محفوظًا لمساحة العمل ويمكن سحبه في أي وقت من الإعدادات › المتصفح › تحكم الوكلاء.
+antigravity-orchestration-consent-title = السماح لوكيل آخر بتشغيل Antigravity؟
+antigravity-orchestration-consent-body = يريد { $caller } بدء جلسة Antigravity عبر { $command }.
+antigravity-orchestration-consent-caller-default = وكيل آخر
+antigravity-orchestration-consent-fact-app-title = ما يفعله super.engineering
+antigravity-orchestration-consent-fact-app-body = يشغّل الملف التنفيذي الرسمي agy / agy acp من Google محليًا دون استخراج رموز OAuth أو تمريرها عبر وسيط أو تعديلها.
+antigravity-orchestration-consent-fact-terms-title = لماذا ننبّهك إلى هذا
+antigravity-orchestration-consent-fact-terms-body = تقيّد شروط Antigravity الخاصة بالمستهلكين من Google على نطاق واسع أدوات الجهات الخارجية في خطط Google OAuth الشخصية، وقد أدّت الحلقات المؤتمتة أو استخدام حسابات متعددة إلى تعليق حسابات.
+antigravity-orchestration-consent-fact-safer-title = إعداد أكثر أمانًا للتنسيق بين الوكلاء
+antigravity-orchestration-consent-fact-safer-body = استخدم GEMINI_API_KEY أو Google Cloud Pay-As-You-Go أو Gemini Enterprise (ADC) بدلًا من حساب Google شخصي أساسي.
+antigravity-orchestration-consent-terms-link = شروط Google Antigravity
+antigravity-orchestration-consent-risk-note = يُتخطّى تلقائيًا عند اكتشاف مصادقة بمفتاح API أو ADC. الاستخدام مع OAuth شخصي على مسؤوليتك.
+antigravity-orchestration-consent-dont-show-again = لا تظهر هذا مرة أخرى
+antigravity-orchestration-consent-confirm = تشغيل Antigravity
 browser-new-chats = محادثة جديدة
 palette-no-matching-files-index-incomplete = لا توجد ملفات مطابقة (الفهرس غير مكتمل: تتجاوز شجرة العمل حد فحص الملفات)
 update-ready-title = التحديث جاهز
@@ -4192,6 +4253,10 @@ settings-ai-thinking-unavailable = لا يتيح هذا النموذج ضبط م
 chat-message-tokens-not-reported = لم يُبلّغ عنه
 chat-time-today = اليوم { $time }
 chat-time-yesterday = أمس { $time }
+chat-automation-ran-today = شغّل { $automation } هذا في { $time }
+chat-automation-ran-yesterday = شغّل { $automation } هذا أمس في { $time }
+chat-automation-ran-earlier = شغّل { $automation } هذا يوم { $time }
+chat-automation-open = الأتمتة
 chat-permission-fallback = لا يتوفر { $mode } لـ{ $model } على هذا الحساب.
 chat-permission-fallback-asks = سيطلب { $provider } الإذن قبل التصرف.
 chat-permission-fallback-uses = يستخدم { $provider } الوضع { $mode } بدلًا منه.

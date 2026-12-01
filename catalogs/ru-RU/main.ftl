@@ -969,6 +969,9 @@ settings-updates-current-version-label = Текущая версия
 settings-updates-installed = Установка
 settings-updates-status-label = Статус обновления
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = Установить
+settings-updates-needs-install = Эта копия super.engineering не установлена, поэтому не обновляется. Установите её, чтобы продолжать получать обновления, с ярлыками в меню «Пуск» и на рабочем столе.
+settings-updates-install-failed = Не удалось установить super.engineering: { $error }
 settings-ai-inherited = Унаследованный
 settings-ai-search-models-placeholder = Модели поиска...
 settings-ai-action-column = Бой
@@ -1402,6 +1405,18 @@ chat-agent-wait-caption =
         [many] { $model } продолжит, когда все завершатся
        *[other] { $model } продолжит, когда все завершатся
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } продолжит, когда завершится { $count } агент
+    [few] { $model } продолжит, когда завершатся { $count } агента
+    [many] { $model } продолжит, когда завершатся { $count } агентов
+   *[other] { $model } продолжит, когда завершатся { $count } агента
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } продолжит, когда придёт { $count } отчёт
+    [few] { $model } продолжит, когда придут { $count } отчёта
+    [many] { $model } продолжит, когда придут { $count } отчётов
+   *[other] { $model } продолжит, когда придут { $count } отчёта
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } ждёт вас
     [one] { $count } агент ждёт вас
@@ -1427,9 +1442,26 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Приостановлено
-chat-agent-wait-paused-both = Приостановлено · завершено: { $finished }, работают: { $working }
-chat-agent-wait-paused-finished = Приостановлено · завершено: { $finished }
-chat-agent-wait-paused-working = Приостановлено · работают: { $working }
+chat-agent-wait-lead-paused = { $model } на паузе
+chat-agent-wait-stop-confirm-kept = Сделанное сохранится
+chat-agent-wait-keeps-running = Продолжит работу
+chat-agent-wait-stopping = { $count ->
+    [one] Остановка { $count } агента…
+   *[other] Остановка { $count } агентов…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] { $finished } результат ждёт, { $working } ещё в работе
+    [few] { $finished } результата ждут, { $working } ещё в работе
+    [many] { $finished } результатов ждут, { $working } ещё в работе
+   *[other] { $finished } результата ждут, { $working } ещё в работе
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] { $finished } результат ждёт
+    [few] { $finished } результата ждут
+    [many] { $finished } результатов ждут
+   *[other] { $finished } результата ждут
+}
+chat-agent-wait-held-working = { $working } ещё в работе
 chat-background-work-wait-caption = { $model } продолжит, когда фоновая работа завершится
 chat-worked-for = Работал { $duration }
 chat-worked = Работал
@@ -1565,14 +1597,22 @@ focus-page-empty = Верстак пуст
 focus-page-empty-filtered = Нет подходящих элементов
 focus-page-empty-all-working = Всё в работе
 focus-page-new = Новая функция
+focus-seed-notice-text = Ваши недавние чаты
+focus-seed-notice-keep = Оставить
+focus-seed-notice-start-fresh = Начать заново
+focus-start-empty-title = Начать с пустого Верстака?
+focus-start-empty-body = Чаты с Верстака переместятся в «Скрытые». Оттуда можно вернуть любой из них.
 focus-section-active = Верстак
 focus-section-pinned = Закреплённые
 focus-section-working = В работе
 focus-working-empty = Ничего не в работе
+focus-working-empty-hint = Здесь появляются работающие агенты
 focus-section-settled = Скрытые
 focus-done-empty = Ничего не скрыто
+focus-done-empty-hint = Здесь будут скрытые вами карточки
 focus-status-approval = Нужно одобрение
 focus-status-review = Готово
+focus-status-draft = Черновик
 focus-action-pin = Закрепить
 focus-action-unpin = Открепить
 focus-action-settle = Скрыть
@@ -1610,7 +1650,7 @@ focus-options-layout-header = Макет
 focus-options-flat = Списком (по давности)
 focus-options-by-project = Группировать по проектам
 focus-options-collapse-working = Сворачивать работающие чаты
-focus-options-window-header = Активные за
+focus-options-done-window-header = Скрытые за
 focus-shared-badge = Общий
 focus-shared-all-repos = Все репозитории
 focus-shared-repos-count = { $count ->
@@ -2621,6 +2661,7 @@ workspace-expand-tab-rail = Развернуть панель вкладок
 workspace-collapse-tab-rail = Свернуть панель вкладок
 workspace-launched-agents-header = Запущенные агенты
 workspace-launched-by = Запущен из { $tab_title }
+workspace-automation-run = Запущено автоматизацией { $automation }
 workspace-open-launched-tab = Открыть во вкладке
 notification-launched-agent-title = { $title } · из { $parent }
 launched-agents-summary = { $state ->
@@ -3648,6 +3689,19 @@ browser-consent-title = Разрешить агентам управлять б�
 browser-consent-asked-by-agent = Агент
 browser-consent-asked-by-worktree = Агент, работающий в «{ $caller_label }»
 browser-consent-description = { $asked_by } запросил запуск se browser { $spelling } во вкладке браузера этого рабочего пространства. Разрешение даст всем агентам этого рабочего пространства постоянное право — для этой и всех будущих команд act, а не только для этой, — нажимать, вводить текст, переходить по страницам и выполнять скрипты на любой открытой странице, включая сеансы с выполненным входом. Большинству команд только для чтения одобрение не нужно, но для чтения значений cookie оно требуется. Разрешение сохраняется для рабочего пространства, и его можно отозвать в любое время в разделе Настройки › Браузер › Управление агентами.
+antigravity-orchestration-consent-title = Разрешить другому агенту запустить Antigravity?
+antigravity-orchestration-consent-body = { $caller } хочет начать сеанс Antigravity через { $command }.
+antigravity-orchestration-consent-caller-default = Другой агент
+antigravity-orchestration-consent-fact-app-title = Что делает super.engineering
+antigravity-orchestration-consent-fact-app-body = Запускает официальный бинарный файл Google agy / agy acp локально, не извлекая, не проксируя и не изменяя токены OAuth.
+antigravity-orchestration-consent-fact-terms-title = Почему мы предупреждаем
+antigravity-orchestration-consent-fact-terms-body = Потребительские условия Google Antigravity в целом ограничивают сторонние инструменты на личных тарифах с Google OAuth, а автоматические циклы или использование нескольких аккаунтов уже приводили к блокировкам.
+antigravity-orchestration-consent-fact-safer-title = Более безопасная настройка для оркестрации
+antigravity-orchestration-consent-fact-safer-body = Используйте GEMINI_API_KEY, Google Cloud Pay-As-You-Go или Gemini Enterprise (ADC) вместо основного личного аккаунта Google.
+antigravity-orchestration-consent-terms-link = Условия Google Antigravity
+antigravity-orchestration-consent-risk-note = Пропускается автоматически, если обнаружена аутентификация по ключу API или ADC. С личным OAuth используйте на свой риск.
+antigravity-orchestration-consent-dont-show-again = Не показывай это больше
+antigravity-orchestration-consent-confirm = Запустить Antigravity
 palette-no-matching-files-index-incomplete = Нет подходящих файлов (индекс неполон: рабочее дерево превышает лимит сканирования файлов)
 update-ready-title = Обновление готово
 update-ready-restart = Перезапустить
@@ -4071,6 +4125,10 @@ settings-ai-thinking-unavailable = Эта модель не предоставл
 chat-message-tokens-not-reported = Не сообщено
 chat-time-today = Сегодня { $time }
 chat-time-yesterday = Вчера { $time }
+chat-automation-ran-today = Запущено автоматизацией { $automation } в { $time }
+chat-automation-ran-yesterday = Запущено автоматизацией { $automation } вчера в { $time }
+chat-automation-ran-earlier = Запущено автоматизацией { $automation }, { $time }
+chat-automation-open = Автоматизации
 chat-permission-fallback = Режим { $mode } недоступен для { $model } на этом аккаунте.
 chat-permission-fallback-asks = { $provider } будет спрашивать перед действиями.
 chat-permission-fallback-uses = { $provider } вместо этого использует { $mode }.

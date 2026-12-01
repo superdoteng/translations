@@ -952,6 +952,9 @@ settings-updates-current-version-label = वर्तमान संस्क�
 settings-updates-installed = स्थापित
 settings-updates-status-label = अद्यतन स्थिति
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = इंस्टॉल करें
+settings-updates-needs-install = super.engineering की यह कॉपी इंस्टॉल नहीं है, इसलिए यह अपडेट नहीं होती। अपडेट मिलते रहने के लिए इसे इंस्टॉल करें, साथ ही Start मेनू और डेस्कटॉप शॉर्टकट भी बन जाएंगे।
+settings-updates-install-failed = super.engineering इंस्टॉल नहीं हो सका: { $error }
 settings-ai-inherited = विरासत में मिला
 settings-ai-search-models-placeholder = मॉडल खोजें...
 settings-ai-action-column = मुक़दमा
@@ -1383,6 +1386,13 @@ chat-agent-wait-caption =
         [one] इसके पूरा होने पर { $model } आगे बढ़ेगा
        *[other] इनके पूरा होने पर { $model } आगे बढ़ेगा
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $count } एजेंट के पूरा होने पर { $model } आगे बढ़ेगा
+   *[other] { $count } एजेंटों के पूरा होने पर { $model } आगे बढ़ेगा
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $count } रिपोर्ट आने पर { $model } आगे बढ़ेगा
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } को आपकी ज़रूरत है
    *[other] { $count } एजेंट को आपकी ज़रूरत है
@@ -1399,9 +1409,22 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = रुका हुआ
-chat-agent-wait-paused-both = रुका हुआ · { $finished } पूरे, { $working } चल रहे
-chat-agent-wait-paused-finished = रुका हुआ · { $finished } पूरे
-chat-agent-wait-paused-working = रुका हुआ · { $working } चल रहे
+chat-agent-wait-lead-paused = { $model } रुका हुआ है
+chat-agent-wait-stop-confirm-kept = अब तक का काम बना रहेगा
+chat-agent-wait-keeps-running = चलता रहेगा
+chat-agent-wait-stopping = { $count ->
+    [one] { $count } एजेंट रोका जा रहा है…
+   *[other] { $count } एजेंट रोके जा रहे हैं…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] { $finished } नतीजा इंतज़ार में, { $working } अभी चल रहे
+   *[other] { $finished } नतीजे इंतज़ार में, { $working } अभी चल रहे
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] { $finished } नतीजा इंतज़ार में
+   *[other] { $finished } नतीजे इंतज़ार में
+}
+chat-agent-wait-held-working = { $working } अभी चल रहे
 chat-background-work-wait-caption = बैकग्राउंड का काम पूरा होने पर { $model } आगे बढ़ेगा
 chat-worked-for = { $duration } तक काम किया
 chat-worked = काम किया
@@ -1537,14 +1560,22 @@ focus-page-empty = वर्कबेंच खाली है
 focus-page-empty-filtered = कोई मेल खाने वाला आइटम नहीं
 focus-page-empty-all-working = सब कुछ चल रहा है
 focus-page-new = नया फ़ीचर
+focus-seed-notice-text = आपकी हाल की चैट
+focus-seed-notice-keep = रखें
+focus-seed-notice-start-fresh = नए सिरे से शुरू करें
+focus-start-empty-title = खाली वर्कबेंच से शुरू करें?
+focus-start-empty-body = वर्कबेंच की चैट “खारिज किए गए” में चली जाएँगी। आप वहाँ से इनमें से किसी को भी वापस ला सकते हैं।
 focus-section-active = वर्कबेंच
 focus-section-pinned = पिन किया गया
 focus-section-working = चल रहे
 focus-working-empty = कुछ भी नहीं चल रहा
+focus-working-empty-hint = चल रहे एजेंट यहाँ दिखते हैं
 focus-section-settled = खारिज किए गए
 focus-done-empty = कुछ भी खारिज नहीं किया गया
+focus-done-empty-hint = आपके खारिज किए गए कार्ड यहाँ रहते हैं
 focus-status-approval = स्वीकृति चाहिए
 focus-status-review = तैयार
+focus-status-draft = ड्राफ़्ट
 focus-action-pin = पिन करें
 focus-action-unpin = अनपिन करें
 focus-action-settle = खारिज करें
@@ -1582,7 +1613,7 @@ focus-options-layout-header = लेआउट
 focus-options-flat = सपाट (हाल के क्रम में)
 focus-options-by-project = परियोजना के अनुसार समूह बनाएँ
 focus-options-collapse-working = चल रही चैट संक्षिप्त करें
-focus-options-window-header = इस अवधि में सक्रिय
+focus-options-done-window-header = इस अवधि में खारिज किए गए
 focus-shared-badge = साझा
 focus-shared-all-repos = सभी रिपॉजिटरी
 focus-shared-repos-count = { $count ->
@@ -2583,6 +2614,7 @@ workspace-expand-tab-rail = टैब बार फैलाएँ
 workspace-collapse-tab-rail = टैब बार समेटें
 workspace-launched-agents-header = शुरू किए गए एजेंट
 workspace-launched-by = { $tab_title } द्वारा शुरू किया गया
+workspace-automation-run = { $automation } द्वारा चलाया गया
 workspace-open-launched-tab = टैब के रूप में खोलें
 notification-launched-agent-title = { $title } · { $parent } से
 launched-agents-summary = { $state ->
@@ -3548,6 +3580,19 @@ browser-consent-title = “{ $workspace_name }” में एजेंटो�
 browser-consent-asked-by-agent = एक एजेंट
 browser-consent-asked-by-worktree = “{ $caller_label }” में काम कर रहा एजेंट
 browser-consent-description = { $asked_by } ने इस कार्यक्षेत्र के ब्राउज़र टैब में se browser { $spelling } चलाने का अनुरोध किया है। अनुमति देने पर इस कार्यक्षेत्र के हर एजेंट को स्थायी अनुमति मिलेगी — सिर्फ़ इस कमांड के लिए नहीं, बल्कि इस और आगे के हर act कमांड के लिए — कि वह खुले हुए किसी भी पेज पर क्लिक करे, टाइप करे, नेविगेट करे और स्क्रिप्ट चलाए, जिनमें साइन इन किए हुए सत्र भी शामिल हैं। केवल पढ़ने वाले ज़्यादातर कमांड को स्वीकृति नहीं चाहिए, लेकिन कुकी के मान पढ़ने के लिए चाहिए। यह अनुमति कार्यक्षेत्र के लिए बनी रहती है और सेटिंग्स › ब्राउज़र › एजेंट नियंत्रण में कभी भी रद्द की जा सकती है।
+antigravity-orchestration-consent-title = किसी दूसरे एजेंट को Antigravity लॉन्च करने दें?
+antigravity-orchestration-consent-body = { $caller } { $command } के ज़रिए Antigravity सत्र शुरू करना चाहता है।
+antigravity-orchestration-consent-caller-default = दूसरा एजेंट
+antigravity-orchestration-consent-fact-app-title = super.engineering क्या करता है
+antigravity-orchestration-consent-fact-app-body = Google की आधिकारिक agy / agy acp बाइनरी को स्थानीय रूप से चलाता है, OAuth टोकन को निकाले, प्रॉक्सी किए या बदले बिना।
+antigravity-orchestration-consent-fact-terms-title = हम इसे क्यों बता रहे हैं
+antigravity-orchestration-consent-fact-terms-body = Google की उपभोक्ता Antigravity शर्तें व्यक्तिगत Google OAuth प्लान पर तृतीय-पक्ष टूल को व्यापक रूप से प्रतिबंधित करती हैं, और स्वचालित लूप या कई खातों के उपयोग के कारण खाते निलंबित हुए हैं।
+antigravity-orchestration-consent-fact-safer-title = ऑर्केस्ट्रेशन के लिए सुरक्षित सेटअप
+antigravity-orchestration-consent-fact-safer-body = मुख्य व्यक्तिगत Google खाते के बजाय GEMINI_API_KEY, Google Cloud Pay-As-You-Go या Gemini Enterprise (ADC) का उपयोग करें।
+antigravity-orchestration-consent-terms-link = Google Antigravity शर्तें
+antigravity-orchestration-consent-risk-note = API कुंजी या ADC प्रमाणीकरण मिलने पर यह अपने-आप छोड़ दिया जाता है। व्यक्तिगत OAuth पर उपयोग अपने जोखिम पर करें।
+antigravity-orchestration-consent-dont-show-again = इसे फिर से न दिखाएं
+antigravity-orchestration-consent-confirm = Antigravity लॉन्च करें
 browser-new-chats = नई चैट
 palette-no-matching-files-index-incomplete = कोई फ़ाइल मेल नहीं खाती (इंडेक्स अधूरा है: यह वर्कट्री फ़ाइल स्कैन सीमा से बड़ी है)
 update-ready-title = अपडेट तैयार है
@@ -3956,6 +4001,10 @@ settings-ai-thinking-unavailable = इस मॉडल में सोच क�
 chat-message-tokens-not-reported = रिपोर्ट नहीं किया गया
 chat-time-today = आज { $time }
 chat-time-yesterday = कल { $time }
+chat-automation-ran-today = { $automation } ने इसे { $time } पर चलाया
+chat-automation-ran-yesterday = { $automation } ने इसे कल { $time } पर चलाया
+chat-automation-ran-earlier = { $automation } ने इसे { $time } को चलाया
+chat-automation-open = ऑटोमेशन
 chat-permission-fallback = इस खाते में { $model } के लिए { $mode } उपलब्ध नहीं है।
 chat-permission-fallback-asks = { $provider } कार्रवाई से पहले पूछेगा।
 chat-permission-fallback-uses = { $provider } इसके बजाय { $mode } इस्तेमाल कर रहा है।

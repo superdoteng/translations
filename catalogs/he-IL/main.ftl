@@ -956,6 +956,9 @@ settings-updates-current-version-label = גרסה נוכחית
 settings-updates-installed = הותקן
 settings-updates-status-label = מצב עדכון
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = התקנה
+settings-updates-needs-install = עותק זה של super.engineering אינו מותקן ולכן אינו מתעדכן. יש להתקין אותו כדי להמשיך לקבל עדכונים, עם קיצורי דרך בתפריט התחל ובשולחן העבודה.
+settings-updates-install-failed = לא ניתן להתקין את super.engineering: { $error }
 settings-ai-inherited = בירושה
 settings-ai-search-models-placeholder = דגמי חיפוש...
 settings-ai-action-column = פעולה
@@ -1387,6 +1390,16 @@ chat-agent-wait-caption =
         [one] { $model } ימשיך כשהסוכן יסיים
        *[other] { $model } ימשיך כשהסוכנים יסיימו
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } ימשיך כשיסיים סוכן אחד
+    [two] { $model } ימשיך כשיסיימו שני סוכנים
+   *[other] { $model } ימשיך כשיסיימו { $count } סוכנים
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } ימשיך כשיגיע דוח אחד
+    [two] { $model } ימשיך כשיגיעו שני דוחות
+   *[other] { $model } ימשיך כשיגיעו { $count } דוחות
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } צריך אותך
     [two] { $count } סוכנים צריכים אותך
@@ -1406,9 +1419,28 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = מושהה
-chat-agent-wait-paused-both = מושהה · { $finished } הסתיימו, { $working } עובדים
-chat-agent-wait-paused-finished = מושהה · { $finished } הסתיימו
-chat-agent-wait-paused-working = מושהה · { $working } עובדים
+chat-agent-wait-lead-paused = { $model } מושהה
+chat-agent-wait-stop-confirm-kept = העבודה שנעשתה עד כה נשמרת
+chat-agent-wait-keeps-running = ממשיך לרוץ
+chat-agent-wait-stopping = { $count ->
+    [one] עוצר סוכן אחד…
+    [two] עוצר שני סוכנים…
+   *[other] עוצר { $count } סוכנים…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] תוצאה אחת ממתינה, { $working } עדיין עובדים
+    [two] שתי תוצאות ממתינות, { $working } עדיין עובדים
+   *[other] { $finished } תוצאות ממתינות, { $working } עדיין עובדים
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] תוצאה אחת ממתינה
+    [two] שתי תוצאות ממתינות
+   *[other] { $finished } תוצאות ממתינות
+}
+chat-agent-wait-held-working = { $working ->
+    [one] { $working } עדיין עובד
+   *[other] { $working } עדיין עובדים
+}
 chat-background-work-wait-caption = { $model } ימשיך כשהעבודה ברקע תסתיים
 chat-worked-for = עבד במשך { $duration }
 chat-worked = עבד
@@ -1544,14 +1576,22 @@ focus-page-empty = לוח העבודה ריק
 focus-page-empty-filtered = אין פריטים תואמים
 focus-page-empty-all-working = הכול בעבודה
 focus-page-new = פיצ׳ר חדש
+focus-seed-notice-text = הצ׳אטים האחרונים שלך
+focus-seed-notice-keep = שמור
+focus-seed-notice-start-fresh = התחל מחדש
+focus-start-empty-title = להתחיל עם לוח עבודה ריק?
+focus-start-empty-body = הצ׳אטים בלוח העבודה יועברו אל ״נדחו״. אפשר להחזיר כל אחד מהם משם.
 focus-section-active = לוח העבודה
 focus-section-pinned = מוצמדים
 focus-section-working = בעבודה
 focus-working-empty = שום דבר לא בעבודה
+focus-working-empty-hint = סוכנים שרצים יופיעו כאן
 focus-section-settled = נדחו
 focus-done-empty = לא נדחה דבר
+focus-done-empty-hint = כרטיסים שדחית ממתינים כאן
 focus-status-approval = דורש אישור
 focus-status-review = מוכן
+focus-status-draft = טיוטה
 focus-action-pin = הצמד
 focus-action-unpin = בטל הצמדה
 focus-action-settle = דחה
@@ -1589,7 +1629,7 @@ focus-options-layout-header = פריסה
 focus-options-flat = שטוח (לפי עדכניות)
 focus-options-by-project = קבץ לפי פרויקט
 focus-options-collapse-working = כיווץ צ׳אטים בעבודה
-focus-options-window-header = פעילים במהלך
+focus-options-done-window-header = נדחו במהלך
 focus-shared-badge = משותף
 focus-shared-all-repos = כל המאגרים
 focus-shared-repos-count = { $count ->
@@ -2594,6 +2634,7 @@ workspace-expand-tab-rail = הרחב את סרגל הלשוניות
 workspace-collapse-tab-rail = כווץ את סרגל הלשוניות
 workspace-launched-agents-header = סוכנים שהופעלו
 workspace-launched-by = הופעל על ידי { $tab_title }
+workspace-automation-run = הורץ על ידי { $automation }
 workspace-open-launched-tab = פתיחה כטאב
 notification-launched-agent-title = { $title } · מתוך { $parent }
 launched-agents-summary = { $state ->
@@ -3595,6 +3636,19 @@ browser-consent-title = לאפשר לסוכנים לשלוט בדפדפן ב־״
 browser-consent-asked-by-agent = סוכן
 browser-consent-asked-by-worktree = סוכן שעובד ב־״{ $caller_label }״
 browser-consent-description = { $asked_by } ביקש להריץ ⁨se browser { $spelling }⁩ בלשונית הדפדפן של סביבת העבודה הזו. האישור מעניק לכל סוכן בסביבת העבודה הזו הרשאה קבועה — לפקודה הזו ולכל פקודת ⁨act⁩ בעתיד, ולא רק לזו — ללחוץ, להקליד, לנווט ולהריץ סקריפטים בכל דף שפתוח, כולל חיבורים לחשבונות. רוב פקודות הקריאה בלבד אינן דורשות אישור, אך קריאת ערכי עוגיות כן דורשת. ההרשאה נשמרת לסביבת העבודה וניתנת לביטול בכל עת בהגדרות › דפדפן › שליטת סוכנים.
+antigravity-orchestration-consent-title = לאפשר לסוכן אחר להפעיל את Antigravity?
+antigravity-orchestration-consent-body = { $caller } רוצה להתחיל סשן Antigravity דרך { $command }.
+antigravity-orchestration-consent-caller-default = סוכן אחר
+antigravity-orchestration-consent-fact-app-title = מה super.engineering עושה
+antigravity-orchestration-consent-fact-app-body = מריץ מקומית את הקובץ הבינארי הרשמי של Google, ⁨agy / agy acp⁩, בלי לחלץ, להעביר דרך פרוקסי או לשנות אסימוני OAuth.
+antigravity-orchestration-consent-fact-terms-title = למה אנחנו מתריעים על כך
+antigravity-orchestration-consent-fact-terms-body = תנאי Antigravity לצרכנים של Google מגבילים באופן רחב כלים של צד שלישי בתוכניות Google OAuth אישיות, ולולאות אוטומטיות או שימוש בכמה חשבונות כבר הובילו להשעיות.
+antigravity-orchestration-consent-fact-safer-title = הגדרה בטוחה יותר לתזמור
+antigravity-orchestration-consent-fact-safer-body = השתמש ב־⁨GEMINI_API_KEY⁩, ב־Google Cloud Pay-As-You-Go או ב־Gemini Enterprise (ADC) במקום בחשבון Google אישי ראשי.
+antigravity-orchestration-consent-terms-link = תנאי השימוש של Google Antigravity
+antigravity-orchestration-consent-risk-note = מדולג אוטומטית כשמזוהה אימות באמצעות מפתח API או ADC. השימוש עם OAuth אישי הוא על אחריותך.
+antigravity-orchestration-consent-dont-show-again = אל תראה את זה שוב
+antigravity-orchestration-consent-confirm = הפעל את Antigravity
 browser-new-chats = צ׳אט חדש
 palette-no-matching-files-index-incomplete = אין קבצים תואמים (האינדקס חלקי: ה־Worktree הזה חורג ממגבלת סריקת הקבצים)
 update-ready-title = העדכון מוכן
@@ -4011,6 +4065,10 @@ settings-ai-thinking-unavailable = המודל הזה אינו חושף רמות 
 chat-message-tokens-not-reported = לא דווח
 chat-time-today = היום { $time }
 chat-time-yesterday = אתמול { $time }
+chat-automation-ran-today = { $automation } הריץ את זה בשעה { $time }
+chat-automation-ran-yesterday = { $automation } הריץ את זה אתמול בשעה { $time }
+chat-automation-ran-earlier = { $automation } הריץ את זה ב־{ $time }
+chat-automation-open = אוטומציות
 chat-permission-fallback = { $mode } אינו זמין ל־{ $model } בחשבון הזה.
 chat-permission-fallback-asks = { $provider } יבקש אישור לפני שיפעל.
 chat-permission-fallback-uses = { $provider } משתמש ב־{ $mode } במקום זאת.

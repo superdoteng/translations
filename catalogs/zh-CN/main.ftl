@@ -156,6 +156,19 @@ browser-consent-title = 允许智能体控制“{ $workspace_name }”中的浏�
 browser-consent-asked-by-agent = 某个智能体
 browser-consent-asked-by-worktree = 在“{ $caller_label }”中工作的智能体
 browser-consent-description = { $asked_by } 请求在此工作区的浏览器标签页中运行 se browser { $spelling }。允许后，此工作区内的每个智能体都将持续获得权限——不仅针对本次操作，而是针对本次及以后的每个 act 命令——可在当前打开的任何页面上点击、输入、导航和运行脚本，包括已登录的会话。大多数只读命令无需批准，但读取 Cookie 值需要批准。此权限会为该工作区保留，可随时在“设置 › 浏览器 › 智能体控制”中撤销。
+antigravity-orchestration-consent-title = 允许另一个智能体启动 Antigravity？
+antigravity-orchestration-consent-body = { $caller } 想通过 { $command } 启动 Antigravity 会话。
+antigravity-orchestration-consent-caller-default = 另一个智能体
+antigravity-orchestration-consent-fact-app-title = super.engineering 会做什么
+antigravity-orchestration-consent-fact-app-body = 在本地运行 Google 官方的 agy / agy acp 二进制文件，不会提取、代理或修改 OAuth 令牌。
+antigravity-orchestration-consent-fact-terms-title = 为什么提醒你
+antigravity-orchestration-consent-fact-terms-body = Google 面向消费者的 Antigravity 条款广泛限制在个人 Google OAuth 方案上使用第三方工具，自动化循环或多账户使用已导致账户被停用。
+antigravity-orchestration-consent-fact-safer-title = 更安全的编排设置
+antigravity-orchestration-consent-fact-safer-body = 请使用 GEMINI_API_KEY、Google Cloud Pay-As-You-Go 或 Gemini Enterprise (ADC)，而不是主要的个人 Google 账户。
+antigravity-orchestration-consent-terms-link = Google Antigravity 条款
+antigravity-orchestration-consent-risk-note = 检测到 API 密钥或 ADC 认证时会自动跳过。在个人 OAuth 上使用风险自负。
+antigravity-orchestration-consent-dont-show-again = 不再显示
+antigravity-orchestration-consent-confirm = 启动 Antigravity
 browser-back = 返回
 browser-forward = 前进
 browser-reload = 重新加载
@@ -971,6 +984,9 @@ settings-updates-current-version-label = 当前版本
 settings-updates-installed = 已安装
 settings-updates-status-label = 更新状态
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = 安装
+settings-updates-needs-install = 此 super.engineering 副本未安装，因此不会更新。安装后可继续获取更新，并添加“开始”菜单和桌面快捷方式。
+settings-updates-install-failed = 无法安装 super.engineering：{ $error }
 settings-ai-inherited = 继承
 settings-ai-search-models-placeholder = 搜索模型…
 settings-ai-action-column = 操作
@@ -1409,6 +1425,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 完成后 { $model } 将继续
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count } 个智能体完成后 { $model } 将继续
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] 收到 { $count } 份报告后 { $model } 将继续
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } 需要你处理
    *[other] { $count } 个智能体需要你处理
@@ -1424,9 +1446,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 已暂停
-chat-agent-wait-paused-both = 已暂停 · { $finished } 个已完成，{ $working } 个工作中
-chat-agent-wait-paused-finished = 已暂停 · { $finished } 个已完成
-chat-agent-wait-paused-working = 已暂停 · { $working } 个工作中
+chat-agent-wait-lead-paused = { $model } 已暂停
+chat-agent-wait-stop-confirm-kept = 已完成的工作会保留
+chat-agent-wait-keeps-running = 继续运行
+chat-agent-wait-stopping = { $count ->
+   *[other] 正在停止 { $count } 个智能体…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } 个结果等待中，{ $working } 个仍在工作
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } 个结果等待中
+}
+chat-agent-wait-held-working = { $working } 个仍在工作
 chat-background-work-wait-caption = 后台工作完成后 { $model } 将继续
 chat-worked-for = 工作了 { $duration }
 chat-worked = 已工作
@@ -1568,14 +1600,22 @@ focus-page-empty = 工作台为空
 focus-page-empty-filtered = 没有匹配的项目
 focus-page-empty-all-working = 所有项目都在进行中
 focus-page-new = 新功能
+focus-seed-notice-text = 你最近的聊天
+focus-seed-notice-keep = 保留
+focus-seed-notice-start-fresh = 重新开始
+focus-start-empty-title = 以空的工作台开始？
+focus-start-empty-body = 工作台中的聊天将移至“已移出”。你可以从那里恢复其中任何一个。
 focus-section-active = 工作台
 focus-section-pinned = 已固定
 focus-section-working = 进行中
 focus-working-empty = 没有进行中的项目
+focus-working-empty-hint = 运行中的智能体会显示在这里
 focus-section-settled = 已移出
 focus-done-empty = 没有已移出的项目
+focus-done-empty-hint = 你移出的卡片会在这里等候
 focus-status-approval = 需要批准
 focus-status-review = 就绪
+focus-status-draft = 草稿
 focus-action-pin = 固定
 focus-action-unpin = 取消固定
 focus-action-settle = 移出
@@ -1613,7 +1653,7 @@ focus-options-layout-header = 布局
 focus-options-flat = 平铺（按最近时间）
 focus-options-by-project = 按项目分组
 focus-options-collapse-working = 折叠进行中的聊天
-focus-options-window-header = 活跃时间范围
+focus-options-done-window-header = 移出时间范围
 focus-shared-badge = 共享
 focus-shared-all-repos = 所有仓库
 focus-shared-repos-count = { $count ->
@@ -2598,6 +2638,7 @@ workspace-expand-tab-rail = 展开标签栏
 workspace-collapse-tab-rail = 折叠标签栏
 workspace-launched-agents-header = 已启动的智能体
 workspace-launched-by = 由 { $tab_title } 启动
+workspace-automation-run = 由 { $automation } 运行
 workspace-open-launched-tab = 作为标签页打开
 notification-launched-agent-title = { $title } · 来自 { $parent }
 launched-agents-summary = { $state ->
@@ -3907,6 +3948,10 @@ settings-ai-thinking-unavailable = 此模型不提供可配置的思考级别。
 chat-message-tokens-not-reported = 未报告
 chat-time-today = 今天 { $time }
 chat-time-yesterday = 昨天 { $time }
+chat-automation-ran-today = { $automation } 于 { $time } 运行了此聊天
+chat-automation-ran-yesterday = { $automation } 于昨天 { $time } 运行了此聊天
+chat-automation-ran-earlier = { $automation } 于 { $time } 运行了此聊天
+chat-automation-open = 自动化
 chat-permission-fallback = 此账户无法为 { $model } 使用 { $mode }。
 chat-permission-fallback-asks = { $provider } 会在操作前询问。
 chat-permission-fallback-uses = { $provider } 正在改用 { $mode }。

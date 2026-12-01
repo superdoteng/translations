@@ -946,6 +946,9 @@ settings-updates-current-version-label = Phiên bản hiện tại
 settings-updates-installed = Đã cài đặt
 settings-updates-status-label = Cập nhật trạng thái
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = Cài đặt
+settings-updates-needs-install = Bản super.engineering này chưa được cài đặt nên sẽ không được cập nhật. Hãy cài đặt để tiếp tục nhận bản cập nhật, kèm lối tắt trong menu Start và trên màn hình nền.
+settings-updates-install-failed = Không thể cài đặt super.engineering: { $error }
 settings-ai-inherited = được thừa kế
 settings-ai-search-models-placeholder = Tìm kiếm mô hình...
 settings-ai-action-column = Hành động
@@ -1377,6 +1380,12 @@ chat-agent-wait-caption =
         [one] { $model } sẽ tiếp tục khi nó hoàn tất
        *[other] { $model } sẽ tiếp tục khi chúng hoàn tất
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model } sẽ tiếp tục khi { $count } tác nhân hoàn tất
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model } sẽ tiếp tục khi nhận đủ { $count } báo cáo
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } cần bạn
    *[other] { $count } tác nhân cần bạn
@@ -1393,9 +1402,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Đã tạm dừng
-chat-agent-wait-paused-both = Đã tạm dừng · { $finished } đã xong, { $working } đang làm
-chat-agent-wait-paused-finished = Đã tạm dừng · { $finished } đã xong
-chat-agent-wait-paused-working = Đã tạm dừng · { $working } đang làm
+chat-agent-wait-lead-paused = { $model } đã tạm dừng
+chat-agent-wait-stop-confirm-kept = Phần việc đã làm vẫn được giữ lại
+chat-agent-wait-keeps-running = Vẫn tiếp tục chạy
+chat-agent-wait-stopping = { $count ->
+   *[other] Đang dừng { $count } tác nhân…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } kết quả đang chờ, { $working } vẫn đang làm
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } kết quả đang chờ
+}
+chat-agent-wait-held-working = { $working } vẫn đang làm
 chat-background-work-wait-caption = { $model } sẽ tiếp tục khi công việc nền hoàn tất
 chat-worked-for = Đã làm việc { $duration }
 chat-worked = Đã làm
@@ -1531,14 +1550,22 @@ focus-page-empty = Bàn làm việc trống
 focus-page-empty-filtered = Không có mục nào khớp
 focus-page-empty-all-working = Tất cả đều đang làm việc
 focus-page-new = Tính năng mới
+focus-seed-notice-text = Các cuộc trò chuyện gần đây của bạn
+focus-seed-notice-keep = Giữ lại
+focus-seed-notice-start-fresh = Bắt đầu lại từ đầu
+focus-start-empty-title = Bắt đầu với Bàn làm việc trống?
+focus-start-empty-body = Các cuộc trò chuyện trong Bàn làm việc sẽ chuyển sang Đã bỏ qua. Bạn có thể đưa bất kỳ cuộc trò chuyện nào trở lại từ đó.
 focus-section-active = Bàn làm việc
 focus-section-pinned = Đã ghim
 focus-section-working = Đang làm việc
 focus-working-empty = Không có gì đang làm việc
+focus-working-empty-hint = Các tác nhân đang chạy sẽ hiển thị ở đây
 focus-section-settled = Đã bỏ qua
 focus-done-empty = Chưa bỏ qua mục nào
+focus-done-empty-hint = Các thẻ bạn bỏ qua sẽ chờ ở đây
 focus-status-approval = Cần phê duyệt
 focus-status-review = Sẵn sàng
+focus-status-draft = Bản nháp
 focus-action-pin = Ghim
 focus-action-unpin = Bỏ ghim
 focus-action-settle = Bỏ qua
@@ -1576,7 +1603,7 @@ focus-options-layout-header = Bố cục
 focus-options-flat = Phẳng (theo thời gian gần đây)
 focus-options-by-project = Nhóm theo dự án
 focus-options-collapse-working = Thu gọn cuộc trò chuyện đang làm việc
-focus-options-window-header = Hoạt động trong
+focus-options-done-window-header = Đã bỏ qua trong
 focus-shared-badge = Dùng chung
 focus-shared-all-repos = Tất cả kho lưu trữ
 focus-shared-repos-count = { $count ->
@@ -2577,6 +2604,7 @@ workspace-expand-tab-rail = Mở rộng thanh tab
 workspace-collapse-tab-rail = Thu gọn thanh tab
 workspace-launched-agents-header = Tác nhân đã khởi chạy
 workspace-launched-by = Được khởi chạy bởi { $tab_title }
+workspace-automation-run = Chạy bởi { $automation }
 workspace-open-launched-tab = Mở dưới dạng tab
 notification-launched-agent-title = { $title } · từ { $parent }
 launched-agents-summary = { $state ->
@@ -3493,6 +3521,19 @@ browser-consent-title = Cho phép tác nhân điều khiển trình duyệt tron
 browser-consent-asked-by-agent = Một tác nhân
 browser-consent-asked-by-worktree = Một tác nhân đang làm việc trong “{ $caller_label }”
 browser-consent-description = { $asked_by } đã yêu cầu chạy se browser { $spelling } trong tab trình duyệt của không gian làm việc này. Cho phép sẽ cấp cho mọi tác nhân trong không gian làm việc này quyền thường trực — cho lệnh này và mọi lệnh act sau này, không chỉ lệnh này — để nhấp, nhập, điều hướng và chạy script trên bất kỳ trang nào đang mở, kể cả các phiên đã đăng nhập. Hầu hết các lệnh chỉ đọc không cần phê duyệt, nhưng việc đọc giá trị cookie thì cần. Quyền này được giữ cho không gian làm việc và có thể thu hồi bất cứ lúc nào trong Cài đặt › Trình duyệt › Điều khiển tác nhân.
+antigravity-orchestration-consent-title = Cho phép tác nhân khác khởi chạy Antigravity?
+antigravity-orchestration-consent-body = { $caller } muốn bắt đầu một phiên Antigravity qua { $command }.
+antigravity-orchestration-consent-caller-default = Một tác nhân khác
+antigravity-orchestration-consent-fact-app-title = super.engineering làm gì
+antigravity-orchestration-consent-fact-app-body = Chạy tệp nhị phân agy / agy acp chính thức của Google trên máy, không trích xuất, chuyển tiếp hay sửa đổi token OAuth.
+antigravity-orchestration-consent-fact-terms-title = Vì sao chúng tôi lưu ý điều này
+antigravity-orchestration-consent-fact-terms-body = Điều khoản Antigravity dành cho người dùng cá nhân của Google hạn chế rộng rãi công cụ bên thứ ba trên các gói Google OAuth cá nhân, và các vòng lặp tự động hoặc việc dùng nhiều tài khoản đã dẫn đến tài khoản bị tạm khóa.
+antigravity-orchestration-consent-fact-safer-title = Thiết lập an toàn hơn cho điều phối
+antigravity-orchestration-consent-fact-safer-body = Hãy dùng GEMINI_API_KEY, Google Cloud Pay-As-You-Go hoặc Gemini Enterprise (ADC) thay vì tài khoản Google cá nhân chính.
+antigravity-orchestration-consent-terms-link = Điều khoản Google Antigravity
+antigravity-orchestration-consent-risk-note = Tự động bỏ qua khi phát hiện xác thực bằng khóa API hoặc ADC. Bạn tự chịu rủi ro khi dùng OAuth cá nhân.
+antigravity-orchestration-consent-dont-show-again = Không hiển thị lại
+antigravity-orchestration-consent-confirm = Khởi chạy Antigravity
 browser-new-chats = Cuộc trò chuyện mới
 palette-no-matching-files-index-incomplete = Không có tệp phù hợp (chỉ mục chưa đầy đủ: cây làm việc này vượt quá giới hạn quét tệp)
 update-ready-title = Bản cập nhật đã sẵn sàng
@@ -3894,6 +3935,10 @@ settings-ai-thinking-unavailable = Mô hình này không cung cấp mức suy ng
 chat-message-tokens-not-reported = Chưa báo cáo
 chat-time-today = Hôm nay { $time }
 chat-time-yesterday = Hôm qua { $time }
+chat-automation-ran-today = { $automation } đã chạy cuộc trò chuyện này lúc { $time }
+chat-automation-ran-yesterday = { $automation } đã chạy cuộc trò chuyện này lúc { $time } hôm qua
+chat-automation-ran-earlier = { $automation } đã chạy cuộc trò chuyện này vào { $time }
+chat-automation-open = Tự động hóa
 chat-permission-fallback = { $mode } không khả dụng cho { $model } trên tài khoản này.
 chat-permission-fallback-asks = { $provider } sẽ hỏi trước khi hành động.
 chat-permission-fallback-uses = { $provider } đang dùng { $mode } thay thế.

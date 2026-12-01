@@ -950,6 +950,9 @@ settings-updates-current-version-label = Versi saat ini
 settings-updates-installed = Terpasang
 settings-updates-status-label = Status pembaruan
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = Instal
+settings-updates-needs-install = Salinan super.engineering ini belum diinstal, sehingga tidak diperbarui. Instal agar tetap mendapatkan pembaruan, dengan pintasan di menu Start dan desktop.
+settings-updates-install-failed = Tidak dapat menginstal super.engineering: { $error }
 settings-ai-inherited = diwariskan
 settings-ai-search-models-placeholder = Cari model...
 settings-ai-action-column = Aksi
@@ -1381,6 +1384,12 @@ chat-agent-wait-caption =
         [one] { $model } melanjutkan setelah selesai
        *[other] { $model } melanjutkan setelah semuanya selesai
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model } melanjutkan setelah { $count } agen selesai
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model } melanjutkan setelah { $count } laporan masuk
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } membutuhkan Anda
    *[other] { $count } agen membutuhkan Anda
@@ -1396,9 +1405,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Dijeda
-chat-agent-wait-paused-both = Dijeda · { $finished } selesai, { $working } bekerja
-chat-agent-wait-paused-finished = Dijeda · { $finished } selesai
-chat-agent-wait-paused-working = Dijeda · { $working } bekerja
+chat-agent-wait-lead-paused = { $model } dijeda
+chat-agent-wait-stop-confirm-kept = Pekerjaan sejauh ini tetap disimpan
+chat-agent-wait-keeps-running = Tetap berjalan
+chat-agent-wait-stopping = { $count ->
+   *[other] Menghentikan { $count } agen…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } hasil menunggu, { $working } masih bekerja
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } hasil menunggu
+}
+chat-agent-wait-held-working = { $working } masih bekerja
 chat-background-work-wait-caption = { $model } melanjutkan setelah pekerjaan latar belakang selesai
 chat-worked-for = Bekerja selama { $duration }
 chat-worked = Bekerja
@@ -1534,14 +1553,22 @@ focus-page-empty = Meja Kerja kosong
 focus-page-empty-filtered = Tidak ada item yang cocok
 focus-page-empty-all-working = Semuanya sedang berjalan
 focus-page-new = Fitur baru
+focus-seed-notice-text = Chat terbaru Anda
+focus-seed-notice-keep = Pertahankan
+focus-seed-notice-start-fresh = Mulai dari awal
+focus-start-empty-title = Mulai dengan Meja Kerja kosong?
+focus-start-empty-body = Chat di Meja Kerja dipindahkan ke Diabaikan. Anda dapat mengembalikan chat mana pun dari sana.
 focus-section-active = Meja Kerja
 focus-section-pinned = Disematkan
 focus-section-working = Berjalan
 focus-working-empty = Tidak ada yang berjalan
+focus-working-empty-hint = Agen yang berjalan muncul di sini
 focus-section-settled = Diabaikan
 focus-done-empty = Tidak ada yang diabaikan
+focus-done-empty-hint = Kartu yang Anda abaikan menunggu di sini
 focus-status-approval = Perlu persetujuan
 focus-status-review = Siap
+focus-status-draft = Draf
 focus-action-pin = Sematkan
 focus-action-unpin = Lepas sematan
 focus-action-settle = Abaikan
@@ -1579,7 +1606,7 @@ focus-options-layout-header = Tata letak
 focus-options-flat = Datar (menurut waktu terbaru)
 focus-options-by-project = Kelompokkan menurut proyek
 focus-options-collapse-working = Ciutkan chat yang sedang berjalan
-focus-options-window-header = Aktif dalam
+focus-options-done-window-header = Diabaikan dalam
 focus-shared-badge = Bersama
 focus-shared-all-repos = Semua repo
 focus-shared-repos-count = { $count ->
@@ -2578,6 +2605,7 @@ workspace-expand-tab-rail = Perluas bilah tab
 workspace-collapse-tab-rail = Ciutkan bilah tab
 workspace-launched-agents-header = Agen yang diluncurkan
 workspace-launched-by = Diluncurkan oleh { $tab_title }
+workspace-automation-run = Dijalankan oleh { $automation }
 workspace-open-launched-tab = Buka sebagai tab
 notification-launched-agent-title = { $title } · dari { $parent }
 launched-agents-summary = { $state ->
@@ -3494,6 +3522,19 @@ browser-consent-title = Izinkan agen mengendalikan browser di “{ $workspace_na
 browser-consent-asked-by-agent = Seorang agen
 browser-consent-asked-by-worktree = Agen yang bekerja di “{ $caller_label }”
 browser-consent-description = { $asked_by } meminta untuk menjalankan se browser { $spelling } di tab browser ruang kerja ini. Mengizinkan memberi semua agen di ruang kerja ini izin tetap — untuk perintah act ini dan semua perintah act berikutnya, bukan hanya yang ini — untuk mengklik, mengetik, bernavigasi, dan menjalankan skrip di halaman apa pun yang terbuka, termasuk sesi yang sudah masuk. Sebagian besar perintah baca-saja tidak memerlukan persetujuan, tetapi membaca nilai cookie memerlukannya. Izin ini berlaku untuk ruang kerja dan dapat dicabut kapan saja di Pengaturan › Browser › Kontrol agen.
+antigravity-orchestration-consent-title = Izinkan agen lain meluncurkan Antigravity?
+antigravity-orchestration-consent-body = { $caller } ingin memulai sesi Antigravity melalui { $command }.
+antigravity-orchestration-consent-caller-default = Agen lain
+antigravity-orchestration-consent-fact-app-title = Yang dilakukan super.engineering
+antigravity-orchestration-consent-fact-app-body = Menjalankan biner resmi agy / agy acp dari Google secara lokal tanpa mengekstrak, mem-proxy, atau mengubah token OAuth.
+antigravity-orchestration-consent-fact-terms-title = Mengapa kami menandai ini
+antigravity-orchestration-consent-fact-terms-body = Ketentuan Antigravity untuk konsumen dari Google secara luas membatasi alat pihak ketiga pada paket Google OAuth pribadi, dan loop otomatis atau penggunaan banyak akun telah memicu penangguhan.
+antigravity-orchestration-consent-fact-safer-title = Penyiapan yang lebih aman untuk orkestrasi
+antigravity-orchestration-consent-fact-safer-body = Gunakan GEMINI_API_KEY, Google Cloud Pay-As-You-Go, atau Gemini Enterprise (ADC), bukan akun Google pribadi utama.
+antigravity-orchestration-consent-terms-link = Ketentuan Google Antigravity
+antigravity-orchestration-consent-risk-note = Dilewati otomatis saat autentikasi kunci API atau ADC terdeteksi. Risiko ditanggung sendiri jika memakai OAuth pribadi.
+antigravity-orchestration-consent-dont-show-again = Jangan tunjukkan ini lagi
+antigravity-orchestration-consent-confirm = Luncurkan Antigravity
 browser-new-chats = Obrolan baru
 palette-no-matching-files-index-incomplete = Tidak ada file yang cocok (indeks belum lengkap: worktree ini melebihi batas pemindaian file)
 update-ready-title = Pembaruan siap
@@ -3895,6 +3936,10 @@ settings-ai-thinking-unavailable = Model ini tidak menyediakan tingkat pemikiran
 chat-message-tokens-not-reported = Tidak dilaporkan
 chat-time-today = Hari ini { $time }
 chat-time-yesterday = Kemarin { $time }
+chat-automation-ran-today = { $automation } menjalankan ini pukul { $time }
+chat-automation-ran-yesterday = { $automation } menjalankan ini kemarin pukul { $time }
+chat-automation-ran-earlier = { $automation } menjalankan ini pada { $time }
+chat-automation-open = Otomatisasi
 chat-permission-fallback = { $mode } tidak tersedia untuk { $model } pada akun ini.
 chat-permission-fallback-asks = { $provider } akan meminta izin sebelum bertindak.
 chat-permission-fallback-uses = { $provider } memakai { $mode } sebagai gantinya.

@@ -945,6 +945,9 @@ settings-updates-current-version-label = বর্তমান সংস্ক�
 settings-updates-installed = ইনস্টল করা হয়েছে
 settings-updates-status-label = স্থিতি আপডেট করুন
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = ইনস্টল করুন
+settings-updates-needs-install = super.engineering-এর এই কপিটি ইনস্টল করা নেই, তাই এটি আপডেট হয় না। আপডেট পেতে থাকতে এটি ইনস্টল করুন, সাথে স্টার্ট মেনু ও ডেস্কটপ শর্টকাট যোগ হবে।
+settings-updates-install-failed = super.engineering ইনস্টল করা যায়নি: { $error }
 settings-ai-inherited = উত্তরাধিকারসূত্রে প্রাপ্ত
 settings-ai-search-models-placeholder = মডেল অনুসন্ধান করুন...
 settings-ai-action-column = অ্যাকশন
@@ -1384,6 +1387,12 @@ chat-agent-wait-caption =
         [one] এটি শেষ হলে { $model } চালিয়ে যাবে
        *[other] এগুলো শেষ হলে { $model } চালিয়ে যাবে
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count }টি এজেন্ট শেষ হলে { $model } চালিয়ে যাবে
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $count }টি রিপোর্ট এলে { $model } চালিয়ে যাবে
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent }-এর আপনাকে দরকার
    *[other] { $count }টি এজেন্টের আপনাকে দরকার
@@ -1400,9 +1409,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = বিরতিতে
-chat-agent-wait-paused-both = বিরতিতে · { $finished }টি শেষ, { $working }টি চলছে
-chat-agent-wait-paused-finished = বিরতিতে · { $finished }টি শেষ
-chat-agent-wait-paused-working = বিরতিতে · { $working }টি চলছে
+chat-agent-wait-lead-paused = { $model } বিরতিতে আছে
+chat-agent-wait-stop-confirm-kept = এ পর্যন্ত করা কাজ থেকে যাবে
+chat-agent-wait-keeps-running = চলতেই থাকবে
+chat-agent-wait-stopping = { $count ->
+   *[other] { $count }টি এজেন্ট থামানো হচ্ছে…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished }টি ফলাফল অপেক্ষায়, { $working }টি এখনও চলছে
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished }টি ফলাফল অপেক্ষায়
+}
+chat-agent-wait-held-working = { $working }টি এখনও চলছে
 chat-background-work-wait-caption = ব্যাকগ্রাউন্ডের কাজ শেষ হলে { $model } চালিয়ে যাবে
 chat-worked-for = কাজ করেছে { $duration }
 chat-worked = কাজ করেছে
@@ -1538,14 +1557,22 @@ focus-page-empty = ওয়ার্কবেঞ্চ খালি
 focus-page-empty-filtered = মিলে যাওয়া কোনো আইটেম নেই
 focus-page-empty-all-working = সবকিছু চলছে
 focus-page-new = নতুন ফিচার
+focus-seed-notice-text = আপনার সাম্প্রতিক চ্যাট
+focus-seed-notice-keep = রাখুন
+focus-seed-notice-start-fresh = নতুন করে শুরু করুন
+focus-start-empty-title = খালি ওয়ার্কবেঞ্চ দিয়ে শুরু করবেন?
+focus-start-empty-body = ওয়ার্কবেঞ্চের চ্যাটগুলো “খারিজ করা”-তে চলে যাবে। সেখান থেকে যেকোনোটি ফিরিয়ে আনতে পারবেন।
 focus-section-active = ওয়ার্কবেঞ্চ
 focus-section-pinned = পিন করা
 focus-section-working = চলছে
 focus-working-empty = কিছুই চলছে না
+focus-working-empty-hint = চলমান এজেন্টগুলো এখানে দেখা যাবে
 focus-section-settled = খারিজ করা
 focus-done-empty = কিছুই খারিজ করা হয়নি
+focus-done-empty-hint = আপনার খারিজ করা কার্ডগুলো এখানে থাকে
 focus-status-approval = অনুমোদন প্রয়োজন
 focus-status-review = প্রস্তুত
+focus-status-draft = খসড়া
 focus-action-pin = পিন করুন
 focus-action-unpin = আনপিন করুন
 focus-action-settle = খারিজ করুন
@@ -1583,7 +1610,7 @@ focus-options-layout-header = বিন্যাস
 focus-options-flat = সমতল (সাম্প্রতিকতা অনুযায়ী)
 focus-options-by-project = প্রকল্প অনুযায়ী গ্রুপ করুন
 focus-options-collapse-working = চলমান চ্যাট সংকুচিত করুন
-focus-options-window-header = যে সময়ের মধ্যে সক্রিয়
+focus-options-done-window-header = যে সময়ের মধ্যে খারিজ করা
 focus-shared-badge = শেয়ার করা
 focus-shared-all-repos = সব রিপো
 focus-shared-repos-count = { $count ->
@@ -2584,6 +2611,7 @@ workspace-expand-tab-rail = ট্যাব বার প্রসারিত �
 workspace-collapse-tab-rail = ট্যাব বার সংকুচিত করুন
 workspace-launched-agents-header = চালু করা এজেন্ট
 workspace-launched-by = { $tab_title } চালু করেছে
+workspace-automation-run = { $automation } চালিয়েছে
 workspace-open-launched-tab = ট্যাব হিসেবে খুলুন
 notification-launched-agent-title = { $title } · { $parent } থেকে
 launched-agents-summary = { $state ->
@@ -3500,6 +3528,19 @@ browser-consent-title = “{ $workspace_name }”-এ এজেন্টদে�
 browser-consent-asked-by-agent = একজন এজেন্ট
 browser-consent-asked-by-worktree = “{ $caller_label }”-এ কাজ করা একজন এজেন্ট
 browser-consent-description = { $asked_by } এই ওয়ার্কস্পেসের ব্রাউজার ট্যাবে se browser { $spelling } চালাতে চেয়েছে। অনুমতি দিলে এই ওয়ার্কস্পেসের প্রতিটি এজেন্ট স্থায়ী অনুমতি পাবে—শুধু এই একটির জন্য নয়, এই এবং ভবিষ্যতের প্রতিটি act কমান্ডের জন্য—যেকোনো খোলা পৃষ্ঠায় ক্লিক, টাইপ, নেভিগেট এবং স্ক্রিপ্ট চালানোর, সাইন ইন করা সেশনসহ। শুধু পড়ার বেশিরভাগ কমান্ডের অনুমোদন লাগে না, তবে কুকির মান পড়তে লাগে। এই অনুমতি ওয়ার্কস্পেসের জন্য বজায় থাকে এবং সেটিংস › ব্রাউজার › এজেন্ট নিয়ন্ত্রণ থেকে যেকোনো সময় প্রত্যাহার করা যায়।
+antigravity-orchestration-consent-title = অন্য এজেন্টকে Antigravity চালু করতে দেবেন?
+antigravity-orchestration-consent-body = { $caller } { $command } দিয়ে একটি Antigravity সেশন শুরু করতে চায়।
+antigravity-orchestration-consent-caller-default = অন্য একটি এজেন্ট
+antigravity-orchestration-consent-fact-app-title = super.engineering কী করে
+antigravity-orchestration-consent-fact-app-body = OAuth টোকেন বের করা, প্রক্সি করা বা পরিবর্তন না করেই Google-এর অফিসিয়াল agy / agy acp বাইনারি স্থানীয়ভাবে চালায়।
+antigravity-orchestration-consent-fact-terms-title = কেন আমরা এটি জানাচ্ছি
+antigravity-orchestration-consent-fact-terms-body = Google-এর ভোক্তা Antigravity শর্তাবলি ব্যক্তিগত Google OAuth প্ল্যানে তৃতীয় পক্ষের টুল ব্যবহার ব্যাপকভাবে সীমিত করে, এবং স্বয়ংক্রিয় লুপ বা একাধিক অ্যাকাউন্ট ব্যবহারের কারণে অ্যাকাউন্ট স্থগিত হয়েছে।
+antigravity-orchestration-consent-fact-safer-title = অর্কেস্ট্রেশনের জন্য নিরাপদ সেটআপ
+antigravity-orchestration-consent-fact-safer-body = প্রধান ব্যক্তিগত Google অ্যাকাউন্টের বদলে GEMINI_API_KEY, Google Cloud Pay-As-You-Go বা Gemini Enterprise (ADC) ব্যবহার করুন।
+antigravity-orchestration-consent-terms-link = Google Antigravity শর্তাবলি
+antigravity-orchestration-consent-risk-note = API কী বা ADC অথেনটিকেশন শনাক্ত হলে স্বয়ংক্রিয়ভাবে বাদ দেওয়া হয়। ব্যক্তিগত OAuth-এ নিজের ঝুঁকিতে ব্যবহার করুন।
+antigravity-orchestration-consent-dont-show-again = আর দেখাবেন না
+antigravity-orchestration-consent-confirm = Antigravity চালু করুন
 browser-new-chats = নতুন চ্যাট
 palette-no-matching-files-index-incomplete = কোনো মিলে যাওয়া ফাইল নেই (সূচি অসম্পূর্ণ: এই ওয়ার্কট্রি ফাইল স্ক্যানের সীমা ছাড়িয়েছে)
 update-ready-title = আপডেট প্রস্তুত
@@ -3908,6 +3949,10 @@ settings-ai-thinking-unavailable = এই মডেলে চিন্তার 
 chat-message-tokens-not-reported = জানানো হয়নি
 chat-time-today = আজ { $time }
 chat-time-yesterday = গতকাল { $time }
+chat-automation-ran-today = { $automation } এটি { $time }-এ চালিয়েছে
+chat-automation-ran-yesterday = { $automation } এটি গতকাল { $time }-এ চালিয়েছে
+chat-automation-ran-earlier = { $automation } এটি { $time }-এ চালিয়েছে
+chat-automation-open = অটোমেশন
 chat-permission-fallback = এই অ্যাকাউন্টে { $model }-এর জন্য { $mode } উপলভ্য নয়।
 chat-permission-fallback-asks = { $provider } কাজ করার আগে জিজ্ঞেস করবে।
 chat-permission-fallback-uses = { $provider } তার বদলে { $mode } ব্যবহার করছে।

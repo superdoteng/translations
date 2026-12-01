@@ -773,6 +773,20 @@ browser-consent-title = Let agents control the browser in “{ $workspace_name }
 browser-consent-asked-by-agent = An agent
 browser-consent-asked-by-worktree = An agent working in “{ $caller_label }”
 browser-consent-description = { $asked_by } asked to run se browser { $spelling } in this workspace's browser tab. Allowing grants every agent in this workspace standing permission — for this and every future act command, not just this one — to click, type, navigate, and run scripts on whatever page is open, including signed-in sessions. Most read-only commands do not need approval, but reading cookie values does. This persists for the workspace and can be revoked anytime in Settings › Browser › Agent control.
+# TEMPORARY(antigravity-orchestration-consent): remove with Antigravity personal-OAuth gate.
+antigravity-orchestration-consent-title = Allow another agent to launch Antigravity?
+antigravity-orchestration-consent-body = { $caller } wants to start an Antigravity session via { $command }.
+antigravity-orchestration-consent-caller-default = Another agent
+antigravity-orchestration-consent-fact-app-title = What super.engineering does
+antigravity-orchestration-consent-fact-app-body = Runs Google's official agy / agy acp binary locally without extracting, proxying, or modifying OAuth tokens.
+antigravity-orchestration-consent-fact-terms-title = Why we're flagging this
+antigravity-orchestration-consent-fact-terms-body = Google's consumer Antigravity Terms broadly restrict third-party tooling on personal Google OAuth plans, and automated loops or multi-account usage have triggered suspensions.
+antigravity-orchestration-consent-fact-safer-title = Safer setup for orchestration
+antigravity-orchestration-consent-fact-safer-body = Use GEMINI_API_KEY, Google Cloud Pay-As-You-Go, or Gemini Enterprise (ADC) instead of a primary personal Google account.
+antigravity-orchestration-consent-terms-link = Google Antigravity Terms
+antigravity-orchestration-consent-risk-note = Skipped automatically when API key or ADC auth is detected. Use at your own risk on personal OAuth.
+antigravity-orchestration-consent-dont-show-again = Don't show again
+antigravity-orchestration-consent-confirm = Launch Antigravity
 browser-back = Back
 browser-forward = Forward
 browser-reload = Reload
@@ -1827,6 +1841,9 @@ settings-updates-current-version-label = Current version
 settings-updates-installed = Installed
 settings-updates-status-label = Update status
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = Install
+settings-updates-needs-install = This copy of super.engineering isn't installed, so it doesn't update. Install it to keep getting updates, with Start menu and desktop shortcuts.
+settings-updates-install-failed = Couldn't install super.engineering: { $error }
 settings-ai-inherited = Inherited
 settings-ai-search-models-placeholder = Search models...
 settings-ai-search-providers-placeholder = Search providers...
@@ -3543,6 +3560,16 @@ chat-agent-wait-caption = { $count ->
     [one] { $model } continues when it finishes
    *[other] { $model } continues when they finish
 }
+# The same caption alone, with no agent rows above it to say who "they" are, e.g. "Opus 5.5 continues when 2 agents finish".
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } continues when 1 agent finishes
+   *[other] { $model } continues when { $count } agents finish
+}
+# The caption alone while a team's roles still owe their reports, e.g. "Opus 5.5 continues when 3 reports arrive".
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } continues when 1 report arrives
+   *[other] { $model } continues when { $count } reports arrive
+}
 # Under the answer a chat waits after while a launched agent needs the user's input or approval.
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } needs you
@@ -3563,15 +3590,37 @@ chat-stop-waiting-agents-remote = { $count ->
 }
 # Status captions shown when the user stopped a lead mid-turn while sparing its launched agents.
 chat-agent-wait-paused = Paused
-chat-agent-wait-paused-both = Paused · { $finished } finished, { $working } working
-chat-agent-wait-paused-finished = Paused · { $finished } finished
-chat-agent-wait-paused-working = Paused · { $working } working
+# The paused lead's caption, e.g. "Opus 5.5 is paused".
+chat-agent-wait-lead-paused = { $model } is paused
+chat-agent-wait-stop-confirm-kept = Work so far is kept
+# On an agent row while "Stop N agents" is armed: Stop cannot end this one (a provider's own subagent or shell command), so it keeps running.
+chat-agent-wait-keeps-running = Keeps running
+chat-agent-wait-stopping = { $count ->
+    [one] Stopping 1 agent…
+   *[other] Stopping { $count } agents…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] 1 result waiting, { $working } still working
+   *[other] { $finished } results waiting, { $working } still working
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] 1 result waiting
+   *[other] { $finished } results waiting
+}
+chat-agent-wait-held-working = { $working } still working
 # Under the answer a chat waits after while provider-owned background work runs without enumerated task rows, e.g. "Antigravity continues when background work finishes".
 chat-background-work-wait-caption = { $model } continues when background work finishes
 chat-worked-for = Worked for { $duration }
 # A centred timestamp where a conversation picks up after a gap.
 chat-time-today = Today { $time }
 chat-time-yesterday = Yesterday { $time }
+# Opens a chat an automation ran, e.g. "Nightly review ran this at 9:00 AM".
+chat-automation-ran-today = { $automation } ran this at { $time }
+chat-automation-ran-yesterday = { $automation } ran this yesterday at { $time }
+# $time names the day, e.g. "Friday 5:26 PM" or "Oct 3, 5:26 PM".
+chat-automation-ran-earlier = { $automation } ran this on { $time }
+# Link from that caption to the Automations page.
+chat-automation-open = Automations
 # A provider started in another permission mode than requested, e.g. "Auto isn't available for Haiku 4.5 on this account."
 chat-permission-fallback = { $mode } isn't available for { $model } on this account.
 chat-permission-fallback-asks = { $provider } will ask before it acts.
@@ -4015,14 +4064,22 @@ focus-page-empty = Workbench is empty
 focus-page-empty-filtered = No matching items
 focus-page-empty-all-working = Everything is working
 focus-page-new = New feature
+focus-seed-notice-text = Your recent chats
+focus-seed-notice-keep = Keep
+focus-seed-notice-start-fresh = Start fresh
+focus-start-empty-title = Start with an empty Workbench?
+focus-start-empty-body = The chats in Workbench move to Dismissed. You can bring any of them back from there.
 focus-section-active = Workbench
 focus-section-pinned = Pinned
 focus-section-working = Working
 focus-working-empty = Nothing working
+focus-working-empty-hint = Running agents show up here
 focus-section-settled = Dismissed
 focus-done-empty = Nothing dismissed
+focus-done-empty-hint = Cards you dismiss wait here
 focus-status-approval = Needs approval
 focus-status-review = Ready
+focus-status-draft = Draft
 focus-action-pin = Pin
 focus-action-unpin = Unpin
 focus-action-settle = Dismiss
@@ -4060,7 +4117,7 @@ focus-options-layout-header = Layout
 focus-options-flat = Flat (by recency)
 focus-options-by-project = Group by project
 focus-options-collapse-working = Collapse working chats
-focus-options-window-header = Active within
+focus-options-done-window-header = Dismissed within
 focus-shared-badge = Shared
 focus-shared-all-repos = All repos
 focus-shared-repos-count = { $count ->
@@ -4361,6 +4418,7 @@ created-worktrees-summary = { $count ->
    *[other] { $count } created worktrees
 }
 workspace-launched-by = Launched by { $tab_title }
+workspace-automation-run = Run by { $automation }
 workspace-open-launched-tab = Open as tab
 workspace-attached-back = Back to { $tab_title }
 notification-launched-agent-title = { $title } · from { $parent }

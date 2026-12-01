@@ -952,6 +952,9 @@ settings-updates-current-version-label = Güncel sürüm
 settings-updates-installed = Kuruldu
 settings-updates-status-label = Güncelleme durumu
 settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-install = Yükle
+settings-updates-needs-install = super.engineering'in bu kopyası yüklü değil, bu yüzden güncellenmiyor. Güncellemeleri almaya devam etmek için yükleyin; Başlat menüsü ve masaüstü kısayolları da eklenir.
+settings-updates-install-failed = super.engineering yüklenemedi: { $error }
 settings-ai-inherited = Miras Bırakıldı
 settings-ai-search-models-placeholder = Arama modelleri...
 settings-ai-action-column = Aksiyon
@@ -1383,6 +1386,12 @@ chat-agent-wait-caption =
         [one] { $model }, iş bittiğinde devam edecek
        *[other] { $model }, hepsi bittiğinde devam edecek
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model }, { $count } ajan işini bitirdiğinde devam edecek
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model }, { $count } rapor geldiğinde devam edecek
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } sizi bekliyor
    *[other] { $count } ajan sizi bekliyor
@@ -1399,9 +1408,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Duraklatıldı
-chat-agent-wait-paused-both = Duraklatıldı · { $finished } tamamlandı, { $working } çalışıyor
-chat-agent-wait-paused-finished = Duraklatıldı · { $finished } tamamlandı
-chat-agent-wait-paused-working = Duraklatıldı · { $working } çalışıyor
+chat-agent-wait-lead-paused = { $model } duraklatıldı
+chat-agent-wait-stop-confirm-kept = Şimdiye kadar yapılan iş korunur
+chat-agent-wait-keeps-running = Çalışmaya devam eder
+chat-agent-wait-stopping = { $count ->
+   *[other] { $count } ajan durduruluyor…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } sonuç bekliyor, { $working } hâlâ çalışıyor
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } sonuç bekliyor
+}
+chat-agent-wait-held-working = { $working } hâlâ çalışıyor
 chat-background-work-wait-caption = { $model }, arka plan işi bitince devam edecek
 chat-worked-for = { $duration } çalıştı
 chat-worked = Çalıştı
@@ -1537,14 +1556,22 @@ focus-page-empty = Çalışma Masası boş
 focus-page-empty-filtered = Eşleşen öğe yok
 focus-page-empty-all-working = Her şey çalışıyor
 focus-page-new = Yeni özellik
+focus-seed-notice-text = Son sohbetleriniz
+focus-seed-notice-keep = Koru
+focus-seed-notice-start-fresh = Sıfırdan başla
+focus-start-empty-title = Boş bir Çalışma Masası ile başlansın mı?
+focus-start-empty-body = Çalışma Masasındaki sohbetler Kapatılanlar bölümüne taşınır. Herhangi birini oradan geri getirebilirsiniz.
 focus-section-active = Çalışma Masası
 focus-section-pinned = Sabitlenmiş
 focus-section-working = Çalışıyor
 focus-working-empty = Çalışan bir şey yok
+focus-working-empty-hint = Çalışan ajanlar burada görünür
 focus-section-settled = Kapatılanlar
 focus-done-empty = Kapatılan bir şey yok
+focus-done-empty-hint = Kapattığınız kartlar burada bekler
 focus-status-approval = Onay gerekiyor
 focus-status-review = Hazır
+focus-status-draft = Taslak
 focus-action-pin = Sabitle
 focus-action-unpin = Sabitlemeyi kaldır
 focus-action-settle = Kapat
@@ -1582,7 +1609,7 @@ focus-options-layout-header = Düzen
 focus-options-flat = Düz (yeniliğe göre)
 focus-options-by-project = Projeye göre grupla
 focus-options-collapse-working = Çalışan sohbetleri daralt
-focus-options-window-header = Şu süre içinde etkin
+focus-options-done-window-header = Şu süre içinde kapatılanlar
 focus-shared-badge = Paylaşılan
 focus-shared-all-repos = Tüm depolar
 focus-shared-repos-count = { $count ->
@@ -2584,6 +2611,7 @@ workspace-expand-tab-rail = Sekme çubuğunu genişlet
 workspace-collapse-tab-rail = Sekme çubuğunu daralt
 workspace-launched-agents-header = Başlatılan ajanlar
 workspace-launched-by = { $tab_title } tarafından başlatıldı
+workspace-automation-run = { $automation } tarafından çalıştırıldı
 workspace-open-launched-tab = Sekme olarak aç
 notification-launched-agent-title = { $title } · { $parent } kaynaklı
 launched-agents-summary = { $state ->
@@ -3500,6 +3528,19 @@ browser-consent-title = Ajanların “{ $workspace_name }” içindeki tarayıc�
 browser-consent-asked-by-agent = Bir ajan
 browser-consent-asked-by-worktree = “{ $caller_label }” içinde çalışan bir ajan
 browser-consent-description = { $asked_by }, bu çalışma alanının tarayıcı sekmesinde se browser { $spelling } çalıştırmak istedi. İzin vermek, bu çalışma alanındaki tüm ajanlara — yalnızca bu komut için değil, bu ve gelecekteki tüm act komutları için — açık olan herhangi bir sayfada, oturum açılmış oturumlar dahil, tıklama, yazma, gezinme ve betik çalıştırma için kalıcı izin verir. Salt okunur komutların çoğu onay gerektirmez, ancak çerez değerlerini okumak gerektirir. Bu izin çalışma alanı için geçerli kalır ve istediğiniz zaman Ayarlar › Tarayıcı › Ajan denetimi bölümünden iptal edilebilir.
+antigravity-orchestration-consent-title = Başka bir ajanın Antigravity'yi başlatmasına izin verilsin mi?
+antigravity-orchestration-consent-body = { $caller }, { $command } aracılığıyla bir Antigravity oturumu başlatmak istiyor.
+antigravity-orchestration-consent-caller-default = Başka bir ajan
+antigravity-orchestration-consent-fact-app-title = super.engineering ne yapar
+antigravity-orchestration-consent-fact-app-body = Google'ın resmi agy / agy acp ikili dosyasını, OAuth belirteçlerini ayıklamadan, proxy üzerinden geçirmeden veya değiştirmeden yerel olarak çalıştırır.
+antigravity-orchestration-consent-fact-terms-title = Bunu neden belirtiyoruz
+antigravity-orchestration-consent-fact-terms-body = Google'ın tüketicilere yönelik Antigravity Şartları, kişisel Google OAuth planlarında üçüncü taraf araçları geniş ölçüde kısıtlar; otomatik döngüler veya çoklu hesap kullanımı hesapların askıya alınmasına yol açmıştır.
+antigravity-orchestration-consent-fact-safer-title = Orkestrasyon için daha güvenli kurulum
+antigravity-orchestration-consent-fact-safer-body = Birincil kişisel Google hesabı yerine GEMINI_API_KEY, Google Cloud Pay-As-You-Go veya Gemini Enterprise (ADC) kullanın.
+antigravity-orchestration-consent-terms-link = Google Antigravity Şartları
+antigravity-orchestration-consent-risk-note = API anahtarı veya ADC kimlik doğrulaması algılandığında otomatik olarak atlanır. Kişisel OAuth ile kullanım riski size aittir.
+antigravity-orchestration-consent-dont-show-again = Bunu bir daha gösterme
+antigravity-orchestration-consent-confirm = Antigravity'yi başlat
 browser-new-chats = Yeni sohbet
 palette-no-matching-files-index-incomplete = Eşleşen dosya yok (dizin eksik: bu çalışma ağacı dosya tarama sınırını aşıyor)
 update-ready-title = Güncelleme hazır
@@ -3908,6 +3949,10 @@ settings-ai-thinking-unavailable = Bu model yapılandırılabilir düşünme dü
 chat-message-tokens-not-reported = Bildirilmedi
 chat-time-today = Bugün { $time }
 chat-time-yesterday = Dün { $time }
+chat-automation-ran-today = { $automation } tarafından çalıştırıldı: bugün { $time }
+chat-automation-ran-yesterday = { $automation } tarafından çalıştırıldı: dün { $time }
+chat-automation-ran-earlier = { $automation } tarafından çalıştırıldı: { $time }
+chat-automation-open = Otomasyonlar
 chat-permission-fallback = Bu hesapta { $model } için { $mode } kullanılamıyor.
 chat-permission-fallback-asks = { $provider } harekete geçmeden önce soracak.
 chat-permission-fallback-uses = { $provider } bunun yerine { $mode } kullanıyor.
