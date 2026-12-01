@@ -1593,6 +1593,10 @@ focus-action-settle-all = Abaikan semua
 focus-action-add-to-workbench = Tambahkan ke Meja Kerja
 focus-action-mark-done-in-workbench = Abaikan dari Meja Kerja
 focus-action-restore = Kembalikan ke Meja Kerja
+focus-action-stop-agents = { $count ->
+    [one] Hentikan
+   *[other] Hentikan { $count } agen
+}
 focus-notice-chat-added = Chat ditambahkan ke Meja Kerja
 focus-notice-worktree-added = Worktree ditambahkan ke Meja Kerja
 focus-notice-chat-removed = Chat dihapus dari Meja Kerja
@@ -2853,7 +2857,7 @@ checks-summary-failing = { $failing } { $total } pemeriksaan gagal
 checks-summary-action-required = { $required } tindakan yang diperlukan, { $completed } pemeriksaan selesai
 checks-summary-passing-with-skipped = Semua pemeriksaan lolos ({ $skipped } terlewat)
 checks-summary-all-passing = Semua pemeriksaan lolos
-checks-summary-passing = { $passing } { $total } pemeriksaan yang lolos
+checks-summary-passing = { $passing } dari { $total } pemeriksaan lolos
 palette-search-commands = Cari perintah...
 palette-search-anything = Cari apa saja...
 palette-search-worktrees = Cari worktrees...
@@ -3240,7 +3244,7 @@ hover-card-no-review-request =
         [gitlab] Tidak ada merge request
        *[other] Tidak ada pull request
     }
-hover-card-checks-running = Pemeriksaan berjalan, { $passed } dari { $total }
+hover-card-checks-running = Pemeriksaan berjalan, { $passed } dari { $total } lolos
 hover-card-more-running = { $count } lagi berjalan
 hover-card-stopping = Menghentikan
 hover-card-main-checkout = Checkout utama

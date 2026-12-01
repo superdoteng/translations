@@ -1610,6 +1610,10 @@ focus-action-settle-all = Tout ignorer
 focus-action-add-to-workbench = Ajouter à l’Établi
 focus-action-mark-done-in-workbench = Ignorer dans l’Établi
 focus-action-restore = Remettre dans l’Établi
+focus-action-stop-agents = { $count ->
+    [one] Arrêter
+   *[other] Arrêter { $count } agents
+}
 focus-notice-chat-added = Chat ajouté à l’Établi
 focus-notice-worktree-added = Worktree ajouté à l’Établi
 focus-notice-chat-removed = Chat retiré de l’Établi
@@ -2903,7 +2907,7 @@ checks-summary-failing = { $failing } de { $total } échecs
 checks-summary-action-required = { $required } actions requises, { $completed } vérifications effectuées
 checks-summary-passing-with-skipped = Tous les contrôles réussis ({ $skipped } sautés)
 checks-summary-all-passing = Tous les contrôles réussis
-checks-summary-passing = { $passing } de { $total } chèques réussissent
+checks-summary-passing = { $passing } vérifications réussies sur { $total }
 palette-search-commands = Cherche des ordres...
 palette-search-anything = Cherche n’importe quoi...
 palette-search-worktrees = Cherchez des arbres de travail...
@@ -3306,7 +3310,7 @@ hover-card-no-review-request =
         [gitlab] Aucune merge request
        *[other] Aucune pull request
     }
-hover-card-checks-running = Vérifications en cours, { $passed } sur { $total }
+hover-card-checks-running = Vérifications en cours, { $passed } réussies sur { $total }
 hover-card-more-running = { $count } autres en cours
 hover-card-stopping = Arrêt en cours
 hover-card-main-checkout = Checkout principal

@@ -1603,6 +1603,10 @@ focus-action-settle-all = सब खारिज करें
 focus-action-add-to-workbench = वर्कबेंच में जोड़ें
 focus-action-mark-done-in-workbench = वर्कबेंच से खारिज करें
 focus-action-restore = वर्कबेंच में वापस लाएँ
+focus-action-stop-agents = { $count ->
+    [one] रोकें
+   *[other] { $count } एजेंट रोकें
+}
 focus-notice-chat-added = चैट वर्कबेंच में जोड़ी गई
 focus-notice-worktree-added = वर्कट्री वर्कबेंच में जोड़ा गया
 focus-notice-chat-removed = चैट वर्कबेंच से हटाई गई
@@ -2879,7 +2883,7 @@ checks-summary-failing = { $total } की { $failing } जांच विफ�
 checks-summary-action-required = { $required } क्रियाएँ आवश्यक हैं, { $completed } जाँच पूर्ण हो गई है
 checks-summary-passing-with-skipped = सभी चेक पास हो रहे हैं ({ $skipped } छोड़ दिए गए हैं)
 checks-summary-all-passing = सभी चेक पास हो रहे हैं
-checks-summary-passing = { $total } चेक पास होने की { $passing }
+checks-summary-passing = { $total } में से { $passing } चेक पास
 palette-search-commands = आदेश खोजें...
 palette-search-anything = कुछ भी खोजें...
 palette-search-worktrees = वर्कट्री खोजें...
@@ -3274,7 +3278,7 @@ hover-card-no-review-request =
         [gitlab] कोई मर्ज रिक्वेस्ट नहीं
        *[other] कोई पुल रिक्वेस्ट नहीं
     }
-hover-card-checks-running = चेक चल रहे हैं, { $total } में से { $passed }
+hover-card-checks-running = चेक चल रहे हैं, { $total } में से { $passed } पास
 hover-card-more-running = { $count } और चल रहे हैं
 hover-card-stopping = रुक रहा है
 hover-card-main-checkout = मुख्य चेकआउट

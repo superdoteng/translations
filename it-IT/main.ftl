@@ -1608,6 +1608,10 @@ focus-action-settle-all = Ignora tutto
 focus-action-add-to-workbench = Aggiungi al Workbench
 focus-action-mark-done-in-workbench = Ignora nel Workbench
 focus-action-restore = Ripristina nel Workbench
+focus-action-stop-agents = { $count ->
+    [one] Interrompi
+   *[other] Interrompi { $count } agenti
+}
 focus-notice-chat-added = Chat aggiunta al Workbench
 focus-notice-worktree-added = Worktree aggiunto al Workbench
 focus-notice-chat-removed = Chat rimossa dal Workbench
@@ -2901,7 +2905,7 @@ checks-summary-failing = { $failing } di { $total } controlli fallimenti
 checks-summary-action-required = { $required } azioni richieste, { $completed } controlli completati
 checks-summary-passing-with-skipped = Tutti i controlli superati ({ $skipped } saltati)
 checks-summary-all-passing = Tutti gli assegni superati
-checks-summary-passing = { $passing } di { $total } assegni che passano
+checks-summary-passing = { $passing } controlli superati su { $total }
 palette-search-commands = Cerca comandi...
 palette-search-anything = Cercare qualsiasi cosa...
 palette-search-worktrees = Cerca gli alberi di lavoro...
@@ -3304,7 +3308,7 @@ hover-card-no-review-request =
         [gitlab] Nessuna merge request
        *[other] Nessuna pull request
     }
-hover-card-checks-running = Controlli in corso, { $passed } di { $total }
+hover-card-checks-running = Controlli in corso, { $passed } superati su { $total }
 hover-card-more-running = { $count ->
     [one] Altro { $count } in esecuzione
    *[other] Altri { $count } in esecuzione

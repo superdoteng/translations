@@ -1607,6 +1607,10 @@ focus-action-settle-all = سب خارج کریں
 focus-action-add-to-workbench = ورک بینچ میں شامل کریں
 focus-action-mark-done-in-workbench = ورک بینچ سے خارج کریں
 focus-action-restore = ورک بینچ میں بحال کریں
+focus-action-stop-agents = { $count ->
+    [one] روکیں
+   *[other] { $count } ایجنٹس روکیں
+}
 focus-notice-chat-added = چیٹ ورک بینچ میں شامل کر دی گئی
 focus-notice-worktree-added = ورک ٹری ورک بینچ میں شامل کر دیا گیا
 focus-notice-chat-removed = چیٹ ورک بینچ سے ہٹا دی گئی
@@ -2895,7 +2899,7 @@ checks-summary-failing = { $failing } { $total } چیک ناکام ہو رہے �
 checks-summary-action-required = { $required } اقدامات درکار ہیں، { $completed } چیکس مکمل ہو گئے ہیں
 checks-summary-passing-with-skipped = تمام چیک پاس ہو گئے ({ $skipped } چھوڑ دیے گئے)
 checks-summary-all-passing = تمام چیک پاس ہو گئے
-checks-summary-passing = { $passing } { $total } چیک پاس ہو جاتے ہیں
+checks-summary-passing = { $total } میں سے { $passing } چیکس پاس
 palette-search-commands = کمانڈز تلاش کریں...
 palette-search-anything = کچھ بھی تلاش کرو...
 palette-search-worktrees = ورک ٹری تلاش کریں...
@@ -3298,7 +3302,7 @@ hover-card-no-review-request =
         [gitlab] کوئی مرج ریکویسٹ نہیں
        *[other] کوئی پل ریکویسٹ نہیں
     }
-hover-card-checks-running = چیکس چل رہے ہیں، { $total } میں سے { $passed }
+hover-card-checks-running = چیکس چل رہے ہیں، { $total } میں سے { $passed } پاس
 hover-card-more-running = { $count } مزید چل رہے ہیں
 hover-card-stopping = روکا جا رہا ہے
 hover-card-main-checkout = مین چیک آؤٹ

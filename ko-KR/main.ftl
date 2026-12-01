@@ -2890,6 +2890,10 @@ focus-action-settle-all = 모두 닫기
 focus-action-add-to-workbench = 워크벤치에 추가
 focus-action-mark-done-in-workbench = 워크벤치에서 닫기
 focus-action-restore = 워크벤치로 복원
+focus-action-stop-agents = { $count ->
+    [one] 중지
+   *[other] 에이전트 { $count }개 중지
+}
 focus-notice-chat-added = 채팅을 워크벤치에 추가했습니다
 focus-notice-worktree-added = 워크트리를 워크벤치에 추가했습니다
 focus-notice-chat-removed = 채팅을 워크벤치에서 제거했습니다
@@ -3436,7 +3440,7 @@ checks-summary-failing = 체크 { $total }개 중 { $failing }개 실패
 checks-summary-action-required = 조치 필요 { $required }개, 완료된 체크 { $completed }개
 checks-summary-passing-with-skipped = 모든 체크 통과 (건너뜀 { $skipped }개)
 checks-summary-all-passing = 모든 체크 통과
-checks-summary-passing = 체크 { $total }개 중 { $passing }개 통과
+checks-summary-passing = 검사 { $total }개 중 { $passing }개 통과
 
 palette-search-commands = 명령 검색…
 palette-search-anything = 전체 검색…
@@ -3588,7 +3592,7 @@ hover-card-no-review-request =
         [gitlab] 머지 리퀘스트 없음
        *[other] 풀 리퀘스트 없음
     }
-hover-card-checks-running = 체크 실행 중, { $total }개 중 { $passed }개
+hover-card-checks-running = 검사 실행 중, { $total }개 중 { $passed }개 통과
 hover-card-more-running = 외 { $count }개 실행 중
 hover-card-stopping = 중지 중
 hover-card-main-checkout = 메인 체크아웃

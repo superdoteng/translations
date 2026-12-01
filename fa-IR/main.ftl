@@ -1605,6 +1605,10 @@ focus-action-settle-all = رد کردن همه
 focus-action-add-to-workbench = افزودن به میز کار
 focus-action-mark-done-in-workbench = رد کردن از میز کار
 focus-action-restore = بازگرداندن به میز کار
+focus-action-stop-agents = { $count ->
+    [one] توقف
+   *[other] توقف { $count } عامل
+}
 focus-notice-chat-added = گفت‌وگو به میز کار اضافه شد
 focus-notice-worktree-added = ورک‌تری به میز کار اضافه شد
 focus-notice-chat-removed = گفت‌وگو از میز کار حذف شد
@@ -2865,7 +2869,7 @@ checks-summary-failing = { $failing } { $total } چک ها شکست خوردند
 checks-summary-action-required = { $required } اقدام لازم است، { $completed } بررسی ها کامل شده اند
 checks-summary-passing-with-skipped = تمام چک ها قبول شدند ({ $skipped } رد شدند)
 checks-summary-all-passing = همه چک ها قبول شدند
-checks-summary-passing = { $passing } { $total } چک ها قبول شدند
+checks-summary-passing = { $passing } از { $total } بررسی موفق
 palette-search-commands = دنبال فرمان ها بگرد...
 palette-search-anything = دنبال هر چیزی بگرد...
 palette-search-worktrees = دنبال درخت کاری بگردید...
@@ -3252,7 +3256,7 @@ hover-card-no-review-request =
         [gitlab] بدون درخواست ادغام
        *[other] بدون درخواست کشش
     }
-hover-card-checks-running = چک‌ها در حال اجرا، { $passed } از { $total }
+hover-card-checks-running = بررسی‌ها در حال اجرا، { $passed } از { $total } موفق
 hover-card-more-running = { $count } مورد دیگر در حال اجرا
 hover-card-stopping = در حال توقف
 hover-card-main-checkout = نسخهٔ اصلی

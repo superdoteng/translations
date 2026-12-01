@@ -4105,6 +4105,10 @@ focus-action-settle-all = Dismiss all
 focus-action-add-to-workbench = Add to Workbench
 focus-action-mark-done-in-workbench = Dismiss from Workbench
 focus-action-restore = Restore to Workbench
+focus-action-stop-agents = { $count ->
+    [one] Stop
+   *[other] Stop { $count } agents
+}
 focus-notice-chat-added = Added chat to Workbench
 focus-notice-worktree-added = Added worktree to Workbench
 focus-notice-chat-removed = Removed chat from Workbench
@@ -5203,7 +5207,7 @@ hover-card-no-review-request =
         [gitlab] No merge request
        *[other] No pull request
     }
-hover-card-checks-running = Checks running, { $passed } of { $total }
+hover-card-checks-running = Checks running, { $passed } of { $total } passing
 hover-card-more-running = { $count } more running
 hover-card-stopping = Stopping
 hover-card-main-checkout = Main checkout
