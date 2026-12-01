@@ -611,6 +611,8 @@ section-value-merged = đã hợp nhất
 section-value-no-checks = Không kiểm tra
 section-value-no-decision = Không có quyết định
 section-value-no-pr = Không yêu cầu xem xét
+section-value-no-pull-request = Chưa có pull request
+section-value-no-merge-request = Chưa có merge request
 section-value-open = Mở ra
 section-value-passing = Chuyền bóng
 section-value-pending = Đang chờ xử lý
@@ -933,6 +935,9 @@ settings-updates-ready = Cập nhật sẵn sàng: { $version }
 settings-updates-check-failed = Kiểm tra cập nhật thất bại: { $error }
 toast-update-apply-failed-title = Không thể áp dụng bản cập nhật
 toast-update-apply-failed = Không thể áp dụng bản cập nhật: { $error }
+toast-update-apply-failed-no-space = Không đủ dung lượng đĩa trống để cài đặt bản cập nhật. Hãy giải phóng bớt dung lượng rồi thử cập nhật lại.
+toast-update-apply-failed-permission = super.engineering không có quyền ghi vào thư mục nơi ứng dụng được cài đặt. Hãy chuyển ứng dụng vào thư mục Applications hoặc xin quyền truy cập từ quản trị viên, rồi thử lại.
+toast-update-apply-failed-read-only = super.engineering đang chạy từ một vị trí chỉ đọc nên không thể tự cập nhật. Hãy chuyển ứng dụng vào thư mục Applications, mở từ đó rồi thử lại.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1265,7 +1270,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } repo
 }
 shared-parent-git-all-repos = Tất cả · { $repos }
-shared-parent-git-menu-tooltip = Thao tác Git cho các repo con
 shared-parent-git-unavailable-title = Không thể mở các repo này
 shared-context-choose-projects-to-run = Chọn dự án để chạy
 shared-context-run-count = Chạy { $selected } trên { $total }
@@ -1484,6 +1488,7 @@ pr-changes-requested = Yêu cầu thay đổi
 pr-branch-behind-base = Branch đang ở phía sau căn cứ
 pr-ready-for-review = Sẵn sàng để xem xét
 pr-ready-to-merge = Sẵn sàng hợp nhất
+pr-auto-merge = Tự động hợp nhất
 pr-awaiting-review = Đang chờ xem xét
 pr-merge-blocked = Chặn hợp nhất
 git-updating = Cập nhật...
@@ -1575,7 +1580,7 @@ focus-working-empty-hint = Các tác nhân đang chạy sẽ hiển thị ở đ
 focus-section-settled = Đã bỏ qua
 focus-done-empty = Chưa bỏ qua mục nào
 focus-done-empty-hint = Các thẻ bạn bỏ qua sẽ chờ ở đây
-focus-status-approval = Cần phê duyệt
+focus-status-approval = Cần bạn
 focus-status-review = Sẵn sàng
 focus-status-draft = Bản nháp
 focus-action-pin = Ghim
@@ -1618,20 +1623,12 @@ focus-options-collapse-working = Thu gọn cuộc trò chuyện đang làm việ
 focus-options-done-window-header = Đã bỏ qua trong
 focus-shared-badge = Dùng chung
 focus-shared-all-repos = Tất cả kho lưu trữ
+focus-shared-repos-of = { $count }/{ $total }
 focus-shared-repos-count = { $count ->
     [1] 1 kho lưu trữ
    *[other] { $count } kho lưu trữ
 }
-focus-shared-repos-fraction = { $total ->
-    [1] { $checked_out }/1 kho lưu trữ
-   *[other] { $checked_out }/{ $total } kho lưu trữ
-}
-focus-shared-repos-header = Kho lưu trữ con
 focus-shared-add-repo = Thêm
-focus-shared-open-pr-count = { $count ->
-    [1] 1 PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = Thêm công cụ
 focus-mode-show-focus = Hiện Bàn làm việc
 focus-mode-show-worktrees = Hiện cây làm việc
@@ -1677,9 +1674,9 @@ toast-switch-failed = Switch thất bại
 toast-switch-branch-failed = Không thể chuyển nhánh: { $error }
 toast-rename-branch-failed = Không thể đổi tên nhánh: { $details }
 toast-post-cleanup-hook-failed = Móc sau khi dọn dẹp thất bại
-toast-child-repository-not-found = Không tìm thấy kho trẻ em '{ $name }'
+toast-child-repository-not-found = Không tìm thấy repo '{ $name }'
 toast-branch-switch-main-only = Chuyển đổi nhánh chỉ được hỗ trợ trên cây làm việc chính
-toast-shared-no-child-repositories = Không gian làm việc chia sẻ này không có kho lưu trữ con.
+toast-shared-no-child-repositories = Không gian làm việc chia sẻ này không có repo nào.
 toast-selected-worktree-not-found = Không tìm thấy cây làm việc đã chọn.
 toast-project-not-found = Không tìm thấy dự án.
 toast-worktree-not-found = Không tìm thấy cây công việc.
@@ -3213,6 +3210,24 @@ tool-picker-open-as-chat = Mở trong trò chuyện
 file-tree-symbolic-link = Liên kết biểu tượng
 file-tree-symlink-target = Symlink → { $target }
 pr-checks-failed = Kiểm tra thất bại
+pr-shared-checks-failing = Kiểm tra thất bại
+pr-short-failing = { $count } thất bại
+pr-short-failing-plain = Thất bại
+pr-short-comments = { $count } bình luận
+pr-short-comments-plain = Bình luận
+pr-short-revise = Cần sửa
+pr-short-running = Đang chạy
+pr-short-review = Xem xét
+pr-short-ready = Sẵn sàng
+pr-short-behind = Lạc hậu
+pr-short-blocked = Bị chặn
+pr-short-update = Cập nhật
+pr-short-uncommitted = Chưa commit
+pr-short-unpushed = Chưa push
+pr-short-no-changes = Không có thay đổi
+pr-short-no-pr = Chưa có PR
+pr-short-no-mr = Chưa có MR
+pr-shared-unresolved-comments = Bình luận chưa giải quyết
 pr-checks-failing-count = { $count } kiểm tra thất bại
 pr-actions-required-count = { $count } hành động cần thiết
 pr-checks-pending = Kiểm tra đang chờ
@@ -3472,6 +3487,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Cây làm
 settings-search-entry-general-behavior-link-previews-description = Lấy tiêu đề, tóm tắt và hình ảnh của trang web khi bạn di chuột lên liên kết. Trang web sẽ thấy địa chỉ IP của bạn.
 settings-search-entry-general-behavior-link-previews-label = Hiển thị bản xem trước liên kết
 shared-parent-git-pill-label = { $action } trong { $targets }
+shared-parent-git-menu-tooltip = Thao tác Git cho từng repo
 status-card-branch = Nhánh
 status-card-checks-passed = { $count } đã đạt
 status-card-clean = Không có thay đổi

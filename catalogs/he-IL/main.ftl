@@ -621,6 +621,8 @@ section-value-merged = מיזוג
 section-value-no-checks = אין בדיקות
 section-value-no-decision = אין החלטה
 section-value-no-pr = אין בקשת סקירה
+section-value-no-pull-request = אין בקשת משיכה
+section-value-no-merge-request = אין בקשת מיזוג
 section-value-open = פתוח
 section-value-passing = מעבר
 section-value-pending = ממתין
@@ -943,6 +945,9 @@ settings-updates-ready = עדכון מוכן: { $version }
 settings-updates-check-failed = בדיקת העדכון נכשלה: { $error }
 toast-update-apply-failed-title = לא ניתן להחיל את העדכון
 toast-update-apply-failed = לא ניתן להחיל את העדכון: { $error }
+toast-update-apply-failed-no-space = אין מספיק שטח פנוי בדיסק כדי להתקין את העדכון. פנו מעט מקום ונסו לעדכן שוב.
+toast-update-apply-failed-permission = ל-super.engineering אין הרשאה לכתוב בתיקייה שבה הוא מותקן. העבירו אותו לתיקיית היישומים או בקשו גישה ממנהל המערכת, ואז נסו לעדכן שוב.
+toast-update-apply-failed-read-only = super.engineering פועל ממיקום לקריאה בלבד ולכן אינו יכול לעדכן את עצמו. העבירו אותו לתיקיית היישומים, פתחו אותו משם ונסו לעדכן שוב.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1275,7 +1280,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } מאגרים
 }
 shared-parent-git-all-repos = הכול · { $repos }
-shared-parent-git-menu-tooltip = פעולות Git למאגרי משנה
 shared-parent-git-unavailable-title = לא ניתן לפתוח את המאגרים האלה
 shared-context-choose-projects-to-run = בחר פרויקטים לניהול
 shared-context-run-count = מריץ { $selected } מתוך { $total }
@@ -1515,6 +1519,7 @@ pr-changes-requested = שינויים מבוקשים
 pr-branch-behind-base = בראנץ' מאחורי הבסיס
 pr-ready-for-review = מוכן לסקירה
 pr-ready-to-merge = מוכן למיזוג
+pr-auto-merge = מיזוג אוטומטי
 pr-awaiting-review = ממתין לסקירה
 pr-merge-blocked = המיזוג נחסם
 git-updating = עדכון...
@@ -1606,7 +1611,7 @@ focus-working-empty-hint = סוכנים שרצים יופיעו כאן
 focus-section-settled = נדחו
 focus-done-empty = לא נדחה דבר
 focus-done-empty-hint = כרטיסים שדחית ממתינים כאן
-focus-status-approval = דורש אישור
+focus-status-approval = זקוק לך
 focus-status-review = מוכן
 focus-status-draft = טיוטה
 focus-action-pin = הצמד
@@ -1649,22 +1654,13 @@ focus-options-collapse-working = כיווץ צ׳אטים בעבודה
 focus-options-done-window-header = נדחו במהלך
 focus-shared-badge = משותף
 focus-shared-all-repos = כל המאגרים
+focus-shared-repos-of = { $count } מתוך { $total }
 focus-shared-repos-count = { $count ->
     [one] מאגר אחד
     [two] שני מאגרים
    *[other] { $count } מאגרים
 }
-focus-shared-repos-fraction = { $total ->
-    [one] ⁨{ $checked_out }/1⁩ מאגר
-   *[other] ⁨{ $checked_out }/{ $total }⁩ מאגרים
-}
-focus-shared-repos-header = מאגרי משנה
 focus-shared-add-repo = הוסף
-focus-shared-open-pr-count = { $count ->
-    [one] בקשת משיכה אחת
-    [two] שתי בקשות משיכה
-   *[other] { $count } בקשות משיכה
-}
 workspace-chrome-more-tools = כלים נוספים
 focus-mode-show-focus = הצג את לוח העבודה
 focus-mode-show-worktrees = הצג עצי עבודה
@@ -1710,9 +1706,9 @@ toast-switch-failed = המתג נכשל
 toast-switch-branch-failed = נכשל להחליף ענף: { $error }
 toast-rename-branch-failed = נכשל לשנות את שם הסניף: { $details }
 toast-post-cleanup-hook-failed = הוו לאחר הניקוי נכשל
-toast-child-repository-not-found = ריפו ילדים '{ $name }' לא נמצא
+toast-child-repository-not-found = המאגר '{ $name }' לא נמצא
 toast-branch-switch-main-only = החלפת ענפים נתמכת רק בעץ העבודה הראשי
-toast-shared-no-child-repositories = מרחב העבודה המשותף הזה אינו כולל מאגרי ילדים.
+toast-shared-no-child-repositories = למרחב העבודה המשותף הזה אין מאגרים.
 toast-selected-worktree-not-found = עץ עבודה נבחר לא נמצא.
 toast-project-not-found = הפרויקט לא נמצא.
 toast-worktree-not-found = עץ העבודה לא נמצא.
@@ -3277,6 +3273,28 @@ tool-picker-open-as-chat = פתיחה בצ'אט
 file-tree-symbolic-link = קישור סימבולי
 file-tree-symlink-target = סימלינק → { $target }
 pr-checks-failed = הבדיקות נכשלו
+pr-shared-checks-failing = בדיקות נכשלו
+pr-short-failing = { $count } נכשלו
+pr-short-failing-plain = נכשל
+pr-short-comments =
+    { $count ->
+        [one] { $count } תגובה
+       *[other] { $count } תגובות
+    }
+pr-short-comments-plain = תגובות
+pr-short-revise = לתיקון
+pr-short-running = פועל
+pr-short-review = סקירה
+pr-short-ready = מוכן
+pr-short-behind = מאחור
+pr-short-blocked = חסום
+pr-short-update = עדכון
+pr-short-uncommitted = ללא commit
+pr-short-unpushed = ללא push
+pr-short-no-changes = אין שינויים
+pr-short-no-pr = אין PR
+pr-short-no-mr = אין MR
+pr-shared-unresolved-comments = תגובות לא פתורות
 pr-checks-failing-count =
     { $count ->
         [one] בדיקה אחת נכשלה
@@ -3583,6 +3601,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = עצי ע
 settings-search-entry-general-behavior-link-previews-description = שליפת כותרת, תקציר ותמונה של אתר בריחוף מעל קישור. האתר יראה את כתובת ה־IP שלך.
 settings-search-entry-general-behavior-link-previews-label = הצגת תצוגות מקדימות לקישורים
 shared-parent-git-pill-label = { $action } ב־{ $targets }
+shared-parent-git-menu-tooltip = פעולות Git לכל מאגר
 status-card-branch = ענף
 status-card-checks-passed = עברו: { $count }
 status-card-clean = ללא שינויים

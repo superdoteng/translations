@@ -610,6 +610,8 @@ section-value-merged = ادغام شد
 section-value-no-checks = بدون چک
 section-value-no-decision = بدون تصمیم
 section-value-no-pr = هیچ درخواست بازبینی وجود ندارد
+section-value-no-pull-request = بدون Pull Request
+section-value-no-merge-request = بدون Merge Request
 section-value-open = باز کنید
 section-value-passing = گذراندن
 section-value-pending = در انتظار
@@ -932,6 +934,9 @@ settings-updates-ready = به روز رسانی آماده است: { $version }
 settings-updates-check-failed = بررسی به‌روزرسانی انجام نشد: { $error }
 toast-update-apply-failed-title = اعمال به‌روزرسانی ممکن نشد
 toast-update-apply-failed = اعمال به‌روزرسانی ممکن نشد: { $error }
+toast-update-apply-failed-no-space = فضای خالی کافی روی دیسک برای نصب به‌روزرسانی وجود ندارد. کمی فضا آزاد کنید و دوباره به‌روزرسانی را امتحان کنید.
+toast-update-apply-failed-permission = super.engineering اجازهٔ نوشتن در پوشه‌ای که در آن نصب شده را ندارد. آن را به پوشهٔ Applications منتقل کنید یا از مدیر سیستم دسترسی بگیرید، سپس دوباره امتحان کنید.
+toast-update-apply-failed-read-only = super.engineering از یک مکان فقط‌خواندنی اجرا می‌شود و نمی‌تواند خودش را به‌روزرسانی کند. آن را به پوشهٔ Applications منتقل کنید، از همان‌جا باز کنید و دوباره امتحان کنید.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1272,7 +1277,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } مخزن
 }
 shared-parent-git-all-repos = همه · { $repos }
-shared-parent-git-menu-tooltip = اقدامات Git برای مخزن‌های فرزند
 shared-parent-git-unavailable-title = باز کردن این مخزن‌ها ممکن نشد
 shared-context-choose-projects-to-run = انتخاب پروژه هایی برای اجرا
 shared-context-run-count = اجرای { $selected } از { $total }
@@ -1498,6 +1502,7 @@ pr-changes-requested = تغییرات درخواست شده
 pr-branch-behind-base = برنچ پشت پایگاه است
 pr-ready-for-review = آماده بررسی
 pr-ready-to-merge = آماده ادغام
+pr-auto-merge = ادغام خودکار
 pr-awaiting-review = در انتظار بررسی
 pr-merge-blocked = ادغام مسدود شد
 git-updating = در حال به روزرسانی...
@@ -1589,7 +1594,7 @@ focus-working-empty-hint = عامل‌های در حال اجرا اینجا ن�
 focus-section-settled = ردشده
 focus-done-empty = چیزی رد نشده است
 focus-done-empty-hint = کارت‌هایی که رد می‌کنید اینجا می‌مانند
-focus-status-approval = نیاز به تأیید
+focus-status-approval = به شما نیاز دارد
 focus-status-review = آماده
 focus-status-draft = پیش‌نویس
 focus-action-pin = پین کردن
@@ -1632,20 +1637,12 @@ focus-options-collapse-working = بستن گفت‌وگوهای در حال کا
 focus-options-done-window-header = ردشده در بازهٔ
 focus-shared-badge = مشترک
 focus-shared-all-repos = همهٔ مخزن‌ها
+focus-shared-repos-of = { $count } از { $total }
 focus-shared-repos-count = { $count ->
     [one] ۱ مخزن
    *[other] { $count } مخزن
 }
-focus-shared-repos-fraction = { $total ->
-    [one] ⁨{ $checked_out }/1⁩ مخزن
-   *[other] ⁨{ $checked_out }/{ $total }⁩ مخزن
-}
-focus-shared-repos-header = مخزن‌های فرزند
 focus-shared-add-repo = افزودن
-focus-shared-open-pr-count = { $count ->
-    [one] ۱ درخواست کشش
-   *[other] { $count } درخواست کشش
-}
 workspace-chrome-more-tools = ابزارهای بیشتر
 focus-mode-show-focus = نمایش میز کار
 focus-mode-show-worktrees = نمایش ورک‌تری‌ها
@@ -1691,9 +1688,9 @@ toast-switch-failed = سوئیچ ناموفق بود
 toast-switch-branch-failed = تغییر شاخه شکست خورد: { $error }
 toast-rename-branch-failed = تغییر نام شاخه: { $details }
 toast-post-cleanup-hook-failed = قلاب پس از پاک سازی شکست خورد
-toast-child-repository-not-found = مصادره کودک «{ $name }» یافت نشد
+toast-child-repository-not-found = مخزن «{ $name }» یافت نشد
 toast-branch-switch-main-only = سوئیچینگ شاخه فقط در ورک تری اصلی پشتیبانی می شود
-toast-shared-no-child-repositories = این فضای کاری مشترک هیچ مخزن فرزندی ندارد.
+toast-shared-no-child-repositories = این فضای کاری مشترک هیچ مخزنی ندارد.
 toast-selected-worktree-not-found = درخت کاری انتخاب شده یافت نشد.
 toast-project-not-found = پروژه پیدا نشد.
 toast-worktree-not-found = Worktree پیدا نشد.
@@ -3227,6 +3224,24 @@ tool-picker-open-as-chat = باز کردن در گفتگو
 file-tree-symbolic-link = پیوند نمادین
 file-tree-symlink-target = → { $target } سیملینک
 pr-checks-failed = بررسی‌ها ناموفق بودند
+pr-shared-checks-failing = بررسی‌ها ناموفق
+pr-short-failing = { $count } ناموفق
+pr-short-failing-plain = ناموفق
+pr-short-comments = { $count } نظر
+pr-short-comments-plain = نظرات
+pr-short-revise = اصلاح
+pr-short-running = در حال اجرا
+pr-short-review = بازبینی
+pr-short-ready = آماده
+pr-short-behind = عقب
+pr-short-blocked = مسدود
+pr-short-update = به‌روزرسانی
+pr-short-uncommitted = کامیت‌نشده
+pr-short-unpushed = پوش‌نشده
+pr-short-no-changes = بدون تغییر
+pr-short-no-pr = بدون PR
+pr-short-no-mr = بدون MR
+pr-shared-unresolved-comments = نظرات حل‌نشده
 pr-checks-failing-count = { $count } بررسی ناموفق
 pr-actions-required-count = { $count } اقدام لازم
 pr-checks-pending = بررسی‌ها در انتظارند
@@ -3486,6 +3501,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = درخت�
 settings-search-entry-general-behavior-link-previews-description = هنگام نگه داشتن نشانگر روی پیوند، عنوان، خلاصه و تصویر سایت دریافت شود. سایت نشانی IP شما را می‌بیند.
 settings-search-entry-general-behavior-link-previews-label = نمایش پیش‌نمایش پیوندها
 shared-parent-git-pill-label = { $action } در { $targets }
+shared-parent-git-menu-tooltip = اقدامات Git برای هر مخزن
 status-card-branch = شاخه
 status-card-checks-passed = { $count } موفق
 status-card-clean = بدون تغییر

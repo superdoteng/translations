@@ -627,6 +627,8 @@ section-value-merged = マージ済み
 section-value-no-checks = チェックなし
 section-value-no-decision = 決定なし
 section-value-no-pr = レビューリクエストなし
+section-value-no-pull-request = プルリクエストなし
+section-value-no-merge-request = マージリクエストなし
 section-value-open = オープン
 section-value-passing = 成功
 section-value-pending = 保留中
@@ -961,6 +963,9 @@ settings-updates-ready = アップデートの準備完了：{ $version }
 settings-updates-check-failed = アップデートの確認に失敗しました：{ $error }
 toast-update-apply-failed-title = アップデートを適用できませんでした
 toast-update-apply-failed = アップデートを適用できませんでした：{ $error }
+toast-update-apply-failed-no-space = アップデートをインストールするための空き容量が足りません。空き容量を増やしてから、もう一度アップデートしてください。
+toast-update-apply-failed-permission = super.engineering にはインストール先フォルダへの書き込み権限がありません。アプリケーションフォルダに移動するか管理者にアクセス権を依頼してから、もう一度アップデートしてください。
+toast-update-apply-failed-read-only = super.engineering が読み取り専用の場所から実行されているため、自身をアップデートできません。アプリケーションフォルダに移動し、そこから開いてから、もう一度アップデートしてください。
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -2243,7 +2248,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } 個のリポジトリ
 }
 shared-parent-git-all-repos = すべて · { $repos }
-shared-parent-git-menu-tooltip = 子リポジトリの Git 操作
 shared-parent-git-unavailable-title = これらのリポジトリを開けませんでした
 shared-context-choose-projects-to-run = 実行するプロジェクトを選択
 shared-context-run-count = { $total } 件中 { $selected } 件を実行
@@ -2477,6 +2481,7 @@ pr-changes-requested = 変更が要求されています
 pr-branch-behind-base = ブランチがベースブランチより遅れています
 pr-ready-for-review = レビュー可能
 pr-ready-to-merge = マージ可能
+pr-auto-merge = 自動マージ
 pr-awaiting-review = レビュー待ち
 pr-merge-blocked = マージがブロックされています
 git-updating = 更新しています…
@@ -2619,7 +2624,7 @@ focus-working-empty-hint = 実行中のエージェントがここに表示さ�
 focus-section-settled = 外した項目
 focus-done-empty = 外した項目はありません
 focus-done-empty-hint = 外したカードはここに残ります
-focus-status-approval = 承認が必要
+focus-status-approval = 対応が必要
 focus-status-review = 準備完了
 focus-status-draft = 下書き
 focus-action-pin = ピン留め
@@ -2662,17 +2667,11 @@ focus-options-collapse-working = 作業中のチャットを折りたたむ
 focus-options-done-window-header = 外した期間
 focus-shared-badge = 共有
 focus-shared-all-repos = すべてのリポジトリ
+focus-shared-repos-of = { $total } 件中 { $count } 件
 focus-shared-repos-count = { $count ->
    *[other] { $count } 個のリポジトリ
 }
-focus-shared-repos-fraction = { $total ->
-   *[other] { $checked_out }/{ $total } 個のリポジトリ
-}
-focus-shared-repos-header = 子リポジトリ
 focus-shared-add-repo = 追加
-focus-shared-open-pr-count = { $count ->
-   *[other] { $count } 件の PR
-}
 workspace-chrome-more-tools = その他のツール
 focus-mode-show-focus = ワークベンチを表示
 focus-mode-show-worktrees = ワークツリーを表示
@@ -2718,9 +2717,9 @@ toast-switch-failed = 切り替えに失敗しました
 toast-switch-branch-failed = ブランチを切り替えられませんでした：{ $error }
 toast-rename-branch-failed = ブランチ名を変更できませんでした：{ $details }
 toast-post-cleanup-hook-failed = クリーンアップ後フックに失敗しました
-toast-child-repository-not-found = 子リポジトリ「{ $name }」が見つかりません
+toast-child-repository-not-found = リポジトリ「{ $name }」が見つかりません
 toast-branch-switch-main-only = ブランチの切り替えはメインワークツリーでのみサポートされています
-toast-shared-no-child-repositories = この共有ワークスペースには子リポジトリがありません。
+toast-shared-no-child-repositories = この共有ワークスペースにはリポジトリがありません。
 toast-selected-worktree-not-found = 選択したワークツリーが見つかりません。
 toast-project-not-found = プロジェクトが見つかりません。
 toast-worktree-not-found = ワークツリーが見つかりません。
@@ -3311,6 +3310,28 @@ tool-picker-as-chat = チャット
 tool-picker-open-as-terminal = ターミナルとして開く
 tool-picker-open-as-chat = チャットで開く
 pr-checks-failed = チェックに失敗しました
+pr-shared-checks-failing = チェック失敗
+pr-short-failing = { $count } 件失敗
+pr-short-failing-plain = 失敗
+pr-short-comments =
+    { $count ->
+        [one] コメント { $count } 件
+       *[other] コメント { $count } 件
+    }
+pr-short-comments-plain = コメント
+pr-short-revise = 要修正
+pr-short-running = 実行中
+pr-short-review = レビュー
+pr-short-ready = 準備完了
+pr-short-behind = 遅れ
+pr-short-blocked = ブロック中
+pr-short-update = 更新
+pr-short-uncommitted = 未コミット
+pr-short-unpushed = 未プッシュ
+pr-short-no-changes = 変更なし
+pr-short-no-pr = PR なし
+pr-short-no-mr = MR なし
+pr-shared-unresolved-comments = 未解決のコメント
 pr-checks-failing-count =
     { $count ->
         [one] 失敗しているチェック { $count } 件
@@ -3615,6 +3636,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = 委任先
 settings-search-entry-general-behavior-link-previews-description = リンクにポインターを合わせると、サイトのタイトル、概要、画像を取得します。サイトにはあなたの IP アドレスが見えます。
 settings-search-entry-general-behavior-link-previews-label = リンクのプレビューを表示
 shared-parent-git-pill-label = { $targets } で { $action }
+shared-parent-git-menu-tooltip = 各リポジトリの Git 操作
 status-card-branch = ブランチ
 status-card-checks-passed = { $count } 件成功
 status-card-clean = 変更なし

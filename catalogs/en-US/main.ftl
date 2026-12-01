@@ -1387,6 +1387,10 @@ section-value-merged = Merged
 section-value-no-checks = No checks
 section-value-no-decision = No decision
 section-value-no-pr = No review request
+# A worktree with changes and no pull request yet (GitHub, Bitbucket).
+section-value-no-pull-request = No pull request
+# A worktree with changes and no merge request yet (GitLab).
+section-value-no-merge-request = No merge request
 section-value-open = Open
 section-value-passing = Passing
 section-value-pending = Pending
@@ -1814,6 +1818,9 @@ settings-updates-ready = Update ready: { $version }
 settings-updates-check-failed = Update check failed: { $error }
 toast-update-apply-failed-title = Could not apply update
 toast-update-apply-failed = Could not apply the update: { $error }
+toast-update-apply-failed-no-space = There isn’t enough free disk space to install the update. Free up some space, then try updating again.
+toast-update-apply-failed-permission = super.engineering doesn’t have permission to write to the folder it’s installed in. Move it to your Applications folder or ask an administrator for access, then try updating again.
+toast-update-apply-failed-read-only = super.engineering is running from a read-only location, so it can’t update itself. Move it to your Applications folder, open it from there, then try updating again.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -3316,7 +3323,7 @@ shared-parent-git-repo-count = { $count ->
 }
 shared-parent-git-all-repos = All · { $repos }
 shared-parent-git-pill-label = { $action } in { $targets }
-shared-parent-git-menu-tooltip = Git actions for child repos
+shared-parent-git-menu-tooltip = Git actions for every repo
 shared-parent-git-unavailable-title = Couldn't open these repos
 shared-context-choose-projects-to-run = Choose projects to run
 shared-context-run-count = Runs { $selected } of { $total }
@@ -3782,6 +3789,7 @@ pr-changes-requested = Changes requested
 pr-branch-behind-base = Branch is behind base
 pr-ready-for-review = Ready for review
 pr-ready-to-merge = Ready to merge
+pr-auto-merge = Auto-merge
 pr-awaiting-review = Awaiting review
 pr-merge-blocked = Merge blocked
 git-updating = Updating…
@@ -4082,7 +4090,7 @@ focus-working-empty-hint = Running agents show up here
 focus-section-settled = Dismissed
 focus-done-empty = Nothing dismissed
 focus-done-empty-hint = Cards you dismiss wait here
-focus-status-approval = Needs approval
+focus-status-approval = Needs you
 focus-status-review = Ready
 focus-status-draft = Draft
 focus-action-pin = Pin
@@ -4125,20 +4133,13 @@ focus-options-collapse-working = Collapse working chats
 focus-options-done-window-header = Dismissed within
 focus-shared-badge = Shared
 focus-shared-all-repos = All repos
+# How many of a shared chat's repos share its most urgent state, e.g. "2 of 4".
+focus-shared-repos-of = { $count } of { $total }
 focus-shared-repos-count = { $count ->
     [one] 1 repo
    *[other] { $count } repos
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/1 repo
-   *[other] { $checked_out }/{ $total } repos
-}
-focus-shared-repos-header = Child repos
 focus-shared-add-repo = Add
-focus-shared-open-pr-count = { $count ->
-    [one] 1 PR
-   *[other] { $count } PRs
-}
 workspace-chrome-more-tools = More tools
 focus-mode-show-focus = Show Workbench
 focus-mode-show-worktrees = Show Worktrees
@@ -4194,9 +4195,9 @@ toast-switch-failed = Switch failed
 toast-switch-branch-failed = Failed to switch branch: { $error }
 toast-rename-branch-failed = Failed to rename branch: { $details }
 toast-post-cleanup-hook-failed = Post-cleanup hook failed
-toast-child-repository-not-found = Child repo '{ $name }' not found
+toast-child-repository-not-found = Repo '{ $name }' not found
 toast-branch-switch-main-only = Branch switching is only supported on the main worktree
-toast-shared-no-child-repositories = This shared workspace has no child repositories.
+toast-shared-no-child-repositories = This shared workspace has no repos.
 toast-shared-worktree-not-found = Shared worktree not found.
 toast-selected-worktree-not-found = Selected worktree not found.
 toast-project-not-found = Project not found.
@@ -5140,6 +5141,42 @@ workspace-delete-shared-worktrees = { $count ->
 }
 workspace-delete-shared-worktrees-unknown = Its shared worktrees are deleted too
 pr-checks-failed = Checks failed
+# A shared card's lead when several repos' PRs have failing checks.
+pr-shared-checks-failing = Checks failing
+# Short PR states for a shared card's row and its repo list, where every
+# repo's state must fit whole beside its name. One word where possible.
+pr-short-failing = { $count } failing
+pr-short-failing-plain = Failing
+pr-short-comments =
+    { $count ->
+        [one] 1 comment
+       *[other] { $count } comments
+    }
+pr-short-comments-plain = Comments
+# Changes were requested on the pull request.
+pr-short-revise = Revise
+# Checks are running.
+pr-short-running = Running
+# Waiting for review.
+pr-short-review = Review
+# Ready to merge.
+pr-short-ready = Ready
+# The branch is behind its base.
+pr-short-behind = Behind
+pr-short-blocked = Blocked
+# The branch can be updated from its base.
+pr-short-update = Update
+# There are changes not yet committed.
+pr-short-uncommitted = Uncommitted
+# There are commits not yet pushed.
+pr-short-unpushed = Unpushed
+pr-short-no-changes = No changes
+# No pull request yet (GitHub, Bitbucket, or an unknown forge).
+pr-short-no-pr = No PR
+# No merge request yet (GitLab).
+pr-short-no-mr = No MR
+# A shared card's lead when several repos' PRs have unresolved comments.
+pr-shared-unresolved-comments = Unresolved comments
 pr-checks-failing-count =
     { $count ->
         [one] { $count } check failing

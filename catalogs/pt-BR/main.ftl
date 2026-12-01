@@ -619,6 +619,8 @@ section-value-merged = Fusão
 section-value-no-checks = Sem cheques
 section-value-no-decision = Sem decisão
 section-value-no-pr = Sem pedido de revisão
+section-value-no-pull-request = Sem pull request
+section-value-no-merge-request = Sem merge request
 section-value-open = Aberto
 section-value-passing = Passagem
 section-value-pending = Pendente
@@ -941,6 +943,9 @@ settings-updates-ready = Atualização pronta: { $version }
 settings-updates-check-failed = Verificação de atualização falhada: { $error }
 toast-update-apply-failed-title = Não foi possível aplicar a atualização
 toast-update-apply-failed = Não foi possível aplicar a atualização: { $error }
+toast-update-apply-failed-no-space = Não há espaço livre suficiente no disco para instalar a atualização. Libere espaço e tente atualizar novamente.
+toast-update-apply-failed-permission = O super.engineering não tem permissão para gravar na pasta em que está instalado. Mova-o para a pasta Aplicativos ou peça acesso a um administrador e tente novamente.
+toast-update-apply-failed-read-only = O super.engineering está sendo executado de um local somente leitura e não consegue se atualizar. Mova-o para a pasta Aplicativos, abra-o de lá e tente novamente.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1273,7 +1278,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } repos
 }
 shared-parent-git-all-repos = Todos · { $repos }
-shared-parent-git-menu-tooltip = Ações do Git para repos filhos
 shared-parent-git-unavailable-title = Não foi possível abrir estes repos
 shared-context-choose-projects-to-run = Escolha projetos para conduzir
 shared-context-run-count = Executa { $selected } de { $total }
@@ -1499,6 +1503,7 @@ pr-changes-requested = Mudanças solicitadas
 pr-branch-behind-base = O ramal fica atrás da base
 pr-ready-for-review = Pronto para análise
 pr-ready-to-merge = Pronto para a fusão
+pr-auto-merge = Mesclagem automática
 pr-awaiting-review = Aguardando revisão
 pr-merge-blocked = Fusão bloqueada
 git-updating = Atualizando...
@@ -1590,7 +1595,7 @@ focus-working-empty-hint = Agentes em execução aparecem aqui
 focus-section-settled = Dispensados
 focus-done-empty = Nada dispensado
 focus-done-empty-hint = Os cards que você dispensar ficam aqui
-focus-status-approval = Precisa de aprovação
+focus-status-approval = Precisa de você
 focus-status-review = Pronto
 focus-status-draft = Rascunho
 focus-action-pin = Fixar
@@ -1633,20 +1638,12 @@ focus-options-collapse-working = Recolher chats em andamento
 focus-options-done-window-header = Dispensados nos últimos
 focus-shared-badge = Compartilhado
 focus-shared-all-repos = Todos os repositórios
+focus-shared-repos-of = { $count } de { $total }
 focus-shared-repos-count = { $count ->
     [one] 1 repositório
    *[other] { $count } repositórios
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/1 repositório
-   *[other] { $checked_out }/{ $total } repositórios
-}
-focus-shared-repos-header = Repositórios filhos
 focus-shared-add-repo = Adicionar
-focus-shared-open-pr-count = { $count ->
-    [one] 1 PR
-   *[other] { $count } PRs
-}
 workspace-chrome-more-tools = Mais ferramentas
 focus-mode-show-focus = Mostrar Bancada
 focus-mode-show-worktrees = Mostrar Worktrees
@@ -1692,9 +1689,9 @@ toast-switch-failed = Interruptor falhou
 toast-switch-branch-failed = Falhou em trocar de ramo: { $error }
 toast-rename-branch-failed = Não foi possível renomear a filial: { $details }
 toast-post-cleanup-hook-failed = Gancho pós-limpeza falhou
-toast-child-repository-not-found = Repouso infantil '{ $name }' não encontrado
+toast-child-repository-not-found = Repo '{ $name }' não encontrado
 toast-branch-switch-main-only = A comutação de branch só é suportada na árvore principal de trabalho
-toast-shared-no-child-repositories = Este espaço de trabalho compartilhado não possui repositórios filhos.
+toast-shared-no-child-repositories = Este espaço de trabalho compartilhado não tem repos.
 toast-selected-worktree-not-found = Árvore de trabalho selecionada não encontrada.
 toast-project-not-found = Projeto não encontrado.
 toast-worktree-not-found = Árvore de trabalho não encontrada.
@@ -3260,6 +3257,28 @@ tool-picker-open-as-chat = Abrir no chat
 file-tree-symbolic-link = Elo simbólico
 file-tree-symlink-target = Symlink → { $target }
 pr-checks-failed = As verificações falharam
+pr-shared-checks-failing = Verificações com falha
+pr-short-failing = { $count } com falha
+pr-short-failing-plain = Com falha
+pr-short-comments =
+    { $count ->
+        [one] { $count } comentário
+       *[other] { $count } comentários
+    }
+pr-short-comments-plain = Comentários
+pr-short-revise = Ajustar
+pr-short-running = Em execução
+pr-short-review = Revisão
+pr-short-ready = Pronto
+pr-short-behind = Desatualizado
+pr-short-blocked = Bloqueado
+pr-short-update = Atualizar
+pr-short-uncommitted = Sem commit
+pr-short-unpushed = Sem push
+pr-short-no-changes = Sem alterações
+pr-short-no-pr = Sem PR
+pr-short-no-mr = Sem MR
+pr-shared-unresolved-comments = Comentários não resolvidos
 pr-checks-failing-count =
     { $count ->
         [one] { $count } verificação com falha
@@ -3576,6 +3595,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Árvores 
 settings-search-entry-general-behavior-link-previews-description = Buscar o título, o resumo e a imagem de um site ao passar o cursor sobre um link. O site vê seu endereço IP.
 settings-search-entry-general-behavior-link-previews-label = Mostrar prévias de links
 shared-parent-git-pill-label = { $action } em { $targets }
+shared-parent-git-menu-tooltip = Ações do Git para cada repo
 status-card-branch = Branch
 status-card-checks-passed = { $count ->
     [one] { $count } aprovado

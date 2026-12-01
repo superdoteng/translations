@@ -610,6 +610,8 @@ section-value-merged = Zusammengeführt
 section-value-no-checks = Keine Schecks
 section-value-no-decision = Keine Entscheidung
 section-value-no-pr = Keine Anfrage zur Überprüfung
+section-value-no-pull-request = Kein Pull-Request
+section-value-no-merge-request = Kein Merge-Request
 section-value-open = Offen
 section-value-passing = Vorbeigehen
 section-value-pending = Ausstehend
@@ -932,6 +934,9 @@ settings-updates-ready = Update bereit: { $version }
 settings-updates-check-failed = Update-Prüfung fehlgeschlagen: { $error }
 toast-update-apply-failed-title = Update konnte nicht angewendet werden
 toast-update-apply-failed = Das Update konnte nicht angewendet werden: { $error }
+toast-update-apply-failed-no-space = Nicht genug freier Speicherplatz, um das Update zu installieren. Gib etwas Speicherplatz frei und versuche es dann erneut.
+toast-update-apply-failed-permission = super.engineering darf nicht in den Ordner schreiben, in dem es installiert ist. Verschiebe es in deinen Programme-Ordner oder bitte einen Administrator um Zugriff und versuche es dann erneut.
+toast-update-apply-failed-read-only = super.engineering läuft von einem schreibgeschützten Ort und kann sich daher nicht selbst aktualisieren. Verschiebe es in deinen Programme-Ordner, öffne es von dort und versuche es dann erneut.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1272,7 +1277,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } Repos
 }
 shared-parent-git-all-repos = Alle · { $repos }
-shared-parent-git-menu-tooltip = Git-Aktionen für untergeordnete Repos
 shared-parent-git-unavailable-title = Diese Repos konnten nicht geöffnet werden
 shared-context-choose-projects-to-run = Wähle Projekte aus, die du ausführen möchtest.
 shared-context-run-count = Führt { $selected } von { $total } aus
@@ -1498,6 +1502,7 @@ pr-changes-requested = Änderungen gewünscht
 pr-branch-behind-base = Der Zweig ist hinter der Basis
 pr-ready-for-review = Bereit für die Überprüfung
 pr-ready-to-merge = Bereit zum Zusammenführen
+pr-auto-merge = Auto-Merge
 pr-awaiting-review = Warten auf Überprüfung
 pr-merge-blocked = Zusammenführung blockiert
 git-updating = Aktualisierung...
@@ -1589,7 +1594,7 @@ focus-working-empty-hint = Laufende Agenten erscheinen hier
 focus-section-settled = Verworfen
 focus-done-empty = Nichts verworfen
 focus-done-empty-hint = Karten, die du verwirfst, warten hier
-focus-status-approval = Freigabe erforderlich
+focus-status-approval = Braucht dich
 focus-status-review = Bereit
 focus-status-draft = Entwurf
 focus-action-pin = Anpinnen
@@ -1632,20 +1637,12 @@ focus-options-collapse-working = Chats in Arbeit einklappen
 focus-options-done-window-header = Verworfen innerhalb von
 focus-shared-badge = Geteilt
 focus-shared-all-repos = Alle Repos
+focus-shared-repos-of = { $count } von { $total }
 focus-shared-repos-count = { $count ->
     [one] 1 Repo
    *[other] { $count } Repos
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/1 Repo
-   *[other] { $checked_out }/{ $total } Repos
-}
-focus-shared-repos-header = Untergeordnete Repos
 focus-shared-add-repo = Hinzufügen
-focus-shared-open-pr-count = { $count ->
-    [one] 1 PR
-   *[other] { $count } PRs
-}
 workspace-chrome-more-tools = Weitere Werkzeuge
 focus-mode-show-focus = Workbench anzeigen
 focus-mode-show-worktrees = Worktrees anzeigen
@@ -1691,9 +1688,9 @@ toast-switch-failed = Schalter ist ausgefallen
 toast-switch-branch-failed = Nicht gewechselt: { $error }
 toast-rename-branch-failed = Keine Umbenennung der Filiale: { $details }
 toast-post-cleanup-hook-failed = Der Aufräumhaken nach dem Aufräumen scheiterte
-toast-child-repository-not-found = Kind-Rückbewahrung '{ $name }' nicht gefunden
+toast-child-repository-not-found = Repo '{ $name }' nicht gefunden
 toast-branch-switch-main-only = Branch-Switching wird nur im Hauptarbeitsbaum unterstützt
-toast-shared-no-child-repositories = Dieser gemeinsame Arbeitsbereich hat keine Kind-Repositories.
+toast-shared-no-child-repositories = Dieser gemeinsame Arbeitsbereich hat keine Repos.
 toast-selected-worktree-not-found = Ausgewählter Arbeitsbaum nicht gefunden.
 toast-project-not-found = Projekt nicht gefunden.
 toast-worktree-not-found = Arbeitsbaum nicht gefunden.
@@ -3259,6 +3256,28 @@ tool-picker-open-as-chat = Im Chat öffnen
 file-tree-symbolic-link = Symbolische Verbindung
 file-tree-symlink-target = Symlink → { $target }
 pr-checks-failed = Prüfungen fehlgeschlagen
+pr-shared-checks-failing = Checks fehlgeschlagen
+pr-short-failing = { $count } fehlgeschlagen
+pr-short-failing-plain = Fehlgeschlagen
+pr-short-comments =
+    { $count ->
+        [one] { $count } Kommentar
+       *[other] { $count } Kommentare
+    }
+pr-short-comments-plain = Kommentare
+pr-short-revise = Überarbeiten
+pr-short-running = Läuft
+pr-short-review = Review
+pr-short-ready = Bereit
+pr-short-behind = Veraltet
+pr-short-blocked = Blockiert
+pr-short-update = Aktualisieren
+pr-short-uncommitted = Nicht committet
+pr-short-unpushed = Nicht gepusht
+pr-short-no-changes = Keine Änderungen
+pr-short-no-pr = Kein PR
+pr-short-no-mr = Kein MR
+pr-shared-unresolved-comments = Offene Kommentare
 pr-checks-failing-count =
     { $count ->
         [one] { $count } Prüfung fehlgeschlagen
@@ -3557,6 +3576,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Orchestri
 settings-search-entry-general-behavior-link-previews-description = Titel, Zusammenfassung und Bild einer Website beim Bewegen des Mauszeigers über einen Link abrufen. Die Website sieht deine IP-Adresse.
 settings-search-entry-general-behavior-link-previews-label = Linkvorschauen anzeigen
 shared-parent-git-pill-label = { $action } in { $targets }
+shared-parent-git-menu-tooltip = Git-Aktionen für jedes Repo
 status-card-branch = Branch
 status-card-checks-passed = { $count } bestanden
 status-card-clean = Sauber
