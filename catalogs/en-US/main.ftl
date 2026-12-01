@@ -800,6 +800,61 @@ browser-start-repository = Repository
 browser-nothing-title = { $host } isn’t running
 browser-nothing-lede = This page opens here when the server starts.
 browser-nothing-starting = This page opens when it’s ready.
+browser-import-signins = Import Sign-ins…
+browser-import-signins-for = Import Sign-ins for { $site }…
+browser-import-title = Import sign-ins
+browser-import-lede = Copy cookies once from another browser. Some sites will ask you to sign in again.
+browser-import-finding = Looking for browsers…
+browser-import-no-browsers = No browser to import from was found on this Mac.
+browser-import-last-used = Last used
+browser-import-not-supported = Not supported yet. Sign in directly here.
+browser-import-key-unknown = Its cookie key can’t be read yet. Sign in directly here.
+browser-import-list-failed = { $browser }’s cookies couldn’t be read. Close { $browser } and try again.
+browser-import-nothing = None of these sites could be fully read from { $browser }, so nothing changed.
+browser-import-store-failed = The built-in browser couldn’t take the cookies from { $browser }, so nothing changed.
+browser-import-replace-note = Cookies already saved here for these sites will be replaced.
+browser-import-record-failed = The import couldn’t be recorded, so nothing was imported from { $browser }.
+browser-import-store-timeout = The built-in browser didn’t confirm the import from { $browser }. Try again.
+browser-import-search-sites = Search sites
+browser-import-reading = Reading { $browser }…
+browser-import-no-sites = No matching sites
+browser-import-replaces = Replaces cookies saved here
+browser-import-google = Sign in to Google here
+browser-import-select-all = Select All
+browser-import-sites = { $count ->
+    [one] Import 1 Site
+   *[other] Import { $count } Sites
+}
+browser-import-prime-title = macOS may ask for your password
+browser-import-prime-body = { $browser } encrypts its cookies. To read them once, macOS may ask whether super.engineering can use { $browser }’s key in your keychain. Enter your Mac password and choose Allow. Nothing leaves this Mac.
+browser-import-agents = { $count ->
+    [one] Agents can control the browser in 1 workspace. They will be able to use these sign-ins, as will agents in any workspace you allow later.
+   *[other] Agents can control the browser in { $count } workspaces. They will be able to use these sign-ins, as will agents in any workspace you allow later.
+}
+browser-import-one-time = One-time copy. Signing out here may sign you out in { $browser } too.
+browser-import-back-label = Back
+browser-import-continue = Continue
+browser-import-importing = Importing from { $browser }…
+browser-import-denied = { $browser }’s key wasn’t shared, so nothing was imported.
+browser-import-key-missing = { $browser } has no cookie key yet. Open { $browser } once, then try again.
+browser-import-failed = { $browser }’s cookies couldn’t be read, so nothing was imported.
+browser-import-try-again = Try Again
+browser-import-close = Close
+browser-import-done = { $count ->
+    [one] Imported cookies for 1 site from { $browser }
+   *[other] Imported cookies for { $count } sites from { $browser }
+}
+browser-import-done-detail = Some cookies couldn’t be read. Those sites may ask you to sign in.
+browser-import-done-skipped = { $count ->
+    [one] 1 site couldn’t be fully read and was left as it was.
+   *[other] { $count } sites couldn’t be fully read and were left as they were.
+}
+browser-import-reload = Reload
+browser-import-offer-title = Bring your sign-ins from { $browser }
+browser-import-offer-title-any = Bring your sign-ins from another browser
+browser-import-offer-body = Copy cookies once, then choose which sites.
+browser-import-offer-button = Import…
+browser-import-offer-dismiss = Don’t show again
 browser-starting-title = Starting { $host }
 browser-stage-starting = Starting
 browser-stage-up = Server up
@@ -5907,12 +5962,21 @@ settings-search-section-links = Links
 settings-section-tabs = Tabs
 settings-search-section-tabs = Tabs
 settings-section-agent-control = Agent control
+settings-section-imported-sign-ins = Imported sign-ins
 settings-search-section-agent-control = Agent control
 settings-section-usage-meter = Usage meter
 settings-search-section-usage-meter = Usage meter
 settings-browser-agent-control-intro = Most read-only se browser commands work without approval, except reading cookies and network response bodies. Enabling a workspace grants agents standing permission to click, type, navigate, run scripts, and read cookies in that workspace's browser tabs until revoked.
 settings-browser-agent-control-empty = No workspaces yet.
 settings-browser-agent-control-workspace-description = Allow agents to control browser tabs in { $workspace }.
+settings-browser-imported-description = Sites whose cookies you copied from another browser. Remove signs you out of that site here. To import, choose Import Sign-ins… from the ⋯ menu in a browser tab.
+settings-browser-imported-empty = Nothing imported yet.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, 1 site, { $date }
+   *[other] { $browser } { $profile }, { $count } sites, { $date }
+}
+settings-browser-imported-remove = Remove
+settings-browser-imported-remove-all = Remove All
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Allow agents to control the browser
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Manage which workspaces grant agents standing permission to click, type, navigate, and run scripts in browser tabs.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Turn on mobile access so your paired phones can connect to this Mac.
