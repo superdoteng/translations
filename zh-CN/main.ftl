@@ -1448,6 +1448,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = 已暂停
 chat-agent-wait-lead-paused = { $model } 已暂停
 chat-agent-wait-stop-confirm-kept = 已完成的工作会保留
+chat-agent-wait-stop-confirm-lead = { $model } 不会继续
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } 个未在此处列出
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count } 个位于其他工作树
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] 无法停止 { $count } 个智能体
+}
+chat-agent-wait-stop-mark-tooltip = 确认后停止
 chat-agent-wait-keeps-running = 继续运行
 chat-agent-wait-stopping = { $count ->
    *[other] 正在停止 { $count } 个智能体…
@@ -1725,6 +1736,9 @@ toast-no-managed-directory = 未找到托管目录。
 toast-no-workspace-repositories = 未找到工作区仓库。
 toast-pull-child-worktree-not-found = 找不到子工作树。
 toast-no-new-repositories = 未发现新的仓库。
+toast-shared-folder-not-git-title = 不是 Git 仓库
+toast-shared-folder-not-git-message = { $path } 中没有 Git 仓库。共享上下文工作区需要 Git 仓库或包含 Git 仓库的文件夹。请先在其中运行“git init”，或将其作为项目添加到独立项目工作区。
+toast-shared-folder-scan-failed = 无法在 { $path } 中查找 Git 仓库：{ $error }
 toast-project-already-in-workspace = 项目已经在这个工作区里了。
 toast-project-already-added = 项目已添加
 toast-remove-project-before-cloning = 再次克隆前，请先从应用中移除现有项目。

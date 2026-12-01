@@ -1407,6 +1407,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = Dijeda
 chat-agent-wait-lead-paused = { $model } dijeda
 chat-agent-wait-stop-confirm-kept = Pekerjaan sejauh ini tetap disimpan
+chat-agent-wait-stop-confirm-lead = { $model } tidak akan melanjutkan
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } tidak tercantum di sini
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count } di worktree lain
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] Tidak dapat menghentikan { $count } agen
+}
+chat-agent-wait-stop-mark-tooltip = Berhenti setelah Anda konfirmasi
 chat-agent-wait-keeps-running = Tetap berjalan
 chat-agent-wait-stopping = { $count ->
    *[other] Menghentikan { $count } agen…
@@ -1678,6 +1689,9 @@ toast-no-managed-directory = Tidak ditemukan direktori terkelola.
 toast-no-workspace-repositories = Tidak ditemukan repositori workspace.
 toast-pull-child-worktree-not-found = Pohon kerja anak tidak ditemukan.
 toast-no-new-repositories = Tidak ditemukan repositori baru.
+toast-shared-folder-not-git-title = Bukan repositori Git
+toast-shared-folder-not-git-message = { $path } tidak berisi repositori Git. Ruang kerja Konteks Bersama memerlukan repositori Git atau folder yang memuatnya. Jalankan “git init” di dalamnya terlebih dahulu, atau tambahkan sebagai proyek ke ruang kerja Proyek Individual.
+toast-shared-folder-scan-failed = Tidak dapat mencari repositori Git di { $path }: { $error }
 toast-project-already-in-workspace = Proyek sudah ada di workspace ini.
 toast-project-already-added = Proyek sudah ditambahkan
 toast-remove-project-before-cloning = Hapus proyek yang ada secara eksplisit sebelum mengkloningnya kembali.

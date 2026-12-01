@@ -1443,6 +1443,23 @@ chat-stop-waiting-agents-remote =
 chat-agent-wait-paused = [!! Þàüšëđ !!]
 chat-agent-wait-lead-paused = [!! { $model } ïš þàüšëđ !!]
 chat-agent-wait-stop-confirm-kept = [!! Ŵôŕķ šô ƒàŕ ïš ķëþţ !!]
+chat-agent-wait-stop-confirm-lead = [!! { $model } ŵôñ'ţ çôñţïñüë !!]
+chat-agent-wait-stop-not-listed =
+    { $count ->
+        [one] [!! 1 ñôţ ľïšţëđ ħëŕë !!]
+       *[other] [!! { $count } ñôţ ľïšţëđ ħëŕë !!]
+    }
+chat-agent-wait-stop-remote =
+    { $count ->
+        [one] [!! 1 ïñ àñôţħëŕ ŵôŕķţŕëë !!]
+       *[other] [!! { $count } ïñ ôţħëŕ ŵôŕķţŕëëš !!]
+    }
+chat-agent-wait-stop-failed =
+    { $count ->
+        [one] [!! Çôüľđñ'ţ šţôþ 1 àĝëñţ !!]
+       *[other] [!! Çôüľđñ'ţ šţôþ { $count } àĝëñţš !!]
+    }
+chat-agent-wait-stop-mark-tooltip = [!! Šţôþš ŵħëñ ÿôü çôñƒïŕṁ !!]
 chat-agent-wait-keeps-running = [!! Ķëëþš ŕüññïñĝ !!]
 chat-agent-wait-stopping =
     { $count ->
@@ -1737,6 +1754,9 @@ toast-no-managed-directory = [!! Ñô ṁàñàĝëđ đïŕëçţôŕÿ ƒôü�
 toast-no-workspace-repositories = [!! Ñô ŵôŕķšþàçë ŕëþôšïţôŕïëš ƒôüñđ. !!]
 toast-pull-child-worktree-not-found = [!! Çħïľđ ŵôŕķţŕëë ñôţ ƒôüñđ. !!]
 toast-no-new-repositories = [!! Ñô ñëŵ ŕëþôšïţôŕïëš ŵëŕë ƒôüñđ. !!]
+toast-shared-folder-not-git-title = [!! Ñôţ à Ĝïţ ŕëþôšïţôŕÿ !!]
+toast-shared-folder-not-git-message = [!! { $path } ħàš ñô Ĝïţ ŕëþôšïţôŕÿ ïñ ïţ. Šħàŕëđ Çôñţëẋţ ŵôŕķšþàçëš ñëëđ Ĝïţ ŕëþôšïţôŕïëš ôŕ à ƒôľđëŕ ţħàţ çôñţàïñš ţħëṁ. Ŕüñ “ĝïţ ïñïţ” ïñ ïţ ƒïŕšţ, ôŕ àđđ ïţ àš à þŕôĵëçţ ţô àñ Ïñđïṽïđüàľ Þŕôĵëçţš ŵôŕķšþàçë. !!]
+toast-shared-folder-scan-failed = [!! Çôüľđ ñôţ ľôôķ ƒôŕ Ĝïţ ŕëþôšïţôŕïëš ïñ { $path }: { $error } !!]
 toast-project-already-in-workspace = [!! Þŕôĵëçţ ïš àľŕëàđÿ ïñ ţħïš ŵôŕķšþàçë. !!]
 toast-project-already-added = [!! Þŕôĵëçţ àľŕëàđÿ àđđëđ !!]
 toast-remove-project-before-cloning = [!! Ŕëṁôṽë ţħë ëẋïšţïñĝ þŕôĵëçţ ëẋþľïçïţľÿ þëƒôŕë çľôñïñĝ ïţ àĝàïñ. !!]

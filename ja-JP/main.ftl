@@ -2404,6 +2404,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = 一時停止中
 chat-agent-wait-lead-paused = { $model } は一時停止中
 chat-agent-wait-stop-confirm-kept = これまでの作業は保持されます
+chat-agent-wait-stop-confirm-lead = { $model } は続行しません
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } 個はここに表示されていません
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count } 個は別のワークツリー内
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] { $count } 個のエージェントを停止できませんでした
+}
+chat-agent-wait-stop-mark-tooltip = 確定すると停止します
 chat-agent-wait-keeps-running = 実行を継続
 chat-agent-wait-stopping = { $count ->
    *[other] { $count } 個のエージェントを停止中…
@@ -2733,6 +2744,9 @@ toast-no-managed-directory = 管理対象ディレクトリが見つかりませ
 toast-no-workspace-repositories = ワークスペースのリポジトリが見つかりません。
 toast-pull-child-worktree-not-found = 子ワークツリーが見つかりません。
 toast-no-new-repositories = 新しいリポジトリが見つかりませんでした。
+toast-shared-folder-not-git-title = Git リポジトリではありません
+toast-shared-folder-not-git-message = { $path } には Git リポジトリがありません。共有コンテキストワークスペースには、Git リポジトリまたはそれを含むフォルダーが必要です。先にこのフォルダーで「git init」を実行するか、個別プロジェクトワークスペースにプロジェクトとして追加してください。
+toast-shared-folder-scan-failed = { $path } で Git リポジトリを検索できませんでした: { $error }
 toast-project-already-in-workspace = プロジェクトはすでにこのワークスペースにあります。
 toast-project-already-added = プロジェクトは追加済みです
 toast-remove-project-before-cloning = 再度クローンする前に、既存のプロジェクトをアプリから削除してください。

@@ -1404,6 +1404,18 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = Đã tạm dừng
 chat-agent-wait-lead-paused = { $model } đã tạm dừng
 chat-agent-wait-stop-confirm-kept = Phần việc đã làm vẫn được giữ lại
+chat-agent-wait-stop-confirm-lead = { $model } sẽ không tiếp tục
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } không hiển thị ở đây
+}
+chat-agent-wait-stop-remote = { $count ->
+    [1] 1 trong cây làm việc khác
+   *[other] { $count } trong các cây làm việc khác
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] Không thể dừng { $count } tác nhân
+}
+chat-agent-wait-stop-mark-tooltip = Sẽ dừng khi bạn xác nhận
 chat-agent-wait-keeps-running = Vẫn tiếp tục chạy
 chat-agent-wait-stopping = { $count ->
    *[other] Đang dừng { $count } tác nhân…
@@ -1678,6 +1690,9 @@ toast-no-managed-directory = Không tìm thấy thư mục được quản lý.
 toast-no-workspace-repositories = Không tìm thấy kho lưu trữ không gian làm việc.
 toast-pull-child-worktree-not-found = Không tìm thấy cây làm việc trẻ em.
 toast-no-new-repositories = Không tìm thấy kho lưu trữ mới.
+toast-shared-folder-not-git-title = Không phải kho lưu trữ Git
+toast-shared-folder-not-git-message = { $path } không chứa kho lưu trữ Git nào. Không gian làm việc Bối cảnh Chia sẻ cần các kho lưu trữ Git hoặc một thư mục chứa chúng. Hãy chạy “git init” trong thư mục đó trước, hoặc thêm nó làm dự án vào một không gian làm việc Dự án cá nhân.
+toast-shared-folder-scan-failed = Không thể tìm kho lưu trữ Git trong { $path }: { $error }
 toast-project-already-in-workspace = Dự án đã có mặt trong không gian làm việc này.
 toast-project-already-added = Dự án đã được thêm
 toast-remove-project-before-cloning = Loại bỏ dự án hiện có một cách rõ ràng trước khi nhân bản lại.

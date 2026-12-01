@@ -1460,6 +1460,25 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = متوقف مؤقتًا
 chat-agent-wait-lead-paused = { $model } متوقف مؤقتًا
 chat-agent-wait-stop-confirm-kept = يُحتفظ بالعمل المنجز حتى الآن
+chat-agent-wait-stop-confirm-lead = لن يتابع { $model }
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] واحد غير معروض هنا
+    [two] اثنان غير معروضين هنا
+   *[other] { $count } غير معروضة هنا
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] واحد في شجرة عمل أخرى
+    [two] اثنان في أشجار عمل أخرى
+   *[other] { $count } في أشجار عمل أخرى
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] تعذر إيقاف وكيل واحد
+    [two] تعذر إيقاف وكيلين
+    [few] تعذر إيقاف { $count } وكلاء
+    [many] تعذر إيقاف { $count } وكيلًا
+   *[other] تعذر إيقاف { $count } وكيل
+}
+chat-agent-wait-stop-mark-tooltip = يتوقف عند التأكيد
 chat-agent-wait-keeps-running = يستمر في العمل
 chat-agent-wait-stopping = { $count ->
     [one] جارٍ إيقاف وكيل واحد…
@@ -1754,6 +1773,9 @@ toast-no-managed-directory = لم يتم العثور على دليل مدار.
 toast-no-workspace-repositories = لم يتم العثور على مستودعات مساحة عمل.
 toast-pull-child-worktree-not-found = شجرة عمل الطفل لم تعثر.
 toast-no-new-repositories = لم يتم العثور على مستودعات جديدة.
+toast-shared-folder-not-git-title = ليس مستودع Git
+toast-shared-folder-not-git-message = لا يحتوي { $path } على مستودع Git. تحتاج مساحات عمل «السياق المشترك» إلى مستودعات Git أو مجلد يحتوي عليها. شغّل «git init» فيه أولًا، أو أضفه كمشروع إلى مساحة عمل «المشاريع الفردية».
+toast-shared-folder-scan-failed = تعذر البحث عن مستودعات Git في { $path }: { $error }
 toast-project-already-in-workspace = المشروع موجود بالفعل في هذا المكان.
 toast-project-already-added = المشروع الذي أضيف بالفعل
 toast-remove-project-before-cloning = قم بإزالة المشروع الحالي بشكل صريح قبل استنساخه مرة أخرى.

@@ -1413,6 +1413,20 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = Pausiert
 chat-agent-wait-lead-paused = { $model } ist pausiert
 chat-agent-wait-stop-confirm-kept = Bisherige Arbeit bleibt erhalten
+chat-agent-wait-stop-confirm-lead = { $model } macht nicht weiter
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] 1 hier nicht aufgeführt
+   *[other] { $count } hier nicht aufgeführt
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] 1 in einem anderen Worktree
+   *[other] { $count } in anderen Worktrees
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] 1 Agent konnte nicht gestoppt werden
+   *[other] { $count } Agenten konnten nicht gestoppt werden
+}
+chat-agent-wait-stop-mark-tooltip = Stoppt, sobald du bestätigst
 chat-agent-wait-keeps-running = Läuft weiter
 chat-agent-wait-stopping = { $count ->
     [one] 1 Agent wird gestoppt…
@@ -1690,6 +1704,9 @@ toast-no-managed-directory = Kein verwaltetes Verzeichnis gefunden.
 toast-no-workspace-repositories = Keine Workspace-Repositories gefunden.
 toast-pull-child-worktree-not-found = Kind-Arbeitsbaum nicht gefunden.
 toast-no-new-repositories = Es wurden keine neuen Repositories gefunden.
+toast-shared-folder-not-git-title = Kein Git-Repository
+toast-shared-folder-not-git-message = { $path } enthält kein Git-Repository. Arbeitsbereiche mit gemeinsamem Kontext brauchen Git-Repositorys oder einen Ordner, der welche enthält. Führe dort zuerst „git init“ aus oder füge den Ordner als Projekt zu einem Arbeitsbereich mit individuellen Projekten hinzu.
+toast-shared-folder-scan-failed = Suche nach Git-Repositorys in { $path } fehlgeschlagen: { $error }
 toast-project-already-in-workspace = Das Projekt befindet sich bereits in diesem Arbeitsbereich.
 toast-project-already-added = Projekt bereits hinzugefügt
 toast-remove-project-before-cloning = Entferne das bestehende Projekt ausdrücklich, bevor du es erneut klonst.
