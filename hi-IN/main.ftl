@@ -617,6 +617,8 @@ section-value-merged = विलय किया गया
 section-value-no-checks = कोई चेक नहीं
 section-value-no-decision = कोई निर्णय नहीं
 section-value-no-pr = कोई समीक्षा अनुरोध नहीं
+section-value-no-pull-request = कोई पुल रिक्वेस्ट नहीं
+section-value-no-merge-request = कोई मर्ज रिक्वेस्ट नहीं
 section-value-open = खोलना
 section-value-passing = पासिंग
 section-value-pending = लंबित
@@ -939,6 +941,9 @@ settings-updates-ready = अपडेट तैयार: { $version }
 settings-updates-check-failed = अद्यतन जाँच विफल: { $error }
 toast-update-apply-failed-title = अद्यतन लागू नहीं हो सका
 toast-update-apply-failed = अद्यतन लागू नहीं हो सका: { $error }
+toast-update-apply-failed-no-space = अपडेट इंस्टॉल करने के लिए पर्याप्त खाली डिस्क स्पेस नहीं है। कुछ जगह खाली करें, फिर दोबारा अपडेट करने की कोशिश करें।
+toast-update-apply-failed-permission = super.engineering को उस फ़ोल्डर में लिखने की अनुमति नहीं है जिसमें वह इंस्टॉल है। इसे Applications फ़ोल्डर में ले जाएं या किसी एडमिनिस्ट्रेटर से एक्सेस मांगें, फिर दोबारा कोशिश करें।
+toast-update-apply-failed-read-only = super.engineering केवल-पढ़ने वाली जगह से चल रहा है, इसलिए यह खुद को अपडेट नहीं कर सकता। इसे Applications फ़ोल्डर में ले जाएं, वहीं से खोलें, फिर दोबारा कोशिश करें।
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1271,7 +1276,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } रिपो
 }
 shared-parent-git-all-repos = सभी · { $repos }
-shared-parent-git-menu-tooltip = चाइल्ड रिपो के लिए Git कार्रवाइयां
 shared-parent-git-unavailable-title = ये रिपो नहीं खुल सके
 shared-context-choose-projects-to-run = चलाने के लिए प्रोजेक्ट चुनें
 shared-context-run-count = { $total } में से { $selected } चलाता है
@@ -1496,6 +1500,7 @@ pr-changes-requested = अनुरोधित परिवर्तन
 pr-branch-behind-base = शाखा आधार के पीछे है
 pr-ready-for-review = समीक्षा के लिए तैयार
 pr-ready-to-merge = मर्ज करने के लिए तैयार
+pr-auto-merge = ऑटो-मर्ज
 pr-awaiting-review = समीक्षा की प्रतीक्षा में
 pr-merge-blocked = मर्ज ब्लॉक किया गया
 git-updating = अद्यतन कर रहा है...
@@ -1587,7 +1592,7 @@ focus-working-empty-hint = चल रहे एजेंट यहाँ दि�
 focus-section-settled = खारिज किए गए
 focus-done-empty = कुछ भी खारिज नहीं किया गया
 focus-done-empty-hint = आपके खारिज किए गए कार्ड यहाँ रहते हैं
-focus-status-approval = स्वीकृति चाहिए
+focus-status-approval = आपकी ज़रूरत है
 focus-status-review = तैयार
 focus-status-draft = ड्राफ़्ट
 focus-action-pin = पिन करें
@@ -1630,20 +1635,12 @@ focus-options-collapse-working = चल रही चैट संक्षि�
 focus-options-done-window-header = इस अवधि में खारिज किए गए
 focus-shared-badge = साझा
 focus-shared-all-repos = सभी रिपॉजिटरी
+focus-shared-repos-of = { $total } में से { $count }
 focus-shared-repos-count = { $count ->
     [one] { $count } रिपॉजिटरी
    *[other] { $count } रिपॉजिटरी
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/{ $total } रिपॉजिटरी
-   *[other] { $checked_out }/{ $total } रिपॉजिटरी
-}
-focus-shared-repos-header = चाइल्ड रिपॉजिटरी
 focus-shared-add-repo = जोड़ें
-focus-shared-open-pr-count = { $count ->
-    [one] { $count } PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = और टूल
 focus-mode-show-focus = वर्कबेंच दिखाएँ
 focus-mode-show-worktrees = वर्कट्री दिखाएँ
@@ -1689,9 +1686,9 @@ toast-switch-failed = स्विच विफल रहा
 toast-switch-branch-failed = शाखा स्विच करने में विफल: { $error }
 toast-rename-branch-failed = शाखा का नाम बदलने में विफल: { $details }
 toast-post-cleanup-hook-failed = पोस्ट-क्लीनअप हुक विफल रहा
-toast-child-repository-not-found = चाइल्ड रेपो '{ $name }' नहीं मिला
+toast-child-repository-not-found = रिपो '{ $name }' नहीं मिला
 toast-branch-switch-main-only = शाखा स्विचिंग केवल मुख्य कार्यस्थल पर समर्थित है
-toast-shared-no-child-repositories = इस साझा कार्यस्थान में कोई चाइल्ड रिपॉजिटरी नहीं है.
+toast-shared-no-child-repositories = इस साझा कार्यस्थान में कोई रिपो नहीं है।
 toast-selected-worktree-not-found = चयनित कार्यवृक्ष नहीं मिला.
 toast-project-not-found = प्रोजेक्ट नहीं मिला।
 toast-worktree-not-found = वर्कट्री नहीं मिला।
@@ -3241,6 +3238,28 @@ tool-picker-open-as-chat = चैट में खोलें
 file-tree-symbolic-link = प्रतीकात्मक लिंक
 file-tree-symlink-target = सिमलिंक → { $target }
 pr-checks-failed = जाँच विफल रहीं
+pr-shared-checks-failing = चेक विफल
+pr-short-failing = { $count } विफल
+pr-short-failing-plain = विफल
+pr-short-comments =
+    { $count ->
+        [one] { $count } टिप्पणी
+       *[other] { $count } टिप्पणियाँ
+    }
+pr-short-comments-plain = टिप्पणियां
+pr-short-revise = सुधारें
+pr-short-running = चल रहा है
+pr-short-review = समीक्षा
+pr-short-ready = तैयार
+pr-short-behind = पीछे
+pr-short-blocked = अवरुद्ध
+pr-short-update = अपडेट
+pr-short-uncommitted = कमिट नहीं हुआ
+pr-short-unpushed = पुश नहीं हुआ
+pr-short-no-changes = कोई बदलाव नहीं
+pr-short-no-pr = कोई PR नहीं
+pr-short-no-mr = कोई MR नहीं
+pr-shared-unresolved-comments = अनसुलझी टिप्पणियां
 pr-checks-failing-count = { $count } जाँच विफल
 pr-actions-required-count =
     { $count ->
@@ -3527,6 +3546,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = समन
 settings-search-entry-general-behavior-link-previews-description = लिंक पर पॉइंटर ले जाने पर साइट का शीर्षक, सारांश और चित्र प्राप्त करें। साइट को आपका IP पता दिखेगा।
 settings-search-entry-general-behavior-link-previews-label = लिंक पूर्वावलोकन दिखाएँ
 shared-parent-git-pill-label = { $targets } में { $action }
+shared-parent-git-menu-tooltip = हर रिपो के लिए Git कार्रवाइयां
 status-card-branch = ब्रांच
 status-card-checks-passed = { $count } सफल
 status-card-clean = कोई बदलाव नहीं

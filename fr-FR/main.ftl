@@ -615,6 +615,8 @@ section-value-merged = Fusionné
 section-value-no-checks = Pas de chèques
 section-value-no-decision = Aucune décision
 section-value-no-pr = Aucune demande de révision
+section-value-no-pull-request = Aucune pull request
+section-value-no-merge-request = Aucune merge request
 section-value-open = Ouvert
 section-value-passing = Passage
 section-value-pending = En attente
@@ -937,6 +939,9 @@ settings-updates-ready = Mise à jour prête : { $version }
 settings-updates-check-failed = Échec de la vérification de la mise à jour : { $error }
 toast-update-apply-failed-title = Impossible d'appliquer la mise à jour
 toast-update-apply-failed = Impossible d'appliquer la mise à jour : { $error }
+toast-update-apply-failed-no-space = Espace disque insuffisant pour installer la mise à jour. Libérez de l’espace, puis réessayez.
+toast-update-apply-failed-permission = super.engineering n’a pas l’autorisation d’écrire dans le dossier où il est installé. Déplacez-le dans votre dossier Applications ou demandez l’accès à un administrateur, puis réessayez.
+toast-update-apply-failed-read-only = super.engineering s’exécute depuis un emplacement en lecture seule et ne peut donc pas se mettre à jour. Déplacez-le dans votre dossier Applications, ouvrez-le depuis cet emplacement, puis réessayez.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1277,7 +1282,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } dépôts
 }
 shared-parent-git-all-repos = Tous · { $repos }
-shared-parent-git-menu-tooltip = Actions Git pour les dépôts enfants
 shared-parent-git-unavailable-title = Impossible d'ouvrir ces dépôts
 shared-context-choose-projects-to-run = Choisissez des projets à gérer
 shared-context-run-count = Exécute { $selected } sur { $total }
@@ -1503,6 +1507,7 @@ pr-changes-requested = Modifications demandées
 pr-branch-behind-base = La branche est derrière la base
 pr-ready-for-review = Prêt pour la révision
 pr-ready-to-merge = Prêts à fusionner
+pr-auto-merge = Fusion auto
 pr-awaiting-review = En attente de révision
 pr-merge-blocked = Bloqué par la fusion
 git-updating = Mise à jour...
@@ -1594,7 +1599,7 @@ focus-working-empty-hint = Les agents en cours d’exécution s’affichent ici
 focus-section-settled = Ignorés
 focus-done-empty = Rien d’ignoré
 focus-done-empty-hint = Les cartes que vous ignorez attendent ici
-focus-status-approval = Approbation requise
+focus-status-approval = Vous attend
 focus-status-review = Prêt
 focus-status-draft = Brouillon
 focus-action-pin = Épingler
@@ -1637,23 +1642,13 @@ focus-options-collapse-working = Réduire les chats en cours
 focus-options-done-window-header = Ignorés depuis
 focus-shared-badge = Partagé
 focus-shared-all-repos = Tous les dépôts
+focus-shared-repos-of = { $count } sur { $total }
 focus-shared-repos-count = { $count ->
     [one] { $count } dépôt
     [many] { $count } dépôts
    *[other] { $count } dépôts
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/{ $total } dépôt
-    [many] { $checked_out }/{ $total } dépôts
-   *[other] { $checked_out }/{ $total } dépôts
-}
-focus-shared-repos-header = Dépôts enfants
 focus-shared-add-repo = Ajouter
-focus-shared-open-pr-count = { $count ->
-    [one] { $count } PR
-    [many] { $count } PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = Plus d’outils
 focus-mode-show-focus = Afficher l’Établi
 focus-mode-show-worktrees = Afficher les worktrees
@@ -1699,9 +1694,9 @@ toast-switch-failed = Commutateur échoué
 toast-switch-branch-failed = Échec du changement de branche : { $error }
 toast-rename-branch-failed = Échec de renommer la branche : { $details }
 toast-post-cleanup-hook-failed = Crochet post-nettoyage défaillant
-toast-child-repository-not-found = Dépôt d’enfant '{ $name }' non trouvé
+toast-child-repository-not-found = Dépôt '{ $name }' introuvable
 toast-branch-switch-main-only = La commutation de branchement n’est prise en charge que sur l’arbre de travail principal
-toast-shared-no-child-repositories = Cet espace de travail partagé ne possède pas de dépôts enfants.
+toast-shared-no-child-repositories = Cet espace de travail partagé n’a aucun dépôt.
 toast-selected-worktree-not-found = Arbre de travail sélectionné non trouvé.
 toast-project-not-found = Projet non trouvé.
 toast-worktree-not-found = Arbre de travail non trouvé.
@@ -3267,6 +3262,28 @@ tool-picker-open-as-chat = Ouvrir dans le chat
 file-tree-symbolic-link = Lien symbolique
 file-tree-symlink-target = Symlink → { $target }
 pr-checks-failed = Échecs des vérifications
+pr-shared-checks-failing = Vérifications en échec
+pr-short-failing = { $count } en échec
+pr-short-failing-plain = En échec
+pr-short-comments =
+    { $count ->
+        [one] { $count } commentaire
+       *[other] { $count } commentaires
+    }
+pr-short-comments-plain = Commentaires
+pr-short-revise = À corriger
+pr-short-running = En cours
+pr-short-review = Revue
+pr-short-ready = Prêt
+pr-short-behind = En retard
+pr-short-blocked = Bloqué
+pr-short-update = Mettre à jour
+pr-short-uncommitted = Non commité
+pr-short-unpushed = Non poussé
+pr-short-no-changes = Aucun changement
+pr-short-no-pr = Aucune PR
+pr-short-no-mr = Aucune MR
+pr-shared-unresolved-comments = Commentaires non résolus
 pr-checks-failing-count =
     { $count ->
         [one] { $count } vérification échouée
@@ -3586,6 +3603,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Arbres de
 settings-search-entry-general-behavior-link-previews-description = Récupérer le titre, le résumé et l’image d’un site au survol d’un lien. Le site voit votre adresse IP.
 settings-search-entry-general-behavior-link-previews-label = Afficher les aperçus des liens
 shared-parent-git-pill-label = { $action } dans { $targets }
+shared-parent-git-menu-tooltip = Actions Git pour chaque dépôt
 status-card-branch = Branche
 status-card-checks-passed = { $count ->
     [one] { $count } réussi

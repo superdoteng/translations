@@ -617,6 +617,8 @@ section-value-merged = Birleşme
 section-value-no-checks = Çek yok
 section-value-no-decision = Karar yok
 section-value-no-pr = İnceleme talebi yok
+section-value-no-pull-request = Pull request yok
+section-value-no-merge-request = Merge request yok
 section-value-open = Açık
 section-value-passing = Vefat
 section-value-pending = Bekleme
@@ -939,6 +941,9 @@ settings-updates-ready = Güncellemeye hazır: { $version }
 settings-updates-check-failed = Güncelleme kontrolü başarısız oldu: { $error }
 toast-update-apply-failed-title = Güncelleme uygulanamadı
 toast-update-apply-failed = Güncelleme uygulanamadı: { $error }
+toast-update-apply-failed-no-space = Güncellemeyi yüklemek için yeterli boş disk alanı yok. Biraz yer açın ve yeniden güncellemeyi deneyin.
+toast-update-apply-failed-permission = super.engineering kurulu olduğu klasöre yazma iznine sahip değil. Uygulamalar klasörünüze taşıyın veya bir yöneticiden erişim isteyin, ardından yeniden deneyin.
+toast-update-apply-failed-read-only = super.engineering salt okunur bir konumdan çalışıyor, bu yüzden kendini güncelleyemiyor. Uygulamalar klasörünüze taşıyın, oradan açın ve yeniden deneyin.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1271,7 +1276,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } depo
 }
 shared-parent-git-all-repos = Tümü · { $repos }
-shared-parent-git-menu-tooltip = Alt depolar için Git eylemleri
 shared-parent-git-unavailable-title = Bu depolar açılamadı
 shared-context-choose-projects-to-run = Yürütecek projeleri seçin
 shared-context-run-count = { $total } depodan { $selected } tanesini çalıştırır
@@ -1490,6 +1494,7 @@ pr-changes-requested = İstenen değişiklikler
 pr-branch-behind-base = Dal üssün arkasında
 pr-ready-for-review = İnceleye hazır
 pr-ready-to-merge = Birleşmeye hazır
+pr-auto-merge = Otomatik birleştirme
 pr-awaiting-review = İncelemeyi bekliyor
 pr-merge-blocked = Birleştirme engellendi
 git-updating = Güncelleme...
@@ -1581,7 +1586,7 @@ focus-working-empty-hint = Çalışan ajanlar burada görünür
 focus-section-settled = Kapatılanlar
 focus-done-empty = Kapatılan bir şey yok
 focus-done-empty-hint = Kapattığınız kartlar burada bekler
-focus-status-approval = Onay gerekiyor
+focus-status-approval = Sizi bekliyor
 focus-status-review = Hazır
 focus-status-draft = Taslak
 focus-action-pin = Sabitle
@@ -1624,20 +1629,12 @@ focus-options-collapse-working = Çalışan sohbetleri daralt
 focus-options-done-window-header = Şu süre içinde kapatılanlar
 focus-shared-badge = Paylaşılan
 focus-shared-all-repos = Tüm depolar
+focus-shared-repos-of = { $count }/{ $total }
 focus-shared-repos-count = { $count ->
     [one] 1 depo
    *[other] { $count } depo
 }
-focus-shared-repos-fraction = { $total ->
-    [one] { $checked_out }/1 depo
-   *[other] { $checked_out }/{ $total } depo
-}
-focus-shared-repos-header = Alt depolar
 focus-shared-add-repo = Ekle
-focus-shared-open-pr-count = { $count ->
-    [one] 1 PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = Diğer araçlar
 focus-mode-show-focus = Çalışma Masasını göster
 focus-mode-show-worktrees = Çalışma Ağaçlarını Göster
@@ -1683,9 +1680,9 @@ toast-switch-failed = Anahtar arızalandı
 toast-switch-branch-failed = Dal değiştirmek başarısız oldu: { $error }
 toast-rename-branch-failed = Şube yeniden adlandırılmadı: { $details }
 toast-post-cleanup-hook-failed = Temizlik sonrası hook başarısız oldu
-toast-child-repository-not-found = Çocuk deposu '{ $name }' bulunamadı
+toast-child-repository-not-found = '{ $name }' deposu bulunamadı
 toast-branch-switch-main-only = Dal değiştirme sadece ana çalışma ağacında desteklenir
-toast-shared-no-child-repositories = Bu paylaşılan çalışma alanında çocuk deposu yok.
+toast-shared-no-child-repositories = Bu paylaşılan çalışma alanında depo yok.
 toast-selected-worktree-not-found = Seçilmiş çalışma ağacı bulunamadı.
 toast-project-not-found = Proje bulunamadı.
 toast-worktree-not-found = Worktree bulunamadı.
@@ -3220,6 +3217,24 @@ tool-picker-open-as-chat = Sohbette aç
 file-tree-symbolic-link = Sembolik bağlantı
 file-tree-symlink-target = Simfonik → { $target }
 pr-checks-failed = Denetimler başarısız oldu
+pr-shared-checks-failing = Kontroller başarısız
+pr-short-failing = { $count } başarısız
+pr-short-failing-plain = Başarısız
+pr-short-comments = { $count } yorum
+pr-short-comments-plain = Yorumlar
+pr-short-revise = Düzelt
+pr-short-running = Çalışıyor
+pr-short-review = İnceleme
+pr-short-ready = Hazır
+pr-short-behind = Geride
+pr-short-blocked = Engellendi
+pr-short-update = Güncelle
+pr-short-uncommitted = Commit edilmedi
+pr-short-unpushed = Push edilmedi
+pr-short-no-changes = Değişiklik yok
+pr-short-no-pr = PR yok
+pr-short-no-mr = MR yok
+pr-shared-unresolved-comments = Çözülmemiş yorumlar
 pr-checks-failing-count = { $count } başarısız denetim
 pr-actions-required-count = { $count } gerekli işlem
 pr-checks-pending = Denetimler bekliyor
@@ -3479,6 +3494,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Orkestre 
 settings-search-entry-general-behavior-link-previews-description = Bağlantının üzerine geldiğinizde sitenin başlığını, özetini ve görselini getirin. Site IP adresinizi görür.
 settings-search-entry-general-behavior-link-previews-label = Bağlantı önizlemelerini göster
 shared-parent-git-pill-label = { $targets } içinde { $action }
+shared-parent-git-menu-tooltip = Her depo için Git eylemleri
 status-card-branch = Dal
 status-card-checks-passed = { $count } başarılı
 status-card-clean = Temiz

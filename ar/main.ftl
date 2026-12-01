@@ -636,6 +636,8 @@ section-value-merged = تم الدمج
 section-value-no-checks = لا الشيكات
 section-value-no-decision = لا يوجد قرار
 section-value-no-pr = لا يوجد طلب مراجعة
+section-value-no-pull-request = لا يوجد طلب سحب
+section-value-no-merge-request = لا يوجد طلب دمج
 section-value-open = مفتوح
 section-value-passing = تمرير
 section-value-pending = في انتظار
@@ -958,6 +960,9 @@ settings-updates-ready = التحديث جاهز: { $version }
 settings-updates-check-failed = فشل التحقق من التحديث: { $error }
 toast-update-apply-failed-title = تعذر تطبيق التحديث
 toast-update-apply-failed = تعذر تطبيق التحديث: { $error }
+toast-update-apply-failed-no-space = لا توجد مساحة كافية على القرص لتثبيت التحديث. حرّر بعض المساحة، ثم حاول التحديث مرة أخرى.
+toast-update-apply-failed-permission = لا يملك super.engineering إذنًا بالكتابة في المجلد المثبَّت فيه. انقله إلى مجلد التطبيقات أو اطلب الوصول من المسؤول، ثم حاول التحديث مرة أخرى.
+toast-update-apply-failed-read-only = يعمل super.engineering من موقع للقراءة فقط، لذا لا يمكنه تحديث نفسه. انقله إلى مجلد التطبيقات وافتحه من هناك، ثم حاول التحديث مرة أخرى.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1298,7 +1303,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } مستودعات
 }
 shared-parent-git-all-repos = الكل · { $repos }
-shared-parent-git-menu-tooltip = إجراءات Git للمستودعات الفرعية
 shared-parent-git-unavailable-title = تعذر فتح هذه المستودعات
 shared-context-choose-projects-to-run = اختر المشاريع المراد تشغيلها
 shared-context-run-count = يشغّل { $selected } من { $total }
@@ -1559,6 +1563,7 @@ pr-changes-requested = التغييرات المطلوبة
 pr-branch-behind-base = برانش خلف القاعدة
 pr-ready-for-review = جاهز للمراجعة
 pr-ready-to-merge = جاهز للاندماج
+pr-auto-merge = دمج تلقائي
 pr-awaiting-review = بانتظار المراجعة
 pr-merge-blocked = تم حظر الاندماج
 git-updating = جارٍ التحديث…
@@ -1650,7 +1655,7 @@ focus-working-empty-hint = يظهر الوكلاء قيد التشغيل هنا
 focus-section-settled = المستبعدة
 focus-done-empty = لا شيء مستبعد
 focus-done-empty-hint = تنتظر هنا البطاقات التي تستبعدها
-focus-status-approval = بحاجة إلى موافقة
+focus-status-approval = بحاجة إليك
 focus-status-review = جاهز
 focus-status-draft = مسودة
 focus-action-pin = تثبيت
@@ -1693,6 +1698,7 @@ focus-options-collapse-working = طي المحادثات قيد العمل
 focus-options-done-window-header = مستبعدة خلال
 focus-shared-badge = مشتركة
 focus-shared-all-repos = كل المستودعات
+focus-shared-repos-of = { $count } من { $total }
 focus-shared-repos-count = { $count ->
     [zero] لا مستودعات
     [one] مستودع واحد
@@ -1701,20 +1707,7 @@ focus-shared-repos-count = { $count ->
     [many] { $count } مستودعًا
    *[other] { $count } مستودع
 }
-focus-shared-repos-fraction = { $total ->
-    [one] المستودعات: ⁨{ $checked_out }/1⁩
-   *[other] المستودعات: ⁨{ $checked_out }/{ $total }⁩
-}
-focus-shared-repos-header = المستودعات الفرعية
 focus-shared-add-repo = إضافة
-focus-shared-open-pr-count = { $count ->
-    [zero] لا طلبات سحب
-    [one] طلب سحب واحد
-    [two] طلبا سحب
-    [few] { $count } طلبات سحب
-    [many] { $count } طلب سحب
-   *[other] { $count } طلب سحب
-}
 workspace-chrome-more-tools = أدوات أخرى
 focus-mode-show-focus = إظهار منضدة العمل
 focus-mode-show-worktrees = إظهار أشجار العمل
@@ -1760,9 +1753,9 @@ toast-switch-failed = فشل المفتاح
 toast-switch-branch-failed = فشل في تغيير الفرع: { $error }
 toast-rename-branch-failed = فشل في إعادة تسمية الفرع: { $details }
 toast-post-cleanup-hook-failed = فشل الخطاف بعد التنظيف
-toast-child-repository-not-found = لم يتم العثور على مستودع الأطفال '{ $name }'
+toast-child-repository-not-found = لم يتم العثور على المستودع '{ $name }'
 toast-branch-switch-main-only = يدعم تبديل الفروع فقط في شجرة العمل الرئيسية
-toast-shared-no-child-repositories = هذه مساحة العمل المشتركة لا تحتوي على مستودعات فرعية.
+toast-shared-no-child-repositories = لا تحتوي مساحة العمل المشتركة هذه على مستودعات.
 toast-selected-worktree-not-found = لم يتم العثور على شجرة عمل محددة.
 toast-project-not-found = المشروع لم يعثر عليه.
 toast-worktree-not-found = شجرة العمل غير موجودة.
@@ -3115,6 +3108,31 @@ tool-picker-as-chat = دردشة
 tool-picker-open-as-terminal = فتح كطرفية
 tool-picker-open-as-chat = فتح في الدردشة
 pr-checks-failed = فشلت الفحوصات
+pr-shared-checks-failing = فشل الفحوصات
+pr-short-failing = فشل { $count }
+pr-short-failing-plain = فشل
+pr-short-comments =
+    { $count ->
+        [one] تعليق واحد
+        [two] تعليقان
+        [few] { $count } تعليقات
+        [many] { $count } تعليقًا
+       *[other] { $count } تعليق
+    }
+pr-short-comments-plain = تعليقات
+pr-short-revise = يحتاج تعديلًا
+pr-short-running = قيد التشغيل
+pr-short-review = مراجعة
+pr-short-ready = جاهز
+pr-short-behind = متأخر
+pr-short-blocked = محظور
+pr-short-update = تحديث
+pr-short-uncommitted = غير مُودَع
+pr-short-unpushed = غير مدفوع
+pr-short-no-changes = لا تغييرات
+pr-short-no-pr = لا يوجد PR
+pr-short-no-mr = لا يوجد MR
+pr-shared-unresolved-comments = تعليقات غير محلولة
 pr-checks-failing-count =
     { $count ->
         [one] فحص واحد فاشل
@@ -3740,6 +3758,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = أشجا�
 settings-search-entry-general-behavior-link-previews-description = جلب عنوان الموقع وملخصه وصورته عند تمرير المؤشر فوق رابط. سيرى الموقع عنوان IP الخاص بك.
 settings-search-entry-general-behavior-link-previews-label = إظهار معاينات الروابط
 shared-parent-git-pill-label = { $action } في { $targets }
+shared-parent-git-menu-tooltip = إجراءات Git لكل مستودع
 status-card-branch = فرع
 status-card-checks-passed = اجتاز: { $count }
 status-card-clean = بلا تغييرات

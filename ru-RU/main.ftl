@@ -634,6 +634,8 @@ section-value-merged = Объединение
 section-value-no-checks = Нет чеков
 section-value-no-decision = Решения не было
 section-value-no-pr = Запрос на пересмотр нет
+section-value-no-pull-request = Нет pull request
+section-value-no-merge-request = Нет merge request
 section-value-open = Открыть
 section-value-passing = Проход
 section-value-pending = В ожидании
@@ -956,6 +958,9 @@ settings-updates-ready = Обновление готово: { $version }
 settings-updates-check-failed = Проверка обновления не прошла: { $error }
 toast-update-apply-failed-title = Не удалось применить обновление
 toast-update-apply-failed = Не удалось применить обновление: { $error }
+toast-update-apply-failed-no-space = Недостаточно свободного места на диске для установки обновления. Освободите место и попробуйте снова.
+toast-update-apply-failed-permission = У super.engineering нет прав на запись в папку, где он установлен. Переместите его в папку «Программы» или запросите доступ у администратора, затем попробуйте снова.
+toast-update-apply-failed-read-only = super.engineering запущен из места только для чтения, поэтому не может обновиться. Переместите его в папку «Программы», откройте оттуда и попробуйте снова.
 toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
@@ -1288,7 +1293,6 @@ shared-parent-git-repo-count = { $count ->
    *[other] { $count } репо
 }
 shared-parent-git-all-repos = Все · { $repos }
-shared-parent-git-menu-tooltip = Действия Git для дочерних репозиториев
 shared-parent-git-unavailable-title = Не удалось открыть эти репозитории
 shared-context-choose-projects-to-run = Выбирайте проекты для запуска
 shared-context-run-count = Запуск: { $selected } из { $total }
@@ -1536,6 +1540,7 @@ pr-changes-requested = Запрошенные изменения
 pr-branch-behind-base = Ветка находится за базой
 pr-ready-for-review = Готов к обзору
 pr-ready-to-merge = Готов к слиянию
+pr-auto-merge = Автослияние
 pr-awaiting-review = Ожидаю обзора
 pr-merge-blocked = Слияние заблокировано
 git-updating = Обновление...
@@ -1627,7 +1632,7 @@ focus-working-empty-hint = Здесь появляются работающие 
 focus-section-settled = Скрытые
 focus-done-empty = Ничего не скрыто
 focus-done-empty-hint = Здесь будут скрытые вами карточки
-focus-status-approval = Нужно одобрение
+focus-status-approval = Нужны вы
 focus-status-review = Готово
 focus-status-draft = Черновик
 focus-action-pin = Закрепить
@@ -1670,6 +1675,7 @@ focus-options-collapse-working = Сворачивать работающие ч�
 focus-options-done-window-header = Скрытые за
 focus-shared-badge = Общий
 focus-shared-all-repos = Все репозитории
+focus-shared-repos-of = { $count } из { $total }
 focus-shared-repos-count = { $count ->
     [1] 1 репозиторий
     [one] { $count } репозиторий
@@ -1677,19 +1683,7 @@ focus-shared-repos-count = { $count ->
     [many] { $count } репозиториев
    *[other] { $count } репозитория
 }
-focus-shared-repos-fraction = { $total ->
-    [1] { $checked_out }/1 репозиторий
-    [one] { $checked_out }/{ $total } репозиторий
-    [few] { $checked_out }/{ $total } репозитория
-    [many] { $checked_out }/{ $total } репозиториев
-   *[other] { $checked_out }/{ $total } репозитория
-}
-focus-shared-repos-header = Дочерние репозитории
 focus-shared-add-repo = Добавить
-focus-shared-open-pr-count = { $count ->
-    [1] 1 PR
-   *[other] { $count } PR
-}
 workspace-chrome-more-tools = Другие инструменты
 focus-mode-show-focus = Показать Верстак
 focus-mode-show-worktrees = Показать рабочие деревья
@@ -1735,9 +1729,9 @@ toast-switch-failed = Переключатель не сработал
 toast-switch-branch-failed = Не удалось сменить ветку: { $error }
 toast-rename-branch-failed = Не удалось переименовать филиал: { $details }
 toast-post-cleanup-hook-failed = Крюк после очистки не сработал
-toast-child-repository-not-found = Детское репозитория '{ $name }' не найдено
+toast-child-repository-not-found = Репозиторий '{ $name }' не найден
 toast-branch-switch-main-only = Переключение ветвей поддерживается только в основном дереве работы
-toast-shared-no-child-repositories = В этом общем рабочем пространстве нет дочерних репозиториев.
+toast-shared-no-child-repositories = В этом общем рабочем пространстве нет репозиториев.
 toast-selected-worktree-not-found = Выбранное рабочее дерево не найдено.
 toast-project-not-found = Проект не найден.
 toast-worktree-not-found = Рабочее дерево не найдено.
@@ -3317,6 +3311,29 @@ tool-picker-open-as-chat = Открыть в чате
 file-tree-symbolic-link = Символическая связь
 file-tree-symlink-target = Символическая ссылка → { $target }
 pr-checks-failed = Проверки завершились с ошибкой
+pr-shared-checks-failing = Проверки не пройдены
+pr-short-failing = Не пройдено: { $count }
+pr-short-failing-plain = Ошибка
+pr-short-comments =
+    { $count ->
+        [one] { $count } комментарий
+        [few] { $count } комментария
+       *[other] { $count } комментариев
+    }
+pr-short-comments-plain = Комментарии
+pr-short-revise = Доработать
+pr-short-running = Выполняется
+pr-short-review = Ревью
+pr-short-ready = Готово
+pr-short-behind = Отстаёт
+pr-short-blocked = Заблокировано
+pr-short-update = Обновить
+pr-short-uncommitted = Не закоммичено
+pr-short-unpushed = Не отправлено
+pr-short-no-changes = Нет изменений
+pr-short-no-pr = Нет PR
+pr-short-no-mr = Нет MR
+pr-shared-unresolved-comments = Нерешённые комментарии
 pr-checks-failing-count =
     { $count ->
         [one] { $count } проверка не пройдена
@@ -3634,6 +3651,7 @@ settings-search-entry-appearance-layout-orchestrated-worktrees-label = Орке�
 settings-search-entry-general-behavior-link-previews-description = Загружать заголовок, описание и изображение сайта при наведении на ссылку. Сайт увидит ваш IP-адрес.
 settings-search-entry-general-behavior-link-previews-label = Показывать предпросмотр ссылок
 shared-parent-git-pill-label = { $action } в { $targets }
+shared-parent-git-menu-tooltip = Действия Git для каждого репозитория
 status-card-branch = Ветка
 status-card-checks-passed = Пройдено: { $count }
 status-card-clean = Без изменений
