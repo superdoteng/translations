@@ -2457,6 +2457,10 @@ cost-popover-today = Today
 cost-popover-all-time-undated = All time, including undated usage
 cost-popover-estimate = Estimated at API rates
 cost-popover-rates-source = Rates from models.dev, updated { $date }.
+# A profile's name, qualified by its provider where two profiles share a name: "Claude Work".
+cost-popover-owner = { $provider } { $profile }
+# Spend whose profile was never recorded, named after the profiles in the cost chart.
+cost-popover-other-owner = Other
 settings-search-entry-notifications-delivery-system-notifications-label = System notifications
 settings-search-entry-notifications-delivery-system-notifications-description = Default behavior for macOS notifications across task completion and approval/input prompts.
 settings-search-entry-notifications-delivery-persistent-alerts-label = Persistent alerts
