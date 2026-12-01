@@ -3505,6 +3505,16 @@ chat-agent-wait-caption = { $count ->
     [one] { $model } continues when it finishes
    *[other] { $model } continues when they finish
 }
+# The same caption alone, with no agent rows above it to say who "they" are, e.g. "Opus 5.5 continues when 2 agents finish".
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } continues when 1 agent finishes
+   *[other] { $model } continues when { $count } agents finish
+}
+# The caption alone while a team's roles still owe their reports, e.g. "Opus 5.5 continues when 3 reports arrive".
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } continues when 1 report arrives
+   *[other] { $model } continues when { $count } reports arrive
+}
 # Under the answer a chat waits after while a launched agent needs the user's input or approval.
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } needs you
@@ -3525,9 +3535,24 @@ chat-stop-waiting-agents-remote = { $count ->
 }
 # Status captions shown when the user stopped a lead mid-turn while sparing its launched agents.
 chat-agent-wait-paused = Paused
-chat-agent-wait-paused-both = Paused · { $finished } finished, { $working } working
-chat-agent-wait-paused-finished = Paused · { $finished } finished
-chat-agent-wait-paused-working = Paused · { $working } working
+# The paused lead's caption, e.g. "Opus 5.5 is paused".
+chat-agent-wait-lead-paused = { $model } is paused
+chat-agent-wait-stop-confirm-kept = Work so far is kept
+# On an agent row while "Stop N agents" is armed: Stop cannot end this one (a provider's own subagent or shell command), so it keeps running.
+chat-agent-wait-keeps-running = Keeps running
+chat-agent-wait-stopping = { $count ->
+    [one] Stopping 1 agent…
+   *[other] Stopping { $count } agents…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] 1 result waiting, { $working } still working
+   *[other] { $finished } results waiting, { $working } still working
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] 1 result waiting
+   *[other] { $finished } results waiting
+}
+chat-agent-wait-held-working = { $working } still working
 # Under the answer a chat waits after while provider-owned background work runs without enumerated task rows, e.g. "Antigravity continues when background work finishes".
 chat-background-work-wait-caption = { $model } continues when background work finishes
 chat-worked-for = Worked for { $duration }

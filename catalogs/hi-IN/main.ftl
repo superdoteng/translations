@@ -1331,6 +1331,13 @@ chat-agent-wait-caption =
         [one] इसके पूरा होने पर { $model } आगे बढ़ेगा
        *[other] इनके पूरा होने पर { $model } आगे बढ़ेगा
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $count } एजेंट के पूरा होने पर { $model } आगे बढ़ेगा
+   *[other] { $count } एजेंटों के पूरा होने पर { $model } आगे बढ़ेगा
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $count } रिपोर्ट आने पर { $model } आगे बढ़ेगा
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } को आपकी ज़रूरत है
    *[other] { $count } एजेंट को आपकी ज़रूरत है
@@ -1347,9 +1354,22 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = रुका हुआ
-chat-agent-wait-paused-both = रुका हुआ · { $finished } पूरे, { $working } चल रहे
-chat-agent-wait-paused-finished = रुका हुआ · { $finished } पूरे
-chat-agent-wait-paused-working = रुका हुआ · { $working } चल रहे
+chat-agent-wait-lead-paused = { $model } रुका हुआ है
+chat-agent-wait-stop-confirm-kept = अब तक का काम बना रहेगा
+chat-agent-wait-keeps-running = चलता रहेगा
+chat-agent-wait-stopping = { $count ->
+    [one] { $count } एजेंट रोका जा रहा है…
+   *[other] { $count } एजेंट रोके जा रहे हैं…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] { $finished } नतीजा इंतज़ार में, { $working } अभी चल रहे
+   *[other] { $finished } नतीजे इंतज़ार में, { $working } अभी चल रहे
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] { $finished } नतीजा इंतज़ार में
+   *[other] { $finished } नतीजे इंतज़ार में
+}
+chat-agent-wait-held-working = { $working } अभी चल रहे
 chat-background-work-wait-caption = बैकग्राउंड का काम पूरा होने पर { $model } आगे बढ़ेगा
 chat-worked-for = { $duration } तक काम किया
 chat-worked = काम किया

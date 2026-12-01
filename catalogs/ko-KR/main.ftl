@@ -2571,6 +2571,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 완료되면 { $model } 모델이 이어서 작업합니다
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] 에이전트 { $count }개가 완료되면 { $model } 모델이 이어서 작업합니다
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] 보고 { $count }건이 도착하면 { $model } 모델이 이어서 작업합니다
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } 에이전트가 응답을 기다립니다
    *[other] 에이전트 { $count }개가 응답을 기다립니다
@@ -2586,9 +2592,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 일시 중지됨
-chat-agent-wait-paused-both = 일시 중지됨 · { $finished }개 완료, { $working }개 작업 중
-chat-agent-wait-paused-finished = 일시 중지됨 · { $finished }개 완료
-chat-agent-wait-paused-working = 일시 중지됨 · { $working }개 작업 중
+chat-agent-wait-lead-paused = { $model } 모델 일시 중지됨
+chat-agent-wait-stop-confirm-kept = 지금까지의 작업은 유지됩니다
+chat-agent-wait-keeps-running = 계속 실행됨
+chat-agent-wait-stopping = { $count ->
+   *[other] 에이전트 { $count }개 중지 중…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] 결과 { $finished }개 대기 중, { $working }개 아직 작업 중
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] 결과 { $finished }개 대기 중
+}
+chat-agent-wait-held-working = { $working }개 아직 작업 중
 chat-background-work-wait-caption = 백그라운드 작업이 끝나면 { $model } 모델이 이어서 작업합니다
 chat-worked-for = { $duration } 동안 작업함
 chat-worked = 작업함

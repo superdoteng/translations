@@ -1342,6 +1342,18 @@ chat-agent-wait-caption =
         [many] { $model } продолжит, когда все завершатся
        *[other] { $model } продолжит, когда все завершатся
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } продолжит, когда завершится { $count } агент
+    [few] { $model } продолжит, когда завершатся { $count } агента
+    [many] { $model } продолжит, когда завершатся { $count } агентов
+   *[other] { $model } продолжит, когда завершатся { $count } агента
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } продолжит, когда придёт { $count } отчёт
+    [few] { $model } продолжит, когда придут { $count } отчёта
+    [many] { $model } продолжит, когда придут { $count } отчётов
+   *[other] { $model } продолжит, когда придут { $count } отчёта
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } ждёт вас
     [one] { $count } агент ждёт вас
@@ -1367,9 +1379,26 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Приостановлено
-chat-agent-wait-paused-both = Приостановлено · завершено: { $finished }, работают: { $working }
-chat-agent-wait-paused-finished = Приостановлено · завершено: { $finished }
-chat-agent-wait-paused-working = Приостановлено · работают: { $working }
+chat-agent-wait-lead-paused = { $model } на паузе
+chat-agent-wait-stop-confirm-kept = Сделанное сохранится
+chat-agent-wait-keeps-running = Продолжит работу
+chat-agent-wait-stopping = { $count ->
+    [one] Остановка { $count } агента…
+   *[other] Остановка { $count } агентов…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] { $finished } результат ждёт, { $working } ещё в работе
+    [few] { $finished } результата ждут, { $working } ещё в работе
+    [many] { $finished } результатов ждут, { $working } ещё в работе
+   *[other] { $finished } результата ждут, { $working } ещё в работе
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] { $finished } результат ждёт
+    [few] { $finished } результата ждут
+    [many] { $finished } результатов ждут
+   *[other] { $finished } результата ждут
+}
+chat-agent-wait-held-working = { $working } ещё в работе
 chat-background-work-wait-caption = { $model } продолжит, когда фоновая работа завершится
 chat-worked-for = Работал { $duration }
 chat-worked = Работал

@@ -1374,6 +1374,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 完成後 { $model } 會繼續
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count } 個代理程式完成後 { $model } 會繼續
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] 收到 { $count } 份報告後 { $model } 會繼續
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } 需要你處理
    *[other] { $count } 個代理程式需要你處理
@@ -1387,9 +1393,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 已暫停
-chat-agent-wait-paused-both = 已暫停 · { $finished } 個已完成，{ $working } 個進行中
-chat-agent-wait-paused-finished = 已暫停 · { $finished } 個已完成
-chat-agent-wait-paused-working = 已暫停 · { $working } 個進行中
+chat-agent-wait-lead-paused = { $model } 已暫停
+chat-agent-wait-stop-confirm-kept = 已完成的工作會保留
+chat-agent-wait-keeps-running = 繼續執行
+chat-agent-wait-stopping = { $count ->
+   *[other] 正在停止 { $count } 個代理程式…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } 個結果等待中，{ $working } 個仍在進行
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } 個結果等待中
+}
+chat-agent-wait-held-working = { $working } 個仍在進行
 chat-background-work-wait-caption = 背景工作完成後 { $model } 會繼續
 chat-worked-for = 工作了 { $duration }
 chat-worked = 已工作
