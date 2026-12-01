@@ -1329,6 +1329,12 @@ chat-agent-wait-caption =
         [one] { $model } sẽ tiếp tục khi nó hoàn tất
        *[other] { $model } sẽ tiếp tục khi chúng hoàn tất
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model } sẽ tiếp tục khi { $count } tác nhân hoàn tất
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model } sẽ tiếp tục khi nhận đủ { $count } báo cáo
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } cần bạn
    *[other] { $count } tác nhân cần bạn
@@ -1345,9 +1351,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Đã tạm dừng
-chat-agent-wait-paused-both = Đã tạm dừng · { $finished } đã xong, { $working } đang làm
-chat-agent-wait-paused-finished = Đã tạm dừng · { $finished } đã xong
-chat-agent-wait-paused-working = Đã tạm dừng · { $working } đang làm
+chat-agent-wait-lead-paused = { $model } đã tạm dừng
+chat-agent-wait-stop-confirm-kept = Phần việc đã làm vẫn được giữ lại
+chat-agent-wait-keeps-running = Vẫn tiếp tục chạy
+chat-agent-wait-stopping = { $count ->
+   *[other] Đang dừng { $count } tác nhân…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } kết quả đang chờ, { $working } vẫn đang làm
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } kết quả đang chờ
+}
+chat-agent-wait-held-working = { $working } vẫn đang làm
 chat-background-work-wait-caption = { $model } sẽ tiếp tục khi công việc nền hoàn tất
 chat-worked-for = Đã làm việc { $duration }
 chat-worked = Đã làm

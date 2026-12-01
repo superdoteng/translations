@@ -1356,6 +1356,16 @@ chat-agent-wait-caption =
         [one] [!! { $model } çôñţïñüëš ŵħëñ ïţ ƒïñïšħëš !!]
        *[other] [!! { $model } çôñţïñüëš ŵħëñ ţħëÿ ƒïñïšħ !!]
     }
+chat-agent-wait-counted-caption =
+    { $count ->
+        [one] [!! { $model } çôñţïñüëš ŵħëñ 1 àĝëñţ ƒïñïšħëš !!]
+       *[other] [!! { $model } çôñţïñüëš ŵħëñ { $count } àĝëñţš ƒïñïšħ !!]
+    }
+chat-agent-wait-reports-caption =
+    { $count ->
+        [one] [!! { $model } çôñţïñüëš ŵħëñ 1 ŕëþôŕţ àŕŕïṽëš !!]
+       *[other] [!! { $model } çôñţïñüëš ŵħëñ { $count } ŕëþôŕţš àŕŕïṽë !!]
+    }
 chat-agent-wait-needs-input =
     { $count ->
         [one] [!! { $agent } ñëëđš ÿôü !!]
@@ -1376,9 +1386,25 @@ chat-stop-waiting-agents-remote =
             }
     }
 chat-agent-wait-paused = [!! Þàüšëđ !!]
-chat-agent-wait-paused-both = [!! Þàüšëđ · { $finished } ƒïñïšħëđ, { $working } ŵôŕķïñĝ !!]
-chat-agent-wait-paused-finished = [!! Þàüšëđ · { $finished } ƒïñïšħëđ !!]
-chat-agent-wait-paused-working = [!! Þàüšëđ · { $working } ŵôŕķïñĝ !!]
+chat-agent-wait-lead-paused = [!! { $model } ïš þàüšëđ !!]
+chat-agent-wait-stop-confirm-kept = [!! Ŵôŕķ šô ƒàŕ ïš ķëþţ !!]
+chat-agent-wait-keeps-running = [!! Ķëëþš ŕüññïñĝ !!]
+chat-agent-wait-stopping =
+    { $count ->
+        [one] [!! Šţôþþïñĝ 1 àĝëñţ… !!]
+       *[other] [!! Šţôþþïñĝ { $count } àĝëñţš… !!]
+    }
+chat-agent-wait-held-both =
+    { $finished ->
+        [one] [!! 1 ŕëšüľţ ŵàïţïñĝ, { $working } šţïľľ ŵôŕķïñĝ !!]
+       *[other] [!! { $finished } ŕëšüľţš ŵàïţïñĝ, { $working } šţïľľ ŵôŕķïñĝ !!]
+    }
+chat-agent-wait-held-finished =
+    { $finished ->
+        [one] [!! 1 ŕëšüľţ ŵàïţïñĝ !!]
+       *[other] [!! { $finished } ŕëšüľţš ŵàïţïñĝ !!]
+    }
+chat-agent-wait-held-working = [!! { $working } šţïľľ ŵôŕķïñĝ !!]
 chat-background-work-wait-caption = [!! { $model } çôñţïñüëš ŵħëñ þàçķĝŕôüñđ ŵôŕķ ƒïñïšħëš !!]
 chat-worked-for = [!! Ŵôŕķëđ ƒôŕ { $duration } !!]
 chat-worked = [!! Ŵôŕķëđ !!]

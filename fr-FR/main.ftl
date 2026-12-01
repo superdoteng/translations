@@ -1333,6 +1333,14 @@ chat-agent-wait-caption =
         [one] { $model } reprend une fois la tâche terminée
        *[other] { $model } reprend une fois les tâches terminées
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } reprend quand { $count } agent aura terminé
+   *[other] { $model } reprend quand { $count } agents auront terminé
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } reprend à la réception de { $count } rapport
+   *[other] { $model } reprend à la réception de { $count } rapports
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } a besoin de vous
    *[other] { $count } agents ont besoin de vous
@@ -1349,9 +1357,22 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = En pause
-chat-agent-wait-paused-both = En pause · { $finished } terminés, { $working } en cours
-chat-agent-wait-paused-finished = En pause · { $finished } terminés
-chat-agent-wait-paused-working = En pause · { $working } en cours
+chat-agent-wait-lead-paused = { $model } est en pause
+chat-agent-wait-stop-confirm-kept = Le travail déjà fait est conservé
+chat-agent-wait-keeps-running = Continue de s’exécuter
+chat-agent-wait-stopping = { $count ->
+    [one] Arrêt de { $count } agent…
+   *[other] Arrêt de { $count } agents…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] { $finished } résultat en attente, { $working } encore en cours
+   *[other] { $finished } résultats en attente, { $working } encore en cours
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] { $finished } résultat en attente
+   *[other] { $finished } résultats en attente
+}
+chat-agent-wait-held-working = { $working } encore en cours
 chat-background-work-wait-caption = { $model } reprend une fois le travail en arrière-plan terminé
 chat-worked-for = A travaillé pendant { $duration }
 chat-worked = A travaillé

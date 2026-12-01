@@ -1374,6 +1374,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 完成后 { $model } 将继续
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count } 个智能体完成后 { $model } 将继续
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] 收到 { $count } 份报告后 { $model } 将继续
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } 需要你处理
    *[other] { $count } 个智能体需要你处理
@@ -1389,9 +1395,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 已暂停
-chat-agent-wait-paused-both = 已暂停 · { $finished } 个已完成，{ $working } 个工作中
-chat-agent-wait-paused-finished = 已暂停 · { $finished } 个已完成
-chat-agent-wait-paused-working = 已暂停 · { $working } 个工作中
+chat-agent-wait-lead-paused = { $model } 已暂停
+chat-agent-wait-stop-confirm-kept = 已完成的工作会保留
+chat-agent-wait-keeps-running = 继续运行
+chat-agent-wait-stopping = { $count ->
+   *[other] 正在停止 { $count } 个智能体…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } 个结果等待中，{ $working } 个仍在工作
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } 个结果等待中
+}
+chat-agent-wait-held-working = { $working } 个仍在工作
 chat-background-work-wait-caption = 后台工作完成后 { $model } 将继续
 chat-worked-for = 工作了 { $duration }
 chat-worked = 已工作

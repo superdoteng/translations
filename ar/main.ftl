@@ -1344,6 +1344,20 @@ chat-agent-wait-caption =
         [two] يتابع { $model } عندما ينتهيان
        *[other] يتابع { $model } عندما ينتهون
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] يتابع { $model } عندما ينتهي وكيل واحد
+    [two] يتابع { $model } عندما ينتهي وكيلان
+    [few] يتابع { $model } عندما ينتهي { $count } وكلاء
+    [many] يتابع { $model } عندما ينتهي { $count } وكيلًا
+   *[other] يتابع { $model } عندما ينتهي { $count } وكيل
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] يتابع { $model } عندما يصل تقرير واحد
+    [two] يتابع { $model } عندما يصل تقريران
+    [few] يتابع { $model } عندما تصل { $count } تقارير
+    [many] يتابع { $model } عندما يصل { $count } تقريرًا
+   *[other] يتابع { $model } عندما يصل { $count } تقرير
+}
 chat-agent-wait-needs-input = { $count ->
     [zero] لا وكلاء يحتاجون إليك
     [one] { $agent } يحتاج إليك
@@ -1373,9 +1387,31 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = متوقف مؤقتًا
-chat-agent-wait-paused-both = متوقف مؤقتًا · المنتهية: { $finished }، قيد العمل: { $working }
-chat-agent-wait-paused-finished = متوقف مؤقتًا · المنتهية: { $finished }
-chat-agent-wait-paused-working = متوقف مؤقتًا · قيد العمل: { $working }
+chat-agent-wait-lead-paused = { $model } متوقف مؤقتًا
+chat-agent-wait-stop-confirm-kept = يُحتفظ بالعمل المنجز حتى الآن
+chat-agent-wait-keeps-running = يستمر في العمل
+chat-agent-wait-stopping = { $count ->
+    [one] جارٍ إيقاف وكيل واحد…
+    [two] جارٍ إيقاف وكيلين…
+    [few] جارٍ إيقاف { $count } وكلاء…
+    [many] جارٍ إيقاف { $count } وكيلًا…
+   *[other] جارٍ إيقاف { $count } وكيل…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] نتيجة واحدة في الانتظار، { $working } قيد العمل
+    [two] نتيجتان في الانتظار، { $working } قيد العمل
+    [few] { $finished } نتائج في الانتظار، { $working } قيد العمل
+    [many] { $finished } نتيجةً في الانتظار، { $working } قيد العمل
+   *[other] { $finished } نتيجة في الانتظار، { $working } قيد العمل
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] نتيجة واحدة في الانتظار
+    [two] نتيجتان في الانتظار
+    [few] { $finished } نتائج في الانتظار
+    [many] { $finished } نتيجةً في الانتظار
+   *[other] { $finished } نتيجة في الانتظار
+}
+chat-agent-wait-held-working = { $working } قيد العمل
 chat-background-work-wait-caption = يتابع { $model } عند انتهاء العمل في الخلفية
 chat-worked-for = عمل لمدة { $duration }
 chat-worked = عمل
