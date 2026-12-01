@@ -1625,6 +1625,10 @@ focus-action-settle-all = 全部移出
 focus-action-add-to-workbench = 加入工作台
 focus-action-mark-done-in-workbench = 從工作台移出
 focus-action-restore = 還原到工作台
+focus-action-stop-agents = { $count ->
+    [one] 停止
+   *[other] 停止 { $count } 個代理
+}
 focus-notice-chat-added = 已將聊天加入工作台
 focus-notice-worktree-added = 已將工作樹加入工作台
 focus-notice-chat-removed = 已從工作台移除聊天
@@ -3262,7 +3266,7 @@ hover-card-no-review-request =
         [gitlab] 沒有合併請求
        *[other] 沒有提取要求
     }
-hover-card-checks-running = 檢查執行中，已通過 { $passed }/{ $total }
+hover-card-checks-running = 檢查執行中，{ $total } 項中 { $passed } 項通過
 hover-card-more-running = 另外 { $count } 個正在執行
 hover-card-stopping = 正在停止
 hover-card-main-checkout = 主要簽出

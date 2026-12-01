@@ -1643,6 +1643,12 @@ focus-action-settle-all = Скрыть всё
 focus-action-add-to-workbench = Добавить на Верстак
 focus-action-mark-done-in-workbench = Скрыть с Верстака
 focus-action-restore = Вернуть на Верстак
+focus-action-stop-agents = { $count ->
+    [one] Остановить
+    [few] Остановить { $count } агента
+    [many] Остановить { $count } агентов
+   *[other] Остановить { $count } агентов
+}
 focus-notice-chat-added = Чат добавлен на Верстак
 focus-notice-worktree-added = Рабочее дерево добавлено на Верстак
 focus-notice-chat-removed = Чат убран с Верстака
@@ -2951,7 +2957,7 @@ checks-summary-failing = { $failing } { $total } проверок не удаё�
 checks-summary-action-required = { $required } необходимых действий, { $completed } проверок выполнен
 checks-summary-passing-with-skipped = Все проверки проходят ({ $skipped } пропущены)
 checks-summary-all-passing = Все проверки проходят
-checks-summary-passing = { $passing } { $total } чеков проходят
+checks-summary-passing = Пройдено проверок: { $passing } из { $total }
 palette-search-commands = Ищите команды...
 palette-search-anything = Ищи что-нибудь...
 palette-search-worktrees = Ищите рабочие деревья...
@@ -3362,7 +3368,7 @@ hover-card-no-review-request =
         [gitlab] Нет запроса на слияние
        *[other] Нет pull request
     }
-hover-card-checks-running = Идут проверки: { $passed } из { $total }
+hover-card-checks-running = Идут проверки, пройдено { $passed } из { $total }
 hover-card-more-running = Запущено ещё: { $count }
 hover-card-stopping = Остановка
 hover-card-main-checkout = Основная рабочая копия

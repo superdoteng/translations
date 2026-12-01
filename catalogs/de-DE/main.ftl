@@ -1605,6 +1605,10 @@ focus-action-settle-all = Alle verwerfen
 focus-action-add-to-workbench = Zur Workbench hinzufügen
 focus-action-mark-done-in-workbench = In der Workbench verwerfen
 focus-action-restore = In der Workbench wiederherstellen
+focus-action-stop-agents = { $count ->
+    [one] Stopp
+   *[other] { $count } Agenten stoppen
+}
 focus-notice-chat-added = Chat zur Workbench hinzugefügt
 focus-notice-worktree-added = Worktree zur Workbench hinzugefügt
 focus-notice-chat-removed = Chat aus der Workbench entfernt
@@ -2897,7 +2901,7 @@ checks-summary-failing = { $failing } { $total } Prüfungen scheitern
 checks-summary-action-required = { $required } erforderlichen Aktionen, { $completed } Prüfungen abgeschlossen
 checks-summary-passing-with-skipped = Alle Prüfungen bestehen ({ $skipped } übersprungen)
 checks-summary-all-passing = Alle Prüfungen bestehen
-checks-summary-passing = { $passing } { $total } Schecks bestehen
+checks-summary-passing = { $passing } von { $total } Checks bestanden
 palette-search-commands = Suche nach Befehlen...
 palette-search-anything = Suche nach irgendetwas...
 palette-search-worktrees = Suche nach Arbeitsbäumen...
@@ -3300,7 +3304,7 @@ hover-card-no-review-request =
         [gitlab] Kein Merge Request
        *[other] Kein Pull Request
     }
-hover-card-checks-running = Prüfungen laufen, { $passed } von { $total }
+hover-card-checks-running = Checks laufen, { $passed } von { $total } bestanden
 hover-card-more-running = { $count ->
     [one] { $count } weiterer läuft
    *[other] { $count } weitere laufen

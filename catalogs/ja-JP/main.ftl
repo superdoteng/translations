@@ -2637,6 +2637,10 @@ focus-action-settle-all = すべて外す
 focus-action-add-to-workbench = ワークベンチに追加
 focus-action-mark-done-in-workbench = ワークベンチから外す
 focus-action-restore = ワークベンチに戻す
+focus-action-stop-agents = { $count ->
+    [one] 停止
+   *[other] { $count } 個のエージェントを停止
+}
 focus-notice-chat-added = チャットをワークベンチに追加しました
 focus-notice-worktree-added = ワークツリーをワークベンチに追加しました
 focus-notice-chat-removed = チャットをワークベンチから削除しました
@@ -3356,7 +3360,7 @@ hover-card-no-review-request =
         [gitlab] マージリクエストなし
        *[other] プルリクエストなし
     }
-hover-card-checks-running = チェック実行中（{ $passed }/{ $total }）
+hover-card-checks-running = チェック実行中（{ $total } 件中 { $passed } 件成功）
 hover-card-more-running = ほか { $count } 件が実行中
 hover-card-stopping = 停止中
 hover-card-main-checkout = メインチェックアウト

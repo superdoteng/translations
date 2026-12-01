@@ -1606,6 +1606,10 @@ focus-action-settle-all = Dispensar tudo
 focus-action-add-to-workbench = Adicionar à Bancada
 focus-action-mark-done-in-workbench = Dispensar da Bancada
 focus-action-restore = Restaurar na Bancada
+focus-action-stop-agents = { $count ->
+    [one] Parar
+   *[other] Parar { $count } agentes
+}
 focus-notice-chat-added = Chat adicionado à Bancada
 focus-notice-worktree-added = Worktree adicionada à Bancada
 focus-notice-chat-removed = Chat removido da Bancada
@@ -2898,7 +2902,7 @@ checks-summary-failing = { $failing } de cheques { $total } falhando
 checks-summary-action-required = { $required } ações necessárias, { $completed } verificações concluídas
 checks-summary-passing-with-skipped = Todas as verificações passando ({ $skipped } puladas)
 checks-summary-all-passing = Todos os cheques passando
-checks-summary-passing = { $passing } de { $total } cheques passando
+checks-summary-passing = { $passing } de { $total } verificações aprovadas
 palette-search-commands = Procurar por comandos...
 palette-search-anything = Procure por qualquer coisa...
 palette-search-worktrees = Procure por árvores de trabalho...
@@ -3301,7 +3305,7 @@ hover-card-no-review-request =
         [gitlab] Nenhum merge request
        *[other] Nenhum pull request
     }
-hover-card-checks-running = Verificações em andamento, { $passed } de { $total }
+hover-card-checks-running = Verificações em andamento, { $passed } de { $total } aprovadas
 hover-card-more-running = Mais { $count } em execução
 hover-card-stopping = Parando
 hover-card-main-checkout = Checkout principal

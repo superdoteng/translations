@@ -1597,6 +1597,10 @@ focus-action-settle-all = সব খারিজ করুন
 focus-action-add-to-workbench = ওয়ার্কবেঞ্চে যোগ করুন
 focus-action-mark-done-in-workbench = ওয়ার্কবেঞ্চ থেকে খারিজ করুন
 focus-action-restore = ওয়ার্কবেঞ্চে ফিরিয়ে আনুন
+focus-action-stop-agents = { $count ->
+    [one] থামান
+   *[other] { $count }টি এজেন্ট থামান
+}
 focus-notice-chat-added = চ্যাট ওয়ার্কবেঞ্চে যোগ করা হয়েছে
 focus-notice-worktree-added = ওয়ার্কট্রি ওয়ার্কবেঞ্চে যোগ করা হয়েছে
 focus-notice-chat-removed = চ্যাট ওয়ার্কবেঞ্চ থেকে সরানো হয়েছে
@@ -2857,7 +2861,7 @@ checks-summary-failing = { $total } চেকের { $failing } ব্যর্
 checks-summary-action-required = { $required } ক্রিয়াকলাপের প্রয়োজন হয়, { $completed } পরীক্ষাগুলি সম্পূর্ণ হয়
 checks-summary-passing-with-skipped = সমস্ত চেক পাস করা হয়েছে ({ $skipped } এড়িয়ে গেছে)
 checks-summary-all-passing = সমস্ত চেক পাস
-checks-summary-passing = { $passing } { $total } চেক পাস
+checks-summary-passing = { $total }টির মধ্যে { $passing }টি চেক পাস করেছে
 palette-search-commands = আদেশগুলি অনুসন্ধান করুন...
 palette-search-anything = যেকোনো কিছু অনুসন্ধান করুন...
 palette-search-worktrees = ওয়ার্কট্রি অনুসন্ধান করুন...
@@ -3244,7 +3248,7 @@ hover-card-no-review-request =
         [gitlab] কোনো মার্জ অনুরোধ নেই
        *[other] কোনো পুল অনুরোধ নেই
     }
-hover-card-checks-running = চেক চলছে, { $total }টির মধ্যে { $passed }টি
+hover-card-checks-running = চেক চলছে, { $total }টির মধ্যে { $passed }টি পাস করেছে
 hover-card-more-running = আরও { $count }টি চলছে
 hover-card-stopping = থামছে
 hover-card-main-checkout = মূল চেকআউট
