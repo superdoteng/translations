@@ -1331,6 +1331,16 @@ chat-agent-wait-caption =
         [one] { $model } ימשיך כשהסוכן יסיים
        *[other] { $model } ימשיך כשהסוכנים יסיימו
     }
+chat-agent-wait-counted-caption = { $count ->
+    [one] { $model } ימשיך כשיסיים סוכן אחד
+    [two] { $model } ימשיך כשיסיימו שני סוכנים
+   *[other] { $model } ימשיך כשיסיימו { $count } סוכנים
+}
+chat-agent-wait-reports-caption = { $count ->
+    [one] { $model } ימשיך כשיגיע דוח אחד
+    [two] { $model } ימשיך כשיגיעו שני דוחות
+   *[other] { $model } ימשיך כשיגיעו { $count } דוחות
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } צריך אותך
     [two] { $count } סוכנים צריכים אותך
@@ -1350,9 +1360,28 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = מושהה
-chat-agent-wait-paused-both = מושהה · { $finished } הסתיימו, { $working } עובדים
-chat-agent-wait-paused-finished = מושהה · { $finished } הסתיימו
-chat-agent-wait-paused-working = מושהה · { $working } עובדים
+chat-agent-wait-lead-paused = { $model } מושהה
+chat-agent-wait-stop-confirm-kept = העבודה שנעשתה עד כה נשמרת
+chat-agent-wait-keeps-running = ממשיך לרוץ
+chat-agent-wait-stopping = { $count ->
+    [one] עוצר סוכן אחד…
+    [two] עוצר שני סוכנים…
+   *[other] עוצר { $count } סוכנים…
+}
+chat-agent-wait-held-both = { $finished ->
+    [one] תוצאה אחת ממתינה, { $working } עדיין עובדים
+    [two] שתי תוצאות ממתינות, { $working } עדיין עובדים
+   *[other] { $finished } תוצאות ממתינות, { $working } עדיין עובדים
+}
+chat-agent-wait-held-finished = { $finished ->
+    [one] תוצאה אחת ממתינה
+    [two] שתי תוצאות ממתינות
+   *[other] { $finished } תוצאות ממתינות
+}
+chat-agent-wait-held-working = { $working ->
+    [one] { $working } עדיין עובד
+   *[other] { $working } עדיין עובדים
+}
 chat-background-work-wait-caption = { $model } ימשיך כשהעבודה ברקע תסתיים
 chat-worked-for = עבד במשך { $duration }
 chat-worked = עבד

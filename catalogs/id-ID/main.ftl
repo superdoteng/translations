@@ -1329,6 +1329,12 @@ chat-agent-wait-caption =
         [one] { $model } melanjutkan setelah selesai
        *[other] { $model } melanjutkan setelah semuanya selesai
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model } melanjutkan setelah { $count } agen selesai
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model } melanjutkan setelah { $count } laporan masuk
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } membutuhkan Anda
    *[other] { $count } agen membutuhkan Anda
@@ -1344,9 +1350,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Dijeda
-chat-agent-wait-paused-both = Dijeda · { $finished } selesai, { $working } bekerja
-chat-agent-wait-paused-finished = Dijeda · { $finished } selesai
-chat-agent-wait-paused-working = Dijeda · { $working } bekerja
+chat-agent-wait-lead-paused = { $model } dijeda
+chat-agent-wait-stop-confirm-kept = Pekerjaan sejauh ini tetap disimpan
+chat-agent-wait-keeps-running = Tetap berjalan
+chat-agent-wait-stopping = { $count ->
+   *[other] Menghentikan { $count } agen…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } hasil menunggu, { $working } masih bekerja
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } hasil menunggu
+}
+chat-agent-wait-held-working = { $working } masih bekerja
 chat-background-work-wait-caption = { $model } melanjutkan setelah pekerjaan latar belakang selesai
 chat-worked-for = Bekerja selama { $duration }
 chat-worked = Bekerja

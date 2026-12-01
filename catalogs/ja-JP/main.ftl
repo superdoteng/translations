@@ -2330,6 +2330,12 @@ chat-agent-wait-caption =
     { $count ->
        *[other] 完了すると { $model } が続行します
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count } 個のエージェントが完了すると { $model } が続行します
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $count } 件のレポートが届くと { $model } が続行します
+}
 chat-agent-wait-needs-input = { $count ->
     [1] { $agent } があなたの対応を待っています
    *[other] { $count } 個のエージェントがあなたの対応を待っています
@@ -2345,9 +2351,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = 一時停止中
-chat-agent-wait-paused-both = 一時停止中 · { $finished } 個完了、{ $working } 個作業中
-chat-agent-wait-paused-finished = 一時停止中 · { $finished } 個完了
-chat-agent-wait-paused-working = 一時停止中 · { $working } 個作業中
+chat-agent-wait-lead-paused = { $model } は一時停止中
+chat-agent-wait-stop-confirm-kept = これまでの作業は保持されます
+chat-agent-wait-keeps-running = 実行を継続
+chat-agent-wait-stopping = { $count ->
+   *[other] { $count } 個のエージェントを停止中…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } 件の結果が待機中、{ $working } 個がまだ作業中
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } 件の結果が待機中
+}
+chat-agent-wait-held-working = { $working } 個がまだ作業中
 chat-background-work-wait-caption = バックグラウンドの作業が完了すると { $model } が続行します
 chat-worked-for = 作業時間：{ $duration }
 chat-worked = 作業済み

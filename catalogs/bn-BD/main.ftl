@@ -1332,6 +1332,12 @@ chat-agent-wait-caption =
         [one] এটি শেষ হলে { $model } চালিয়ে যাবে
        *[other] এগুলো শেষ হলে { $model } চালিয়ে যাবে
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $count }টি এজেন্ট শেষ হলে { $model } চালিয়ে যাবে
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $count }টি রিপোর্ট এলে { $model } চালিয়ে যাবে
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent }-এর আপনাকে দরকার
    *[other] { $count }টি এজেন্টের আপনাকে দরকার
@@ -1348,9 +1354,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = বিরতিতে
-chat-agent-wait-paused-both = বিরতিতে · { $finished }টি শেষ, { $working }টি চলছে
-chat-agent-wait-paused-finished = বিরতিতে · { $finished }টি শেষ
-chat-agent-wait-paused-working = বিরতিতে · { $working }টি চলছে
+chat-agent-wait-lead-paused = { $model } বিরতিতে আছে
+chat-agent-wait-stop-confirm-kept = এ পর্যন্ত করা কাজ থেকে যাবে
+chat-agent-wait-keeps-running = চলতেই থাকবে
+chat-agent-wait-stopping = { $count ->
+   *[other] { $count }টি এজেন্ট থামানো হচ্ছে…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished }টি ফলাফল অপেক্ষায়, { $working }টি এখনও চলছে
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished }টি ফলাফল অপেক্ষায়
+}
+chat-agent-wait-held-working = { $working }টি এখনও চলছে
 chat-background-work-wait-caption = ব্যাকগ্রাউন্ডের কাজ শেষ হলে { $model } চালিয়ে যাবে
 chat-worked-for = কাজ করেছে { $duration }
 chat-worked = কাজ করেছে

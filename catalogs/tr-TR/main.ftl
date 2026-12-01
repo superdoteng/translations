@@ -1331,6 +1331,12 @@ chat-agent-wait-caption =
         [one] { $model }, iş bittiğinde devam edecek
        *[other] { $model }, hepsi bittiğinde devam edecek
     }
+chat-agent-wait-counted-caption = { $count ->
+   *[other] { $model }, { $count } ajan işini bitirdiğinde devam edecek
+}
+chat-agent-wait-reports-caption = { $count ->
+   *[other] { $model }, { $count } rapor geldiğinde devam edecek
+}
 chat-agent-wait-needs-input = { $count ->
     [one] { $agent } sizi bekliyor
    *[other] { $count } ajan sizi bekliyor
@@ -1347,9 +1353,19 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Duraklatıldı
-chat-agent-wait-paused-both = Duraklatıldı · { $finished } tamamlandı, { $working } çalışıyor
-chat-agent-wait-paused-finished = Duraklatıldı · { $finished } tamamlandı
-chat-agent-wait-paused-working = Duraklatıldı · { $working } çalışıyor
+chat-agent-wait-lead-paused = { $model } duraklatıldı
+chat-agent-wait-stop-confirm-kept = Şimdiye kadar yapılan iş korunur
+chat-agent-wait-keeps-running = Çalışmaya devam eder
+chat-agent-wait-stopping = { $count ->
+   *[other] { $count } ajan durduruluyor…
+}
+chat-agent-wait-held-both = { $finished ->
+   *[other] { $finished } sonuç bekliyor, { $working } hâlâ çalışıyor
+}
+chat-agent-wait-held-finished = { $finished ->
+   *[other] { $finished } sonuç bekliyor
+}
+chat-agent-wait-held-working = { $working } hâlâ çalışıyor
 chat-background-work-wait-caption = { $model }, arka plan işi bitince devam edecek
 chat-worked-for = { $duration } çalıştı
 chat-worked = Çalıştı
