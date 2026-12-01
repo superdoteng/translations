@@ -1446,6 +1446,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = 已暫停
 chat-agent-wait-lead-paused = { $model } 已暫停
 chat-agent-wait-stop-confirm-kept = 已完成的工作會保留
+chat-agent-wait-stop-confirm-lead = { $model } 不會繼續
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count } 個未在此處列出
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count } 個在其他工作樹中
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] 無法停止 { $count } 個代理程式
+}
+chat-agent-wait-stop-mark-tooltip = 確認後停止
 chat-agent-wait-keeps-running = 繼續執行
 chat-agent-wait-stopping = { $count ->
    *[other] 正在停止 { $count } 個代理程式…
@@ -1723,6 +1734,9 @@ toast-no-managed-directory = 找不到受管理目錄。
 toast-no-workspace-repositories = 找不到工作區儲存庫。
 toast-pull-child-worktree-not-found = 找不到子工作樹。
 toast-no-new-repositories = 未發現新的儲存庫。
+toast-shared-folder-not-git-title = 不是 Git 儲存庫
+toast-shared-folder-not-git-message = { $path } 中沒有 Git 儲存庫。共用上下文工作區需要 Git 儲存庫或包含 Git 儲存庫的資料夾。請先在其中執行「git init」，或將其作為專案加入個別專案工作區。
+toast-shared-folder-scan-failed = 無法在 { $path } 中尋找 Git 儲存庫：{ $error }
 toast-project-already-in-workspace = 專案已經在這個工作區裡了。
 toast-project-already-added = 專案已新增
 toast-remove-project-before-cloning = 再次複製前，請先從應用程式中移除現有專案。

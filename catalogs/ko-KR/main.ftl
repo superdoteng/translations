@@ -2645,6 +2645,17 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = 일시 중지됨
 chat-agent-wait-lead-paused = { $model } 모델 일시 중지됨
 chat-agent-wait-stop-confirm-kept = 지금까지의 작업은 유지됩니다
+chat-agent-wait-stop-confirm-lead = { $model } 모델은 이어서 작업하지 않습니다
+chat-agent-wait-stop-not-listed = { $count ->
+   *[other] { $count }개는 여기에 표시되지 않음
+}
+chat-agent-wait-stop-remote = { $count ->
+   *[other] { $count }개는 다른 워크트리에 있음
+}
+chat-agent-wait-stop-failed = { $count ->
+   *[other] 에이전트 { $count }개를 중지하지 못함
+}
+chat-agent-wait-stop-mark-tooltip = 확인하면 중지됨
 chat-agent-wait-keeps-running = 계속 실행됨
 chat-agent-wait-stopping = { $count ->
    *[other] 에이전트 { $count }개 중지 중…
@@ -2990,6 +3001,9 @@ toast-no-managed-directory = 관리되는 디렉터리를 찾을 수 없습니�
 toast-no-workspace-repositories = 워크스페이스 저장소를 찾을 수 없습니다.
 toast-pull-child-worktree-not-found = 하위 워크트리를 찾을 수 없습니다.
 toast-no-new-repositories = 새 저장소를 찾지 못했습니다.
+toast-shared-folder-not-git-title = Git 저장소가 아님
+toast-shared-folder-not-git-message = { $path }에는 Git 저장소가 없습니다. 공유 컨텍스트 워크스페이스에는 Git 저장소나 Git 저장소가 들어 있는 폴더가 필요합니다. 먼저 이 폴더에서 “git init”을 실행하거나, 개별 프로젝트 워크스페이스에 프로젝트로 추가하세요.
+toast-shared-folder-scan-failed = { $path }에서 Git 저장소를 검색하지 못했습니다: { $error }
 toast-project-already-in-workspace = 프로젝트가 이미 이 워크스페이스에 있습니다.
 toast-project-already-added = 이미 추가된 프로젝트
 toast-remove-project-before-cloning = 다시 클론하려면 기존 프로젝트를 먼저 제거하세요.

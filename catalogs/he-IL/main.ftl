@@ -1421,6 +1421,23 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = מושהה
 chat-agent-wait-lead-paused = { $model } מושהה
 chat-agent-wait-stop-confirm-kept = העבודה שנעשתה עד כה נשמרת
+chat-agent-wait-stop-confirm-lead = { $model } לא ימשיך
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] אחד לא מוצג כאן
+    [two] שניים לא מוצגים כאן
+   *[other] { $count } לא מוצגים כאן
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] אחד בעץ עבודה אחר
+    [two] שניים בעצי עבודה אחרים
+   *[other] { $count } בעצי עבודה אחרים
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] לא ניתן לעצור סוכן אחד
+    [two] לא ניתן לעצור שני סוכנים
+   *[other] לא ניתן לעצור { $count } סוכנים
+}
+chat-agent-wait-stop-mark-tooltip = ייעצר לאחר האישור
 chat-agent-wait-keeps-running = ממשיך לרוץ
 chat-agent-wait-stopping = { $count ->
     [one] עוצר סוכן אחד…
@@ -1706,6 +1723,9 @@ toast-no-managed-directory = לא נמצאה תיקייה מנוהלת.
 toast-no-workspace-repositories = לא נמצאו מאגרי סביבת עבודה.
 toast-pull-child-worktree-not-found = עץ עבודה לילדים לא נמצא.
 toast-no-new-repositories = לא נמצאו מאגרים חדשים.
+toast-shared-folder-not-git-title = לא מאגר Git
+toast-shared-folder-not-git-message = ב-{ $path } אין מאגר Git. סביבות עבודה של הקשר משותף צריכות מאגרי Git או תיקייה שמכילה אותם. יש להריץ בה קודם „git init”, או להוסיף אותה כפרויקט לסביבת עבודה של פרויקטים בודדים.
+toast-shared-folder-scan-failed = לא ניתן לחפש מאגרי Git ב-{ $path }: { $error }
 toast-project-already-in-workspace = הפרויקט כבר נמצא במרחב העבודה הזה.
 toast-project-already-added = הפרויקט כבר נוסף
 toast-remove-project-before-cloning = הסר את הפרויקט הקיים במפורש לפני שכפול שוב.

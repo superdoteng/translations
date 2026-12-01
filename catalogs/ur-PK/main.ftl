@@ -1412,6 +1412,20 @@ chat-stop-waiting-agents-remote = { $count ->
 chat-agent-wait-paused = موقوف
 chat-agent-wait-lead-paused = { $model } موقوف ہے
 chat-agent-wait-stop-confirm-kept = اب تک کا کام محفوظ رہے گا
+chat-agent-wait-stop-confirm-lead = { $model } جاری نہیں رکھے گا
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] 1 یہاں درج نہیں
+   *[other] { $count } یہاں درج نہیں
+}
+chat-agent-wait-stop-remote = { $count ->
+    [one] 1 دوسرے ورک ٹری میں
+   *[other] { $count } دوسرے ورک ٹریز میں
+}
+chat-agent-wait-stop-failed = { $count ->
+    [one] 1 ایجنٹ کو روکا نہیں جا سکا
+   *[other] { $count } ایجنٹس کو روکا نہیں جا سکا
+}
+chat-agent-wait-stop-mark-tooltip = تصدیق کرنے پر رک جائے گا
 chat-agent-wait-keeps-running = چلتا رہے گا
 chat-agent-wait-stopping = { $count ->
     [one] 1 ایجنٹ روکا جا رہا ہے…
@@ -1692,6 +1706,9 @@ toast-no-managed-directory = کوئی منظم ڈائریکٹری نہیں مل�
 toast-no-workspace-repositories = کوئی ورک اسپیس ریپوزٹری نہیں ملی۔
 toast-pull-child-worktree-not-found = چائلڈ ورک ٹری نہیں ملا۔
 toast-no-new-repositories = کوئی نیا ذخیرہ نہیں ملا۔
+toast-shared-folder-not-git-title = Git ریپوزٹری نہیں
+toast-shared-folder-not-git-message = { $path } میں کوئی Git ریپوزٹری نہیں ہے۔ مشترکہ سیاق و سباق ورک اسپیسز کو Git ریپوزٹریز یا ایسے فولڈر کی ضرورت ہوتی ہے جس میں وہ موجود ہوں۔ پہلے اس میں “git init” چلائیں، یا اسے انفرادی منصوبے ورک اسپیس میں بطور پروجیکٹ شامل کریں۔
+toast-shared-folder-scan-failed = { $path } میں Git ریپوزٹریز تلاش نہیں کی جا سکیں: { $error }
 toast-project-already-in-workspace = پروجیکٹ پہلے ہی اس ورک اسپیس میں موجود ہے۔
 toast-project-already-added = پروجیکٹ پہلے ہی شامل کر دیا گیا ہے
 toast-remove-project-before-cloning = موجودہ پروجیکٹ کو دوبارہ کلون کرنے سے پہلے واضح طور پر ہٹا دیں۔
