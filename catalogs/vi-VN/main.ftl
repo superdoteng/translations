@@ -166,6 +166,57 @@ browser-start-this-worktree = Cây làm việc này
 browser-start-pull-request = Yêu cầu kéo
 browser-start-merge-request = Yêu cầu hợp nhất
 browser-start-repository = Kho mã
+browser-import-signins = Nhập phiên đăng nhập…
+browser-import-signins-for = Nhập phiên đăng nhập cho { $site }…
+browser-import-title = Nhập phiên đăng nhập
+browser-import-lede = Sao chép cookie một lần từ trình duyệt khác. Một số trang web sẽ yêu cầu bạn đăng nhập lại.
+browser-import-finding = Đang tìm trình duyệt…
+browser-import-no-browsers = Không tìm thấy trình duyệt nào để nhập trên máy Mac này.
+browser-import-last-used = Dùng gần nhất
+browser-import-not-supported = Chưa được hỗ trợ. Hãy đăng nhập trực tiếp tại đây.
+browser-import-key-unknown = Chưa thể đọc khóa cookie của trình duyệt này. Hãy đăng nhập trực tiếp tại đây.
+browser-import-list-failed = Không thể đọc cookie của { $browser }. Hãy đóng { $browser } rồi thử lại.
+browser-import-nothing = Không trang web nào trong số này đọc được đầy đủ từ { $browser }, nên không có gì thay đổi.
+browser-import-store-failed = Trình duyệt tích hợp không thể nhận cookie từ { $browser }, nên không có gì thay đổi.
+browser-import-replace-note = Cookie đã lưu ở đây cho các trang web này sẽ bị thay thế.
+browser-import-record-failed = Không thể ghi lại lần nhập, nên chưa có gì được nhập từ { $browser }.
+browser-import-store-timeout = Trình duyệt tích hợp chưa xác nhận lần nhập từ { $browser }. Hãy thử lại.
+browser-import-search-sites = Tìm trang web
+browser-import-reading = Đang đọc { $browser }…
+browser-import-no-sites = Không có trang web phù hợp
+browser-import-replaces = Thay thế cookie đã lưu ở đây
+browser-import-google = Đăng nhập Google tại đây
+browser-import-select-all = Chọn tất cả
+browser-import-sites = { $count ->
+   *[other] Nhập { $count } trang web
+}
+browser-import-prime-title = macOS có thể hỏi mật khẩu của bạn
+browser-import-prime-body = { $browser } mã hóa cookie của mình. Để đọc chúng một lần, macOS có thể hỏi liệu super.engineering có được dùng khóa của { $browser } trong chuỗi khóa của bạn hay không. Hãy nhập mật khẩu máy Mac và chọn Cho phép. Không có gì rời khỏi máy Mac này.
+browser-import-agents = { $count ->
+   *[other] Tác nhân có thể điều khiển trình duyệt trong { $count } không gian làm việc. Chúng sẽ dùng được các phiên đăng nhập này, tác nhân trong bất kỳ không gian làm việc nào bạn cho phép sau này cũng vậy.
+}
+browser-import-one-time = Sao chép một lần. Đăng xuất ở đây cũng có thể đăng xuất bạn khỏi { $browser }.
+browser-import-back-label = Quay lại
+browser-import-continue = Tiếp tục
+browser-import-importing = Đang nhập từ { $browser }…
+browser-import-denied = Khóa của { $browser } không được chia sẻ, nên chưa có gì được nhập.
+browser-import-key-missing = { $browser } chưa có khóa cookie. Hãy mở { $browser } một lần rồi thử lại.
+browser-import-failed = Không thể đọc cookie của { $browser }, nên chưa có gì được nhập.
+browser-import-try-again = Thử lại
+browser-import-close = Đóng
+browser-import-done = { $count ->
+   *[other] Đã nhập cookie cho { $count } trang web từ { $browser }
+}
+browser-import-done-detail = Không thể đọc một số cookie. Các trang web đó có thể yêu cầu bạn đăng nhập.
+browser-import-done-skipped = { $count ->
+   *[other] { $count } trang web không đọc được đầy đủ và được giữ nguyên.
+}
+browser-import-reload = Tải lại
+browser-import-offer-title = Mang phiên đăng nhập từ { $browser } sang
+browser-import-offer-title-any = Mang phiên đăng nhập từ trình duyệt khác sang
+browser-import-offer-body = Sao chép cookie một lần, rồi chọn trang web.
+browser-import-offer-button = Nhập…
+browser-import-offer-dismiss = Không hiển thị lại
 browser-nothing-title = { $host } chưa chạy
 browser-nothing-lede = Trang này sẽ mở ở đây khi máy chủ khởi động.
 browser-nothing-starting = Trang này sẽ mở khi sẵn sàng.
@@ -5096,12 +5147,20 @@ settings-search-section-links = Liên kết
 settings-section-tabs = Tab
 settings-search-section-tabs = Tab
 settings-section-agent-control = Điều khiển tác nhân
+settings-section-imported-sign-ins = Phiên đăng nhập đã nhập
 settings-search-section-agent-control = Điều khiển tác nhân
 settings-section-usage-meter = Đồng hồ đo mức sử dụng
 settings-search-section-usage-meter = Đồng hồ đo mức sử dụng
 settings-browser-agent-control-intro = Hầu hết các lệnh se browser chỉ đọc hoạt động mà không cần phê duyệt, trừ việc đọc cookie và nội dung phản hồi mạng. Bật cho một không gian làm việc sẽ cấp cho tác nhân quyền thường trực để nhấp, nhập, điều hướng, chạy script và đọc cookie trong các tab trình duyệt của không gian làm việc đó cho đến khi bị thu hồi.
 settings-browser-agent-control-empty = Chưa có không gian làm việc nào.
 settings-browser-agent-control-workspace-description = Cho phép tác nhân điều khiển các tab trình duyệt trong { $workspace }.
+settings-browser-imported-description = Các trang web có cookie bạn đã sao chép từ trình duyệt khác. Gỡ bỏ sẽ đăng xuất bạn khỏi trang web đó tại đây. Để nhập, hãy chọn Nhập phiên đăng nhập… từ menu ⋯ trong một tab trình duyệt.
+settings-browser-imported-empty = Chưa nhập gì.
+settings-browser-imported-record = { $count ->
+   *[other] { $browser } { $profile }, { $count } trang web, { $date }
+}
+settings-browser-imported-remove = Gỡ bỏ
+settings-browser-imported-remove-all = Gỡ bỏ tất cả
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Cho phép tác nhân điều khiển trình duyệt
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Quản lý những không gian làm việc nào cấp cho tác nhân quyền thường trực để nhấp, nhập, điều hướng và chạy script trong các tab trình duyệt.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Bật truy cập di động để các điện thoại đã ghép nối có thể kết nối với máy Mac này.

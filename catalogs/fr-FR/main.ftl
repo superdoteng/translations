@@ -159,6 +159,65 @@ browser-start-this-worktree = Cet arbre de travail
 browser-start-pull-request = Pull request
 browser-start-merge-request = Merge request
 browser-start-repository = Dépôt
+browser-import-signins = Importer les connexions…
+browser-import-signins-for = Importer les connexions pour { $site }…
+browser-import-title = Importer les connexions
+browser-import-lede = Copiez une seule fois les cookies d’un autre navigateur. Certains sites vous demanderont de vous reconnecter.
+browser-import-finding = Recherche de navigateurs…
+browser-import-no-browsers = Aucun navigateur depuis lequel importer n’a été trouvé sur ce Mac.
+browser-import-last-used = Utilisé en dernier
+browser-import-not-supported = Pas encore pris en charge. Connectez-vous directement ici.
+browser-import-key-unknown = La clé des cookies de ce navigateur ne peut pas encore être lue. Connectez-vous directement ici.
+browser-import-list-failed = Impossible de lire les cookies de { $browser }. Fermez { $browser } et réessayez.
+browser-import-nothing = Aucun de ces sites n’a pu être lu entièrement depuis { $browser } ; rien n’a donc été modifié.
+browser-import-store-failed = Le navigateur intégré n’a pas pu reprendre les cookies de { $browser } ; rien n’a donc été modifié.
+browser-import-replace-note = Les cookies déjà enregistrés ici pour ces sites seront remplacés.
+browser-import-record-failed = L’import n’a pas pu être enregistré ; rien n’a donc été importé depuis { $browser }.
+browser-import-store-timeout = Le navigateur intégré n’a pas confirmé l’import depuis { $browser }. Réessayez.
+browser-import-search-sites = Rechercher des sites
+browser-import-reading = Lecture de { $browser }…
+browser-import-no-sites = Aucun site correspondant
+browser-import-replaces = Remplace les cookies enregistrés ici
+browser-import-google = Se connecter à Google ici
+browser-import-select-all = Tout sélectionner
+browser-import-sites = { $count ->
+    [one] Importer { $count } site
+    [many] Importer { $count } de sites
+   *[other] Importer { $count } sites
+}
+browser-import-prime-title = macOS peut vous demander votre mot de passe
+browser-import-prime-body = { $browser } chiffre ses cookies. Pour les lire une seule fois, macOS peut vous demander si super.engineering peut utiliser la clé de { $browser } dans votre trousseau. Saisissez le mot de passe de votre Mac et choisissez Autoriser. Rien ne quitte ce Mac.
+browser-import-agents = { $count ->
+    [one] Des agents peuvent contrôler le navigateur dans { $count } espace de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+    [many] Des agents peuvent contrôler le navigateur dans { $count } d’espaces de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+   *[other] Des agents peuvent contrôler le navigateur dans { $count } espaces de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+}
+browser-import-one-time = Copie unique. Vous déconnecter ici peut aussi vous déconnecter de { $browser }.
+browser-import-back-label = Retour
+browser-import-continue = Continuer
+browser-import-importing = Import depuis { $browser }…
+browser-import-denied = La clé de { $browser } n’a pas été partagée ; rien n’a donc été importé.
+browser-import-key-missing = { $browser } n’a pas encore de clé de cookies. Ouvrez { $browser } une fois, puis réessayez.
+browser-import-failed = Impossible de lire les cookies de { $browser } ; rien n’a donc été importé.
+browser-import-try-again = Réessayer
+browser-import-close = Fermer
+browser-import-done = { $count ->
+    [one] Cookies importés pour { $count } site depuis { $browser }
+    [many] Cookies importés pour { $count } de sites depuis { $browser }
+   *[other] Cookies importés pour { $count } sites depuis { $browser }
+}
+browser-import-done-detail = Certains cookies n’ont pas pu être lus. Ces sites pourront vous demander de vous connecter.
+browser-import-done-skipped = { $count ->
+    [one] { $count } site n’a pas pu être lu entièrement et a été laissé tel quel.
+    [many] { $count } de sites n’ont pas pu être lus entièrement et ont été laissés tels quels.
+   *[other] { $count } sites n’ont pas pu être lus entièrement et ont été laissés tels quels.
+}
+browser-import-reload = Recharger
+browser-import-offer-title = Récupérez vos connexions depuis { $browser }
+browser-import-offer-title-any = Récupérez vos connexions depuis un autre navigateur
+browser-import-offer-body = Copiez les cookies une fois, puis choisissez les sites.
+browser-import-offer-button = Importer…
+browser-import-offer-dismiss = Ne plus afficher
 browser-nothing-title = { $host } n’est pas en cours d’exécution
 browser-nothing-lede = Cette page s’ouvre ici quand le serveur démarre.
 browser-nothing-starting = Cette page s’ouvre dès qu’elle est prête.
@@ -5255,12 +5314,22 @@ settings-search-section-links = Liens
 settings-section-tabs = Onglets
 settings-search-section-tabs = Onglets
 settings-section-agent-control = Contrôle par les agents
+settings-section-imported-sign-ins = Connexions importées
 settings-search-section-agent-control = Contrôle par les agents
 settings-section-usage-meter = Indicateur d’utilisation
 settings-search-section-usage-meter = Indicateur d’utilisation
 settings-browser-agent-control-intro = La plupart des commandes se browser en lecture seule fonctionnent sans approbation, sauf la lecture des cookies et des corps de réponses réseau. Activer un espace de travail accorde durablement aux agents l’autorisation de cliquer, saisir, naviguer, exécuter des scripts et lire les cookies dans les onglets du navigateur de cet espace de travail, jusqu’à révocation.
 settings-browser-agent-control-empty = Aucun espace de travail pour l’instant.
 settings-browser-agent-control-workspace-description = Autoriser les agents à contrôler les onglets du navigateur dans { $workspace }.
+settings-browser-imported-description = Sites dont vous avez copié les cookies depuis un autre navigateur. Supprimer vous déconnecte de ce site ici. Pour importer, choisissez Importer les connexions… dans le menu ⋯ d’un onglet du navigateur.
+settings-browser-imported-empty = Rien n’a encore été importé.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, { $count } site, { $date }
+    [many] { $browser } { $profile }, { $count } de sites, { $date }
+   *[other] { $browser } { $profile }, { $count } sites, { $date }
+}
+settings-browser-imported-remove = Supprimer
+settings-browser-imported-remove-all = Tout supprimer
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Autoriser les agents à contrôler le navigateur
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Gérez les espaces de travail qui accordent durablement aux agents l’autorisation de cliquer, saisir, naviguer et exécuter des scripts dans les onglets du navigateur.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Activez l’accès mobile pour que vos téléphones associés puissent se connecter à ce Mac.

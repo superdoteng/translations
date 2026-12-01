@@ -191,6 +191,57 @@ browser-start-this-worktree = このワークツリー
 browser-start-pull-request = プルリクエスト
 browser-start-merge-request = マージリクエスト
 browser-start-repository = リポジトリ
+browser-import-signins = サインイン情報をインポート…
+browser-import-signins-for = { $site } のサインイン情報をインポート…
+browser-import-title = サインイン情報をインポート
+browser-import-lede = 別のブラウザーから Cookie を一度だけコピーします。一部のサイトでは再度サインインが必要になります。
+browser-import-finding = ブラウザーを探しています…
+browser-import-no-browsers = この Mac にはインポート元のブラウザーが見つかりませんでした。
+browser-import-last-used = 最近使用
+browser-import-not-supported = まだサポートされていません。ここで直接サインインしてください。
+browser-import-key-unknown = このブラウザーの Cookie キーはまだ読み取れません。ここで直接サインインしてください。
+browser-import-list-failed = { $browser } の Cookie を読み取れませんでした。{ $browser } を終了してから、もう一度お試しください。
+browser-import-nothing = { $browser } から完全に読み取れたサイトがなかったため、何も変更されていません。
+browser-import-store-failed = アプリ内ブラウザーが { $browser } の Cookie を取り込めなかったため、何も変更されていません。
+browser-import-replace-note = これらのサイトについてここに保存済みの Cookie は置き換えられます。
+browser-import-record-failed = インポートを記録できなかったため、{ $browser } からは何もインポートされていません。
+browser-import-store-timeout = { $browser } からのインポートについて、アプリ内ブラウザーから完了の確認がありませんでした。もう一度お試しください。
+browser-import-search-sites = サイトを検索
+browser-import-reading = { $browser } を読み取り中…
+browser-import-no-sites = 一致するサイトはありません
+browser-import-replaces = ここに保存済みの Cookie を置き換えます
+browser-import-google = ここで Google にサインイン
+browser-import-select-all = すべてを選択
+browser-import-sites = { $count ->
+   *[other] { $count } 件のサイトをインポート
+}
+browser-import-prime-title = macOS からパスワードを求められる場合があります
+browser-import-prime-body = { $browser } は Cookie を暗号化しています。一度だけ読み取るために、super.engineering がキーチェーン内の { $browser } のキーを使用してよいか、macOS から確認される場合があります。Mac のパスワードを入力し、「許可」を選択してください。データがこの Mac の外に送信されることはありません。
+browser-import-agents = { $count ->
+   *[other] { $count } 個のワークスペースでエージェントがブラウザーを操作できます。これらのエージェントは、今後許可するワークスペースのエージェントと同様に、このサインイン情報を使用できるようになります。
+}
+browser-import-one-time = 一度だけのコピーです。ここでサインアウトすると、{ $browser } でもサインアウトされる場合があります。
+browser-import-back-label = 戻る
+browser-import-continue = 続ける
+browser-import-importing = { $browser } からインポート中…
+browser-import-denied = { $browser } のキーが共有されなかったため、何もインポートされていません。
+browser-import-key-missing = { $browser } にはまだ Cookie キーがありません。{ $browser } を一度開いてから、もう一度お試しください。
+browser-import-failed = { $browser } の Cookie を読み取れなかったため、何もインポートされていません。
+browser-import-try-again = 再試行
+browser-import-close = 閉じる
+browser-import-done = { $count ->
+   *[other] { $browser } から { $count } 件のサイトの Cookie をインポートしました
+}
+browser-import-done-detail = 一部の Cookie を読み取れませんでした。それらのサイトではサインインを求められる場合があります。
+browser-import-done-skipped = { $count ->
+   *[other] { $count } 件のサイトは完全に読み取れなかったため、そのままにしました。
+}
+browser-import-reload = リロード
+browser-import-offer-title = { $browser } のサインイン情報を引き継ぐ
+browser-import-offer-title-any = 別のブラウザーのサインイン情報を引き継ぐ
+browser-import-offer-body = Cookie を一度だけコピーし、取り込むサイトを選択します。
+browser-import-offer-button = インポート…
+browser-import-offer-dismiss = 今後は表示しない
 browser-nothing-title = { $host } は実行されていません
 browser-nothing-lede = サーバーが起動すると、このページがここで開きます。
 browser-nothing-starting = 準備ができるとこのページが開きます。
@@ -5438,12 +5489,20 @@ settings-search-section-links = リンク
 settings-section-tabs = タブ
 settings-search-section-tabs = タブ
 settings-section-agent-control = エージェント制御
+settings-section-imported-sign-ins = インポートしたサインイン情報
 settings-search-section-agent-control = エージェント制御
 settings-section-usage-meter = 使用量メーター
 settings-search-section-usage-meter = 使用量メーター
 settings-browser-agent-control-intro = ほとんどの読み取り専用の se browser コマンドは承認なしで動作しますが、Cookie とネットワーク応答本文の読み取りは例外です。ワークスペースを有効にすると、取り消すまでの間、そのワークスペースのブラウザータブでクリック、入力、ページ移動、スクリプト実行、Cookie の読み取りを行う常時の権限がエージェントに与えられます。
 settings-browser-agent-control-empty = ワークスペースはまだありません。
 settings-browser-agent-control-workspace-description = { $workspace } のブラウザータブをエージェントが操作することを許可します。
+settings-browser-imported-description = 別のブラウザーから Cookie をコピーしたサイトです。削除すると、ここでそのサイトからサインアウトします。インポートするには、ブラウザータブの ⋯ メニューから「サインイン情報をインポート…」を選択してください。
+settings-browser-imported-empty = まだ何もインポートされていません。
+settings-browser-imported-record = { $count ->
+   *[other] { $browser } { $profile }、{ $count } 件のサイト、{ $date }
+}
+settings-browser-imported-remove = 削除
+settings-browser-imported-remove-all = すべて削除
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = エージェントによるブラウザー操作を許可
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = ブラウザータブでのクリック、入力、ページ移動、スクリプト実行の常時の権限をエージェントに与えるワークスペースを管理します。
 settings-search-entry-mobile-mobile-access-mobile-access-description = モバイルアクセスをオンにすると、ペアリング済みのスマートフォンからこの Mac に接続できます。

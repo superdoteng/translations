@@ -166,6 +166,61 @@ browser-start-this-worktree = Bu çalışma ağacı
 browser-start-pull-request = Pull request
 browser-start-merge-request = Birleştirme talebi
 browser-start-repository = Depo
+browser-import-signins = Oturumları içe aktar…
+browser-import-signins-for = { $site } için oturumları içe aktar…
+browser-import-title = Oturumları içe aktar
+browser-import-lede = Çerezleri başka bir tarayıcıdan bir kez kopyalayın. Bazı siteler yeniden oturum açmanızı isteyecek.
+browser-import-finding = Tarayıcılar aranıyor…
+browser-import-no-browsers = Bu Mac'te içe aktarılabilecek bir tarayıcı bulunamadı.
+browser-import-last-used = Son kullanılan
+browser-import-not-supported = Henüz desteklenmiyor. Doğrudan burada oturum açın.
+browser-import-key-unknown = Bu tarayıcının çerez anahtarı henüz okunamıyor. Doğrudan burada oturum açın.
+browser-import-list-failed = { $browser } tarayıcısının çerezleri okunamadı. { $browser } uygulamasını kapatıp tekrar deneyin.
+browser-import-nothing = Bu sitelerin hiçbiri { $browser } tarayıcısından tam olarak okunamadı, bu yüzden hiçbir şey değişmedi.
+browser-import-store-failed = Yerleşik tarayıcı, { $browser } tarayıcısından gelen çerezleri alamadı, bu yüzden hiçbir şey değişmedi.
+browser-import-replace-note = Bu siteler için burada zaten kayıtlı olan çerezler değiştirilecek.
+browser-import-record-failed = İçe aktarma kaydedilemedi, bu yüzden { $browser } tarayıcısından hiçbir şey içe aktarılmadı.
+browser-import-store-timeout = Yerleşik tarayıcı, { $browser } tarayıcısından içe aktarmayı onaylamadı. Tekrar deneyin.
+browser-import-search-sites = Sitelerde ara
+browser-import-reading = { $browser } okunuyor…
+browser-import-no-sites = Eşleşen site yok
+browser-import-replaces = Burada kayıtlı çerezlerin yerini alır
+browser-import-google = Burada Google'da oturum aç
+browser-import-select-all = Tümünü seç
+browser-import-sites = { $count ->
+    [one] 1 siteyi içe aktar
+   *[other] { $count } siteyi içe aktar
+}
+browser-import-prime-title = macOS şifrenizi isteyebilir
+browser-import-prime-body = { $browser } çerezlerini şifreler. Bunları bir kez okumak için macOS, super.engineering'in anahtarlığınızdaki { $browser } anahtarını kullanıp kullanamayacağını sorabilir. Mac şifrenizi girin ve İzin Ver'i seçin. Hiçbir şey bu Mac'ten çıkmaz.
+browser-import-agents = { $count ->
+    [one] Ajanlar 1 çalışma alanında tarayıcıyı denetleyebilir. Bu oturumları onlar da kullanabilecek; daha sonra izin vereceğiniz her çalışma alanındaki ajanlar da öyle.
+   *[other] Ajanlar { $count } çalışma alanında tarayıcıyı denetleyebilir. Bu oturumları onlar da kullanabilecek; daha sonra izin vereceğiniz her çalışma alanındaki ajanlar da öyle.
+}
+browser-import-one-time = Tek seferlik kopya. Burada oturumu kapatmak, { $browser } tarayıcısındaki oturumunuzu da kapatabilir.
+browser-import-back-label = Geri
+browser-import-continue = Devam et
+browser-import-importing = { $browser } tarayıcısından içe aktarılıyor…
+browser-import-denied = { $browser } anahtarı paylaşılmadı, bu yüzden hiçbir şey içe aktarılmadı.
+browser-import-key-missing = { $browser } tarayıcısının henüz bir çerez anahtarı yok. { $browser } uygulamasını bir kez açın, sonra tekrar deneyin.
+browser-import-failed = { $browser } tarayıcısının çerezleri okunamadı, bu yüzden hiçbir şey içe aktarılmadı.
+browser-import-try-again = Tekrar dene
+browser-import-close = Kapat
+browser-import-done = { $count ->
+    [one] { $browser } tarayıcısından 1 sitenin çerezleri içe aktarıldı
+   *[other] { $browser } tarayıcısından { $count } sitenin çerezleri içe aktarıldı
+}
+browser-import-done-detail = Bazı çerezler okunamadı. Bu siteler oturum açmanızı isteyebilir.
+browser-import-done-skipped = { $count ->
+    [one] 1 site tam olarak okunamadı ve olduğu gibi bırakıldı.
+   *[other] { $count } site tam olarak okunamadı ve olduğu gibi bırakıldı.
+}
+browser-import-reload = Yeniden yükle
+browser-import-offer-title = { $browser } oturumlarınızı buraya taşıyın
+browser-import-offer-title-any = Oturumlarınızı başka bir tarayıcıdan taşıyın
+browser-import-offer-body = Çerezleri bir kez kopyalayın, ardından siteleri seçin.
+browser-import-offer-button = İçe aktar…
+browser-import-offer-dismiss = Bir daha gösterme
 browser-nothing-title = { $host } çalışmıyor
 browser-nothing-lede = Sunucu başladığında bu sayfa burada açılır.
 browser-nothing-starting = Bu sayfa hazır olduğunda açılır.
@@ -5142,12 +5197,21 @@ settings-search-section-links = Bağlantılar
 settings-section-tabs = Sekmeler
 settings-search-section-tabs = Sekmeler
 settings-section-agent-control = Ajan denetimi
+settings-section-imported-sign-ins = İçe aktarılan oturumlar
 settings-search-section-agent-control = Ajan denetimi
 settings-section-usage-meter = Kullanım göstergesi
 settings-search-section-usage-meter = Kullanım göstergesi
 settings-browser-agent-control-intro = Salt okunur se browser komutlarının çoğu, çerezleri ve ağ yanıt gövdelerini okuma dışında onay olmadan çalışır. Bir çalışma alanını etkinleştirmek, ajanlara iptal edilene kadar o çalışma alanının tarayıcı sekmelerinde tıklama, yazma, gezinme, betik çalıştırma ve çerez okuma için kalıcı izin verir.
 settings-browser-agent-control-empty = Henüz çalışma alanı yok.
 settings-browser-agent-control-workspace-description = Ajanların { $workspace } içindeki tarayıcı sekmelerini denetlemesine izin ver.
+settings-browser-imported-description = Çerezlerini başka bir tarayıcıdan kopyaladığınız siteler. Kaldır, o sitedeki oturumunuzu burada kapatır. İçe aktarmak için bir tarayıcı sekmesindeki ⋯ menüsünden Oturumları içe aktar… seçeneğini seçin.
+settings-browser-imported-empty = Henüz hiçbir şey içe aktarılmadı.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, 1 site, { $date }
+   *[other] { $browser } { $profile }, { $count } site, { $date }
+}
+settings-browser-imported-remove = Kaldır
+settings-browser-imported-remove-all = Tümünü kaldır
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Ajanların tarayıcıyı denetlemesine izin ver
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Hangi çalışma alanlarının ajanlara tarayıcı sekmelerinde tıklama, yazma, gezinme ve betik çalıştırma için kalıcı izin verdiğini yönetin.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Eşlenmiş telefonlarınızın bu Mac'e bağlanabilmesi için mobil erişimi açın.

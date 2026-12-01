@@ -159,6 +159,61 @@ browser-start-this-worktree = این ورک‌تری
 browser-start-pull-request = درخواست کشش
 browser-start-merge-request = درخواست ادغام
 browser-start-repository = مخزن
+browser-import-signins = درون‌ریزی اطلاعات ورود…
+browser-import-signins-for = درون‌ریزی اطلاعات ورود ⁨{ $site }⁩…
+browser-import-title = درون‌ریزی اطلاعات ورود
+browser-import-lede = کوکی‌ها را یک بار از مرورگر دیگری کپی کنید. برخی سایت‌ها از شما می‌خواهند دوباره وارد شوید.
+browser-import-finding = در حال جست‌وجوی مرورگرها…
+browser-import-no-browsers = هیچ مرورگری برای درون‌ریزی روی این Mac پیدا نشد.
+browser-import-last-used = آخرین استفاده
+browser-import-not-supported = هنوز پشتیبانی نمی‌شود. مستقیماً همین‌جا وارد شوید.
+browser-import-key-unknown = کلید کوکی آن هنوز قابل خواندن نیست. مستقیماً همین‌جا وارد شوید.
+browser-import-list-failed = کوکی‌های { $browser } خوانده نشد. { $browser } را ببندید و دوباره امتحان کنید.
+browser-import-nothing = هیچ‌کدام از این سایت‌ها به‌طور کامل از { $browser } خوانده نشد، پس چیزی تغییر نکرد.
+browser-import-store-failed = مرورگر داخلی نتوانست کوکی‌های { $browser } را دریافت کند، پس چیزی تغییر نکرد.
+browser-import-replace-note = کوکی‌هایی که از قبل برای این سایت‌ها اینجا ذخیره شده‌اند جایگزین می‌شوند.
+browser-import-record-failed = درون‌ریزی ثبت نشد، پس چیزی از { $browser } درون‌ریزی نشد.
+browser-import-store-timeout = مرورگر داخلی درون‌ریزی از { $browser } را تأیید نکرد. دوباره امتحان کنید.
+browser-import-search-sites = جست‌وجوی سایت‌ها
+browser-import-reading = در حال خواندن { $browser }…
+browser-import-no-sites = سایت منطبقی وجود ندارد
+browser-import-replaces = جایگزین کوکی‌های ذخیره‌شده در اینجا می‌شود
+browser-import-google = همین‌جا وارد Google شوید
+browser-import-select-all = انتخاب همه
+browser-import-sites = { $count ->
+    [one] درون‌ریزی { $count } سایت
+   *[other] درون‌ریزی { $count } سایت
+}
+browser-import-prime-title = ممکن است macOS رمز عبور شما را بخواهد
+browser-import-prime-body = { $browser } کوکی‌هایش را رمزگذاری می‌کند. برای خواندن یک‌بارهٔ آن‌ها، ممکن است macOS بپرسد آیا super.engineering می‌تواند از کلید { $browser } در جاکلیدی شما استفاده کند. رمز عبور Mac خود را وارد کنید و «Allow» را انتخاب کنید. هیچ چیزی از این Mac خارج نمی‌شود.
+browser-import-agents = { $count ->
+    [one] عامل‌ها می‌توانند مرورگر را در { $count } فضای کاری کنترل کنند. آن‌ها می‌توانند از این اطلاعات ورود استفاده کنند، همین‌طور عامل‌های هر فضای کاری که بعداً اجازه دهید.
+   *[other] عامل‌ها می‌توانند مرورگر را در { $count } فضای کاری کنترل کنند. آن‌ها می‌توانند از این اطلاعات ورود استفاده کنند، همین‌طور عامل‌های هر فضای کاری که بعداً اجازه دهید.
+}
+browser-import-one-time = کپی یک‌باره. خروج از حساب در اینجا ممکن است شما را از { $browser } هم خارج کند.
+browser-import-back-label = بازگشت
+browser-import-continue = ادامه
+browser-import-importing = در حال درون‌ریزی از { $browser }…
+browser-import-denied = کلید { $browser } به اشتراک گذاشته نشد، پس چیزی درون‌ریزی نشد.
+browser-import-key-missing = { $browser } هنوز کلید کوکی ندارد. یک بار { $browser } را باز کنید، سپس دوباره امتحان کنید.
+browser-import-failed = کوکی‌های { $browser } خوانده نشد، پس چیزی درون‌ریزی نشد.
+browser-import-try-again = تلاش دوباره
+browser-import-close = بستن
+browser-import-done = { $count ->
+    [one] کوکی‌های { $count } سایت از { $browser } درون‌ریزی شد
+   *[other] کوکی‌های { $count } سایت از { $browser } درون‌ریزی شد
+}
+browser-import-done-detail = برخی کوکی‌ها خوانده نشد. ممکن است آن سایت‌ها از شما بخواهند وارد شوید.
+browser-import-done-skipped = { $count ->
+    [one] { $count } سایت به‌طور کامل خوانده نشد و دست‌نخورده ماند.
+   *[other] { $count } سایت به‌طور کامل خوانده نشدند و دست‌نخورده ماندند.
+}
+browser-import-reload = بارگذاری مجدد
+browser-import-offer-title = اطلاعات ورودتان را از { $browser } بیاورید
+browser-import-offer-title-any = اطلاعات ورودتان را از مرورگری دیگر بیاورید
+browser-import-offer-body = کوکی‌ها را یک بار کپی کنید، سپس سایت‌ها را انتخاب کنید.
+browser-import-offer-button = درون‌ریزی…
+browser-import-offer-dismiss = دیگر نشان داده نشود
 browser-nothing-title = { $host } در حال اجرا نیست
 browser-nothing-lede = وقتی سرور شروع به کار کند، این صفحه همین‌جا باز می‌شود.
 browser-nothing-starting = وقتی آماده شود، این صفحه باز می‌شود.
@@ -5129,12 +5184,21 @@ settings-search-section-links = پیوندها
 settings-section-tabs = زبانه‌ها
 settings-search-section-tabs = زبانه‌ها
 settings-section-agent-control = کنترل عامل‌ها
+settings-section-imported-sign-ins = اطلاعات ورود درون‌ریزی‌شده
 settings-search-section-agent-control = کنترل عامل‌ها
 settings-section-usage-meter = نشانگر مصرف
 settings-search-section-usage-meter = نشانگر مصرف
 settings-browser-agent-control-intro = بیشتر فرمان‌های فقط‌خواندنی ⁨se browser⁩ بدون تأیید کار می‌کنند، به‌جز خواندن کوکی‌ها و بدنهٔ پاسخ‌های شبکه. فعال کردن یک فضای کاری به عامل‌ها اجازهٔ دائمی می‌دهد تا زمان لغو، در زبانه‌های مرورگر آن فضای کاری کلیک، تایپ، پیمایش، اجرای اسکریپت و خواندن کوکی انجام دهند.
 settings-browser-agent-control-empty = هنوز فضای کاری‌ای نیست.
 settings-browser-agent-control-workspace-description = اجازه به عامل‌ها برای کنترل زبانه‌های مرورگر در { $workspace }.
+settings-browser-imported-description = سایت‌هایی که کوکی‌هایشان را از مرورگر دیگری کپی کرده‌اید. «حذف» شما را در اینجا از آن سایت خارج می‌کند. برای درون‌ریزی، «درون‌ریزی اطلاعات ورود…» را از منوی ⋯ در یک زبانهٔ مرورگر انتخاب کنید.
+settings-browser-imported-empty = هنوز چیزی درون‌ریزی نشده است.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }، { $count } سایت، { $date }
+   *[other] { $browser } { $profile }، { $count } سایت، { $date }
+}
+settings-browser-imported-remove = حذف
+settings-browser-imported-remove-all = حذف همه
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = اجازه به عامل‌ها برای کنترل مرورگر
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = مدیریت اینکه کدام فضاهای کاری به عامل‌ها اجازهٔ دائمی کلیک، تایپ، پیمایش و اجرای اسکریپت در زبانه‌های مرورگر می‌دهند.
 settings-search-entry-mobile-mobile-access-mobile-access-description = دسترسی موبایل را روشن کنید تا گوشی‌های جفت‌شدهٔ شما بتوانند به این Mac متصل شوند.

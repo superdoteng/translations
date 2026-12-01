@@ -159,6 +159,61 @@ browser-start-this-worktree = এই ওয়ার্কট্রি
 browser-start-pull-request = পুল অনুরোধ
 browser-start-merge-request = মার্জ অনুরোধ
 browser-start-repository = রিপোজিটরি
+browser-import-signins = সাইন-ইন আমদানি করুন…
+browser-import-signins-for = { $site }-এর জন্য সাইন-ইন আমদানি করুন…
+browser-import-title = সাইন-ইন আমদানি করুন
+browser-import-lede = অন্য ব্রাউজার থেকে একবার কুকি কপি করুন। কিছু সাইট আপনাকে আবার সাইন ইন করতে বলবে।
+browser-import-finding = ব্রাউজার খোঁজা হচ্ছে…
+browser-import-no-browsers = এই Mac-এ আমদানি করার মতো কোনো ব্রাউজার পাওয়া যায়নি।
+browser-import-last-used = সর্বশেষ ব্যবহৃত
+browser-import-not-supported = এখনও সমর্থিত নয়। সরাসরি এখানে সাইন ইন করুন।
+browser-import-key-unknown = এর কুকি কী এখনও পড়া যাচ্ছে না। সরাসরি এখানে সাইন ইন করুন।
+browser-import-list-failed = { $browser }-এর কুকি পড়া যায়নি। { $browser } বন্ধ করে আবার চেষ্টা করুন।
+browser-import-nothing = { $browser } থেকে এই সাইটগুলোর কোনোটিই পুরোপুরি পড়া যায়নি, তাই কিছুই বদলায়নি।
+browser-import-store-failed = বিল্ট-ইন ব্রাউজার { $browser } থেকে কুকি নিতে পারেনি, তাই কিছুই বদলায়নি।
+browser-import-replace-note = এই সাইটগুলোর জন্য এখানে আগে থেকে সংরক্ষিত কুকি প্রতিস্থাপিত হবে।
+browser-import-record-failed = আমদানিটি রেকর্ড করা যায়নি, তাই { $browser } থেকে কিছুই আমদানি করা হয়নি।
+browser-import-store-timeout = বিল্ট-ইন ব্রাউজার { $browser } থেকে আমদানি নিশ্চিত করেনি। আবার চেষ্টা করুন।
+browser-import-search-sites = সাইট খুঁজুন
+browser-import-reading = { $browser } পড়া হচ্ছে…
+browser-import-no-sites = কোনো মিলে যাওয়া সাইট নেই
+browser-import-replaces = এখানে সংরক্ষিত কুকি প্রতিস্থাপন করবে
+browser-import-google = এখানে Google-এ সাইন ইন করুন
+browser-import-select-all = সব নির্বাচন করুন
+browser-import-sites = { $count ->
+    [one] { $count }টি সাইট আমদানি করুন
+   *[other] { $count }টি সাইট আমদানি করুন
+}
+browser-import-prime-title = macOS আপনার পাসওয়ার্ড চাইতে পারে
+browser-import-prime-body = { $browser } তার কুকি এনক্রিপ্ট করে রাখে। সেগুলো একবার পড়তে macOS জিজ্ঞাসা করতে পারে super.engineering আপনার Keychain-এ থাকা { $browser }-এর কী ব্যবহার করতে পারবে কি না। আপনার Mac-এর পাসওয়ার্ড লিখুন এবং অনুমতি দিন বেছে নিন। কিছুই এই Mac-এর বাইরে যায় না।
+browser-import-agents = { $count ->
+    [one] এজেন্টরা { $count }টি ওয়ার্কস্পেসে ব্রাউজার নিয়ন্ত্রণ করতে পারে। তারা এই সাইন-ইনগুলো ব্যবহার করতে পারবে, পরে আপনি যে ওয়ার্কস্পেসে অনুমতি দেবেন সেখানকার এজেন্টরাও পারবে।
+   *[other] এজেন্টরা { $count }টি ওয়ার্কস্পেসে ব্রাউজার নিয়ন্ত্রণ করতে পারে। তারা এই সাইন-ইনগুলো ব্যবহার করতে পারবে, পরে আপনি যে ওয়ার্কস্পেসে অনুমতি দেবেন সেখানকার এজেন্টরাও পারবে।
+}
+browser-import-one-time = একবারের কপি। এখানে সাইন আউট করলে { $browser }-এও আপনি সাইন আউট হয়ে যেতে পারেন।
+browser-import-back-label = ফিরে যান
+browser-import-continue = চালিয়ে যান
+browser-import-importing = { $browser } থেকে আমদানি করা হচ্ছে…
+browser-import-denied = { $browser }-এর কী শেয়ার করা হয়নি, তাই কিছুই আমদানি করা হয়নি।
+browser-import-key-missing = { $browser }-এর এখনও কোনো কুকি কী নেই। একবার { $browser } খুলুন, তারপর আবার চেষ্টা করুন।
+browser-import-failed = { $browser }-এর কুকি পড়া যায়নি, তাই কিছুই আমদানি করা হয়নি।
+browser-import-try-again = আবার চেষ্টা করুন
+browser-import-close = বন্ধ করুন
+browser-import-done = { $count ->
+    [one] { $browser } থেকে { $count }টি সাইটের কুকি আমদানি করা হয়েছে
+   *[other] { $browser } থেকে { $count }টি সাইটের কুকি আমদানি করা হয়েছে
+}
+browser-import-done-detail = কিছু কুকি পড়া যায়নি। ওই সাইটগুলো আপনাকে সাইন ইন করতে বলতে পারে।
+browser-import-done-skipped = { $count ->
+    [one] { $count }টি সাইট পুরোপুরি পড়া যায়নি, তাই সেটি যেমন ছিল তেমনই রাখা হয়েছে।
+   *[other] { $count }টি সাইট পুরোপুরি পড়া যায়নি, তাই সেগুলো যেমন ছিল তেমনই রাখা হয়েছে।
+}
+browser-import-reload = পুনরায় লোড করুন
+browser-import-offer-title = { $browser } থেকে আপনার সাইন-ইন নিয়ে আসুন
+browser-import-offer-title-any = অন্য ব্রাউজার থেকে আপনার সাইন-ইন নিয়ে আসুন
+browser-import-offer-body = একবার কুকি কপি করুন, তারপর কোন কোন সাইট তা বেছে নিন।
+browser-import-offer-button = আমদানি করুন…
+browser-import-offer-dismiss = আর দেখাবেন না
 browser-nothing-title = { $host } চলছে না
 browser-nothing-lede = সার্ভার চালু হলে এই পৃষ্ঠাটি এখানেই খুলবে।
 browser-nothing-starting = প্রস্তুত হলে এই পৃষ্ঠাটি খুলবে।
@@ -5442,12 +5497,21 @@ settings-search-section-links = লিংক
 settings-section-tabs = ট্যাব
 settings-search-section-tabs = ট্যাব
 settings-section-agent-control = এজেন্ট নিয়ন্ত্রণ
+settings-section-imported-sign-ins = আমদানি করা সাইন-ইন
 settings-search-section-agent-control = এজেন্ট নিয়ন্ত্রণ
 settings-section-usage-meter = ব্যবহার মিটার
 settings-search-section-usage-meter = ব্যবহার মিটার
 settings-browser-agent-control-intro = শুধু পড়ার বেশিরভাগ se browser কমান্ড অনুমোদন ছাড়াই কাজ করে, কুকি ও নেটওয়ার্ক রেসপন্স বডি পড়া ছাড়া। কোনো ওয়ার্কস্পেস চালু করলে প্রত্যাহার না করা পর্যন্ত এজেন্টরা সেই ওয়ার্কস্পেসের ব্রাউজার ট্যাবে ক্লিক, টাইপ, নেভিগেট, স্ক্রিপ্ট চালানো এবং কুকি পড়ার স্থায়ী অনুমতি পায়।
 settings-browser-agent-control-empty = এখনও কোনো ওয়ার্কস্পেস নেই।
 settings-browser-agent-control-workspace-description = এজেন্টদের { $workspace }-এর ব্রাউজার ট্যাব নিয়ন্ত্রণ করতে দিন।
+settings-browser-imported-description = যেসব সাইটের কুকি আপনি অন্য ব্রাউজার থেকে কপি করেছেন। সরান বেছে নিলে এখানে সেই সাইট থেকে আপনি সাইন আউট হয়ে যাবেন। আমদানি করতে, কোনো ব্রাউজার ট্যাবের ⋯ মেনু থেকে সাইন-ইন আমদানি করুন… বেছে নিন।
+settings-browser-imported-empty = এখনও কিছু আমদানি করা হয়নি।
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, { $count }টি সাইট, { $date }
+   *[other] { $browser } { $profile }, { $count }টি সাইট, { $date }
+}
+settings-browser-imported-remove = সরান
+settings-browser-imported-remove-all = সব সরান
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = এজেন্টদের ব্রাউজার নিয়ন্ত্রণ করতে দিন
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = কোন ওয়ার্কস্পেস এজেন্টদের ব্রাউজার ট্যাবে ক্লিক, টাইপ, নেভিগেট এবং স্ক্রিপ্ট চালানোর স্থায়ী অনুমতি দেয় তা পরিচালনা করুন।
 settings-search-entry-mobile-mobile-access-mobile-access-description = মোবাইল অ্যাক্সেস চালু করুন যাতে আপনার পেয়ার করা ফোন এই Mac-এ সংযুক্ত হতে পারে।

@@ -166,6 +166,65 @@ browser-start-this-worktree = Questo albero di lavoro
 browser-start-pull-request = Pull request
 browser-start-merge-request = Merge request
 browser-start-repository = Repository
+browser-import-signins = Importa accessi…
+browser-import-signins-for = Importa accessi per { $site }…
+browser-import-title = Importa accessi
+browser-import-lede = Copia i cookie una sola volta da un altro browser. Alcuni siti ti chiederanno di accedere di nuovo.
+browser-import-finding = Ricerca dei browser…
+browser-import-no-browsers = Su questo Mac non è stato trovato nessun browser da cui importare.
+browser-import-last-used = Usato per ultimo
+browser-import-not-supported = Non ancora supportato. Accedi direttamente qui.
+browser-import-key-unknown = La chiave dei cookie di questo browser non può ancora essere letta. Accedi direttamente qui.
+browser-import-list-failed = Impossibile leggere i cookie di { $browser }. Chiudi { $browser } e riprova.
+browser-import-nothing = Nessuno di questi siti è stato letto completamente da { $browser }, quindi non è cambiato nulla.
+browser-import-store-failed = Il browser integrato non è riuscito ad acquisire i cookie di { $browser }, quindi non è cambiato nulla.
+browser-import-replace-note = I cookie già salvati qui per questi siti verranno sostituiti.
+browser-import-record-failed = Impossibile registrare l’importazione, quindi non è stato importato nulla da { $browser }.
+browser-import-store-timeout = Il browser integrato non ha confermato l’importazione da { $browser }. Riprova.
+browser-import-search-sites = Cerca siti
+browser-import-reading = Lettura di { $browser }…
+browser-import-no-sites = Nessun sito corrispondente
+browser-import-replaces = Sostituisce i cookie salvati qui
+browser-import-google = Accedi a Google qui
+browser-import-select-all = Seleziona tutto
+browser-import-sites = { $count ->
+    [one] Importa { $count } sito
+    [many] Importa { $count } di siti
+   *[other] Importa { $count } siti
+}
+browser-import-prime-title = macOS potrebbe chiederti la password
+browser-import-prime-body = { $browser } cifra i propri cookie. Per leggerli una volta, macOS potrebbe chiederti se super.engineering può usare la chiave di { $browser } nel tuo portachiavi. Inserisci la password del Mac e scegli Consenti. Nulla lascia questo Mac.
+browser-import-agents = { $count ->
+    [one] Gli agenti possono controllare il browser in { $count } spazio di lavoro. Potranno usare questi accessi, come gli agenti di qualsiasi spazio di lavoro che consentirai in seguito.
+    [many] Gli agenti possono controllare il browser in { $count } di spazi di lavoro. Potranno usare questi accessi, come gli agenti di qualsiasi spazio di lavoro che consentirai in seguito.
+   *[other] Gli agenti possono controllare il browser in { $count } spazi di lavoro. Potranno usare questi accessi, come gli agenti di qualsiasi spazio di lavoro che consentirai in seguito.
+}
+browser-import-one-time = Copia una tantum. Se esci qui, potresti uscire anche da { $browser }.
+browser-import-back-label = Indietro
+browser-import-continue = Continua
+browser-import-importing = Importazione da { $browser }…
+browser-import-denied = La chiave di { $browser } non è stata condivisa, quindi non è stato importato nulla.
+browser-import-key-missing = { $browser } non ha ancora una chiave dei cookie. Apri { $browser } una volta, poi riprova.
+browser-import-failed = Impossibile leggere i cookie di { $browser }, quindi non è stato importato nulla.
+browser-import-try-again = Riprova
+browser-import-close = Chiudi
+browser-import-done = { $count ->
+    [one] Cookie importati per { $count } sito da { $browser }
+    [many] Cookie importati per { $count } di siti da { $browser }
+   *[other] Cookie importati per { $count } siti da { $browser }
+}
+browser-import-done-detail = Alcuni cookie non sono stati letti. Quei siti potrebbero chiederti di accedere.
+browser-import-done-skipped = { $count ->
+    [one] { $count } sito non è stato letto completamente ed è rimasto com’era.
+    [many] { $count } di siti non sono stati letti completamente e sono rimasti com’erano.
+   *[other] { $count } siti non sono stati letti completamente e sono rimasti com’erano.
+}
+browser-import-reload = Ricarica
+browser-import-offer-title = Porta i tuoi accessi da { $browser }
+browser-import-offer-title-any = Porta i tuoi accessi da un altro browser
+browser-import-offer-body = Copia i cookie una volta, poi scegli i siti.
+browser-import-offer-button = Importa…
+browser-import-offer-dismiss = Non mostrare più
 browser-nothing-title = { $host } non è in esecuzione
 browser-nothing-lede = Questa pagina si apre qui quando il server si avvia.
 browser-nothing-starting = Questa pagina si apre quando è pronta.
@@ -5254,12 +5313,22 @@ settings-search-section-links = Link
 settings-section-tabs = Schede
 settings-search-section-tabs = Schede
 settings-section-agent-control = Controllo degli agenti
+settings-section-imported-sign-ins = Accessi importati
 settings-search-section-agent-control = Controllo degli agenti
 settings-section-usage-meter = Indicatore di utilizzo
 settings-search-section-usage-meter = Indicatore di utilizzo
 settings-browser-agent-control-intro = La maggior parte dei comandi se browser di sola lettura funziona senza approvazione, tranne la lettura dei cookie e dei corpi delle risposte di rete. Abilitare uno spazio di lavoro concede agli agenti un permesso permanente di fare clic, digitare, navigare, eseguire script e leggere i cookie nelle schede del browser di quello spazio di lavoro, fino alla revoca.
 settings-browser-agent-control-empty = Ancora nessuno spazio di lavoro.
 settings-browser-agent-control-workspace-description = Consenti agli agenti di controllare le schede del browser in { $workspace }.
+settings-browser-imported-description = Siti di cui hai copiato i cookie da un altro browser. Rimuovi ti disconnette da quel sito qui. Per importare, scegli Importa accessi… dal menu ⋯ di una scheda del browser.
+settings-browser-imported-empty = Non hai ancora importato nulla.
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, { $count } sito, { $date }
+    [many] { $browser } { $profile }, { $count } di siti, { $date }
+   *[other] { $browser } { $profile }, { $count } siti, { $date }
+}
+settings-browser-imported-remove = Rimuovi
+settings-browser-imported-remove-all = Rimuovi tutto
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Consenti agli agenti di controllare il browser
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Gestisci quali spazi di lavoro concedono agli agenti un permesso permanente di fare clic, digitare, navigare ed eseguire script nelle schede del browser.
 settings-search-entry-mobile-mobile-access-mobile-access-description = Attiva l’accesso da dispositivo mobile per consentire ai telefoni abbinati di connettersi a questo Mac.

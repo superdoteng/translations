@@ -166,6 +166,61 @@ browser-start-this-worktree = यह वर्कट्री
 browser-start-pull-request = पुल रिक्वेस्ट
 browser-start-merge-request = मर्ज रिक्वेस्ट
 browser-start-repository = रिपॉजिटरी
+browser-import-signins = साइन-इन आयात करें…
+browser-import-signins-for = { $site } के लिए साइन-इन आयात करें…
+browser-import-title = साइन-इन आयात करें
+browser-import-lede = किसी दूसरे ब्राउज़र से कुकी एक बार कॉपी करें। कुछ साइटें आपसे फिर से साइन इन करने को कहेंगी।
+browser-import-finding = ब्राउज़र खोजे जा रहे हैं…
+browser-import-no-browsers = इस Mac पर आयात करने लायक कोई ब्राउज़र नहीं मिला।
+browser-import-last-used = पिछली बार इस्तेमाल किया गया
+browser-import-not-supported = अभी समर्थित नहीं है। सीधे यहीं साइन इन करें।
+browser-import-key-unknown = इसकी कुकी कुंजी अभी पढ़ी नहीं जा सकती। सीधे यहीं साइन इन करें।
+browser-import-list-failed = { $browser } की कुकी पढ़ी नहीं जा सकीं। { $browser } बंद करें और फिर से कोशिश करें।
+browser-import-nothing = { $browser } से इनमें से कोई भी साइट पूरी तरह पढ़ी नहीं जा सकी, इसलिए कुछ नहीं बदला।
+browser-import-store-failed = बिल्ट-इन ब्राउज़र { $browser } की कुकी नहीं ले सका, इसलिए कुछ नहीं बदला।
+browser-import-replace-note = इन साइटों के लिए यहाँ पहले से सहेजी गई कुकी बदल दी जाएँगी।
+browser-import-record-failed = आयात दर्ज नहीं हो सका, इसलिए { $browser } से कुछ भी आयात नहीं किया गया।
+browser-import-store-timeout = बिल्ट-इन ब्राउज़र ने { $browser } से आयात की पुष्टि नहीं की। फिर से कोशिश करें।
+browser-import-search-sites = साइटें खोजें
+browser-import-reading = { $browser } पढ़ा जा रहा है…
+browser-import-no-sites = कोई मेल खाती साइट नहीं
+browser-import-replaces = यहाँ सहेजी गई कुकी बदल देगा
+browser-import-google = यहीं Google में साइन इन करें
+browser-import-select-all = सभी चुनें
+browser-import-sites = { $count ->
+    [one] { $count } साइट आयात करें
+   *[other] { $count } साइटें आयात करें
+}
+browser-import-prime-title = macOS आपका पासवर्ड माँग सकता है
+browser-import-prime-body = { $browser } अपनी कुकी एन्क्रिप्ट करता है। उन्हें एक बार पढ़ने के लिए macOS पूछ सकता है कि क्या super.engineering आपके कीचेन में रखी { $browser } की कुंजी इस्तेमाल कर सकता है। अपना Mac पासवर्ड दर्ज करें और अनुमति दें चुनें। कुछ भी इस Mac से बाहर नहीं जाता।
+browser-import-agents = { $count ->
+    [one] एजेंट { $count } कार्यक्षेत्र में ब्राउज़र नियंत्रित कर सकते हैं। वे इन साइन-इन का इस्तेमाल कर सकेंगे, और बाद में आप जिस भी कार्यक्षेत्र को अनुमति देंगे, उसके एजेंट भी।
+   *[other] एजेंट { $count } कार्यक्षेत्रों में ब्राउज़र नियंत्रित कर सकते हैं। वे इन साइन-इन का इस्तेमाल कर सकेंगे, और बाद में आप जिस भी कार्यक्षेत्र को अनुमति देंगे, उसके एजेंट भी।
+}
+browser-import-one-time = एक बार की कॉपी। यहाँ साइन आउट करने से आप { $browser } में भी साइन आउट हो सकते हैं।
+browser-import-back-label = वापस
+browser-import-continue = जारी रखें
+browser-import-importing = { $browser } से आयात हो रहा है…
+browser-import-denied = { $browser } की कुंजी साझा नहीं की गई, इसलिए कुछ भी आयात नहीं हुआ।
+browser-import-key-missing = { $browser } की अभी कोई कुकी कुंजी नहीं है। { $browser } को एक बार खोलें, फिर दोबारा कोशिश करें।
+browser-import-failed = { $browser } की कुकी पढ़ी नहीं जा सकीं, इसलिए कुछ भी आयात नहीं हुआ।
+browser-import-try-again = फिर से कोशिश करें
+browser-import-close = बंद करें
+browser-import-done = { $count ->
+    [one] { $browser } से { $count } साइट की कुकी आयात की गईं
+   *[other] { $browser } से { $count } साइटों की कुकी आयात की गईं
+}
+browser-import-done-detail = कुछ कुकी पढ़ी नहीं जा सकीं। वे साइटें आपसे साइन इन करने को कह सकती हैं।
+browser-import-done-skipped = { $count ->
+    [one] { $count } साइट पूरी तरह पढ़ी नहीं जा सकी और जैसी थी वैसी ही छोड़ दी गई।
+   *[other] { $count } साइटें पूरी तरह पढ़ी नहीं जा सकीं और जैसी थीं वैसी ही छोड़ दी गईं।
+}
+browser-import-reload = पुनः लोड करें
+browser-import-offer-title = { $browser } से अपने साइन-इन लाएँ
+browser-import-offer-title-any = किसी दूसरे ब्राउज़र से अपने साइन-इन लाएँ
+browser-import-offer-body = कुकी एक बार कॉपी करें, फिर चुनें कि कौन-सी साइटें।
+browser-import-offer-button = आयात करें…
+browser-import-offer-dismiss = फिर से न दिखाएँ
 browser-nothing-title = { $host } नहीं चल रहा है
 browser-nothing-lede = सर्वर शुरू होने पर यह पेज यहीं खुलेगा।
 browser-nothing-starting = तैयार होने पर यह पेज खुलेगा।
@@ -5198,12 +5253,21 @@ settings-search-section-links = लिंक
 settings-section-tabs = टैब
 settings-search-section-tabs = टैब
 settings-section-agent-control = एजेंट नियंत्रण
+settings-section-imported-sign-ins = आयात किए गए साइन-इन
 settings-search-section-agent-control = एजेंट नियंत्रण
 settings-section-usage-meter = उपयोग मीटर
 settings-search-section-usage-meter = उपयोग मीटर
 settings-browser-agent-control-intro = केवल पढ़ने वाले ज़्यादातर se browser कमांड बिना स्वीकृति के काम करते हैं, सिवाय कुकी और नेटवर्क रिस्पॉन्स बॉडी पढ़ने के। किसी कार्यक्षेत्र को चालू करने पर एजेंट को रद्द किए जाने तक उस कार्यक्षेत्र के ब्राउज़र टैब में क्लिक करने, टाइप करने, नेविगेट करने, स्क्रिप्ट चलाने और कुकी पढ़ने की स्थायी अनुमति मिल जाती है।
 settings-browser-agent-control-empty = अभी कोई कार्यक्षेत्र नहीं।
 settings-browser-agent-control-workspace-description = एजेंट को { $workspace } में ब्राउज़र टैब नियंत्रित करने दें।
+settings-browser-imported-description = वे साइटें जिनकी कुकी आपने किसी दूसरे ब्राउज़र से कॉपी की हैं। हटाएँ चुनने पर आप यहाँ उस साइट से साइन आउट हो जाते हैं। आयात करने के लिए, किसी ब्राउज़र टैब के ⋯ मेनू से साइन-इन आयात करें… चुनें।
+settings-browser-imported-empty = अभी तक कुछ भी आयात नहीं किया गया।
+settings-browser-imported-record = { $count ->
+    [one] { $browser } { $profile }, { $count } साइट, { $date }
+   *[other] { $browser } { $profile }, { $count } साइटें, { $date }
+}
+settings-browser-imported-remove = हटाएँ
+settings-browser-imported-remove-all = सभी हटाएँ
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = एजेंट को ब्राउज़र नियंत्रित करने दें
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = तय करें कि कौन-से कार्यक्षेत्र एजेंट को ब्राउज़र टैब में क्लिक करने, टाइप करने, नेविगेट करने और स्क्रिप्ट चलाने की स्थायी अनुमति देते हैं।
 settings-search-entry-mobile-mobile-access-mobile-access-description = मोबाइल एक्सेस चालू करें ताकि आपके पेयर किए गए फ़ोन इस Mac से कनेक्ट हो सकें।
