@@ -3593,6 +3593,25 @@ chat-agent-wait-paused = Paused
 # The paused lead's caption, e.g. "Opus 5.5 is paused".
 chat-agent-wait-lead-paused = { $model } is paused
 chat-agent-wait-stop-confirm-kept = Work so far is kept
+# Beside the armed red "Stop N agents" confirm: what the click costs, e.g. "Opus 5.5 won't continue".
+chat-agent-wait-stop-confirm-lead = { $model } won't continue
+# Quieter detail beside it: agents the confirm stops that no row in this chat shows (e.g. ones they launched).
+chat-agent-wait-stop-not-listed = { $count ->
+    [one] 1 not listed here
+   *[other] { $count } not listed here
+}
+# Quieter detail beside it: agents the confirm stops that run in other worktrees.
+chat-agent-wait-stop-remote = { $count ->
+    [one] 1 in another worktree
+   *[other] { $count } in other worktrees
+}
+# Shown when agents were still running after "Stopping N agents…" gave up.
+chat-agent-wait-stop-failed = { $count ->
+    [one] Couldn't stop 1 agent
+   *[other] Couldn't stop { $count } agents
+}
+# Tooltip on the red mark an armed Stop puts on each agent row it will end.
+chat-agent-wait-stop-mark-tooltip = Stops when you confirm
 # On an agent row while "Stop N agents" is armed: Stop cannot end this one (a provider's own subagent or shell command), so it keeps running.
 chat-agent-wait-keeps-running = Keeps running
 chat-agent-wait-stopping = { $count ->
@@ -4203,6 +4222,9 @@ toast-no-managed-directory = No managed directory found.
 toast-no-workspace-repositories = No workspace repositories found.
 toast-pull-child-worktree-not-found = Child worktree not found.
 toast-no-new-repositories = No new repositories were found.
+toast-shared-folder-not-git-title = Not a Git repository
+toast-shared-folder-not-git-message = { $path } has no Git repository in it. Shared Context workspaces need Git repositories or a folder that contains them. Run “git init” in it first, or add it as a project to an Individual Projects workspace.
+toast-shared-folder-scan-failed = Could not look for Git repositories in { $path }: { $error }
 toast-project-already-in-workspace = Project is already in this workspace.
 toast-project-already-added = Project already added
 toast-remove-project-before-cloning = Remove the existing project explicitly before cloning it again.
