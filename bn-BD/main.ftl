@@ -2096,7 +2096,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = একটি চলমান ট্যাব বন্ধ করার আগে নিশ্চিত করুন
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = আপনি যখন এমন একটি ট্যাব বন্ধ করেন যার এজেন্ট বা টার্মিনাল এখনও চলছে তখন একটি নিশ্চিতকরণ প্রম্পট দেখান।
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = চ্যাটের পাশে ফাইল ও আর্টিফ্যাক্ট খুলুন
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = চ্যাট বা সাইডবার থেকে ফাইল ও আর্টিফ্যাক্ট চ্যাটের পাশে একটি স্প্লিট ভিউতে খোলে, যা পরে খোলার সময়ও পুনরায় ব্যবহৃত হয়, চ্যাটটি প্রতিস্থাপন করে এমন ট্যাবের পরিবর্তে। এর বদলে ট্যাব খুলতে ক্লিক করার সময় Option ধরে রাখুন।
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = চ্যাট বা সাইডবার থেকে ফাইল ও আর্টিফ্যাক্ট চ্যাটের পাশে একটি স্প্লিট ভিউতে খোলে, যা পরে খোলার সময়ও পুনরায় ব্যবহৃত হয়, চ্যাটটি প্রতিস্থাপন করে এমন ট্যাবের পরিবর্তে। এর বদলে ট্যাব খুলতে ক্লিক করার সময় Option ধরে রাখুন।
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = চ্যাট বা সাইডবার থেকে ফাইল ও আর্টিফ্যাক্ট চ্যাটের পাশে একটি স্প্লিট ভিউতে খোলে, যা পরে খোলার সময়ও পুনরায় ব্যবহৃত হয়, চ্যাটটি প্রতিস্থাপন করে এমন ট্যাবের পরিবর্তে। এর বদলে ট্যাব খুলতে ক্লিক করার সময় Alt ধরে রাখুন।
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = ইন-অ্যাপ ব্রাউজারে লিংক খুলুন
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = চ্যাট, টার্মিনাল এবং মার্কডাউন প্রিভিউর লিংকগুলি অ্যাপের ব্রাউজারে খোলে। আপনার ডিফল্ট ব্রাউজার ব্যবহার করতে ক্লিক করার সময় Cmd (টার্মিনালে Cmd+Shift) ধরে রাখুন।
 settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = অ্যাপ-এর ভেতরের ব্রাউজারে গিট লিংক খুলুন

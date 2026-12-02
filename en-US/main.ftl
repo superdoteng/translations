@@ -2301,7 +2301,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = Confirm before closing a running tab
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = Show a confirmation prompt when you close a tab whose agent or terminal is still running.
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = Open files and artifacts beside the chat
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = Open files and artifacts from a chat or the sidebar in a split view beside the chat, reused for later opens, instead of a tab that replaces it. Hold Option while clicking to open a tab instead.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = Open files and artifacts from a chat or the sidebar in a split view beside the chat, reused for later opens, instead of a tab that replaces it. Hold Option while clicking to open a tab instead.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = Open files and artifacts from a chat or the sidebar in a split view beside the chat, reused for later opens, instead of a tab that replaces it. Hold Alt while clicking to open a tab instead.
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = Open links in the in-app browser
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = Open links from chat, terminals, and markdown previews in the app's browser. Hold Cmd (Cmd+Shift in terminals) while clicking to use your default browser instead.
 settings-search-entry-general-behavior-inactive-browser-timeout-label = Inactive browser timeout
