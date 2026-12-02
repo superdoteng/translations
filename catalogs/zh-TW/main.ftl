@@ -2100,7 +2100,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = 關閉執行中的分頁前先確認
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = 關閉代理程式或終端機仍在執行的分頁時顯示確認提示。
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = 在聊天旁開啟檔案和工件
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = 在聊天旁的分割檢視中開啟來自聊天或側邊欄的檔案和工件，之後開啟時重複使用此檢視，而不是以分頁取代聊天。按一下時按住 Option 鍵可改為在分頁中開啟。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = 在聊天旁的分割檢視中開啟來自聊天或側邊欄的檔案和工件，之後開啟時重複使用此檢視，而不是以分頁取代聊天。按一下時按住 Option 鍵可改為在分頁中開啟。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = 在聊天旁的分割檢視中開啟來自聊天或側邊欄的檔案和工件，之後開啟時重複使用此檢視，而不是以分頁取代聊天。按一下時按住 Alt 鍵可改為在分頁中開啟。
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = 在應用程式內瀏覽器中開啟連結
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = 在應用程式內瀏覽器中開啟聊天、終端機和 Markdown 預覽中的連結。按一下時按住 Cmd（終端機中為 Cmd+Shift）可改用預設瀏覽器。
 settings-search-entry-general-behavior-inactive-browser-timeout-label = 閒置瀏覽器逾時

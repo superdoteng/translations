@@ -2102,7 +2102,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = 关闭正在运行的标签页前先确认
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = 关闭智能体或终端仍在运行的标签页时显示确认提示。
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = 在聊天旁打开文件和工件
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = 在聊天旁的拆分视图中打开来自聊天或侧边栏的文件和工件，之后打开时复用该视图，而不是用标签页替换聊天。点击时按住 Option 键可改为在标签页中打开。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = 在聊天旁的拆分视图中打开来自聊天或侧边栏的文件和工件，之后打开时复用该视图，而不是用标签页替换聊天。点击时按住 Option 键可改为在标签页中打开。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = 在聊天旁的拆分视图中打开来自聊天或侧边栏的文件和工件，之后打开时复用该视图，而不是用标签页替换聊天。点击时按住 Alt 键可改为在标签页中打开。
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = 在应用内浏览器中打开链接
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = 在应用内浏览器中打开聊天、终端和 Markdown 预览中的链接。点击时按住 Cmd（终端中为 Cmd+Shift）可改用默认浏览器。
 settings-search-entry-general-behavior-inactive-browser-timeout-label = 非活动浏览器超时

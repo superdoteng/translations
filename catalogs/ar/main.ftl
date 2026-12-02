@@ -2177,7 +2177,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = تأكد قبل إغلاق تبويب جاري
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = عرض نافذة تأكيد عند إغلاق تبويب لا يزال الوكيل أو الطرفية فيه يعمل.
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = فتح الملفات والعناصر بجانب الدردشة
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = فتح الملفات والعناصر من الدردشة أو الشريط الجانبي في عرض مقسّم بجانب الدردشة، يُعاد استخدامه لعمليات الفتح اللاحقة، بدلاً من علامة تبويب تحل محلها. اضغط مع الاستمرار على Option أثناء النقر لفتح علامة تبويب بدلاً من ذلك.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = فتح الملفات والعناصر من الدردشة أو الشريط الجانبي في عرض مقسّم بجانب الدردشة، يُعاد استخدامه لعمليات الفتح اللاحقة، بدلاً من علامة تبويب تحل محلها. اضغط مع الاستمرار على Option أثناء النقر لفتح علامة تبويب بدلاً من ذلك.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = فتح الملفات والعناصر من الدردشة أو الشريط الجانبي في عرض مقسّم بجانب الدردشة، يُعاد استخدامه لعمليات الفتح اللاحقة، بدلاً من علامة تبويب تحل محلها. اضغط مع الاستمرار على Alt أثناء النقر لفتح علامة تبويب بدلاً من ذلك.
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = فتح الروابط في المتصفح داخل التطبيق
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = فتح الروابط من الدردشة والطرفيات ومعاينات markdown في متصفح التطبيق. اضغط مع الاستمرار على Cmd (Cmd+Shift في الطرفيات) أثناء النقر لاستخدام متصفحك الافتراضي بدلاً من ذلك.
 settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = فتح روابط git في المتصفح داخل التطبيق
