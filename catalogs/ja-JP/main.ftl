@@ -1657,7 +1657,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = 実行中のタブを閉じる前に確認
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = エージェントまたはターミナルが実行中のタブを閉じるときに、確認メッセージを表示します。
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = ファイルとアーティファクトをチャットの横に開く
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = チャットやサイドバーのファイルとアーティファクトを、チャットを置き換えるタブではなく、チャットの横の分割ビューで開きます。このビューは以降も再利用されます。代わりにタブで開くには、Option キーを押しながらクリックします。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = チャットやサイドバーのファイルとアーティファクトを、チャットを置き換えるタブではなく、チャットの横の分割ビューで開きます。このビューは以降も再利用されます。代わりにタブで開くには、Option キーを押しながらクリックします。
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = チャットやサイドバーのファイルとアーティファクトを、チャットを置き換えるタブではなく、チャットの横の分割ビューで開きます。このビューは以降も再利用されます。代わりにタブで開くには、Alt キーを押しながらクリックします。
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = アプリ内ブラウザーでリンクを開く
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = チャット、ターミナル、Markdown プレビューのリンクをアプリ内ブラウザーで開きます。代わりにデフォルトのブラウザーを使用するには、Cmd キー（ターミナルでは Cmd+Shift）を押しながらクリックします。
 settings-search-entry-general-behavior-inactive-browser-timeout-label = 非アクティブなブラウザーのタイムアウト

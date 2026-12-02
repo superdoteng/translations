@@ -2124,7 +2124,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = אשר לפני סגירת לשונית רצה
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = הצג פקודת אישור כשאתה סוגר לשונית שהסוכן או הטרמינל שלה עדיין פועל.
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = פתיחת קבצים ותוצרים לצד הצ׳אט
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = פתיחת קבצים ותוצרים מצ׳אט או מסרגל הצד בתצוגה מפוצלת לצד הצ׳אט, שמשמשת שוב לפתיחות הבאות, במקום בכרטיסייה שמחליפה אותו. החזיקו את Option בעת הלחיצה כדי לפתוח כרטיסייה במקום זאת.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = פתיחת קבצים ותוצרים מצ׳אט או מסרגל הצד בתצוגה מפוצלת לצד הצ׳אט, שמשמשת שוב לפתיחות הבאות, במקום בכרטיסייה שמחליפה אותו. החזיקו את Option בעת הלחיצה כדי לפתוח כרטיסייה במקום זאת.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = פתיחת קבצים ותוצרים מצ׳אט או מסרגל הצד בתצוגה מפוצלת לצד הצ׳אט, שמשמשת שוב לפתיחות הבאות, במקום בכרטיסייה שמחליפה אותו. החזיקו את Alt בעת הלחיצה כדי לפתוח כרטיסייה במקום זאת.
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = פתיחת קישורים בדפדפן בתוך האפליקציה
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = פתיחת קישורים מהצ'אט, מהטרמינלים ומתצוגות Markdown מקדימות בדפדפן של האפליקציה. החזיקו את Cmd (Cmd+Shift בטרמינלים) בעת הלחיצה כדי להשתמש בדפדפן ברירת המחדל.
 settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = פתיחת קישורי git בדפדפן שבתוך האפליקציה

@@ -1528,7 +1528,8 @@ settings-search-entry-general-behavior-keep-running-when-the-window-closes-descr
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = 실행 중인 탭을 닫기 전에 확인
 settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = 에이전트나 터미널이 아직 실행 중인 탭을 닫을 때 확인 메시지를 표시합니다.
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = 채팅 옆에 파일 및 아티팩트 열기
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description = 채팅이나 사이드바의 파일과 아티팩트를 채팅을 대체하는 탭 대신 채팅 옆 분할 보기에서 열고, 이후에 열 때도 같은 보기를 재사용합니다. 탭으로 열려면 Option 키를 누른 채 클릭하세요.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = 채팅이나 사이드바의 파일과 아티팩트를 채팅을 대체하는 탭 대신 채팅 옆 분할 보기에서 열고, 이후에 열 때도 같은 보기를 재사용합니다. 탭으로 열려면 Option 키를 누른 채 클릭하세요.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = 채팅이나 사이드바의 파일과 아티팩트를 채팅을 대체하는 탭 대신 채팅 옆 분할 보기에서 열고, 이후에 열 때도 같은 보기를 재사용합니다. 탭으로 열려면 Alt 키를 누른 채 클릭하세요.
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = 앱 내 브라우저에서 링크 열기
 settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = 채팅, 터미널, 마크다운 미리보기의 링크를 앱 브라우저에서 엽니다. 기본 브라우저로 열려면 Cmd(터미널에서는 Cmd+Shift)를 누른 채 클릭하세요.
 settings-search-entry-general-behavior-inactive-browser-timeout-label = 비활성 브라우저 제한 시간
