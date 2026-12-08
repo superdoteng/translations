@@ -167,9 +167,22 @@ browser-start-this-worktree = Это рабочее дерево
 browser-start-pull-request = Pull request
 browser-start-merge-request = Запрос на слияние
 browser-start-repository = Репозиторий
-browser-import-signins = Импортировать входы в аккаунты…
-browser-import-signins-for = Импортировать входы для { $site }…
-browser-import-title = Импорт входов в аккаунты
+browser-import-signins = Импортировать сеансы…
+browser-import-signins-for = Импортировать сеансы для { $site }…
+browser-profiles-menu = Профили браузера…
+browser-profile-default = По умолчанию
+browser-profile-heading = Профиль браузера
+browser-profile-tooltip = Профиль браузера: { $profile }
+browser-profile-this-workspace = это рабочее пространство
+browser-profile-use-for-workspace = Использовать { $profile } для новых вкладок: { $workspace }
+browser-profile-default-for-workspace = Использовать для новых вкладок: { $workspace }
+browser-profile-new = Новый профиль…
+browser-profile-new-title = Новый профиль браузера
+browser-profile-name-placeholder = Название профиля (например, Работа, Клиент А)
+browser-profile-create = Создать
+browser-profile-manage = Управление профилями…
+browser-profile-agent-busy = Остановите агента в этой вкладке, прежде чем менять профиль.
+browser-import-title = Импорт сеансов
 browser-import-lede = Однократно скопируйте cookie из другого браузера. Некоторые сайты попросят войти снова.
 browser-import-finding = Поиск браузеров…
 browser-import-no-browsers = На этом Mac не найден браузер, из которого можно импортировать.
@@ -197,10 +210,10 @@ browser-import-sites = { $count ->
 browser-import-prime-title = macOS может запросить пароль
 browser-import-prime-body = { $browser } шифрует свои cookie. Чтобы однократно прочитать их, macOS может спросить, можно ли super.engineering использовать ключ { $browser } из вашей связки ключей. Введите пароль от Mac и выберите «Разрешить». Ничто не покидает этот Mac.
 browser-import-agents = { $count ->
-    [one] Агенты могут управлять браузером в { $count } рабочем пространстве. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
-    [few] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
-    [many] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
-   *[other] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти входы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+    [one] Агенты могут управлять браузером в { $count } рабочем пространстве. Они смогут использовать эти сеансы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+    [few] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти сеансы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+    [many] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти сеансы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
+   *[other] Агенты могут управлять браузером в { $count } рабочих пространствах. Они смогут использовать эти сеансы, как и агенты в любом рабочем пространстве, которое вы разрешите позже.
 }
 browser-import-one-time = Однократная копия. Если выйти из аккаунта здесь, вы можете выйти из него и в { $browser }.
 browser-import-back-label = Назад
@@ -225,8 +238,8 @@ browser-import-done-skipped = { $count ->
    *[other] { $count } сайта не удалось прочитать полностью, они оставлены без изменений.
 }
 browser-import-reload = Перезагрузить
-browser-import-offer-title = Перенесите входы в аккаунты из { $browser }
-browser-import-offer-title-any = Перенесите входы в аккаунты из другого браузера
+browser-import-offer-title = Перенесите сеансы из { $browser }
+browser-import-offer-title-any = Перенесите сеансы из другого браузера
 browser-import-offer-body = Однократно скопируйте cookie, затем выберите сайты.
 browser-import-offer-button = Импортировать…
 browser-import-offer-dismiss = Больше не показывать
@@ -373,6 +386,7 @@ sidebar-add-project-to-start = Добавьте проект, чтобы нач�
 sidebar-remote-refresh-paused = Обновление приостановлено
 action-update = Обновление
 workspace-no-ai-background-tasks = Без AI фоновых задач
+workspace-terminal-chat-switch-override-skipped-hooks = Не удалось переключить терминал { $provider } в чат: { $provider } так и не сообщил о своём сеансе. Возможно, ваше переопределение команды { $provider } запускает его по полному пути, из-за чего хуки super.engineering не срабатывают. Пусть переопределение запускает '{ $provider }' по имени.
 workspace-no-matching-branches = Нет соответствующих ветвей
 workspace-rename-current-branch = Переименование нынешнего ответвления
 common-recently-used = Недавно использовались
@@ -473,12 +487,33 @@ notification-input-needed = Требуется ввод
 notification-input-needed-description = Выберите опцию, которая должна быть отправлена обратно в беговую сессию.
 notification-keyboard-shortcuts = Клавишные ярлыки
 notification-older = Старше
+notification-reminders = Напоминания
+notification-remind-me = Напомнить
+notification-remind-cancel = Отменить напоминание
+notification-remind-custom = Своё время…
+notification-remind-custom-title = Своё напоминание
+notification-remind-edit-presets = Изменить пресеты…
+notification-remind-mode-duration = Через
+notification-remind-mode-datetime = Дата и время
+notification-remind-unit-minutes = Минуты
+notification-remind-unit-hours = Часы
+notification-remind-unit-days = Дни
+notification-remind-date-label = Дата
+notification-remind-time-label = Время
+notification-remind-preview = Напомнит { $time }
+notification-remind-set-button = Установить напоминание
+notification-remind-set = Напоминание установлено: { $time }
+notification-remind-canceled = Напоминание отменено
+notification-remind-undone = Напоминание снято
+notification-remind-time-passed = Это время уже прошло
+notification-status-reminder = Напоминание
 notification-open-close-description = У чатов в разделе «Открыто» нет уведомлений, поэтому при скрытии чата закрывается его вкладка.
 notification-open-close-title = Закрыть вкладку этого чата?
 notification-queue-title = Очередь уведомлений
 notification-select-one-or-more = Выберите один или несколько вариантов.
 notification-shortcut-close-chat = Закрыть вкладку выбранного чата и убрать его из очереди
 notification-shortcut-dismiss = Отклонить выбранное уведомление
+notification-shortcut-remind = Напомнить позже о выбранном уведомлении
 notification-shortcut-dismiss-worktree = Скрыть все уведомления в выбранном рабочем дереве
 notification-shortcut-expand-worktree = Развернуть или свернуть чаты выбранного рабочего дерева
 notification-shortcut-jump-ends = Перейти к последнему или первому уведомлению
@@ -751,6 +786,8 @@ settings-open-in-apps-choose-app = Выберите приложение...
 settings-open-in-apps-picker-loading = Загрузка приложений...
 settings-open-in-apps-picker-empty = Приложений не обнаружено.
 settings-open-in-apps-picker-section = Применение
+settings-reorder-move-up = Переместить вверх
+settings-reorder-move-down = Переместить вниз
 settings-project-icon-choose-file = Выберите иконку проекта
 settings-project-icon-images-filter = Изображения
 settings-project-icon-upload = Загрузить изображение...
@@ -990,6 +1027,38 @@ settings-ai-reset = Сброс
 settings-ai-launch-behavior = Поведение при запуске
 settings-ai-inherit-session-default = Наследование (сессия по умолчанию)
 settings-ai-branch-naming = Название ветки
+settings-ai-prompts-group-naming = Именование
+settings-ai-prompts-group-git = Git и коммиты
+settings-ai-prompts-group-pr-ci = Pull request и CI
+settings-ai-prompts-group-review = Ревью кода
+settings-ai-prompts-group-composer = Поле ввода
+settings-ai-prompts-branch-name = Имя ветки
+settings-ai-prompts-feature-label = Метка функции
+settings-ai-prompts-feature-label-description = Называет рабочее дерево на боковой панели и в переключателе вкладок.
+settings-ai-prompts-branch-footnote = Применяется при создании рабочего дерева из запроса или связанной проблемы.
+settings-ai-prompts-feature-label-footnote = Применяется к автоматическому именованию и повторной генерации · не более 6 слов
+settings-ai-prompts-builtin-default = Встроенный по умолчанию
+settings-ai-prompts-builtin-short = Встроенный
+settings-ai-prompts-filter-placeholder = Фильтр запросов…
+settings-ai-prompts-filter-modified = Изменённые
+settings-ai-prompts-filter-overridden = Переопределённые
+settings-ai-prompts-example-heading = Пример на боковой панели (с инструкциями по умолчанию)
+settings-ai-prompts-example-prompt = «Дай пользователям фильтровать ленту активности по проекту.»
+settings-ai-prompts-example-label = Фильтр активности по проекту
+settings-ai-prompts-word-count = { $count } / 6 слов
+settings-ai-prompts-token-estimate = Токенов: ~{ $count }
+settings-ai-prompts-mode-write = Правка
+settings-ai-prompts-mode-diff = Дифф
+settings-ai-prompts-edit-to-override = Измените, чтобы переопределить в этой области
+settings-ai-prompts-reset-to-source = Сбросить до { $source }
+settings-ai-prompts-reset-scope = Сбросить { $scope }…
+settings-ai-prompts-reset-scope-confirm = Сбросить { $count } в { $scope }?
+settings-ai-prompts-undo-reset = Отменить сброс
+settings-ai-prompts-undo-remove = Отменить удаление
+settings-ai-prompts-overridden-in-child = Переопределено в { $scopes } — изменения здесь применяются к другим областям.
+settings-ai-prompts-inspect-scope = Открыть { $scope } →
+settings-ai-prompts-comparing-against = Сравнение с { $source }
+settings-ai-prompts-diff-identical = Совпадает с { $source }. Измените инструкции, чтобы увидеть здесь изменения.
 settings-ai-rule = Правило
 settings-ai-naming-model = Модель именования
 settings-ai-naming-model-description = Авто следует быстрому маршруту; Переопределять только тогда, когда названия должны отличаться.
@@ -1098,6 +1167,13 @@ settings-section-files-diffs = Файлы и диффы
 settings-section-usage-cost = Использование и стоимость
 settings-section-delivery = Доставка
 settings-section-queue = Очередь
+settings-section-reminders = Напоминания
+settings-notifications-reminders-description = Настройте быстрые варианты в меню «Напомнить» на Верстаке и в очереди уведомлений.
+settings-notifications-reminders-add-preset = Добавить пресет
+settings-notifications-reminders-reset = Восстановить по умолчанию
+settings-notifications-reminders-kind-after = Через
+settings-notifications-reminders-kind-at = В
+settings-notifications-reminders-passed-today = Сегодня уже прошло
 settings-section-workbench = Верстак
 settings-section-per-type-overrides = Перенастройки по типам
 settings-section-defaults = Стандарты
@@ -1628,13 +1704,17 @@ focus-start-empty-title = Начать с пустого Верстака?
 focus-start-empty-body = Чаты с Верстака переместятся в «Скрытые». Оттуда можно вернуть любой из них.
 focus-section-active = Верстак
 focus-section-pinned = Закреплённые
+focus-section-recent = Недавние
 focus-section-working = В работе
 focus-working-empty = Ничего не в работе
 focus-working-empty-hint = Здесь появляются работающие агенты
 focus-section-settled = Скрытые
 focus-done-empty = Ничего не скрыто
 focus-done-empty-hint = Здесь будут скрытые вами карточки
-focus-status-approval = Нужны вы
+focus-reminders-empty = Нет напоминаний
+focus-reminders-empty-hint = Здесь ждут карточки, о которых вы попросили напомнить
+focus-status-permission = Одобрение
+focus-status-question = Вопрос
 focus-status-review = Готово
 focus-status-draft = Черновик
 focus-action-pin = Закрепить
@@ -1687,7 +1767,55 @@ focus-shared-repos-count = { $count ->
     [many] { $count } репозиториев
    *[other] { $count } репозитория
 }
+focus-shared-prs-count = { $count ->
+    [one] { $count } PR
+    [few] { $count } PR
+    [many] { $count } PR
+   *[other] { $count } PR
+}
+focus-shared-mrs-count = { $count ->
+    [one] { $count } MR
+    [few] { $count } MR
+    [many] { $count } MR
+   *[other] { $count } MR
+}
+focus-shared-inactive-repos = + { $count } неактивных
+focus-shared-hide-inactive-repos = Скрыть неактивные репозитории
 focus-shared-add-repo = Добавить
+workbench-copy = Копировать
+workbench-copied = Скопировано
+workbench-issues-count = { $count ->
+    [one] { $count } проблема
+    [few] { $count } проблемы
+    [many] { $count } проблем
+   *[other] { $count } проблемы
+}
+workbench-issues-working = В работе
+workbench-issues-not-started = Не начаты
+workbench-issues-suggested = Предложенные
+workbench-issues-resolved = Решённые
+workbench-link-issue = Связать проблему…
+workbench-issue-start-worktree = Рабочее дерево
+workbench-issue-link = Связать
+workbench-issue-not-this = Не это
+workbench-issue-which = Какой { $key }?
+workbench-issue-neither = Ни один
+workbench-issue-trackers-count = { $count ->
+    [one] { $count } репозиторий
+    [few] { $count } репозитория
+    [many] { $count } репозиториев
+   *[other] { $count } репозитория
+}
+workbench-worktrees-count = { $count ->
+    [one] { $count } рабочее дерево
+    [few] { $count } рабочих дерева
+    [many] { $count } рабочих деревьев
+   *[other] { $count } рабочих дерева
+}
+workbench-more-rows = Ещё { $count }
+workbench-show-fewer = Показать меньше
+workbench-no-worktree = Нет рабочего дерева
+workbench-create-worktree = Создать рабочее дерево
 workspace-chrome-more-tools = Другие инструменты
 focus-mode-show-focus = Показать Верстак
 focus-mode-show-worktrees = Показать рабочие деревья
@@ -1943,6 +2071,9 @@ settings-storage-empty-label = Пустые разговоры
 settings-storage-prune = Чернослива
 settings-storage-snapshots-label = Восстановить снимки
 settings-storage-trim = Отделка
+settings-storage-optimize-label = Данные инструментов и история
+settings-storage-optimize = Оптимизировать
+settings-storage-optimizing = Оптимизация...
 settings-storage-compact-label = Компактная база данных
 settings-storage-compact = Компакт
 settings-storage-compacting = Уплотнить...
@@ -1950,6 +2081,8 @@ settings-storage-compact-recommended-description = Компактно, чтоб�
 settings-storage-compact-not-needed = Сейчас уплотнение не нужно.
 settings-storage-trim-description = Готовые к подтримке разговоры: { $count } ({ $size }). Удаляет дублирующиеся снимки восстановления перед уплотнением; Сохраняет сообщения, заголовки и состояние небольшого интерфейса.
 settings-storage-trim-not-needed = Сохранённые зеркала транскриптов не требуют обрезания.
+settings-storage-optimize-description = Ожидаемая экономия: { $size } (несжатых ресурсов: { $assets }, потерянных ресурсов: { $orphans }, устаревших команд: { $commands }). Сжимает сохранённые данные и удаляет потерянные данные, не меняя видимую историю.
+settings-storage-optimize-not-needed = Данные инструментов и история уже оптимизированы.
 settings-storage-prune-description = Устаревшие пустые беседы, которые подлежат обрезке: { $count }. Поддерживает открытые разговоры и переписки с сохраненными сообщениями.
 settings-storage-prune-not-needed = Нет пустых разговоров по наследию, которые не требуют сокращения.
 settings-diagnostics-creating-bundle = Создание диагностического пакета...
@@ -1971,6 +2104,7 @@ settings-privacy-telemetry-heading = Телеметрия
 settings-extensions-heading = Расширения
 settings-category-extensions = Расширения
 settings-category-extensions-description = Представления, созданные вами и агентами, и когда им нужно одобрение.
+settings-extensions-builtins-description = Встроенные расширения — это примеры, которые можно менять: отредактируйте расширение или сделайте форк и сбросьте его в любой момент.
 settings-extensions-build-label = Создать расширение
 settings-extensions-build-description = Опишите представление, и агент создаст его вместе с вами рядом с живым превью.
 settings-extensions-opens-tab = Открывается во вкладке
@@ -1979,6 +2113,11 @@ settings-extensions-opens-dialog = Открывается в диалоге
 settings-extensions-opens-sidebar = Открывается на боковой панели
 settings-extensions-opens-pip = Открывается в режиме «картинка в картинке»
 settings-extensions-empty = Создайте расширение кнопкой выше: опишите его в чате с агентом рядом с живым превью.
+settings-extensions-search = Поиск расширений
+settings-extensions-yours = Ваши
+settings-extensions-repository = Из этого репозитория
+settings-extensions-builtins = Встроенные
+settings-extensions-no-match = Нет расширений, подходящих под запрос.
 settings-extensions-approval-heading = Одобрение
 settings-extensions-trust-label = Спрашивать перед запуском
 settings-extensions-trust-description = Расширения, созданные вами или агентами, запускаются сразу. Расширения из репозитория запускают чужой код, поэтому сначала спрашивают.
@@ -2464,7 +2603,7 @@ settings-ai-provider-factory-description = Включите Factory Droid как
 settings-ai-provider-traecli-description = Включить TRAE CLI как терминальный провайдер (нужны TRAE CLI 2.0 `traecli` и план TRAE Enterprise с доступом к CLI).
 settings-ai-profile = Профиль
 settings-ai-profile-description = Локальный CLI профиль, использованный при запуске этого провайдера.
-settings-ai-provider-command-override-description = Переопределяет исполняемый файл, используемый для запуска этого провайдера (например, обёртку типа 'headroom wrap claude'). Заканчивайте с бинарным именем провайдера, чтобы сохранить активную интеграцию super.engineering.
+settings-ai-provider-command-override-description = Переопределяет исполняемый файл для запуска этого провайдера (например, обёртку вроде 'headroom wrap claude'). Команда должна запускать провайдера по имени, например 'claude', а не по полному пути, чтобы super.engineering мог добавить свои хуки. Без них «Переключиться в режим чата» и статус агентов в реальном времени перестают работать.
 settings-ai-provider-default = Дефолт провайдера
 settings-ai-untitled-profile = Безымянный профиль
 settings-ai-remove-profile = Удалить профиль
@@ -2489,19 +2628,20 @@ settings-keybinding-action-new-tab = Новая вкладка
 settings-keybinding-action-new-tab-in = Новая вкладка
 settings-keybinding-action-choose-open-app = Выберите открытое приложение
 settings-keybinding-action-custom-commands = Пользовательские команды
-settings-keybinding-action-notifications-show-queue = Очередь: показать или скрыть
-settings-keybinding-action-notifications-jump-latest = Очередь: перейти к последнему непрочитанному
+settings-keybinding-action-notifications-show-queue = Очередь / Верстак: показать или перевести фокус
+settings-keybinding-action-notifications-jump-latest = Очередь / Верстак: перейти к последнему
 settings-keybinding-action-notifications-add-chat = Очередь: добавить текущий чат как непрочитанный
 settings-keybinding-action-notifications-toggle-unread = Очередь: переключить «непрочитано» у выбранного
 settings-keybinding-action-notifications-toggle-preview = Очередь: показать или скрыть предпросмотр
 settings-keybinding-action-notifications-toggle-grouping = Очередь: группировать по функциям или чатам
 settings-keybinding-action-notifications-close-chat = Очередь: закрыть вкладку выбранного чата
 settings-keybinding-action-notifications-toggle-all = Очередь: развернуть или свернуть все карточки
-settings-keybinding-action-notifications-mark-oldest = Очередь: отложить самое старое непрочитанное и перейти к новейшему
-settings-keybinding-action-notifications-select-older = Очередь: перейти к более старым
-settings-keybinding-action-notifications-select-newer = Очередь: перейти к более новым
+settings-keybinding-action-notifications-mark-oldest = Очередь / Верстак: отложить или скрыть и перейти дальше
+settings-keybinding-action-notifications-select-older = Очередь / Верстак: к более старому / следующему
+settings-keybinding-action-notifications-select-newer = Очередь / Верстак: к более новому / предыдущему
 settings-keybinding-action-notifications-go-to-source = Очередь: открыть выбранный чат
 settings-keybinding-action-notifications-dismiss = Очередь: скрыть выбранное
+settings-keybinding-action-notifications-remind = Очередь: напомнить
 settings-keybinding-action-notifications-remove-current-chat = Очередь: удалить текущий чат
 settings-keybinding-action-toggle-workbench = Верстак: показать или скрыть боковую панель
 settings-keybinding-action-focus-workbench = Верстак: перевести фокус
@@ -2522,6 +2662,7 @@ settings-keybinding-action-workbench-toggle-view-mode = Верстак: пере
 settings-keybinding-action-workbench-toggle-grouping = Верстак: включить или выключить группировку по проектам
 settings-keybinding-action-workbench-open-filter = Верстак: открыть фильтр области
 settings-keybinding-action-workbench-toggle-pin = Верстак: закрепить или открепить элемент
+settings-keybinding-action-workbench-remind = Верстак: напомнить
 settings-keybinding-action-workbench-undo-dismiss = Верстак: отменить скрытие
 settings-keybinding-action-open-default-app = Открыть в приложении по умолчанию
 settings-keybinding-action-settings = Места действия
@@ -2573,6 +2714,12 @@ chat-composer-placeholder-focus-fallback = Фокусируйся в чате д
 chat-composer-placeholder-focus-shortcut = { $shortcut } сосредоточиться в чате
 chat-composer-placeholder-inactive-pane = Кликните, чтобы сосредоточиться в чате
 chat-steer-shortcut-hint = { $shortcut } рулить
+chat-queue-shortcut-hint = { $shortcut } — в очередь
+chat-legacy-steer-note-lead-enter = Enter теперь корректирует ход, пока агент отвечает.
+chat-legacy-steer-note-lead-cmd-enter-macos = ⌘Enter теперь корректирует ход, пока агент отвечает.
+chat-legacy-steer-note-lead-cmd-enter-other = Ctrl+Enter теперь корректирует ход, пока агент отвечает.
+chat-legacy-steer-note-detail = Нажмите { $shortcut }, чтобы поставить в очередь.
+chat-legacy-steer-note-action = Вернуть очередь
 chat-workbench-advance-shortcut-hint = { $shortcut } — отправить и перейти к следующему
 chat-enhance-prompt = Улучшить запрос
 chat-enhance-prompt-completed = Улучшение запроса завершено
@@ -3101,10 +3248,12 @@ settings-remote-invalid-target-config-preview = Введите валидную 
 settings-remote-ssh-config-caption = «Install SSH key» пишет такую конфигурацию для хоста:
 settings-storage-status-compacting = Сжимающая базу данных...
 settings-storage-status-trimming-snapshots = Обрезание восстановления снимков...
+settings-storage-status-optimizing = Оптимизация данных инструментов и истории…
 settings-storage-status-pruning-empty = Обрезание пустых разговоров...
 settings-storage-status-compacted = Уплотнение закончено. Восстановлен примерно { $size }.
 settings-storage-status-compacted-refreshing = Уплотнение закончено. Обновление информации о хранении.
 settings-storage-status-trimmed-snapshots = Вырезали восстановительные снимки из { $count } разговора(ов), освобождая примерно { $size } до уплотнения.
+settings-storage-status-optimized = Оптимизация завершена: сжато ресурсов: { $assets }, удалено потерянных: { $orphans }, удалено устаревших команд: { $commands }; до уплотнения освобождено около { $size }. Нажмите «Компакт», чтобы освободить место на диске.
 settings-storage-status-pruned-empty = Обрезанные { $count } пустые разговоры.
 settings-storage-database-initializing = База данных всё ещё инициализируется.
 settings-storage-database-unavailable = База данных недоступна.
@@ -3290,6 +3439,7 @@ settings-keybinding-action-copy-concise-transcript = Копировать кра
 settings-keybinding-action-copy-selection = Выбор копий
 settings-keybinding-action-select-all-text = Выбрать весь текст
 settings-keybinding-action-steer = Руль
+settings-keybinding-action-queue-or-steer = В очередь или корректировать
 settings-keybinding-action-save = Сохранить
 settings-keybinding-action-rename-tab = Переименование вкладки
 settings-keybinding-action-rename-branch = Переименование филиала
@@ -3733,6 +3883,20 @@ browser-consent-title = Разрешить агентам управлять б�
 browser-consent-asked-by-agent = Агент
 browser-consent-asked-by-worktree = Агент, работающий в «{ $caller_label }»
 browser-consent-description = { $asked_by } запросил запуск se browser { $spelling } во вкладке браузера этого рабочего пространства. Разрешение даст всем агентам этого рабочего пространства постоянное право — для этой и всех будущих команд act, а не только для этой, — нажимать, вводить текст, переходить по страницам и выполнять скрипты на любой открытой странице, включая сеансы с выполненным входом. Большинству команд только для чтения одобрение не нужно, но для чтения значений cookie оно требуется. Разрешение сохраняется для рабочего пространства, и его можно отозвать в любое время в разделе Настройки › Браузер › Управление агентами.
+launch-permission-caller-unknown = Агент
+launch-permission-title-single = Разрешить { $provider } запуститься в режиме { $mode }?
+launch-permission-title-unlimited = Разрешить { $provider } запуститься без ограничения разрешений?
+launch-permission-title-multiple = Разрешить запущенным агентам стартовать выше уровня { $caller_mode }?
+launch-permission-target-default = { $provider } ({ $mode }, по умолчанию)
+launch-permission-target-requested = { $provider } ({ $mode }, запрошено агентом)
+launch-permission-target-unlimited = { $provider } (без ограничения разрешений от приложения)
+launch-permission-body = { $caller } ({ $caller_mode }) запускает { $targets }. Разрешить показанные режимы или запустить с ограничением { $caller_mode }?
+launch-permission-body-blocked = { $caller } ({ $caller_mode }) запускает { $targets }. Приложение не может ограничить { $blocked } режимом { $caller_mode }, поэтому запуск пройдёт как показано или не состоится.
+launch-permission-keep-capped = Оставить ограничение ({ $mode })
+launch-permission-block = Заблокировать запуск
+launch-permission-allow-mode = Запустить в режиме { $mode }
+launch-permission-allow-unlimited = Запустить без ограничений
+launch-permission-allow-shown = Разрешить эти режимы
 palette-no-matching-files-index-incomplete = Нет подходящих файлов (индекс неполон: рабочее дерево превышает лимит сканирования файлов)
 update-ready-title = Обновление готово
 update-ready-restart = Перезапустить
@@ -4019,6 +4183,10 @@ settings-chat-send-key-description-other = Выберите клавишу дл�
 settings-chat-send-key-enter = Enter
 settings-chat-send-key-cmd-enter-macos = ⌘Enter
 settings-chat-send-key-cmd-enter-other = Ctrl+Enter
+settings-search-entry-chat-composer-send-while-streaming-label = Отправка во время ответа
+settings-search-entry-chat-composer-send-while-streaming-description = «Корректировать» перенаправляет текущий ход, если это поддерживается, а Tab ставит в очередь. «В очередь» придерживает сообщения до конца хода, а Tab корректирует.
+settings-chat-streaming-send-steer = Корректировать
+settings-chat-streaming-send-queue = В очередь
 settings-search-entry-appearance-layout-show-conversation-cost-label = Показывать стоимость разговора
 settings-search-entry-appearance-layout-show-conversation-cost-description = Показывать выбранную область стоимости разговора в заголовке рабочего пространства.
 settings-search-entry-appearance-layout-conversation-cost-scope-label = Область стоимости разговора
@@ -4466,6 +4634,12 @@ chat-shell-mode = Команда оболочки
 chat-shell-mode-detail = Выполняется в этой рабочей области. Нажмите «Добавить в чат» у результата, чтобы показать его агенту.
 chat-shell-add-to-chat = Добавить в чат
 markdown-run-command = Открыть в терминале
+chat-link-guess-choose-repo = Открыть в репозитории
+chat-link-guess-linked-in-chat = упомянут в чате
+chat-link-guess-project = этот проект
+chat-link-guess-picked = Выбран для этого чата
+chat-link-guess-inferred-project = Определено по этому проекту
+chat-link-guess-change = Сменить репозиторий
 chat-shell-exit = код выхода { $code }
 chat-shell-stopped = остановлен
 chat-shell-finished = завершено
@@ -5419,7 +5593,7 @@ extension-new = Новое расширение
 extension-manage = Управление расширениями…
 extension-popover-empty-title = Расширений пока нет
 extension-popover-empty = Опишите представление в чате, и агент создаст его прямо рядом с вами.
-extension-sheet-subtitle = Представления, которые вы создаёте с агентом
+extension-sheet-subtitle = Представления, которые вы создаёте или меняете с агентом
 extension-open = Открыть
 extension-open-split = Открыть в разделённом виде
 extension-open-sidebar = Открыть на боковой панели
@@ -5445,7 +5619,7 @@ extension-placement-persistent-tab = Постоянная вкладка
 extension-placement-sidebar = Боковая панель
 extension-persistent-scope-workspaces = Рабочие пространства
 extension-persistent-scope-projects = Проекты
-extension-edit-with-ai = Изменить с AI
+extension-edit-with-ai = Изменить
 extension-window-move-to-tab = Переместить во вкладку
 extension-change-icon = Сменить значок…
 extension-icon-automatic = Автоматически
@@ -5471,11 +5645,35 @@ extension-scope-shared = Общее с репозиторием
 extension-scope-workspace-short = Пространство
 extension-scope-project-short = Проект
 extension-scope-shared-short = Репо
+extension-scope-builtin = Встроенное
+extension-scope-builtin-short = Встроенное
+extension-fork = Сделать форк
+extension-fork-tooltip = Создайте свою копию, чтобы изменить её
+extension-fork-failed = Не удалось сделать форк расширения
+extension-scope-builtin-modified = Встроенное, изменено
+extension-hide = Скрыть
+extension-show = Показать
+extension-hidden-heading = Скрытые
+extension-reset = Вернуть оригинал
+extension-reset-confirm = Подтвердить сброс
+extension-reset-failed = Не удалось сбросить расширение
+extension-more = Ещё
+extension-modified = Изменено
+extension-rename = Переименовать…
+extension-rename-builtin = Сделайте форк, чтобы переименовать
+extension-rename-placeholder = Название
+extension-rename-save = Переименовать
+extension-rename-empty = Введите название
+extension-rename-moves-folder = Папка станет { $to }; открытые представления, закрепления и сохранённые данные перейдут вместе с ней
+extension-rename-keeps-folder = Меняется только название; папка остаётся { $from }
+extension-rename-failed = Не удалось переименовать расширение
 extension-intro-title = Что должно делать ваше расширение?
 extension-intro-body = Опишите представление, и агент создаст его рядом с этим чатом, где видно, как оно обретает форму. Расширения могут показывать агентов, рабочие деревья и состояние git, выполнять команды, загружать данные из сети и хранить свои заметки.
 extension-intro-placeholder = Опишите расширение…
 extension-intro-edit-title = Что изменить в { $name }?
 extension-intro-edit-body = Сначала агент читает код расширения. Представление рядом с чатом перезагружается при каждом сохранении.
+extension-intro-edit-note-fork = Будет создана ваша собственная копия { $name }. «Вернуть оригинал» в настройках восстановит встроенное расширение.
+extension-intro-edit-note-copy = Это ваша копия { $name }. «Вернуть оригинал» в настройках восстановит встроенное расширение.
 extension-intro-edit-placeholder = Опишите изменение…
 extension-fix-draft = Расширение показывает эту ошибку. Найди причину и исправь её:
 extension-edit-polish = Доработать дизайн
@@ -5512,14 +5710,29 @@ settings-search-section-links = Ссылки
 settings-section-tabs = Вкладки
 settings-search-section-tabs = Вкладки
 settings-section-agent-control = Управление агентами
-settings-section-imported-sign-ins = Импортированные входы
+settings-section-imported-sign-ins = Импортированные сеансы
 settings-search-section-agent-control = Управление агентами
 settings-section-usage-meter = Индикатор использования
 settings-search-section-usage-meter = Индикатор использования
 settings-browser-agent-control-intro = Большинство команд se browser только для чтения работают без одобрения, кроме чтения cookie и тел сетевых ответов. Включение для рабочего пространства даёт агентам постоянное право нажимать, вводить текст, переходить по страницам, выполнять скрипты и читать cookie во вкладках браузера этого рабочего пространства, пока разрешение не отозвано.
 settings-browser-agent-control-empty = Пока нет рабочих пространств.
 settings-browser-agent-control-workspace-description = Разрешить агентам управлять вкладками браузера в { $workspace }.
-settings-browser-imported-description = Сайты, cookie которых вы скопировали из другого браузера. «Удалить» выполняет выход из такого сайта здесь. Чтобы импортировать, выберите «Импортировать входы в аккаунты…» в меню ⋯ вкладки браузера.
+settings-browser-profiles-description = Отдельные профили браузера хранят cookie, входы и недавние страницы изолированно. Выбирайте профиль для каждой вкладки или задайте профиль по умолчанию для каждого рабочего пространства.
+settings-browser-profiles-builtin = Встроенный
+settings-browser-profiles-workspace-count = { $count ->
+    [one] По умолчанию для { $count } рабочего пространства
+    [few] По умолчанию для { $count } рабочих пространств
+    [many] По умолчанию для { $count } рабочих пространств
+   *[other] По умолчанию для { $count } рабочих пространств
+}
+settings-browser-profiles-delete-confirm = Удалить «{ $name }»? Его cookie и данные сайтов будут удалены.
+settings-browser-profiles-delete-confirm-tabs = { $count ->
+    [one] Удалить «{ $name }»? Будет закрыта { $count } открытая вкладка, а cookie и данные сайтов профиля будут удалены.
+    [few] Удалить «{ $name }»? Будут закрыты { $count } открытые вкладки, а cookie и данные сайтов профиля будут удалены.
+    [many] Удалить «{ $name }»? Будут закрыты { $count } открытых вкладок, а cookie и данные сайтов профиля будут удалены.
+   *[other] Удалить «{ $name }»? Будут закрыты { $count } открытые вкладки, а cookie и данные сайтов профиля будут удалены.
+}
+settings-browser-imported-description = Сайты, cookie которых вы скопировали из другого браузера. «Удалить» выполняет выход из такого сайта здесь. Чтобы импортировать, выберите «Импортировать сеансы…» в меню ⋯ вкладки браузера.
 settings-browser-imported-empty = Пока ничего не импортировано.
 settings-browser-imported-record = { $count ->
     [one] { $browser } { $profile }, { $count } сайт, { $date }
@@ -5562,7 +5775,12 @@ notes-no-references = Сюда пока ничто не ссылается.
 notes-unwritten = Пусто
 notes-pages-empty = Введите [[ в заметке, чтобы сослаться на страницу. Связанные страницы появятся здесь.
 notes-no-matches = Нет подходящих заметок.
-notes-conflict-notice = Эта заметка изменилась на диске, пока вы её редактировали. Другая версия сохранена как { $name }.
+notes-conflict-notice = Эта заметка изменилась на диске, пока вы её редактировали. Другая версия сохранена в .conflicts как { $name }.
+notes-conflict-paused = Эта заметка изменилась на диске, пока вы её редактировали. Автосохранение приостановлено.
+notes-conflict-keep-mine = Оставить мою
+notes-conflict-use-disk = Взять версию с диска
+notes-conflict-save-copy = Сохранить копию
+notes-conflict-reveal = Показать
 notes-save-failed = Не удалось сохранить эту заметку: { $reason }
 notes-scan-failed = Не удалось открыть хранилище заметок: { $reason }
 notes-invalid-title = «{ $title }» не может быть названием страницы.
@@ -5601,32 +5819,59 @@ notes-property-invalid-name = «{ $name }» не может быть назва�
 notes-property-taken = Свойство «{ $name }» уже существует.
 notes-project-features = Функции
 notes-project-pages = В этом проекте
-notes-project-days = Дни работы
 notes-status-open = Открыт
 notes-status-draft = Черновик
 notes-status-merged = Слит
 notes-status-closed = Закрыт
 notes-status-none = Нет PR
 notes-tab-waiting = Ищем заметку этого рабочего дерева…
-notes-worked-on = Работа
+notes-day-worktree-notes = Заметки
 notes-shipped = Выпущено
-notes-activity-sessions = { $count ->
-    [1] 1 сеанс
-    [one] { $count } сеанс
-    [few] { $count } сеанса
-    [many] { $count } сеансов
-   *[other] { $count } сеанса
-}
 notes-activity-pulls = { $count ->
     [1] 1 pull request
    *[other] Pull request: { $count }
 }
-notes-activity-session = Сеанс
+notes-activity-pr-opened-count = { $count ->
+    [one] { $count } PR открыт
+    [few] { $count } PR открыто
+    [many] { $count } PR открыто
+   *[other] { $count } PR открыто
+}
+notes-activity-pr-merged-count = { $count ->
+    [one] { $count } PR слит
+    [few] { $count } PR слито
+    [many] { $count } PR слито
+   *[other] { $count } PR слито
+}
+notes-activity-pr-closed-count = { $count ->
+    [one] { $count } PR закрыт
+    [few] { $count } PR закрыто
+    [many] { $count } PR закрыто
+   *[other] { $count } PR закрыто
+}
 notes-activity-pr-opened = PR открыт
 notes-activity-pr-merged = PR слит
 notes-activity-pr-closed = PR закрыт
 notes-activity-copy = Скопировать в заметку
-notes-brief-title = Начало
+notes-timeline-prs = Pull request
+notes-timeline-worktrees = Рабочие деревья
+notes-timeline-add-to-daily = Добавить в ежедневную заметку
+notes-timeline-open-pr = Открыть PR
+notes-timeline-open-worktree = Открыть рабочее дерево
+notes-timeline-open-feature-note = Открыть заметку функции
+notes-hook-rerun = Запустить снова
+notes-hook-edit = Изменить хук
+notes-hook-dismiss = Скрыть
+notes-hooks = Хуки
+notes-hooks-title = Хуки заметок
+notes-hooks-subtitle = AI-хуки для всего хранилища: читают ваши заметки и пишут в метки заголовка или в ежедневные разделы.
+notes-hooks-manage = Управление хуками…
+notes-hooks-empty = Хуки заметок пока не настроены. Выберите шаблон ниже или создайте новый хук.
+notes-hooks-new = Новый хук
+notes-hooks-edit = Изменить
+notes-hooks-run = Запустить
+notes-hooks-test-run = Тестовый запуск на «Сегодня»
+notes-hooks-save = Сохранить хук
 notes-worktree-note-primary = У основного рабочего дерева нет заметки. Выберите рабочее дерево функции, чтобы открыть его заметку.
 notes-new-page = Новая страница
 notes-untitled = Без названия
@@ -5655,3 +5900,79 @@ notes-pin = Закрепить
 notes-unpin = Открепить
 notes-copy-link = Копировать ссылку
 notes-reveal-page = Показать в Finder
+notes-page-actions = Действия со страницей
+notes-todos = Задачи
+notes-todos-filter-placeholder = Фильтр задач
+notes-todos-scope-all = Все
+notes-todos-scope-daily = Ежедневные
+notes-todos-scope-features = Функции
+notes-todos-scope-pages = Страницы
+notes-todos-by-note = По заметкам
+notes-todos-by-date = По дате
+notes-todos-earlier = Ранее
+notes-todos-completed = Выполненные
+notes-todos-empty = Введите + в любой заметке, чтобы добавить задачу. Чек-листы (- [ ]) остаются в своей заметке.
+notes-todos-no-matches = Нет подходящих задач.
+notes-todos-all-done = Всё сделано.
+notes-move-to-trash = Переместить в Корзину
+notes-trash = Корзина
+notes-empty-trash = Очистить Корзину
+notes-restore = Восстановить
+notes-delete-permanently = Удалить навсегда
+notes-delete-confirm-title = Переместить «{ $title }» в Корзину?
+notes-purge-confirm-title = Удалить «{ $title }» навсегда?
+notes-purge-confirm-hint = Файл будет навсегда удалён из .trash/. Это действие нельзя отменить.
+notes-empty-trash-confirm-title = { $count ->
+    [one] Очистить Корзину ({ $count } заметка)?
+    [few] Очистить Корзину ({ $count } заметки)?
+    [many] Очистить Корзину ({ $count } заметок)?
+   *[other] Очистить Корзину ({ $count } заметки)?
+}
+notes-empty-trash-confirm-hint = Все заметки из .trash/ будут удалены навсегда. Это действие нельзя отменить.
+notes-empty-trash-changed = Корзина изменилась, пока это окно было открыто. Проверьте обновлённое количество и подтвердите снова.
+notes-delete-backlinks-warning = { $count ->
+    [one] На неё ссылается { $count } заметка ({ $names }). Ссылки останутся и будут вести на ненаписанную страницу.
+    [few] На неё ссылаются { $count } заметки ({ $names }). Ссылки останутся и будут вести на ненаписанную страницу.
+    [many] На неё ссылаются { $count } заметок ({ $names }). Ссылки останутся и будут вести на ненаписанную страницу.
+   *[other] На неё ссылаются { $count } заметки ({ $names }). Ссылки останутся и будут вести на ненаписанную страницу.
+}
+notes-delete-trash-hint = Файл переместится в .trash/ в вашем хранилище, и его можно восстановить в любой момент.
+notes-moved-to-trash = «{ $title }» перемещена в Корзину
+notes-click-to-restore = Нажмите, чтобы восстановить
+notes-delete-failed = Не удалось удалить заметку: { $reason }
+notes-restore-failed = Не удалось восстановить заметку: { $reason }
+notes-purge-failed = Не удалось удалить заметку навсегда: { $reason }
+notes-empty-trash-failed = Не удалось очистить Корзину: { $reason }
+notes-outline = Структура
+notes-outline-pin = Закрепить структуру
+notes-outline-unpin = Открепить структуру
+local-merge-title = Слить локально
+local-merge-title-target = Слить в { $target }
+local-merge-action = Слить
+local-merge-loading = Проверка обеих веток…
+local-merge-running = Слияние…
+local-merge-message-placeholder = Сообщение коммита
+local-merge-strategy-squash = Squash
+local-merge-strategy-merge = Коммит слияния
+local-merge-more-commits = Ещё коммитов: { $count }
+local-merge-predicted-conflicts = Вероятные конфликты: { $files }
+local-merge-warning-lfs = Этот репозиторий использует Git LFS. Для извлечения файлов может понадобиться сеть.
+local-merge-warning-submodules = Меняются указатели подмодулей: { $paths }
+local-merge-warning-already-merged = В целевой ветке уже есть эти изменения.
+local-merge-conflict-restored = Эти файлы конфликтуют, поэтому ничего не слито: { $files }. Обновите это рабочее дерево из целевой ветки, разрешите конфликты и повторите попытку.
+local-merge-already-merged = В { $target } уже есть эти изменения.
+local-merge-success = Слито в { $target }.
+local-merge-submodules-pending = Подмодули изменились: { $paths }. Обновите их в целевой рабочей копии.
+local-merge-undo = Отменить
+local-merge-undone = Слияние отменено.
+local-merge-clean-up = Очистить рабочее дерево
+palette-command-merge-into-target = Слить в целевую ветку (локально)
+palette-command-undo-local-merge = Отменить локальное слияние
+settings-search-entry-worktrees-merging-local-merge-strategy-label = Стратегия локального слияния
+settings-search-entry-worktrees-merging-local-merge-strategy-description = Как «Слить в целевую ветку» объединяет рабочее дерево с целевой веткой без pull request.
+settings-repository-local-merge-label = Стратегия локального слияния
+settings-repository-local-merge-description = Переопределяет глобальное значение по умолчанию для этого репозитория.
+settings-repository-local-merge-inherit = Наследовать ({ $strategy })
+settings-search-section-merging = Слияние
+settings-section-merging = Слияние
+toast-issue-ambiguous = #{ $number } найден в нескольких трекерах; укажите один из: { $choices }
