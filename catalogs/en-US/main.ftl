@@ -4334,6 +4334,8 @@ chat-forward-search-placeholder = Forward to…
 chat-forward-no-chats = No other chats open
 chat-forward-failed-title = Unable to forward
 chat-forward-failed-message = The destination chat is no longer available or is read-only.
+chat-automation-save-failed-title = Couldn't save
+chat-automation-save-failed-message = Changes to “{ $title }” hold while super.engineering is open, but a restart may undo them.
 subagent-transcript-unavailable-provider = Transcript not available for this provider yet
 plan-step-count = { $completed }/{ $total } steps
 
