@@ -394,6 +394,8 @@ action-run = רוץ
 composer-unknown-command = פקודה לא ידועה { $command }.
 composer-unknown-command-with-available = פקודה לא ידועה { $command }. זמין: { $available }
 browser-annotation-comment-placeholder = תגובה ל-AI (אופציונלי)
+browser-annotation-copy-selector = העתק בורר
+browser-annotation-draft-prefix = טיוטה:
 action-remove = הסרה
 common-show-less = הצג פחות
 common-show-more = הצג עוד
@@ -1624,10 +1626,6 @@ focus-action-settle-all = דחה הכול
 focus-action-add-to-workbench = הוסף ללוח העבודה
 focus-action-mark-done-in-workbench = דחה מלוח העבודה
 focus-action-restore = החזר ללוח העבודה
-focus-action-stop-agents = { $count ->
-    [one] עצירה
-   *[other] עצירת { $count } סוכנים
-}
 focus-notice-chat-added = הצ׳אט נוסף ללוח העבודה
 focus-notice-worktree-added = עץ העבודה נוסף ללוח העבודה
 focus-notice-chat-removed = הצ׳אט הוסר מלוח העבודה

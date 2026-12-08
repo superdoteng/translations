@@ -390,6 +390,8 @@ action-run = دوڑو
 composer-unknown-command = نامعلوم کمانڈ { $command }۔
 composer-unknown-command-with-available = نامعلوم کمانڈ { $command }۔ دستیاب: { $available }
 browser-annotation-comment-placeholder = AI کے لیے تبصرہ (اختیاری)
+browser-annotation-copy-selector = سلیکٹر کاپی کریں
+browser-annotation-draft-prefix = مسودہ:
 action-remove = ہٹا دیا جائے
 common-show-less = کم دکھائیں
 common-show-more = مزید دکھائیں
@@ -1609,10 +1611,6 @@ focus-action-settle-all = سب خارج کریں
 focus-action-add-to-workbench = ورک بینچ میں شامل کریں
 focus-action-mark-done-in-workbench = ورک بینچ سے خارج کریں
 focus-action-restore = ورک بینچ میں بحال کریں
-focus-action-stop-agents = { $count ->
-    [one] روکیں
-   *[other] { $count } ایجنٹس روکیں
-}
 focus-notice-chat-added = چیٹ ورک بینچ میں شامل کر دی گئی
 focus-notice-worktree-added = ورک ٹری ورک بینچ میں شامل کر دیا گیا
 focus-notice-chat-removed = چیٹ ورک بینچ سے ہٹا دی گئی

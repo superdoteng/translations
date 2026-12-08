@@ -400,6 +400,8 @@ action-run = 実行
 composer-unknown-command = 不明なコマンド { $command }。
 composer-unknown-command-with-available = 不明なコマンド { $command }。利用可能なコマンド：{ $available }
 browser-annotation-comment-placeholder = AI へのコメント（任意）
+browser-annotation-copy-selector = セレクターをコピー
+browser-annotation-draft-prefix = 下書き:
 action-remove = 削除
 common-show-less = 折りたたむ
 common-show-more = もっと表示
@@ -2648,10 +2650,6 @@ focus-action-settle-all = すべて外す
 focus-action-add-to-workbench = ワークベンチに追加
 focus-action-mark-done-in-workbench = ワークベンチから外す
 focus-action-restore = ワークベンチに戻す
-focus-action-stop-agents = { $count ->
-    [one] 停止
-   *[other] { $count } 個のエージェントを停止
-}
 focus-notice-chat-added = チャットをワークベンチに追加しました
 focus-notice-worktree-added = ワークツリーをワークベンチに追加しました
 focus-notice-chat-removed = チャットをワークベンチから削除しました

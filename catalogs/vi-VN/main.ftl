@@ -385,6 +385,8 @@ action-run = Chạy
 composer-unknown-command = Chỉ huy không xác định { $command }.
 composer-unknown-command-with-available = Chỉ huy không xác định { $command }. Có sẵn: { $available }
 browser-annotation-comment-placeholder = Bình luận cho AI (tùy chọn)
+browser-annotation-copy-selector = Sao chép bộ chọn
+browser-annotation-draft-prefix = Bản nháp:
 action-remove = Gỡ bỏ
 common-show-less = Hiển thị ít hơn
 common-show-more = Xem thêm
@@ -1593,10 +1595,6 @@ focus-action-settle-all = Bỏ qua tất cả
 focus-action-add-to-workbench = Thêm vào Bàn làm việc
 focus-action-mark-done-in-workbench = Bỏ qua khỏi Bàn làm việc
 focus-action-restore = Khôi phục vào Bàn làm việc
-focus-action-stop-agents = { $count ->
-    [one] Dừng
-   *[other] Dừng { $count } tác nhân
-}
 focus-notice-chat-added = Đã thêm cuộc trò chuyện vào Bàn làm việc
 focus-notice-worktree-added = Đã thêm cây làm việc vào Bàn làm việc
 focus-notice-chat-removed = Đã xóa cuộc trò chuyện khỏi Bàn làm việc

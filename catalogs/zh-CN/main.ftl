@@ -402,6 +402,8 @@ action-run = 运行
 composer-unknown-command = 未知命令 { $command }。
 composer-unknown-command-with-available = 未知命令 { $command }。可用命令：{ $available }
 browser-annotation-comment-placeholder = 给 AI 的评论（可选）
+browser-annotation-copy-selector = 复制选择器
+browser-annotation-draft-prefix = 草稿：
 action-remove = 删除
 common-show-less = 显示更少
 common-show-more = 显示更多
@@ -1629,10 +1631,6 @@ focus-action-settle-all = 全部移出
 focus-action-add-to-workbench = 添加到工作台
 focus-action-mark-done-in-workbench = 从工作台移出
 focus-action-restore = 恢复到工作台
-focus-action-stop-agents = { $count ->
-    [one] 停止
-   *[other] 停止 { $count } 个智能体
-}
 focus-notice-chat-added = 已将聊天添加到工作台
 focus-notice-worktree-added = 已将工作树添加到工作台
 focus-notice-chat-removed = 已从工作台中移除聊天

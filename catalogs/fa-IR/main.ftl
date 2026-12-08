@@ -383,6 +383,8 @@ action-run = اجرا کنید
 composer-unknown-command = دستور ناشناخته { $command }.
 composer-unknown-command-with-available = دستور ناشناخته { $command }. موجود: { $available }
 browser-annotation-comment-placeholder = نظر برای AI (اختیاری)
+browser-annotation-copy-selector = کپی انتخابگر
+browser-annotation-draft-prefix = پیش‌نویس:
 action-remove = حذف کنید
 common-show-less = کمتر نشان دادن
 common-show-more = نمایش بیشتر
@@ -1607,10 +1609,6 @@ focus-action-settle-all = رد کردن همه
 focus-action-add-to-workbench = افزودن به میز کار
 focus-action-mark-done-in-workbench = رد کردن از میز کار
 focus-action-restore = بازگرداندن به میز کار
-focus-action-stop-agents = { $count ->
-    [one] توقف
-   *[other] توقف { $count } عامل
-}
 focus-notice-chat-added = گفت‌وگو به میز کار اضافه شد
 focus-notice-worktree-added = ورک‌تری به میز کار اضافه شد
 focus-notice-chat-removed = گفت‌وگو از میز کار حذف شد

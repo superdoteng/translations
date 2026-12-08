@@ -405,6 +405,8 @@ action-run = Беги
 composer-unknown-command = Неизвестная команда { $command }.
 composer-unknown-command-with-available = Неизвестная команда { $command }. Доступно: { $available }
 browser-annotation-comment-placeholder = Комментарий к AI (по желанию)
+browser-annotation-copy-selector = Копировать селектор
+browser-annotation-draft-prefix = Черновик:
 action-remove = Удалить
 common-show-less = Показывать меньше
 common-show-more = Показать больше
@@ -1645,12 +1647,6 @@ focus-action-settle-all = Скрыть всё
 focus-action-add-to-workbench = Добавить на Верстак
 focus-action-mark-done-in-workbench = Скрыть с Верстака
 focus-action-restore = Вернуть на Верстак
-focus-action-stop-agents = { $count ->
-    [one] Остановить
-    [few] Остановить { $count } агента
-    [many] Остановить { $count } агентов
-   *[other] Остановить { $count } агентов
-}
 focus-notice-chat-added = Чат добавлен на Верстак
 focus-notice-worktree-added = Рабочее дерево добавлено на Верстак
 focus-notice-chat-removed = Чат убран с Верстака

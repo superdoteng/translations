@@ -390,6 +390,8 @@ action-run = Koş
 composer-unknown-command = Bilinmeyen komuta { $command }.
 composer-unknown-command-with-available = Bilinmeyen komuta { $command }. Müsait olanlar: { $available }
 browser-annotation-comment-placeholder = AI için yorum (isteğe bağlı)
+browser-annotation-copy-selector = Seçiciyi kopyala
+browser-annotation-draft-prefix = Taslak:
 action-remove = Kaldır
 common-show-less = Daha az göster
 common-show-more = Daha fazlasını göster
@@ -1599,10 +1601,6 @@ focus-action-settle-all = Tümünü kapat
 focus-action-add-to-workbench = Çalışma Masasına ekle
 focus-action-mark-done-in-workbench = Çalışma Masasından kapat
 focus-action-restore = Çalışma Masasına geri yükle
-focus-action-stop-agents = { $count ->
-    [one] Durdur
-   *[other] { $count } ajanı durdur
-}
 focus-notice-chat-added = Sohbet Çalışma Masasına eklendi
 focus-notice-worktree-added = Çalışma ağacı Çalışma Masasına eklendi
 focus-notice-chat-removed = Sohbet Çalışma Masasından kaldırıldı

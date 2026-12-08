@@ -405,6 +405,8 @@ action-run = تشغيل
 composer-unknown-command = أمر غير معروف { $command }.
 composer-unknown-command-with-available = أمر غير معروف { $command }. متاح: { $available }
 browser-annotation-comment-placeholder = تعليق على AI (اختياري)
+browser-annotation-copy-selector = نسخ المحدد
+browser-annotation-draft-prefix = مسودة:
 action-remove = إزالة
 common-show-less = عرض أقل
 common-show-more = عرض المزيد
@@ -1668,10 +1670,6 @@ focus-action-settle-all = استبعاد الكل
 focus-action-add-to-workbench = إضافة إلى منضدة العمل
 focus-action-mark-done-in-workbench = استبعاد من منضدة العمل
 focus-action-restore = استعادة إلى منضدة العمل
-focus-action-stop-agents = { $count ->
-    [one] إيقاف
-   *[other] إيقاف { $count } من الوكلاء
-}
 focus-notice-chat-added = أُضيفت المحادثة إلى منضدة العمل
 focus-notice-worktree-added = أُضيفت شجرة العمل إلى منضدة العمل
 focus-notice-chat-removed = أُزيلت المحادثة من منضدة العمل

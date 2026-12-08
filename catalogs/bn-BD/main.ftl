@@ -383,6 +383,8 @@ action-run = চালান
 composer-unknown-command = অজানা কমান্ড { $command }।
 composer-unknown-command-with-available = অজানা কমান্ড { $command }। উপলব্ধ: { $available }
 browser-annotation-comment-placeholder = AI জন্য মন্তব্য করুন (ঐচ্ছিক)
+browser-annotation-copy-selector = সিলেক্টর কপি করুন
+browser-annotation-draft-prefix = খসড়া:
 action-remove = সরান
 common-show-less = কম দেখান
 common-show-more = আরও দেখান
@@ -1599,10 +1601,6 @@ focus-action-settle-all = সব খারিজ করুন
 focus-action-add-to-workbench = ওয়ার্কবেঞ্চে যোগ করুন
 focus-action-mark-done-in-workbench = ওয়ার্কবেঞ্চ থেকে খারিজ করুন
 focus-action-restore = ওয়ার্কবেঞ্চে ফিরিয়ে আনুন
-focus-action-stop-agents = { $count ->
-    [one] থামান
-   *[other] { $count }টি এজেন্ট থামান
-}
 focus-notice-chat-added = চ্যাট ওয়ার্কবেঞ্চে যোগ করা হয়েছে
 focus-notice-worktree-added = ওয়ার্কট্রি ওয়ার্কবেঞ্চে যোগ করা হয়েছে
 focus-notice-chat-removed = চ্যাট ওয়ার্কবেঞ্চ থেকে সরানো হয়েছে

@@ -392,6 +392,8 @@ action-run = Corre
 composer-unknown-command = Comando desconhecido { $command }.
 composer-unknown-command-with-available = Comando desconhecido { $command }. Disponível: { $available }
 browser-annotation-comment-placeholder = Comentário para o AI (opcional)
+browser-annotation-copy-selector = Copiar seletor
+browser-annotation-draft-prefix = Rascunho:
 action-remove = Remover
 common-show-less = Mostrar menos
 common-show-more = Mostrar mais
@@ -1608,10 +1610,6 @@ focus-action-settle-all = Dispensar tudo
 focus-action-add-to-workbench = Adicionar à Bancada
 focus-action-mark-done-in-workbench = Dispensar da Bancada
 focus-action-restore = Restaurar na Bancada
-focus-action-stop-agents = { $count ->
-    [one] Parar
-   *[other] Parar { $count } agentes
-}
 focus-notice-chat-added = Chat adicionado à Bancada
 focus-notice-worktree-added = Worktree adicionada à Bancada
 focus-notice-chat-removed = Chat removido da Bancada

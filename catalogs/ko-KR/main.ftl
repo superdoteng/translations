@@ -399,6 +399,8 @@ action-run = 실행
 composer-unknown-command = 알 수 없는 명령: { $command }
 composer-unknown-command-with-available = 알 수 없는 명령: { $command }. 사용 가능: { $available }
 browser-annotation-comment-placeholder = AI에게 남길 메모 (선택)
+browser-annotation-copy-selector = 선택자 복사
+browser-annotation-draft-prefix = 초안:
 action-remove = 제거
 common-show-less = 간략히
 common-show-more = 더 보기
@@ -2901,10 +2903,6 @@ focus-action-settle-all = 모두 닫기
 focus-action-add-to-workbench = 워크벤치에 추가
 focus-action-mark-done-in-workbench = 워크벤치에서 닫기
 focus-action-restore = 워크벤치로 복원
-focus-action-stop-agents = { $count ->
-    [one] 중지
-   *[other] 에이전트 { $count }개 중지
-}
 focus-notice-chat-added = 채팅을 워크벤치에 추가했습니다
 focus-notice-worktree-added = 워크트리를 워크벤치에 추가했습니다
 focus-notice-chat-removed = 채팅을 워크벤치에서 제거했습니다
