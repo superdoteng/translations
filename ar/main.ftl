@@ -159,9 +159,22 @@ browser-start-this-worktree = شجرة العمل هذه
 browser-start-pull-request = طلب سحب
 browser-start-merge-request = طلب دمج
 browser-start-repository = المستودع
-browser-import-signins = استيراد تسجيلات الدخول…
-browser-import-signins-for = استيراد تسجيلات الدخول لموقع ⁨{ $site }⁩…
-browser-import-title = استيراد تسجيلات الدخول
+browser-import-signins = استيراد الجلسات…
+browser-import-signins-for = استيراد الجلسات لموقع { $site }…
+browser-profiles-menu = ملفات المتصفح الشخصية…
+browser-profile-default = الافتراضي
+browser-profile-heading = الملف الشخصي للمتصفح
+browser-profile-tooltip = الملف الشخصي للمتصفح: { $profile }
+browser-profile-this-workspace = مساحة العمل هذه
+browser-profile-use-for-workspace = استخدام { $profile } لعلامات التبويب الجديدة في { $workspace }
+browser-profile-default-for-workspace = استخدامه لعلامات التبويب الجديدة في { $workspace }
+browser-profile-new = ملف شخصي جديد…
+browser-profile-new-title = ملف شخصي جديد للمتصفح
+browser-profile-name-placeholder = اسم الملف الشخصي (مثل: العمل، العميل أ)
+browser-profile-create = إنشاء
+browser-profile-manage = إدارة الملفات الشخصية…
+browser-profile-agent-busy = أوقف الوكيل في علامة التبويب هذه قبل تبديل الملف الشخصي.
+browser-import-title = استيراد الجلسات
 browser-import-lede = انسخ ملفات تعريف الارتباط مرة واحدة من متصفح آخر. ستطلب منك بعض المواقع تسجيل الدخول مجددًا.
 browser-import-finding = جارٍ البحث عن المتصفحات…
 browser-import-no-browsers = لم يُعثر على جهاز Mac هذا على متصفح يمكن الاستيراد منه.
@@ -191,12 +204,12 @@ browser-import-sites = { $count ->
 browser-import-prime-title = قد يطلب macOS كلمة المرور
 browser-import-prime-body = يشفّر { $browser } ملفات تعريف الارتباط الخاصة به. لقراءتها مرة واحدة، قد يسألك macOS عمّا إذا كان بإمكان super.engineering استخدام مفتاح { $browser } في سلسلة المفاتيح. أدخل كلمة مرور جهاز Mac واختر «سماح». لا يغادر أي شيء جهاز Mac هذا.
 browser-import-agents = { $count ->
-    [zero] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
-    [one] يمكن للوكلاء التحكم في المتصفح في مساحة عمل واحدة. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
-    [two] يمكن للوكلاء التحكم في المتصفح في مساحتَي عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
-    [few] يمكن للوكلاء التحكم في المتصفح في { $count } مساحات عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
-    [many] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
-   *[other] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام تسجيلات الدخول هذه، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [zero] لا يمكن للوكلاء التحكم في المتصفح في أي مساحة عمل حاليًا. سيتمكن الوكلاء في أي مساحة عمل تسمح لها لاحقًا من استخدام هذه الجلسات.
+    [one] يمكن للوكلاء التحكم في المتصفح في مساحة عمل واحدة. سيتمكنون من استخدام هذه الجلسات، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [two] يمكن للوكلاء التحكم في المتصفح في مساحتَي عمل. سيتمكنون من استخدام هذه الجلسات، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [few] يمكن للوكلاء التحكم في المتصفح في { $count } مساحات عمل. سيتمكنون من استخدام هذه الجلسات، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+    [many] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام هذه الجلسات، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
+   *[other] يمكن للوكلاء التحكم في المتصفح في { $count } مساحة عمل. سيتمكنون من استخدام هذه الجلسات، وكذلك الوكلاء في أي مساحة عمل تسمح لها لاحقًا.
 }
 browser-import-one-time = نسخة لمرة واحدة. قد يؤدي تسجيل الخروج هنا إلى تسجيل خروجك من { $browser } أيضًا.
 browser-import-back-label = رجوع
@@ -225,8 +238,8 @@ browser-import-done-skipped = { $count ->
    *[other] تعذّرت قراءة { $count } موقع بالكامل، فتُركت كما هي.
 }
 browser-import-reload = إعادة تحميل
-browser-import-offer-title = انقل تسجيلات الدخول من { $browser }
-browser-import-offer-title-any = انقل تسجيلات الدخول من متصفح آخر
+browser-import-offer-title = انقل جلساتك من { $browser }
+browser-import-offer-title-any = انقل جلساتك من متصفح آخر
 browser-import-offer-body = انسخ ملفات تعريف الارتباط مرة واحدة، ثم اختر المواقع.
 browser-import-offer-button = استيراد…
 browser-import-offer-dismiss = عدم الإظهار مجددًا
@@ -373,6 +386,7 @@ sidebar-add-project-to-start = أضف مشروعًا للبدء
 sidebar-remote-refresh-paused = التحديث متوقف مؤقتًا
 action-update = تحديث
 workspace-no-ai-background-tasks = لا توجد مهام خلفية AI
+workspace-terminal-chat-switch-override-skipped-hooks = تعذّر تبديل طرفية { $provider } إلى المحادثة: لم يُبلغ { $provider } عن جلسته قط. ربما يشغّله تجاوز أمر { $provider } بمسار كامل، مما يتخطى خطافات super.engineering. اجعل التجاوز يشغّل '{ $provider }' باسمه بدلًا من ذلك.
 workspace-no-matching-branches = لا توجد فروع مطابقة
 workspace-rename-current-branch = إعادة تسمية الفرع الحالي
 common-recently-used = استخدمت مؤخرا
@@ -405,6 +419,8 @@ action-run = تشغيل
 composer-unknown-command = أمر غير معروف { $command }.
 composer-unknown-command-with-available = أمر غير معروف { $command }. متاح: { $available }
 browser-annotation-comment-placeholder = تعليق على AI (اختياري)
+browser-annotation-copy-selector = نسخ المحدد
+browser-annotation-draft-prefix = مسودة:
 action-remove = إزالة
 common-show-less = عرض أقل
 common-show-more = عرض المزيد
@@ -473,12 +489,33 @@ notification-input-needed = الإدخال مطلوب
 notification-input-needed-description = اختر الخيار الذي يجب إعادته إلى جلسة التشغيل.
 notification-keyboard-shortcuts = اختصارات لوحة المفاتيح
 notification-older = أقدم
+notification-reminders = التذكيرات
+notification-remind-me = ذكّرني
+notification-remind-cancel = إلغاء التذكير
+notification-remind-custom = مخصص…
+notification-remind-custom-title = تذكير مخصص
+notification-remind-edit-presets = تحرير الخيارات المسبقة…
+notification-remind-mode-duration = المدة
+notification-remind-mode-datetime = التاريخ والوقت
+notification-remind-unit-minutes = دقائق
+notification-remind-unit-hours = ساعات
+notification-remind-unit-days = أيام
+notification-remind-date-label = التاريخ
+notification-remind-time-label = الوقت
+notification-remind-preview = التذكير: { $time }
+notification-remind-set-button = ضبط التذكير
+notification-remind-set = ضُبط التذكير: { $time }
+notification-remind-canceled = أُلغي التذكير
+notification-remind-undone = تم التراجع عن التذكير
+notification-remind-time-passed = هذا الوقت قد مضى بالفعل
+notification-status-reminder = تذكير
 notification-open-close-description = لا تحتوي الدردشات في «مفتوحة» على إشعار لتجاهله، لذا يؤدي تجاهل إحداها إلى إغلاق علامة تبويبها.
 notification-open-close-title = إغلاق علامة تبويب هذه الدردشة؟
 notification-queue-title = قائمة انتظار الإخطار
 notification-select-one-or-more = حدد خيارًا واحدًا أو أكثر.
 notification-shortcut-close-chat = إغلاق علامة تبويب الدردشة المحددة وإزالتها من قائمة الانتظار
 notification-shortcut-dismiss = تجاهل الإشعار المحدد
+notification-shortcut-remind = ذكّرني لاحقًا بالإشعار المحدد
 notification-shortcut-dismiss-worktree = تجاهل كل الإشعارات في شجرة العمل المحددة
 notification-shortcut-expand-worktree = توسيع محادثات شجرة العمل المحددة أو طيها
 notification-shortcut-jump-ends = الانتقال إلى آخر إشعار أو أوله
@@ -751,6 +788,8 @@ settings-open-in-apps-choose-app = اختر التطبيق…
 settings-open-in-apps-picker-loading = جارٍ تحميل التطبيقات…
 settings-open-in-apps-picker-empty = لم يتم العثور على أي تطبيقات.
 settings-open-in-apps-picker-section = التطبيقات
+settings-reorder-move-up = نقل لأعلى
+settings-reorder-move-down = نقل لأسفل
 settings-project-icon-choose-file = اختر أيقونة المشروع
 settings-project-icon-images-filter = الصور
 settings-project-icon-upload = تحميل الصورة…
@@ -990,6 +1029,38 @@ settings-ai-reset = إعادة تعيين
 settings-ai-launch-behavior = إطلاق السلوك
 settings-ai-inherit-session-default = وراثة (الجلسة الافتراضية)
 settings-ai-branch-naming = تسمية الفرع
+settings-ai-prompts-group-naming = التسمية
+settings-ai-prompts-group-git = Git والالتزامات
+settings-ai-prompts-group-pr-ci = طلبات السحب وCI
+settings-ai-prompts-group-review = مراجعة الشيفرة
+settings-ai-prompts-group-composer = مربع الرسالة
+settings-ai-prompts-branch-name = اسم الفرع
+settings-ai-prompts-feature-label = وسم الميزة
+settings-ai-prompts-feature-label-description = يسمّي شجرة العمل في الشريط الجانبي ومبدّل علامات التبويب.
+settings-ai-prompts-branch-footnote = يُطبَّق عند إنشاء شجرة عمل من مطالبة أو مشكلة مرتبطة.
+settings-ai-prompts-feature-label-footnote = يُطبَّق على التسمية التلقائية وإعادة الإنشاء · 6 كلمات كحد أقصى
+settings-ai-prompts-builtin-default = الافتراضي المدمج
+settings-ai-prompts-builtin-short = مدمج
+settings-ai-prompts-filter-placeholder = تصفية المطالبات…
+settings-ai-prompts-filter-modified = مُعدّلة
+settings-ai-prompts-filter-overridden = متجاوَزة
+settings-ai-prompts-example-heading = مثال في الشريط الجانبي (بالتعليمات الافتراضية)
+settings-ai-prompts-example-prompt = «اسمح للمستخدمين بتصفية موجز النشاط حسب المشروع.»
+settings-ai-prompts-example-label = تصفية النشاط حسب المشروع
+settings-ai-prompts-word-count = { $count } / 6 كلمات
+settings-ai-prompts-token-estimate = ~{ $count } رمز
+settings-ai-prompts-mode-write = كتابة
+settings-ai-prompts-mode-diff = الفروقات
+settings-ai-prompts-edit-to-override = حرّر للتجاوز في هذا النطاق
+settings-ai-prompts-reset-to-source = إعادة التعيين إلى { $source }
+settings-ai-prompts-reset-scope = إعادة تعيين { $scope }…
+settings-ai-prompts-reset-scope-confirm = إعادة تعيين { $count } في { $scope }؟
+settings-ai-prompts-undo-reset = التراجع عن إعادة التعيين
+settings-ai-prompts-undo-remove = التراجع عن الإزالة
+settings-ai-prompts-overridden-in-child = متجاوَز في { $scopes } — تنطبق التعديلات هنا على النطاقات الأخرى.
+settings-ai-prompts-inspect-scope = فحص { $scope } ←
+settings-ai-prompts-comparing-against = المقارنة مع { $source }
+settings-ai-prompts-diff-identical = مطابق لـ { $source }. حرّر التعليمات لترى التغييرات هنا.
 settings-ai-rule = القاعدة
 settings-ai-naming-model = نموذج التسمية
 settings-ai-naming-model-description = السيارات تتبع التوجيه السريع؛ يتم التجاوز فقط عندما تختلف التسمية.
@@ -1106,6 +1177,13 @@ settings-section-files-diffs = الملفات والفروقات
 settings-section-usage-cost = الاستخدام والتكلفة
 settings-section-delivery = التسليم
 settings-section-queue = قائمة الانتظار
+settings-section-reminders = التذكيرات
+settings-notifications-reminders-description = خصّص الخيارات السريعة المعروضة في قائمة «ذكّرني» في منضدة العمل وقائمة انتظار الإشعارات.
+settings-notifications-reminders-add-preset = إضافة خيار مسبق
+settings-notifications-reminders-reset = إعادة التعيين إلى الافتراضيات
+settings-notifications-reminders-kind-after = بعد
+settings-notifications-reminders-kind-at = في
+settings-notifications-reminders-passed-today = مضى اليوم
 settings-section-workbench = منضدة العمل
 settings-section-per-type-overrides = تجاوزات لكل نوع
 settings-section-defaults = التعثر عن السداد
@@ -1649,13 +1727,17 @@ focus-start-empty-title = البدء بمنضدة عمل فارغة؟
 focus-start-empty-body = تنتقل المحادثات الموجودة في منضدة العمل إلى المستبعدة. يمكنك استعادة أيٍّ منها من هناك.
 focus-section-active = منضدة العمل
 focus-section-pinned = المثبّتة
+focus-section-recent = الأخيرة
 focus-section-working = قيد العمل
 focus-working-empty = لا شيء قيد العمل
 focus-working-empty-hint = يظهر الوكلاء قيد التشغيل هنا
 focus-section-settled = المستبعدة
 focus-done-empty = لا شيء مستبعد
 focus-done-empty-hint = تنتظر هنا البطاقات التي تستبعدها
-focus-status-approval = بحاجة إليك
+focus-reminders-empty = لا تذكيرات
+focus-reminders-empty-hint = تنتظر هنا البطاقات التي ضبطت لها تذكيرًا
+focus-status-permission = موافقة
+focus-status-question = سؤال
 focus-status-review = جاهز
 focus-status-draft = مسودة
 focus-action-pin = تثبيت
@@ -1668,10 +1750,6 @@ focus-action-settle-all = استبعاد الكل
 focus-action-add-to-workbench = إضافة إلى منضدة العمل
 focus-action-mark-done-in-workbench = استبعاد من منضدة العمل
 focus-action-restore = استعادة إلى منضدة العمل
-focus-action-stop-agents = { $count ->
-    [one] إيقاف
-   *[other] إيقاف { $count } من الوكلاء
-}
 focus-notice-chat-added = أُضيفت المحادثة إلى منضدة العمل
 focus-notice-worktree-added = أُضيفت شجرة العمل إلى منضدة العمل
 focus-notice-chat-removed = أُزيلت المحادثة من منضدة العمل
@@ -1713,7 +1791,65 @@ focus-shared-repos-count = { $count ->
     [many] { $count } مستودعًا
    *[other] { $count } مستودع
 }
+focus-shared-prs-count = { $count ->
+    [zero] لا طلبات سحب
+    [one] طلب سحب واحد
+    [two] طلبا سحب
+    [few] { $count } طلبات سحب
+    [many] { $count } طلب سحب
+   *[other] { $count } طلب سحب
+}
+focus-shared-mrs-count = { $count ->
+    [zero] لا طلبات دمج
+    [one] طلب دمج واحد
+    [two] طلبا دمج
+    [few] { $count } طلبات دمج
+    [many] { $count } طلب دمج
+   *[other] { $count } طلب دمج
+}
+focus-shared-inactive-repos = + { $count } غير نشطة
+focus-shared-hide-inactive-repos = إخفاء المستودعات غير النشطة
 focus-shared-add-repo = إضافة
+workbench-copy = نسخ
+workbench-copied = تم النسخ
+workbench-issues-count = { $count ->
+    [zero] لا مشكلات
+    [one] مشكلة واحدة
+    [two] مشكلتان
+    [few] { $count } مشكلات
+    [many] { $count } مشكلة
+   *[other] { $count } مشكلة
+}
+workbench-issues-working = قيد العمل
+workbench-issues-not-started = لم تبدأ
+workbench-issues-suggested = مقترحة
+workbench-issues-resolved = محلولة
+workbench-link-issue = ربط مشكلة…
+workbench-issue-start-worktree = شجرة عمل
+workbench-issue-link = ربط
+workbench-issue-not-this = ليس هذا
+workbench-issue-which = أيّ { $key }؟
+workbench-issue-neither = لا هذا ولا ذاك
+workbench-issue-trackers-count = { $count ->
+    [zero] لا مستودعات
+    [one] مستودع واحد
+    [two] مستودعان
+    [few] { $count } مستودعات
+    [many] { $count } مستودعًا
+   *[other] { $count } مستودع
+}
+workbench-worktrees-count = { $count ->
+    [zero] لا أشجار عمل
+    [one] شجرة عمل واحدة
+    [two] شجرتا عمل
+    [few] { $count } أشجار عمل
+    [many] { $count } شجرة عمل
+   *[other] { $count } شجرة عمل
+}
+workbench-more-rows = { $count } أخرى
+workbench-show-fewer = عرض أقل
+workbench-no-worktree = لا شجرة عمل
+workbench-create-worktree = إنشاء شجرة عمل
 workspace-chrome-more-tools = أدوات أخرى
 focus-mode-show-focus = إظهار منضدة العمل
 focus-mode-show-worktrees = إظهار أشجار العمل
@@ -1971,6 +2107,9 @@ settings-storage-empty-label = محادثات فارغة
 settings-storage-prune = البرقوق
 settings-storage-snapshots-label = استعادة اللقطات
 settings-storage-trim = التشطيبات
+settings-storage-optimize-label = حمولات الأدوات والسجل
+settings-storage-optimize = تحسين
+settings-storage-optimizing = جارٍ التحسين...
 settings-storage-compact-label = قاعدة البيانات المدمجة
 settings-storage-compact = المضغوط
 settings-storage-compacting = ضغط...
@@ -1978,6 +2117,8 @@ settings-storage-compact-recommended-description = مضغوط لاستعادة �
 settings-storage-compact-not-needed = لا حاجة للضغط الآن.
 settings-storage-trim-description = محادثات جاهزة للقص: { $count } ({ $size }). تزيل لقطات استعادة مكررة قبل الضغط؛ يحتفظ بالرسائل والعناوين وحالة واجهة المستخدم الصغيرة.
 settings-storage-trim-not-needed = لا حاجة لحذف مرايا السجل المحفوظ.
+settings-storage-optimize-description = التوفير المقدّر: { $size } (أصول غير مضغوطة: { $assets }، أصول يتيمة: { $orphans }، أوامر قديمة: { $commands }). يضغط الحمولات المخزّنة ويزيل البيانات اليتيمة دون تغيير السجل المرئي.
+settings-storage-optimize-not-needed = حمولات الأدوات والسجل محسّنة بالفعل.
 settings-storage-prune-description = المحادثات الفارغة القديمة المؤهلة للتقليم: { $count }. يحافظ على المحادثات المفتوحة والمحادثات مع الرسائل المحفوظة.
 settings-storage-prune-not-needed = لا حاجة لتقليم محادثات فارغة قديمة.
 settings-diagnostics-creating-bundle = إنشاء حزمة تشخيصية...
@@ -1999,6 +2140,7 @@ settings-privacy-telemetry-heading = القياس عن بعد
 settings-extensions-heading = الإضافات
 settings-category-extensions = الإضافات
 settings-category-extensions-description = العروض التي تبنيها أنت ووكلاؤك، ومتى تحتاج إلى موافقة.
+settings-extensions-builtins-description = الإضافات المدمجة أمثلة يمكنك تغييرها: حرّر إحداها أو اشتقّها، وأعد تعيينها في أي وقت.
 settings-extensions-build-label = إنشاء إضافة
 settings-extensions-build-description = صِف عرضًا وسيبنيه وكيلك معك، بجانب معاينة مباشرة.
 settings-extensions-opens-tab = تُفتح كعلامة تبويب
@@ -2007,6 +2149,11 @@ settings-extensions-opens-dialog = تُفتح كنافذة حوار
 settings-extensions-opens-sidebar = تُفتح في الشريط الجانبي
 settings-extensions-opens-pip = يُفتح في صورة في صورة
 settings-extensions-empty = أنشئ واحدة بالزر أعلاه: تصفها في محادثة مع وكيلك، بجانب معاينة مباشرة.
+settings-extensions-search = البحث في الإضافات
+settings-extensions-yours = إضافاتك
+settings-extensions-repository = من هذا المستودع
+settings-extensions-builtins = المدمجة
+settings-extensions-no-match = لا إضافات تطابق بحثك.
 settings-extensions-approval-heading = الموافقة
 settings-extensions-trust-label = السؤال قبل التشغيل
 settings-extensions-trust-description = الإضافات التي تصنعها أنت أو وكلاؤك تعمل فورًا. أما المرفقة بمستودع فتشغّل شيفرة شخص آخر، لذا تسأل أولًا.
@@ -2494,7 +2641,7 @@ settings-ai-provider-factory-description = تفعيل درويد المصنع ك
 settings-ai-provider-traecli-description = تفعيل TRAE CLI كموفر للطرفية (يتطلب TRAE CLI 2.0 ⁨`traecli`⁩ وخطة TRAE Enterprise مع إمكانية الوصول إلى CLI).
 settings-ai-profile = الملف الشخصي
 settings-ai-profile-description = ملف CLI المحلي المستخدم عند إطلاق هذا المزود.
-settings-ai-provider-command-override-description = يتجاوز ملف التنفيذ المستخدم لتشغيل هذا المزود (مثل غلاف مثل 'headroom wrap claude'). انتهى بالاسم الثنائي لمزود الخدمة للحفاظ على تفعيل تكامل الموصلات الفائقة.
+settings-ai-provider-command-override-description = يتجاوز الملف التنفيذي المستخدم لتشغيل هذا المزوّد (مثل غلاف كـ 'headroom wrap claude'). يجب أن يشغّل أمرك المزوّد باسمه، مثل 'claude'، لا بمسار كامل، كي يتمكن super.engineering من إضافة خطافاته. بدونها يتوقف «التبديل إلى عرض المحادثة» وحالة الوكيل المباشرة عن العمل.
 settings-ai-provider-default = افتراضي المزود
 settings-ai-untitled-profile = الملف الشخصي غير المعنون
 settings-ai-remove-profile = إزالة الملف الشخصي
@@ -2519,19 +2666,20 @@ settings-keybinding-action-new-tab = علامة تبويب جديدة
 settings-keybinding-action-new-tab-in = علامة تبويب جديدة في
 settings-keybinding-action-choose-open-app = اختيار تطبيق للفتح
 settings-keybinding-action-custom-commands = الأوامر المخصصة
-settings-keybinding-action-notifications-show-queue = قائمة الانتظار: إظهار أو إخفاء
-settings-keybinding-action-notifications-jump-latest = قائمة الانتظار: الانتقال إلى أحدث عنصر غير مقروء
+settings-keybinding-action-notifications-show-queue = قائمة الانتظار / منضدة العمل: الإظهار أو التركيز
+settings-keybinding-action-notifications-jump-latest = قائمة الانتظار / منضدة العمل: الانتقال إلى الأحدث
 settings-keybinding-action-notifications-add-chat = قائمة الانتظار: إضافة الدردشة الحالية كغير مقروءة
 settings-keybinding-action-notifications-toggle-unread = قائمة الانتظار: تبديل حالة العنصر المحدد كغير مقروء
 settings-keybinding-action-notifications-toggle-preview = قائمة الانتظار: إظهار المعاينة أو إخفاؤها
 settings-keybinding-action-notifications-toggle-grouping = قائمة الانتظار: التجميع حسب الميزة أو المحادثة
 settings-keybinding-action-notifications-close-chat = قائمة الانتظار: إغلاق علامة تبويب الدردشة المحددة
 settings-keybinding-action-notifications-toggle-all = قائمة الانتظار: توسيع كل البطاقات أو طيها
-settings-keybinding-action-notifications-mark-oldest = قائمة الانتظار: تأجيل أقدم عنصر غير مقروء والانتقال إلى الأحدث
-settings-keybinding-action-notifications-select-older = قائمة الانتظار: التنقل نحو الأقدم
-settings-keybinding-action-notifications-select-newer = قائمة الانتظار: التنقل نحو الأحدث
+settings-keybinding-action-notifications-mark-oldest = قائمة الانتظار / منضدة العمل: التأجيل أو الاستبعاد ثم المتابعة
+settings-keybinding-action-notifications-select-older = قائمة الانتظار / منضدة العمل: التنقل إلى الأقدم / التالي
+settings-keybinding-action-notifications-select-newer = قائمة الانتظار / منضدة العمل: التنقل إلى الأحدث / السابق
 settings-keybinding-action-notifications-go-to-source = قائمة الانتظار: فتح الدردشة المحددة
 settings-keybinding-action-notifications-dismiss = قائمة الانتظار: تجاهل العنصر المحدد
+settings-keybinding-action-notifications-remind = قائمة الانتظار: ذكّرني
 settings-keybinding-action-notifications-remove-current-chat = قائمة الانتظار: إزالة الدردشة الحالية
 settings-keybinding-action-toggle-workbench = منضدة العمل: إظهار الشريط الجانبي أو إخفاؤه
 settings-keybinding-action-focus-workbench = منضدة العمل: التركيز
@@ -2552,6 +2700,7 @@ settings-keybinding-action-workbench-toggle-view-mode = منضدة العمل: �
 settings-keybinding-action-workbench-toggle-grouping = منضدة العمل: تشغيل التجميع حسب المشروع أو إيقافه
 settings-keybinding-action-workbench-open-filter = منضدة العمل: فتح عامل تصفية النطاق
 settings-keybinding-action-workbench-toggle-pin = منضدة العمل: تثبيت العنصر أو إلغاء تثبيته
+settings-keybinding-action-workbench-remind = منضدة العمل: ذكّرني
 settings-keybinding-action-workbench-undo-dismiss = منضدة العمل: التراجع عن الاستبعاد
 settings-keybinding-action-open-default-app = فتح في التطبيق الافتراضي
 settings-keybinding-action-settings = الإعدادات
@@ -2603,6 +2752,12 @@ chat-composer-placeholder-focus-fallback = التركيز على الدردشة 
 chat-composer-placeholder-focus-shortcut = { $shortcut } التركيز على الدردشة
 chat-composer-placeholder-inactive-pane = انقر لتركيز الدردشة
 chat-steer-shortcut-hint = { $shortcut } التوجيه
+chat-queue-shortcut-hint = { $shortcut } للإضافة إلى قائمة الانتظار
+chat-legacy-steer-note-lead-enter = أصبح Enter يوجّه الوكيل أثناء البث.
+chat-legacy-steer-note-lead-cmd-enter-macos = أصبح ⌘Enter يوجّه الوكيل أثناء البث.
+chat-legacy-steer-note-lead-cmd-enter-other = أصبح Ctrl+Enter يوجّه الوكيل أثناء البث.
+chat-legacy-steer-note-detail = اضغط { $shortcut } للإضافة إلى قائمة الانتظار بدلًا من ذلك.
+chat-legacy-steer-note-action = العودة إلى قائمة الانتظار
 chat-workbench-advance-shortcut-hint = { $shortcut } للإرسال والانتقال إلى التالي
 chat-enhance-prompt = تحسين المطالبة
 chat-enhance-prompt-completed = اكتمل تحسين المطالبة
@@ -3297,10 +3452,12 @@ settings-remote-invalid-target-config-preview = أدخل SSH الهدف الصح
 settings-remote-ssh-config-caption = "تثبيت SSH المفتاح" يكتب هذا التكوين للمضيف:
 settings-storage-status-compacting = ضغط قاعدة البيانات...
 settings-storage-status-trimming-snapshots = تقليم لقطات الاستعادة...
+settings-storage-status-optimizing = جارٍ تحسين حمولات الأدوات والسجل…
 settings-storage-status-pruning-empty = تقليم المحادثات الفارغة...
 settings-storage-status-compacted = انتهى الضغط. استعاد حوالي { $size }.
 settings-storage-status-compacted-refreshing = انتهى الضغط. معلومات تخزين منعشة.
 settings-storage-status-trimmed-snapshots = تم تقليص لقطات استعادة من محادثات { $count }، مما أتاح تحريره حوالي { $size } قبل الضغط.
+settings-storage-status-optimized = انتهى التحسين: ضُغطت أصول ({ $assets })، وأُزيلت عناصر يتيمة ({ $orphans }) وأوامر قديمة ({ $commands })، مما حرّر نحو { $size } قبل الضغط. انقر «المضغوط» لاستعادة مساحة القرص.
 settings-storage-status-pruned-empty = تم تقليم { $count } محادثات فارغة من الإرث.
 settings-storage-database-initializing = قاعدة البيانات لا تزال في مرحلة التهيئة.
 settings-storage-database-unavailable = قاعدة البيانات غير متوفرة.
@@ -3485,6 +3642,7 @@ settings-keybinding-action-copy-concise-transcript = نسخ النص المخت�
 settings-keybinding-action-copy-selection = نسخ التحديد
 settings-keybinding-action-select-all-text = تحديد النص بالكامل
 settings-keybinding-action-steer = توجيه
+settings-keybinding-action-queue-or-steer = الإضافة إلى قائمة الانتظار أو التوجيه
 settings-keybinding-action-save = حفظ
 settings-keybinding-action-rename-tab = إعادة تسمية علامة التبويب
 settings-keybinding-action-rename-branch = إعادة تسمية الفرع
@@ -3849,6 +4007,20 @@ browser-consent-title = السماح للوكلاء بالتحكم في المت
 browser-consent-asked-by-agent = وكيل
 browser-consent-asked-by-worktree = وكيل يعمل في «{ $caller_label }»
 browser-consent-description = طلب { $asked_by } تشغيل ⁨se browser { $spelling }⁩ في علامة تبويب المتصفح لمساحة العمل هذه. تمنح الموافقة جميع وكلاء مساحة العمل إذنًا دائمًا — لهذا الأمر وكل أوامر ⁨act⁩ المستقبلية، وليس لهذا الأمر وحده — للنقر والكتابة والتنقل وتشغيل النصوص البرمجية على أي صفحة مفتوحة، بما فيها الجلسات المسجّل دخولها. لا تحتاج معظم أوامر القراءة فقط إلى موافقة، لكن قراءة قيم ملفات تعريف الارتباط تحتاج إليها. يبقى الإذن محفوظًا لمساحة العمل ويمكن سحبه في أي وقت من الإعدادات › المتصفح › تحكم الوكلاء.
+launch-permission-caller-unknown = وكيل
+launch-permission-title-single = السماح لـ { $provider } بالبدء في { $mode }؟
+launch-permission-title-unlimited = السماح لـ { $provider } بالبدء دون حد للأذونات؟
+launch-permission-title-multiple = السماح للوكلاء المُشغَّلين بالبدء بأعلى من { $caller_mode }؟
+launch-permission-target-default = { $provider } ({ $mode }، الوضع الافتراضي له)
+launch-permission-target-requested = { $provider } ({ $mode }، بطلب من الوكيل)
+launch-permission-target-unlimited = { $provider } (دون حد للأذونات من التطبيق)
+launch-permission-body = يشغّل { $caller } ({ $caller_mode }) { $targets }. هل تسمح بالأوضاع المعروضة، أم تبدأ بحد أقصى { $caller_mode }؟
+launch-permission-body-blocked = يشغّل { $caller } ({ $caller_mode }) { $targets }. لا يستطيع التطبيق حصر { $blocked } في { $caller_mode }، لذا يجري التشغيل كما هو معروض أو لا يجري إطلاقًا.
+launch-permission-keep-capped = إبقاء الحد ({ $mode })
+launch-permission-block = حظر التشغيل
+launch-permission-allow-mode = البدء في { $mode }
+launch-permission-allow-unlimited = البدء دون حد
+launch-permission-allow-shown = السماح بهذه الأوضاع
 browser-new-chats = محادثة جديدة
 palette-no-matching-files-index-incomplete = لا توجد ملفات مطابقة (الفهرس غير مكتمل: تتجاوز شجرة العمل حد فحص الملفات)
 update-ready-title = التحديث جاهز
@@ -4150,6 +4322,10 @@ settings-chat-send-key-description-other = اختر المفتاح الذي ير
 settings-chat-send-key-enter = Enter
 settings-chat-send-key-cmd-enter-macos = ⌘Enter
 settings-chat-send-key-cmd-enter-other = Ctrl+Enter
+settings-search-entry-chat-composer-send-while-streaming-label = الإرسال أثناء البث
+settings-search-entry-chat-composer-send-while-streaming-description = يعيد «التوجيه» توجيه الدور الجاري عند دعمه، ويضيف Tab إلى قائمة الانتظار. تحتفظ «قائمة الانتظار» بالرسائل حتى ينتهي الدور، ويوجّه Tab.
+settings-chat-streaming-send-steer = توجيه
+settings-chat-streaming-send-queue = قائمة الانتظار
 settings-search-entry-appearance-layout-show-conversation-cost-label = إظهار تكلفة المحادثة
 settings-search-entry-appearance-layout-show-conversation-cost-description = إظهار نطاق تكلفة المحادثة المحدد في شريط عنوان مساحة العمل.
 settings-search-entry-appearance-layout-conversation-cost-scope-label = نطاق تكلفة المحادثة
@@ -4616,6 +4792,12 @@ chat-shell-mode = أمر Shell
 chat-shell-mode-detail = يُشغَّل في مساحة العمل هذه. استخدم «إضافة إلى المحادثة» في النتيجة لعرضها على الوكيل.
 chat-shell-add-to-chat = إضافة إلى المحادثة
 markdown-run-command = فتح في الطرفية
+chat-link-guess-choose-repo = فتح في مستودع
+chat-link-guess-linked-in-chat = مرتبط في المحادثة
+chat-link-guess-project = هذا المشروع
+chat-link-guess-picked = مختار لهذه المحادثة
+chat-link-guess-inferred-project = مستنتج من هذا المشروع
+chat-link-guess-change = تبديل المستودع
 chat-shell-exit = خروج { $code }
 chat-shell-stopped = متوقف
 chat-shell-finished = مكتمل
@@ -5627,7 +5809,7 @@ extension-new = إضافة جديدة
 extension-manage = إدارة الإضافات…
 extension-popover-empty-title = لا توجد إضافات بعد
 extension-popover-empty = صِف عرضًا في محادثة وسيبنيه وكيلك مباشرةً بجانبك.
-extension-sheet-subtitle = عروض تبنيها مع وكيلك
+extension-sheet-subtitle = عروض تبنيها أو تغيّرها مع وكيلك
 extension-open = فتح
 extension-open-split = فتح في عرض مقسّم
 extension-open-sidebar = فتح في الشريط الجانبي
@@ -5653,7 +5835,7 @@ extension-placement-persistent-tab = علامة تبويب دائمة
 extension-placement-sidebar = الشريط الجانبي
 extension-persistent-scope-workspaces = مساحات العمل
 extension-persistent-scope-projects = المشاريع
-extension-edit-with-ai = التحرير بالذكاء الاصطناعي
+extension-edit-with-ai = تحرير
 extension-window-move-to-tab = نقل إلى علامة تبويب
 extension-change-icon = تغيير الأيقونة…
 extension-icon-automatic = تلقائية
@@ -5681,11 +5863,35 @@ extension-scope-shared = مشتركة مع المستودع
 extension-scope-workspace-short = مساحة العمل
 extension-scope-project-short = المشروع
 extension-scope-shared-short = المستودع
+extension-scope-builtin = مدمجة
+extension-scope-builtin-short = مدمجة
+extension-fork = اشتقاق
+extension-fork-tooltip = أنشئ نسختك الخاصة لتعديلها
+extension-fork-failed = تعذّر اشتقاق الإضافة
+extension-scope-builtin-modified = مدمجة، مُعدّلة
+extension-hide = إخفاء
+extension-show = إظهار
+extension-hidden-heading = المخفية
+extension-reset = إعادة التعيين إلى الأصل
+extension-reset-confirm = تأكيد إعادة التعيين
+extension-reset-failed = تعذّرت إعادة تعيين الإضافة
+extension-more = المزيد
+extension-modified = مُعدّلة
+extension-rename = إعادة تسمية…
+extension-rename-builtin = اشتقّها لإعادة تسميتها
+extension-rename-placeholder = الاسم
+extension-rename-save = إعادة تسمية
+extension-rename-empty = أعطها اسمًا
+extension-rename-moves-folder = يصبح مجلدها { $to }؛ وتنتقل معه العروض المفتوحة والتثبيتات والبيانات المحفوظة
+extension-rename-keeps-folder = يتغيّر العنوان فقط؛ ويبقى مجلدها { $from }
+extension-rename-failed = تعذّرت إعادة تسمية الإضافة
 extension-intro-title = ماذا يجب أن تفعل إضافتك؟
 extension-intro-body = صِف عرضًا وسيبنيه وكيلك بجانب هذه المحادثة، حيث يمكنك مشاهدته وهو يتشكّل. يمكن للإضافات عرض وكلائك وأشجار العمل وحالة git، وتشغيل الأوامر، والجلب من الويب، والاحتفاظ بملاحظاتها الخاصة.
 extension-intro-placeholder = صِف إضافتك…
 extension-intro-edit-title = ما الذي يجب تغييره في { $name }؟
 extension-intro-edit-body = يقرأ وكيلك شيفرة الإضافة أولًا. يُعاد تحميل العرض بجانب هذه المحادثة في كل مرة يحفظ فيها.
+extension-intro-edit-note-fork = سيُنشئ هذا نسختك الخاصة من { $name }. يعيد خيار «إعادة التعيين إلى الأصل» في الإعدادات الإضافة المدمجة.
+extension-intro-edit-note-copy = هذه نسختك من { $name }. يعيد خيار «إعادة التعيين إلى الأصل» في الإعدادات الإضافة المدمجة.
 extension-intro-edit-placeholder = صِف التغيير…
 extension-fix-draft = تعرض الإضافة هذا الخطأ. اعثر على السبب وأصلحه:
 extension-edit-polish = تحسين التصميم
@@ -5722,14 +5928,33 @@ settings-search-section-links = الروابط
 settings-section-tabs = علامات التبويب
 settings-search-section-tabs = علامات التبويب
 settings-section-agent-control = تحكم الوكلاء
-settings-section-imported-sign-ins = تسجيلات الدخول المستوردة
+settings-section-imported-sign-ins = الجلسات المستوردة
 settings-search-section-agent-control = تحكم الوكلاء
 settings-section-usage-meter = مقياس الاستخدام
 settings-search-section-usage-meter = مقياس الاستخدام
 settings-browser-agent-control-intro = تعمل معظم أوامر ⁨se browser⁩ للقراءة فقط دون موافقة، باستثناء قراءة ملفات تعريف الارتباط ومحتوى استجابات الشبكة. يمنح تفعيل مساحة عمل الوكلاءَ إذنًا دائمًا بالنقر والكتابة والتنقل وتشغيل النصوص البرمجية وقراءة ملفات تعريف الارتباط في علامات تبويب المتصفح لتلك المساحة حتى يُسحب الإذن.
 settings-browser-agent-control-empty = لا مساحات عمل بعد.
 settings-browser-agent-control-workspace-description = السماح للوكلاء بالتحكم في علامات تبويب المتصفح في { $workspace }.
-settings-browser-imported-description = مواقع نسختَ ملفات تعريف الارتباط الخاصة بها من متصفح آخر. يؤدي زر «إزالة» إلى تسجيل خروجك من ذلك الموقع هنا. للاستيراد، اختر «استيراد تسجيلات الدخول…» من قائمة ⋯ في علامة تبويب المتصفح.
+settings-browser-profiles-description = تُبقي ملفات المتصفح الشخصية المنفصلة ملفات تعريف الارتباط وتسجيلات الدخول والصفحات الأخيرة معزولة. اختر ملفًا شخصيًا لكل علامة تبويب أو عيّن ملفًا افتراضيًا لكل مساحة عمل.
+settings-browser-profiles-builtin = مدمج
+settings-browser-profiles-workspace-count = { $count ->
+    [zero] ليس افتراضيًا لأي مساحة عمل
+    [one] افتراضي لمساحة عمل واحدة
+    [two] افتراضي لمساحتَي عمل
+    [few] افتراضي لـ { $count } مساحات عمل
+    [many] افتراضي لـ { $count } مساحة عمل
+   *[other] افتراضي لـ { $count } مساحة عمل
+}
+settings-browser-profiles-delete-confirm = حذف «{ $name }»؟ ستُزال ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+settings-browser-profiles-delete-confirm-tabs = { $count ->
+    [zero] حذف «{ $name }»؟ ستُزال ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+    [one] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق علامة تبويب مفتوحة واحدة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+    [two] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق علامتَي تبويب مفتوحتين وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+    [few] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامات تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+    [many] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامة تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+   *[other] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامة تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
+}
+settings-browser-imported-description = مواقع نسختَ ملفات تعريف الارتباط الخاصة بها من متصفح آخر. يؤدي زر «إزالة» إلى تسجيل خروجك من ذلك الموقع هنا. للاستيراد، اختر «استيراد الجلسات…» من قائمة ⋯ في علامة تبويب المتصفح.
 settings-browser-imported-empty = لم يُستورد أي شيء بعد.
 settings-browser-imported-record = { $count ->
     [zero] { $browser } { $profile }، { $count } موقع، { $date }
@@ -5775,7 +6000,12 @@ notes-no-references = لا شيء يرتبط بهذه الصفحة بعد.
 notes-unwritten = غير مكتوبة
 notes-pages-empty = اكتب ⁨[[⁩ في ملاحظة لربط صفحة. تظهر الصفحات المرتبطة هنا.
 notes-no-matches = لا ملاحظات مطابقة.
-notes-conflict-notice = تغيّرت هذه الملاحظة على القرص أثناء تحريرك لها. حُفظت النسخة الأخرى باسم ⁨{ $name }⁩.
+notes-conflict-notice = تغيّرت هذه الملاحظة على القرص أثناء تحريرك لها. حُفظت النسخة الأخرى في .conflicts باسم { $name }.
+notes-conflict-paused = تغيّرت هذه الملاحظة على القرص أثناء تحريرك لها. الحفظ التلقائي متوقف مؤقتًا.
+notes-conflict-keep-mine = الإبقاء على نسختي
+notes-conflict-use-disk = استخدام نسخة القرص
+notes-conflict-save-copy = حفظ نسخة
+notes-conflict-reveal = إظهار
 notes-save-failed = تعذّر حفظ هذه الملاحظة: { $reason }
 notes-scan-failed = تعذّر فتح خزنة الملاحظات: { $reason }
 notes-invalid-title = لا يمكن أن يكون «{ $title }» اسمًا لصفحة.
@@ -5815,23 +6045,14 @@ notes-property-invalid-name = لا يمكن أن يكون «{ $name }» اسمً
 notes-property-taken = توجد بالفعل خاصية باسم «{ $name }».
 notes-project-features = الميزات
 notes-project-pages = في هذا المشروع
-notes-project-days = أيام العمل
 notes-status-open = مفتوح
 notes-status-draft = مسودة
 notes-status-merged = تم الدمج
 notes-status-closed = مغلق
 notes-status-none = لا طلب سحب
 notes-tab-waiting = جارٍ البحث عن ملاحظة شجرة العمل هذه…
-notes-worked-on = تم العمل عليه
+notes-day-worktree-notes = الملاحظات
 notes-shipped = تم الإطلاق
-notes-activity-sessions = { $count ->
-    [zero] لا جلسات
-    [one] جلسة واحدة
-    [two] جلستان
-    [few] { $count } جلسات
-    [many] { $count } جلسةً
-   *[other] { $count } جلسة
-}
 notes-activity-pulls = { $count ->
     [zero] لا طلبات سحب
     [one] طلب سحب واحد
@@ -5840,12 +6061,53 @@ notes-activity-pulls = { $count ->
     [many] { $count } طلب سحب
    *[other] { $count } طلب سحب
 }
-notes-activity-session = جلسة
+notes-activity-pr-opened-count = { $count ->
+    [zero] لم يُفتح أي طلب سحب
+    [one] فُتح طلب سحب واحد
+    [two] فُتح طلبا سحب
+    [few] فُتحت { $count } طلبات سحب
+    [many] فُتح { $count } طلب سحب
+   *[other] فُتح { $count } طلب سحب
+}
+notes-activity-pr-merged-count = { $count ->
+    [zero] لم يُدمج أي طلب سحب
+    [one] دُمج طلب سحب واحد
+    [two] دُمج طلبا سحب
+    [few] دُمجت { $count } طلبات سحب
+    [many] دُمج { $count } طلب سحب
+   *[other] دُمج { $count } طلب سحب
+}
+notes-activity-pr-closed-count = { $count ->
+    [zero] لم يُغلق أي طلب سحب
+    [one] أُغلق طلب سحب واحد
+    [two] أُغلق طلبا سحب
+    [few] أُغلقت { $count } طلبات سحب
+    [many] أُغلق { $count } طلب سحب
+   *[other] أُغلق { $count } طلب سحب
+}
 notes-activity-pr-opened = فُتح طلب سحب
 notes-activity-pr-merged = دُمج طلب سحب
 notes-activity-pr-closed = أُغلق طلب سحب
 notes-activity-copy = نسخ إلى الملاحظة
-notes-brief-title = بدأ بـ
+notes-timeline-prs = طلبات السحب
+notes-timeline-worktrees = أشجار العمل
+notes-timeline-add-to-daily = إضافة إلى الملاحظة اليومية
+notes-timeline-open-pr = فتح طلب السحب
+notes-timeline-open-worktree = فتح شجرة العمل
+notes-timeline-open-feature-note = فتح ملاحظة الميزة
+notes-hook-rerun = إعادة التشغيل
+notes-hook-edit = تحرير الخطاف
+notes-hook-dismiss = تجاهل
+notes-hooks = الخطافات
+notes-hooks-title = خطافات الملاحظات
+notes-hooks-subtitle = خطافات ذكاء اصطناعي على مستوى الخزنة تقرأ ملاحظاتك وتكتب في شارات الترويسة المضمّنة أو في الأقسام اليومية.
+notes-hooks-manage = إدارة الخطافات…
+notes-hooks-empty = لم تُضبط أي خطافات ملاحظات بعد. اختر قالبًا أدناه أو أنشئ خطافًا جديدًا.
+notes-hooks-new = خطاف جديد
+notes-hooks-edit = تحرير
+notes-hooks-run = تشغيل
+notes-hooks-test-run = تشغيل تجريبي على «اليوم»
+notes-hooks-save = حفظ الخطاف
 notes-worktree-note-primary = لا توجد ملاحظة لشجرة العمل الرئيسية. اختر شجرة عمل لميزة لفتح ملاحظتها.
 notes-new-page = صفحة جديدة
 notes-untitled = بدون عنوان
@@ -5879,3 +6141,83 @@ notes-pin = تثبيت
 notes-unpin = إلغاء التثبيت
 notes-copy-link = نسخ الرابط
 notes-reveal-page = إظهار في Finder
+notes-page-actions = إجراءات الصفحة
+notes-todos = المهام
+notes-todos-filter-placeholder = تصفية المهام
+notes-todos-scope-all = الكل
+notes-todos-scope-daily = اليومية
+notes-todos-scope-features = الميزات
+notes-todos-scope-pages = الصفحات
+notes-todos-by-note = حسب الملاحظة
+notes-todos-by-date = حسب التاريخ
+notes-todos-earlier = سابقًا
+notes-todos-completed = المكتملة
+notes-todos-empty = اكتب + في أي ملاحظة لإضافة مهمة. تبقى قوائم التحقق (- [ ]) في ملاحظتها.
+notes-todos-no-matches = لا مهام مطابقة.
+notes-todos-all-done = لا شيء متبقٍّ.
+notes-move-to-trash = نقل إلى سلة المهملات
+notes-trash = سلة المهملات
+notes-empty-trash = إفراغ سلة المهملات
+notes-restore = استعادة
+notes-delete-permanently = حذف نهائي
+notes-delete-confirm-title = نقل «{ $title }» إلى سلة المهملات؟
+notes-purge-confirm-title = حذف «{ $title }» نهائيًا؟
+notes-purge-confirm-hint = يؤدي هذا إلى إزالة الملف من .trash/ نهائيًا، ولا يمكن التراجع عنه.
+notes-empty-trash-confirm-title = { $count ->
+    [zero] إفراغ سلة المهملات (لا ملاحظات)؟
+    [one] إفراغ سلة المهملات (ملاحظة واحدة)؟
+    [two] إفراغ سلة المهملات (ملاحظتان)؟
+    [few] إفراغ سلة المهملات ({ $count } ملاحظات)؟
+    [many] إفراغ سلة المهملات ({ $count } ملاحظة)؟
+   *[other] إفراغ سلة المهملات ({ $count } ملاحظة)؟
+}
+notes-empty-trash-confirm-hint = يؤدي هذا إلى إزالة كل الملاحظات المحذوفة من .trash/ نهائيًا، ولا يمكن التراجع عنه.
+notes-empty-trash-changed = تغيّرت سلة المهملات أثناء فتح مربع الحوار هذا. راجع العدد المحدّث وأكّد مجددًا.
+notes-delete-backlinks-warning = { $count ->
+    [zero] تشير إليها { $count } ملاحظة ({ $names }). ستبقى تلك الروابط صفحاتٍ غير مكتوبة.
+    [one] تشير إليها ملاحظة واحدة ({ $names }). سيبقى ذلك الرابط صفحةً غير مكتوبة.
+    [two] تشير إليها ملاحظتان ({ $names }). سيبقى هذان الرابطان صفحتين غير مكتوبتين.
+    [few] تشير إليها { $count } ملاحظات ({ $names }). ستبقى تلك الروابط صفحاتٍ غير مكتوبة.
+    [many] تشير إليها { $count } ملاحظة ({ $names }). ستبقى تلك الروابط صفحاتٍ غير مكتوبة.
+   *[other] تشير إليها { $count } ملاحظة ({ $names }). ستبقى تلك الروابط صفحاتٍ غير مكتوبة.
+}
+notes-delete-trash-hint = سينتقل الملف إلى .trash/ في خزنتك، ويمكن استعادته في أي وقت.
+notes-moved-to-trash = نُقلت «{ $title }» إلى سلة المهملات
+notes-click-to-restore = انقر للاستعادة
+notes-delete-failed = تعذّر حذف الملاحظة: { $reason }
+notes-restore-failed = تعذّرت استعادة الملاحظة: { $reason }
+notes-purge-failed = تعذّر حذف الملاحظة نهائيًا: { $reason }
+notes-empty-trash-failed = تعذّر إفراغ سلة المهملات: { $reason }
+notes-outline = المخطط
+notes-outline-pin = تثبيت المخطط
+notes-outline-unpin = إلغاء تثبيت المخطط
+local-merge-title = دمج محلي
+local-merge-title-target = الدمج في { $target }
+local-merge-action = دمج
+local-merge-loading = جارٍ فحص الفرعين…
+local-merge-running = جارٍ الدمج…
+local-merge-message-placeholder = رسالة الالتزام
+local-merge-strategy-squash = دمج مضغوط (Squash)
+local-merge-strategy-merge = التزام دمج
+local-merge-more-commits = التزامات أخرى: { $count }
+local-merge-predicted-conflicts = تعارضات محتملة: { $files }
+local-merge-warning-lfs = يستخدم هذا المستودع Git LFS. قد يحتاج سحب الملفات إلى الشبكة.
+local-merge-warning-submodules = تتغيّر مؤشرات الوحدات الفرعية: { $paths }
+local-merge-warning-already-merged = يحتوي الفرع الهدف على هذه التغييرات بالفعل.
+local-merge-conflict-restored = تتعارض هذه الملفات، لذا لم يُدمج شيء: { $files }. حدّث شجرة العمل هذه من الهدف، وحُلّ التعارضات، ثم حاول مجددًا.
+local-merge-already-merged = يحتوي { $target } على هذه التغييرات بالفعل.
+local-merge-success = دُمج في { $target }.
+local-merge-submodules-pending = تغيّرت الوحدات الفرعية: { $paths }. حدّثها في نسخة الهدف.
+local-merge-undo = تراجع
+local-merge-undone = تم التراجع عن الدمج.
+local-merge-clean-up = تنظيف شجرة العمل
+palette-command-merge-into-target = الدمج في الفرع الهدف (محليًا)
+palette-command-undo-local-merge = التراجع عن الدمج المحلي
+settings-search-entry-worktrees-merging-local-merge-strategy-label = استراتيجية الدمج المحلي
+settings-search-entry-worktrees-merging-local-merge-strategy-description = كيف يدمج «الدمج في الهدف» شجرة عمل مع فرعها الهدف دون طلب سحب.
+settings-repository-local-merge-label = استراتيجية الدمج المحلي
+settings-repository-local-merge-description = يتجاوز الإعداد الافتراضي العام لهذا المستودع.
+settings-repository-local-merge-inherit = وراثة ({ $strategy })
+settings-search-section-merging = الدمج
+settings-section-merging = الدمج
+toast-issue-ambiguous = يطابق #{ $number } عدة متتبعات؛ حدّد واحدًا من: { $choices }
