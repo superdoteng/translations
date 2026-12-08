@@ -159,9 +159,22 @@ browser-start-this-worktree = Cet arbre de travail
 browser-start-pull-request = Pull request
 browser-start-merge-request = Merge request
 browser-start-repository = Dépôt
-browser-import-signins = Importer les connexions…
-browser-import-signins-for = Importer les connexions pour { $site }…
-browser-import-title = Importer les connexions
+browser-import-signins = Importer les sessions…
+browser-import-signins-for = Importer les sessions pour { $site }…
+browser-profiles-menu = Profils de navigateur…
+browser-profile-default = Par défaut
+browser-profile-heading = Profil de navigateur
+browser-profile-tooltip = Profil de navigateur : { $profile }
+browser-profile-this-workspace = cet espace de travail
+browser-profile-use-for-workspace = Utiliser { $profile } pour les nouveaux onglets dans { $workspace }
+browser-profile-default-for-workspace = Utiliser pour les nouveaux onglets dans { $workspace }
+browser-profile-new = Nouveau profil…
+browser-profile-new-title = Nouveau profil de navigateur
+browser-profile-name-placeholder = Nom du profil (ex. Travail, Client A)
+browser-profile-create = Créer
+browser-profile-manage = Gérer les profils…
+browser-profile-agent-busy = Arrêtez l’agent de cet onglet avant de changer de profil.
+browser-import-title = Importer les sessions
 browser-import-lede = Copiez une seule fois les cookies d’un autre navigateur. Certains sites vous demanderont de vous reconnecter.
 browser-import-finding = Recherche de navigateurs…
 browser-import-no-browsers = Aucun navigateur depuis lequel importer n’a été trouvé sur ce Mac.
@@ -188,9 +201,9 @@ browser-import-sites = { $count ->
 browser-import-prime-title = macOS peut vous demander votre mot de passe
 browser-import-prime-body = { $browser } chiffre ses cookies. Pour les lire une seule fois, macOS peut vous demander si super.engineering peut utiliser la clé de { $browser } dans votre trousseau. Saisissez le mot de passe de votre Mac et choisissez Autoriser. Rien ne quitte ce Mac.
 browser-import-agents = { $count ->
-    [one] Des agents peuvent contrôler le navigateur dans { $count } espace de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
-    [many] Des agents peuvent contrôler le navigateur dans { $count } d’espaces de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
-   *[other] Des agents peuvent contrôler le navigateur dans { $count } espaces de travail. Ils pourront utiliser ces connexions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+    [one] Des agents peuvent contrôler le navigateur dans { $count } espace de travail. Ils pourront utiliser ces sessions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+    [many] Des agents peuvent contrôler le navigateur dans { $count } d’espaces de travail. Ils pourront utiliser ces sessions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
+   *[other] Des agents peuvent contrôler le navigateur dans { $count } espaces de travail. Ils pourront utiliser ces sessions, tout comme les agents de tout espace de travail que vous autoriserez plus tard.
 }
 browser-import-one-time = Copie unique. Vous déconnecter ici peut aussi vous déconnecter de { $browser }.
 browser-import-back-label = Retour
@@ -213,8 +226,8 @@ browser-import-done-skipped = { $count ->
    *[other] { $count } sites n’ont pas pu être lus entièrement et ont été laissés tels quels.
 }
 browser-import-reload = Recharger
-browser-import-offer-title = Récupérez vos connexions depuis { $browser }
-browser-import-offer-title-any = Récupérez vos connexions depuis un autre navigateur
+browser-import-offer-title = Récupérez vos sessions depuis { $browser }
+browser-import-offer-title-any = Récupérez vos sessions depuis un autre navigateur
 browser-import-offer-body = Copiez les cookies une fois, puis choisissez les sites.
 browser-import-offer-button = Importer…
 browser-import-offer-dismiss = Ne plus afficher
@@ -355,6 +368,7 @@ sidebar-add-project-to-start = Ajoutez un projet pour commencer
 sidebar-remote-refresh-paused = Actualisation en pause
 action-update = Mise à jour
 workspace-no-ai-background-tasks = Pas de tâches AI en arrière-plan
+workspace-terminal-chat-switch-override-skipped-hooks = Impossible de basculer le terminal { $provider } en chat : { $provider } n’a jamais signalé sa session. Votre commande personnalisée pour { $provider } le lance peut-être par un chemin complet, ce qui contourne les hooks de super.engineering. Faites-la plutôt lancer « { $provider } » par son nom.
 workspace-no-matching-branches = Aucune branche correspondante
 workspace-rename-current-branch = Renommer la branche actuelle
 common-recently-used = Récemment utilisé
@@ -387,6 +401,8 @@ action-run = Courir
 composer-unknown-command = Commande inconnue { $command }.
 composer-unknown-command-with-available = Commande inconnue { $command }. Disponible : { $available }
 browser-annotation-comment-placeholder = Commentaire pour le AI (optionnel)
+browser-annotation-copy-selector = Copier le sélecteur
+browser-annotation-draft-prefix = Brouillon :
 action-remove = Supprimer
 common-show-less = Afficher moins
 common-show-more = Afficher plus
@@ -452,12 +468,33 @@ notification-input-needed = Entrée requise
 notification-input-needed-description = Choisissez l'option qui doit être renvoyée à la session en cours.
 notification-keyboard-shortcuts = Raccourcis clavier
 notification-older = Plus âgé
+notification-reminders = Rappels
+notification-remind-me = Me le rappeler
+notification-remind-cancel = Annuler le rappel
+notification-remind-custom = Personnalisé…
+notification-remind-custom-title = Rappel personnalisé
+notification-remind-edit-presets = Modifier les préréglages…
+notification-remind-mode-duration = Durée
+notification-remind-mode-datetime = Date et heure
+notification-remind-unit-minutes = Minutes
+notification-remind-unit-hours = Heures
+notification-remind-unit-days = Jours
+notification-remind-date-label = Date
+notification-remind-time-label = Heure
+notification-remind-preview = Rappel { $time }
+notification-remind-set-button = Programmer le rappel
+notification-remind-set = Rappel prévu { $time }
+notification-remind-canceled = Rappel annulé
+notification-remind-undone = Rappel retiré
+notification-remind-time-passed = Cette heure est déjà passée
+notification-status-reminder = Rappel
 notification-open-close-description = Les discussions de la section « Ouvert » n’ont aucune notification à ignorer : en ignorer une ferme son onglet.
 notification-open-close-title = Fermer l’onglet de cette discussion ?
 notification-queue-title = File d'attente de notifications
 notification-select-one-or-more = Sélectionnez une ou plusieurs options.
 notification-shortcut-close-chat = Fermer l'onglet du chat sélectionné et le retirer de la file d'attente
 notification-shortcut-dismiss = Ignorer la notification sélectionnée
+notification-shortcut-remind = Me rappeler plus tard la notification sélectionnée
 notification-shortcut-dismiss-worktree = Ignorer toutes les notifications du worktree sélectionné
 notification-shortcut-expand-worktree = Développer ou réduire les discussions du worktree sélectionné
 notification-shortcut-jump-ends = Aller à la dernière ou à la première notification
@@ -730,6 +767,8 @@ settings-open-in-apps-choose-app = Choisissez l'application…
 settings-open-in-apps-picker-loading = Chargement des applications…
 settings-open-in-apps-picker-empty = Aucune application trouvée.
 settings-open-in-apps-picker-section = Applications
+settings-reorder-move-up = Monter
+settings-reorder-move-down = Descendre
 settings-project-icon-choose-file = Choisir l'icône du projet
 settings-project-icon-images-filter = Images
 settings-project-icon-upload = Télécharger l'image…
@@ -969,6 +1008,38 @@ settings-ai-reset = Réinitialiser
 settings-ai-launch-behavior = Comportement de lancement
 settings-ai-inherit-session-default = Hériter (session par défaut)
 settings-ai-branch-naming = Dénomination des succursales
+settings-ai-prompts-group-naming = Nommage
+settings-ai-prompts-group-git = Git et commits
+settings-ai-prompts-group-pr-ci = Pull requests et CI
+settings-ai-prompts-group-review = Revue de code
+settings-ai-prompts-group-composer = Zone de saisie
+settings-ai-prompts-branch-name = Nom de branche
+settings-ai-prompts-feature-label = Libellé de fonctionnalité
+settings-ai-prompts-feature-label-description = Nomme le worktree dans la barre latérale et le sélecteur d’onglets.
+settings-ai-prompts-branch-footnote = S’applique lors de la création d’un worktree depuis un prompt ou un problème lié.
+settings-ai-prompts-feature-label-footnote = S’applique au nommage automatique et à la régénération · 6 mots max.
+settings-ai-prompts-builtin-default = Valeur par défaut intégrée
+settings-ai-prompts-builtin-short = Intégré
+settings-ai-prompts-filter-placeholder = Filtrer les prompts…
+settings-ai-prompts-filter-modified = Modifiés
+settings-ai-prompts-filter-overridden = Remplacés
+settings-ai-prompts-example-heading = Exemple dans la barre latérale (avec les instructions par défaut)
+settings-ai-prompts-example-prompt = « Permettre aux utilisateurs de filtrer le fil d’activité par projet. »
+settings-ai-prompts-example-label = Filtrer l’activité par projet
+settings-ai-prompts-word-count = { $count } / 6 mots
+settings-ai-prompts-token-estimate = ~{ $count } jetons
+settings-ai-prompts-mode-write = Écrire
+settings-ai-prompts-mode-diff = Diff
+settings-ai-prompts-edit-to-override = Modifiez pour remplacer dans cette portée
+settings-ai-prompts-reset-to-source = Réinitialiser sur { $source }
+settings-ai-prompts-reset-scope = Réinitialiser { $scope }…
+settings-ai-prompts-reset-scope-confirm = Réinitialiser { $count } dans { $scope } ?
+settings-ai-prompts-undo-reset = Annuler la réinitialisation
+settings-ai-prompts-undo-remove = Annuler la suppression
+settings-ai-prompts-overridden-in-child = Remplacé dans { $scopes } — les modifications faites ici s’appliquent aux autres portées.
+settings-ai-prompts-inspect-scope = Inspecter { $scope } →
+settings-ai-prompts-comparing-against = Comparaison avec { $source }
+settings-ai-prompts-diff-identical = Identique à { $source }. Modifiez les instructions pour voir les changements ici.
 settings-ai-rule = Règle
 settings-ai-naming-model = Modèle de dénomination
 settings-ai-naming-model-description = Suivi automatique Routage rapide ; remplacer uniquement lorsque le nom doit différer.
@@ -1085,6 +1156,13 @@ settings-section-files-diffs = Fichiers et diffs
 settings-section-usage-cost = Utilisation et coût
 settings-section-delivery = Livraison
 settings-section-queue = File d'attente
+settings-section-reminders = Rappels
+settings-notifications-reminders-description = Personnalisez les options rapides du menu Me le rappeler dans l’Établi et la file d’attente de notifications.
+settings-notifications-reminders-add-preset = Ajouter un préréglage
+settings-notifications-reminders-reset = Rétablir les valeurs par défaut
+settings-notifications-reminders-kind-after = Après
+settings-notifications-reminders-kind-at = À
+settings-notifications-reminders-passed-today = Passé aujourd’hui
 settings-section-workbench = Établi
 settings-section-per-type-overrides = Suppressions par type
 settings-section-defaults = Défauts
@@ -1593,13 +1671,17 @@ focus-start-empty-title = Commencer avec un Établi vide ?
 focus-start-empty-body = Les chats de l’Établi passent dans « Ignorés ». Vous pourrez les y récupérer à tout moment.
 focus-section-active = Établi
 focus-section-pinned = Épinglés
+focus-section-recent = Récents
 focus-section-working = En cours
 focus-working-empty = Rien en cours
 focus-working-empty-hint = Les agents en cours d’exécution s’affichent ici
 focus-section-settled = Ignorés
 focus-done-empty = Rien d’ignoré
 focus-done-empty-hint = Les cartes que vous ignorez attendent ici
-focus-status-approval = Vous attend
+focus-reminders-empty = Aucun rappel
+focus-reminders-empty-hint = Les cartes pour lesquelles vous avez programmé un rappel attendent ici
+focus-status-permission = Approbation
+focus-status-question = Question
 focus-status-review = Prêt
 focus-status-draft = Brouillon
 focus-action-pin = Épingler
@@ -1612,10 +1694,6 @@ focus-action-settle-all = Tout ignorer
 focus-action-add-to-workbench = Ajouter à l’Établi
 focus-action-mark-done-in-workbench = Ignorer dans l’Établi
 focus-action-restore = Remettre dans l’Établi
-focus-action-stop-agents = { $count ->
-    [one] Arrêter
-   *[other] Arrêter { $count } agents
-}
 focus-notice-chat-added = Chat ajouté à l’Établi
 focus-notice-worktree-added = Worktree ajouté à l’Établi
 focus-notice-chat-removed = Chat retiré de l’Établi
@@ -1654,7 +1732,50 @@ focus-shared-repos-count = { $count ->
     [many] { $count } dépôts
    *[other] { $count } dépôts
 }
+focus-shared-prs-count = { $count ->
+    [one] { $count } PR
+    [many] { $count } de PR
+   *[other] { $count } PR
+}
+focus-shared-mrs-count = { $count ->
+    [one] { $count } MR
+    [many] { $count } de MR
+   *[other] { $count } MR
+}
+focus-shared-inactive-repos = + { $count } inactifs
+focus-shared-hide-inactive-repos = Masquer les dépôts inactifs
 focus-shared-add-repo = Ajouter
+workbench-copy = Copier
+workbench-copied = Copié
+workbench-issues-count = { $count ->
+    [one] { $count } problème
+    [many] { $count } de problèmes
+   *[other] { $count } problèmes
+}
+workbench-issues-working = En cours
+workbench-issues-not-started = Pas commencés
+workbench-issues-suggested = Suggérés
+workbench-issues-resolved = Résolus
+workbench-link-issue = Lier un problème…
+workbench-issue-start-worktree = Worktree
+workbench-issue-link = Lier
+workbench-issue-not-this = Pas celui-ci
+workbench-issue-which = Quel { $key } ?
+workbench-issue-neither = Aucun
+workbench-issue-trackers-count = { $count ->
+    [one] { $count } dépôt
+    [many] { $count } de dépôts
+   *[other] { $count } dépôts
+}
+workbench-worktrees-count = { $count ->
+    [one] { $count } worktree
+    [many] { $count } de worktrees
+   *[other] { $count } worktrees
+}
+workbench-more-rows = { $count } de plus
+workbench-show-fewer = Afficher moins
+workbench-no-worktree = Aucun worktree
+workbench-create-worktree = Créer un worktree
 workspace-chrome-more-tools = Plus d’outils
 focus-mode-show-focus = Afficher l’Établi
 focus-mode-show-worktrees = Afficher les worktrees
@@ -1908,6 +2029,9 @@ settings-storage-empty-label = Conversations vides
 settings-storage-prune = Prune
 settings-storage-snapshots-label = Restauration des instantanés
 settings-storage-trim = Finition
+settings-storage-optimize-label = Données des outils et historique
+settings-storage-optimize = Optimiser
+settings-storage-optimizing = Optimisation...
 settings-storage-compact-label = Base de données compacte
 settings-storage-compact = Compact
 settings-storage-compacting = Compactage...
@@ -1915,6 +2039,8 @@ settings-storage-compact-recommended-description = Compact pour récupérer envi
 settings-storage-compact-not-needed = Pas besoin de compactage pour l’instant.
 settings-storage-trim-description = Conversations prêtes à la coupe : { $count } ({ $size }). Supprime les instantanés de restauration en double avant la compactation ; conserve les messages, les titres et l’état de l’interface utilisateur réduit.
 settings-storage-trim-not-needed = Aucun miroir de transcription enregistré n’a besoin d’être découpé.
+settings-storage-optimize-description = Économies estimées : { $size } ({ $assets } ressource(s) non compressée(s), { $orphans } ressource(s) orpheline(s), { $commands } commande(s) obsolète(s)). Compresse les données stockées et supprime les données orphelines sans modifier l’historique visible.
+settings-storage-optimize-not-needed = Les données des outils et l’historique sont déjà optimisés.
 settings-storage-prune-description = Conversations vides héritées éligibles à l’élagage : { $count }. Maintient des conversations ouvertes et des conversations avec des messages sauvegardés.
 settings-storage-prune-not-needed = Aucune conversation vide et héritée n’a besoin d’être élaguée.
 settings-diagnostics-creating-bundle = Création d’un ensemble de diagnostic...
@@ -1936,6 +2062,7 @@ settings-privacy-telemetry-heading = Télémétrie
 settings-extensions-heading = Extensions
 settings-category-extensions = Extensions
 settings-category-extensions-description = Les vues que vous et vos agents créez, et quand elles demandent une approbation.
+settings-extensions-builtins-description = Les extensions intégrées sont des exemples que vous pouvez modifier : éditez-en une ou dupliquez-la, et réinitialisez-la à tout moment.
 settings-extensions-build-label = Créer une extension
 settings-extensions-build-description = Décrivez une vue et votre agent la crée avec vous, à côté d’un aperçu en direct.
 settings-extensions-opens-tab = S’ouvre dans un onglet
@@ -1944,6 +2071,11 @@ settings-extensions-opens-dialog = S’ouvre dans une boîte de dialogue
 settings-extensions-opens-sidebar = S’ouvre dans la barre latérale
 settings-extensions-opens-pip = S’ouvre en image dans l’image
 settings-extensions-empty = Créez-en une avec le bouton ci-dessus : vous la décrivez dans un chat avec votre agent, à côté d’un aperçu en direct.
+settings-extensions-search = Rechercher des extensions
+settings-extensions-yours = Les vôtres
+settings-extensions-repository = De ce dépôt
+settings-extensions-builtins = Intégrées
+settings-extensions-no-match = Aucune extension ne correspond à votre recherche.
 settings-extensions-approval-heading = Approbation
 settings-extensions-trust-label = Demander avant l’exécution
 settings-extensions-trust-description = Les extensions créées par vous ou vos agents s’exécutent immédiatement. Celles fournies avec un dépôt exécutent le code de quelqu’un d’autre : elles demandent donc d’abord.
@@ -2427,7 +2559,7 @@ settings-ai-provider-factory-description = Activez Factory Droid comme fournisse
 settings-ai-provider-traecli-description = Activez TRAE CLI comme fournisseur de terminal (nécessite TRAE CLI 2.0 `traecli` et un forfait TRAE Enterprise avec accès CLI).
 settings-ai-profile = Profil
 settings-ai-profile-description = Profil CLI local utilisé lors du lancement de ce fournisseur.
-settings-ai-provider-command-override-description = Supprime l’exécutable utilisé pour lancer ce fournisseur (par exemple un wrapper comme « headroom wrap Claude »). Terminez par le nom binaire du fournisseur pour maintenir l’intégration Superconducteur active.
+settings-ai-provider-command-override-description = Remplace l’exécutable utilisé pour lancer ce fournisseur (par exemple un wrapper comme « headroom wrap claude »). Votre commande doit lancer le fournisseur par son nom, comme « claude », et non par un chemin complet, afin que super.engineering puisse ajouter ses hooks. Sans eux, Passer en vue chat et le statut des agents en direct ne fonctionnent plus.
 settings-ai-provider-default = Par défaut du fournisseur
 settings-ai-untitled-profile = Profil sans titre
 settings-ai-remove-profile = Supprimer le profil
@@ -2452,19 +2584,20 @@ settings-keybinding-action-new-tab = Nouvelle Tabulation
 settings-keybinding-action-new-tab-in = Nouvel onglet
 settings-keybinding-action-choose-open-app = Choisir Open App
 settings-keybinding-action-custom-commands = Commandes personnalisées
-settings-keybinding-action-notifications-show-queue = File d'attente : Afficher ou masquer
-settings-keybinding-action-notifications-jump-latest = File d'attente : Aller au non lu le plus récent
+settings-keybinding-action-notifications-show-queue = File d'attente / Établi : Afficher ou placer le focus
+settings-keybinding-action-notifications-jump-latest = File d'attente / Établi : Aller au plus récent
 settings-keybinding-action-notifications-add-chat = File d'attente : Ajouter le chat actuel comme non lu
 settings-keybinding-action-notifications-toggle-unread = File d'attente : Basculer l'état non lu de la sélection
 settings-keybinding-action-notifications-toggle-preview = File d'attente : Afficher ou masquer l'aperçu
 settings-keybinding-action-notifications-toggle-grouping = File d’attente : grouper par fonctionnalité ou par chat
 settings-keybinding-action-notifications-close-chat = File d'attente : Fermer l'onglet du chat sélectionné
 settings-keybinding-action-notifications-toggle-all = File d'attente : Déplier ou replier toutes les cartes
-settings-keybinding-action-notifications-mark-oldest = File d'attente : Reporter le plus ancien non lu et aller au plus récent
-settings-keybinding-action-notifications-select-older = File d'attente : Parcourir vers les plus anciens
-settings-keybinding-action-notifications-select-newer = File d'attente : Parcourir vers les plus récents
+settings-keybinding-action-notifications-mark-oldest = File d'attente / Établi : Reporter ou ignorer, puis avancer
+settings-keybinding-action-notifications-select-older = File d'attente / Établi : Passer au plus ancien / suivant
+settings-keybinding-action-notifications-select-newer = File d'attente / Établi : Passer au plus récent / précédent
 settings-keybinding-action-notifications-go-to-source = File d'attente : Ouvrir le chat sélectionné
 settings-keybinding-action-notifications-dismiss = File d'attente : Ignorer la sélection
+settings-keybinding-action-notifications-remind = File d'attente : Me le rappeler
 settings-keybinding-action-notifications-remove-current-chat = File d'attente : Retirer le chat actuel
 settings-keybinding-action-toggle-workbench = Établi : Afficher ou masquer la barre latérale
 settings-keybinding-action-focus-workbench = Établi : Placer le focus
@@ -2485,6 +2618,7 @@ settings-keybinding-action-workbench-toggle-view-mode = Établi : Basculer entre
 settings-keybinding-action-workbench-toggle-grouping = Établi : Activer ou désactiver le regroupement par projet
 settings-keybinding-action-workbench-open-filter = Établi : Ouvrir le filtre de portée
 settings-keybinding-action-workbench-toggle-pin = Établi : Épingler ou désépingler l’élément
+settings-keybinding-action-workbench-remind = Établi : Me le rappeler
 settings-keybinding-action-workbench-undo-dismiss = Établi : Annuler l’action Ignorer
 settings-keybinding-action-open-default-app = Ouvrir dans l’application par défaut
 settings-keybinding-action-settings = Décors
@@ -2536,6 +2670,12 @@ chat-composer-placeholder-focus-fallback = Concentrez la conversation sur la tâ
 chat-composer-placeholder-focus-shortcut = { $shortcut } de se concentrer sur le chat
 chat-composer-placeholder-inactive-pane = Cliquez pour concentrer le chat
 chat-steer-shortcut-hint = { $shortcut } diriger
+chat-queue-shortcut-hint = { $shortcut } mettre en file
+chat-legacy-steer-note-lead-enter = Entrée réoriente désormais l’agent pendant sa réponse.
+chat-legacy-steer-note-lead-cmd-enter-macos = ⌘Entrée réoriente désormais l’agent pendant sa réponse.
+chat-legacy-steer-note-lead-cmd-enter-other = Ctrl+Entrée réoriente désormais l’agent pendant sa réponse.
+chat-legacy-steer-note-detail = Appuyez sur { $shortcut } pour mettre en file d’attente.
+chat-legacy-steer-note-action = Revenir à la mise en file d’attente
 chat-workbench-advance-shortcut-hint = { $shortcut } pour envoyer et passer au suivant
 chat-enhance-prompt = Améliorer le prompt
 chat-enhance-prompt-completed = Amélioration du prompt terminée
@@ -3055,10 +3195,12 @@ settings-remote-invalid-target-config-preview = Entrez une cible SSH valide pour
 settings-remote-ssh-config-caption = « Install SSH key » écrit cette configuration pour l’hôte :
 settings-storage-status-compacting = Base de données de compactage...
 settings-storage-status-trimming-snapshots = Réduction des instantanés de restauration...
+settings-storage-status-optimizing = Optimisation des données des outils et de l’historique…
 settings-storage-status-pruning-empty = Élager les conversations vides...
 settings-storage-status-compacted = Compactage terminé. Récupéré environ { $size }.
 settings-storage-status-compacted-refreshing = Compactage terminé. Rafraîchissement des informations de stockage.
 settings-storage-status-trimmed-snapshots = Restauration des instantanés de { $count } conversation(s) ont coupé, libérant environ { $size } avant la compactation.
+settings-storage-status-optimized = Optimisation terminée : { $assets } ressource(s) compressée(s), { $orphans } orpheline(s) et { $commands } commande(s) obsolète(s) supprimée(s), environ { $size } libérés avant compactage. Cliquez sur Compact pour récupérer de l’espace disque.
 settings-storage-status-pruned-empty = Élagé { $count } conversation vide héritée.
 settings-storage-database-initializing = La base de données est encore en phase d’initialisation.
 settings-storage-database-unavailable = La base de données est indisponible.
@@ -3243,6 +3385,7 @@ settings-keybinding-action-copy-concise-transcript = Copier la transcription con
 settings-keybinding-action-copy-selection = Sélection des copies
 settings-keybinding-action-select-all-text = Sélectionner tout le texte
 settings-keybinding-action-steer = Direction
+settings-keybinding-action-queue-or-steer = Mettre en file ou réorienter
 settings-keybinding-action-save = Sauvegarder
 settings-keybinding-action-rename-tab = Renommer l’onglet
 settings-keybinding-action-rename-branch = Renommage de la branche
@@ -3747,6 +3890,20 @@ browser-consent-title = Autoriser les agents à contrôler le navigateur dans «
 browser-consent-asked-by-agent = Un agent
 browser-consent-asked-by-worktree = Un agent travaillant dans « { $caller_label } »
 browser-consent-description = { $asked_by } souhaite exécuter se browser { $spelling } dans l’onglet du navigateur de cet espace de travail. L’autorisation permet durablement à tous les agents de cet espace de travail — pour cette commande act et toutes les suivantes, pas seulement celle-ci — de cliquer, saisir, naviguer et exécuter des scripts sur toute page ouverte, y compris les sessions connectées. La plupart des commandes en lecture seule ne nécessitent pas d’approbation, contrairement à la lecture des valeurs des cookies. Cette autorisation persiste pour l’espace de travail et peut être révoquée à tout moment dans Paramètres › Navigateur › Contrôle par les agents.
+launch-permission-caller-unknown = Un agent
+launch-permission-title-single = Autoriser { $provider } à démarrer en { $mode } ?
+launch-permission-title-unlimited = Autoriser { $provider } à démarrer sans limite d’autorisation ?
+launch-permission-title-multiple = Autoriser les agents lancés à démarrer au-delà de { $caller_mode } ?
+launch-permission-target-default = { $provider } ({ $mode }, son mode par défaut)
+launch-permission-target-requested = { $provider } ({ $mode }, demandé par l’agent)
+launch-permission-target-unlimited = { $provider } (aucune limite d’autorisation imposée par l’application)
+launch-permission-body = { $caller } ({ $caller_mode }) lance { $targets }. Autoriser les modes indiqués, ou démarrer en restant limité à { $caller_mode } ?
+launch-permission-body-blocked = { $caller } ({ $caller_mode }) lance { $targets }. L’application ne peut pas limiter { $blocked } à { $caller_mode } : le lancement se fait donc tel qu’indiqué, ou pas du tout.
+launch-permission-keep-capped = Garder la limite ({ $mode })
+launch-permission-block = Bloquer le lancement
+launch-permission-allow-mode = Démarrer en { $mode }
+launch-permission-allow-unlimited = Démarrer sans limite
+launch-permission-allow-shown = Autoriser ces modes
 browser-new-chats = Nouvelle discussion
 palette-no-matching-files-index-incomplete = Aucun fichier correspondant (index incomplet : cet arbre de travail dépasse la limite d’analyse des fichiers)
 update-ready-title = Mise à jour prête
@@ -3992,6 +4149,10 @@ settings-chat-send-key-description-other = Choisissez la touche qui envoie un me
 settings-chat-send-key-enter = Enter
 settings-chat-send-key-cmd-enter-macos = ⌘Enter
 settings-chat-send-key-cmd-enter-other = Ctrl+Enter
+settings-search-entry-chat-composer-send-while-streaming-label = Envoyer pendant la réponse
+settings-search-entry-chat-composer-send-while-streaming-description = Réorienter redirige le tour en cours quand c’est possible, et Tab met en file d’attente. Mettre en file garde les messages jusqu’à la fin du tour, et Tab réoriente.
+settings-chat-streaming-send-steer = Réorienter
+settings-chat-streaming-send-queue = Mettre en file
 settings-search-entry-appearance-layout-show-conversation-cost-label = Afficher le coût de la conversation
 settings-search-entry-appearance-layout-show-conversation-cost-description = Affiche la portée de coût choisie dans la barre de titre de l’espace de travail.
 settings-search-entry-appearance-layout-conversation-cost-scope-label = Portée du coût de conversation
@@ -4385,6 +4546,12 @@ chat-shell-mode = Commande shell
 chat-shell-mode-detail = S’exécute dans cet espace de travail. Utilisez Ajouter à la discussion sur le résultat pour le montrer à l’agent.
 chat-shell-add-to-chat = Ajouter à la discussion
 markdown-run-command = Ouvrir dans le terminal
+chat-link-guess-choose-repo = Ouvrir dans le dépôt
+chat-link-guess-linked-in-chat = lié dans le chat
+chat-link-guess-project = ce projet
+chat-link-guess-picked = Choisi pour ce chat
+chat-link-guess-inferred-project = Déduit de ce projet
+chat-link-guess-change = Changer de dépôt
 chat-shell-exit = code de sortie { $code }
 chat-shell-stopped = arrêté
 chat-shell-finished = terminé
@@ -5272,7 +5439,7 @@ extension-new = Nouvelle extension
 extension-manage = Gérer les extensions…
 extension-popover-empty-title = Aucune extension
 extension-popover-empty = Décrivez une vue dans un chat et votre agent la crée en direct, à côté de vous.
-extension-sheet-subtitle = Les vues que vous créez avec votre agent
+extension-sheet-subtitle = Les vues que vous créez ou modifiez avec votre agent
 extension-open = Ouvrir
 extension-open-split = Ouvrir en vue partagée
 extension-open-sidebar = Ouvrir dans la barre latérale
@@ -5298,7 +5465,7 @@ extension-placement-persistent-tab = Onglet persistant
 extension-placement-sidebar = Barre latérale
 extension-persistent-scope-workspaces = Espaces de travail
 extension-persistent-scope-projects = Projets
-extension-edit-with-ai = Modifier avec l’IA
+extension-edit-with-ai = Modifier
 extension-window-move-to-tab = Déplacer vers un onglet
 extension-change-icon = Changer l’icône…
 extension-icon-automatic = Automatique
@@ -5322,11 +5489,35 @@ extension-scope-shared = Partagée avec le dépôt
 extension-scope-workspace-short = Espace de travail
 extension-scope-project-short = Projet
 extension-scope-shared-short = Dépôt
+extension-scope-builtin = Intégrée
+extension-scope-builtin-short = Intégrée
+extension-fork = Dupliquer
+extension-fork-tooltip = Créez votre propre copie pour la modifier
+extension-fork-failed = Impossible de dupliquer l’extension
+extension-scope-builtin-modified = Intégrée, modifiée
+extension-hide = Masquer
+extension-show = Afficher
+extension-hidden-heading = Masquées
+extension-reset = Rétablir l’original
+extension-reset-confirm = Confirmer la réinitialisation
+extension-reset-failed = Impossible de réinitialiser l’extension
+extension-more = Plus
+extension-modified = Modifiée
+extension-rename = Renommer…
+extension-rename-builtin = Dupliquez-la pour la renommer
+extension-rename-placeholder = Nom
+extension-rename-save = Renommer
+extension-rename-empty = Donnez-lui un nom
+extension-rename-moves-folder = Son dossier devient { $to } ; les vues ouvertes, épingles et données enregistrées suivent
+extension-rename-keeps-folder = Seul le titre change ; son dossier reste { $from }
+extension-rename-failed = Impossible de renommer l’extension
 extension-intro-title = Que doit faire votre extension ?
 extension-intro-body = Décrivez une vue et votre agent la crée à côté de ce chat, où vous la voyez prendre forme. Les extensions peuvent afficher vos agents, worktrees et l’état git, exécuter des commandes, récupérer des données sur le web et conserver leurs propres notes.
 extension-intro-placeholder = Décrivez votre extension…
 extension-intro-edit-title = Que faut-il changer dans { $name } ?
 extension-intro-edit-body = Votre agent lit d’abord le code de l’extension. La vue à côté de ce chat se recharge à chaque enregistrement.
+extension-intro-edit-note-fork = Ceci crée votre propre copie de { $name }. « Rétablir l’original » dans les Paramètres restaure la version intégrée.
+extension-intro-edit-note-copy = Ceci est votre copie de { $name }. « Rétablir l’original » dans les Paramètres restaure la version intégrée.
 extension-intro-edit-placeholder = Décrivez le changement…
 extension-fix-draft = L’extension affiche cette erreur. Trouvez la cause et corrigez-la :
 extension-edit-polish = Peaufiner le design
@@ -5363,14 +5554,27 @@ settings-search-section-links = Liens
 settings-section-tabs = Onglets
 settings-search-section-tabs = Onglets
 settings-section-agent-control = Contrôle par les agents
-settings-section-imported-sign-ins = Connexions importées
+settings-section-imported-sign-ins = Sessions importées
 settings-search-section-agent-control = Contrôle par les agents
 settings-section-usage-meter = Indicateur d’utilisation
 settings-search-section-usage-meter = Indicateur d’utilisation
 settings-browser-agent-control-intro = La plupart des commandes se browser en lecture seule fonctionnent sans approbation, sauf la lecture des cookies et des corps de réponses réseau. Activer un espace de travail accorde durablement aux agents l’autorisation de cliquer, saisir, naviguer, exécuter des scripts et lire les cookies dans les onglets du navigateur de cet espace de travail, jusqu’à révocation.
 settings-browser-agent-control-empty = Aucun espace de travail pour l’instant.
 settings-browser-agent-control-workspace-description = Autoriser les agents à contrôler les onglets du navigateur dans { $workspace }.
-settings-browser-imported-description = Sites dont vous avez copié les cookies depuis un autre navigateur. Supprimer vous déconnecte de ce site ici. Pour importer, choisissez Importer les connexions… dans le menu ⋯ d’un onglet du navigateur.
+settings-browser-profiles-description = Des profils de navigateur distincts isolent les cookies, les connexions et les pages récentes. Choisissez un profil par onglet ou définissez un profil par défaut pour chaque espace de travail.
+settings-browser-profiles-builtin = Intégré
+settings-browser-profiles-workspace-count = { $count ->
+    [one] Par défaut pour { $count } espace de travail
+    [many] Par défaut pour { $count } d’espaces de travail
+   *[other] Par défaut pour { $count } espaces de travail
+}
+settings-browser-profiles-delete-confirm = Supprimer « { $name } » ? Ses cookies et données de site seront supprimés.
+settings-browser-profiles-delete-confirm-tabs = { $count ->
+    [one] Supprimer « { $name } » ? Cela ferme { $count } onglet ouvert et supprime ses cookies et données de site.
+    [many] Supprimer « { $name } » ? Cela ferme { $count } d’onglets ouverts et supprime ses cookies et données de site.
+   *[other] Supprimer « { $name } » ? Cela ferme { $count } onglets ouverts et supprime ses cookies et données de site.
+}
+settings-browser-imported-description = Sites dont vous avez copié les cookies depuis un autre navigateur. Supprimer vous déconnecte de ce site ici. Pour importer, choisissez Importer les sessions… dans le menu ⋯ d’un onglet du navigateur.
 settings-browser-imported-empty = Rien n’a encore été importé.
 settings-browser-imported-record = { $count ->
     [one] { $browser } { $profile }, { $count } site, { $date }
@@ -5410,7 +5614,12 @@ notes-no-references = Rien ne renvoie ici pour l’instant.
 notes-unwritten = Non rédigée
 notes-pages-empty = Tapez [[ dans une note pour lier une page. Les pages liées apparaissent ici.
 notes-no-matches = Aucune note correspondante.
-notes-conflict-notice = Cette note a été modifiée sur le disque pendant que vous la modifiiez. L’autre version a été enregistrée sous { $name }.
+notes-conflict-notice = Cette note a été modifiée sur le disque pendant que vous la modifiiez. L’autre version a été enregistrée dans .conflicts sous le nom { $name }.
+notes-conflict-paused = Cette note a été modifiée sur le disque pendant que vous la modifiiez. L’enregistrement automatique est en pause.
+notes-conflict-keep-mine = Garder la mienne
+notes-conflict-use-disk = Utiliser la version du disque
+notes-conflict-save-copy = Enregistrer une copie
+notes-conflict-reveal = Afficher
 notes-save-failed = Impossible d’enregistrer cette note : { $reason }
 notes-scan-failed = Impossible d’ouvrir le coffre de notes : { $reason }
 notes-invalid-title = « { $title } » ne peut pas être un nom de page.
@@ -5447,31 +5656,57 @@ notes-property-invalid-name = « { $name } » ne peut pas être un nom de propri
 notes-property-taken = Une propriété nommée « { $name } » existe déjà.
 notes-project-features = Fonctionnalités
 notes-project-pages = Dans ce projet
-notes-project-days = Jours de travail
 notes-status-open = Ouverte
 notes-status-draft = Brouillon
 notes-status-merged = Fusionnée
 notes-status-closed = Fermée
 notes-status-none = Aucune PR
 notes-tab-waiting = Recherche de la note de ce worktree…
-notes-worked-on = Travaillé sur
+notes-day-worktree-notes = Notes
 notes-shipped = Livré
-notes-activity-sessions = { $count ->
-    [one] { $count } session
-    [many] { $count } sessions
-   *[other] { $count } sessions
-}
 notes-activity-pulls = { $count ->
     [one] { $count } pull request
     [many] { $count } pull requests
    *[other] { $count } pull requests
 }
-notes-activity-session = Session
+notes-activity-pr-opened-count = { $count ->
+    [one] { $count } PR ouverte
+    [many] { $count } de PR ouvertes
+   *[other] { $count } PR ouvertes
+}
+notes-activity-pr-merged-count = { $count ->
+    [one] { $count } PR fusionnée
+    [many] { $count } de PR fusionnées
+   *[other] { $count } PR fusionnées
+}
+notes-activity-pr-closed-count = { $count ->
+    [one] { $count } PR fermée
+    [many] { $count } de PR fermées
+   *[other] { $count } PR fermées
+}
 notes-activity-pr-opened = PR ouverte
 notes-activity-pr-merged = PR fusionnée
 notes-activity-pr-closed = PR fermée
 notes-activity-copy = Copier dans la note
-notes-brief-title = Point de départ
+notes-timeline-prs = Pull requests
+notes-timeline-worktrees = Worktrees
+notes-timeline-add-to-daily = Ajouter à la note du jour
+notes-timeline-open-pr = Ouvrir la PR
+notes-timeline-open-worktree = Ouvrir le worktree
+notes-timeline-open-feature-note = Ouvrir la note de fonctionnalité
+notes-hook-rerun = Relancer
+notes-hook-edit = Modifier le hook
+notes-hook-dismiss = Ignorer
+notes-hooks = Hooks
+notes-hooks-title = Hooks de notes
+notes-hooks-subtitle = Hooks IA valables pour tout le coffre, qui lisent vos notes et écrivent dans des pastilles d’en-tête ou des sections quotidiennes.
+notes-hooks-manage = Gérer les hooks…
+notes-hooks-empty = Aucun hook de note configuré pour l’instant. Choisissez un modèle ci-dessous ou créez un hook.
+notes-hooks-new = Nouveau hook
+notes-hooks-edit = Modifier
+notes-hooks-run = Exécuter
+notes-hooks-test-run = Essai sur Aujourd’hui
+notes-hooks-save = Enregistrer le hook
 notes-worktree-note-primary = Le worktree principal n’a pas de note. Sélectionnez un worktree de fonctionnalité pour ouvrir sa note.
 notes-new-page = Nouvelle page
 notes-untitled = Sans titre
@@ -5499,3 +5734,77 @@ notes-pin = Épingler
 notes-unpin = Désépingler
 notes-copy-link = Copier le lien
 notes-reveal-page = Afficher dans le Finder
+notes-page-actions = Actions de la page
+notes-todos = Tâches
+notes-todos-filter-placeholder = Filtrer les tâches
+notes-todos-scope-all = Toutes
+notes-todos-scope-daily = Quotidiennes
+notes-todos-scope-features = Fonctionnalités
+notes-todos-scope-pages = Pages
+notes-todos-by-note = Par note
+notes-todos-by-date = Par date
+notes-todos-earlier = Plus tôt
+notes-todos-completed = Terminées
+notes-todos-empty = Tapez + dans n’importe quelle note pour ajouter une tâche. Les listes de contrôle (- [ ]) restent dans leur note.
+notes-todos-no-matches = Aucune tâche ne correspond.
+notes-todos-all-done = Tout est fait.
+notes-move-to-trash = Placer dans la corbeille
+notes-trash = Corbeille
+notes-empty-trash = Vider la corbeille
+notes-restore = Restaurer
+notes-delete-permanently = Supprimer définitivement
+notes-delete-confirm-title = Placer « { $title } » dans la corbeille ?
+notes-purge-confirm-title = Supprimer définitivement « { $title } » ?
+notes-purge-confirm-hint = Cette action supprime définitivement le fichier de .trash/ et ne peut pas être annulée.
+notes-empty-trash-confirm-title = { $count ->
+    [one] Vider la corbeille ({ $count } note) ?
+    [many] Vider la corbeille ({ $count } de notes) ?
+   *[other] Vider la corbeille ({ $count } notes) ?
+}
+notes-empty-trash-confirm-hint = Cette action supprime définitivement toutes les notes de .trash/ et ne peut pas être annulée.
+notes-empty-trash-changed = La corbeille a changé pendant que cette fenêtre était ouverte. Vérifiez le nombre mis à jour et confirmez à nouveau.
+notes-delete-backlinks-warning = { $count ->
+    [one] Référencée par { $count } note ({ $names }). Ce lien restera comme page non rédigée.
+    [many] Référencée par { $count } de notes ({ $names }). Ces liens resteront comme pages non rédigées.
+   *[other] Référencée par { $count } notes ({ $names }). Ces liens resteront comme pages non rédigées.
+}
+notes-delete-trash-hint = Le fichier sera déplacé dans .trash/ de votre coffre et pourra être restauré à tout moment.
+notes-moved-to-trash = « { $title } » placé dans la corbeille
+notes-click-to-restore = Cliquez pour restaurer
+notes-delete-failed = Impossible de supprimer la note : { $reason }
+notes-restore-failed = Impossible de restaurer la note : { $reason }
+notes-purge-failed = Impossible de supprimer définitivement la note : { $reason }
+notes-empty-trash-failed = Impossible de vider la corbeille : { $reason }
+notes-outline = Plan
+notes-outline-pin = Épingler le plan
+notes-outline-unpin = Détacher le plan
+local-merge-title = Fusionner localement
+local-merge-title-target = Fusionner dans { $target }
+local-merge-action = Fusionner
+local-merge-loading = Vérification des deux branches…
+local-merge-running = Fusion…
+local-merge-message-placeholder = Message de commit
+local-merge-strategy-squash = Squash
+local-merge-strategy-merge = Commit de fusion
+local-merge-more-commits = { $count } commits de plus
+local-merge-predicted-conflicts = Conflits probables : { $files }
+local-merge-warning-lfs = Ce dépôt utilise Git LFS. L’extraction des fichiers peut nécessiter le réseau.
+local-merge-warning-submodules = Les pointeurs de sous-modules changent : { $paths }
+local-merge-warning-already-merged = La branche cible contient déjà ces modifications.
+local-merge-conflict-restored = Ces fichiers sont en conflit, rien n’a donc été fusionné : { $files }. Mettez à jour ce worktree depuis la cible, résolvez les conflits, puis réessayez.
+local-merge-already-merged = { $target } contient déjà ces modifications.
+local-merge-success = Fusionné dans { $target }.
+local-merge-submodules-pending = Sous-modules modifiés : { $paths }. Mettez-les à jour dans la copie de travail cible.
+local-merge-undo = Annuler
+local-merge-undone = Fusion annulée.
+local-merge-clean-up = Nettoyer le worktree
+palette-command-merge-into-target = Fusionner dans la branche cible (local)
+palette-command-undo-local-merge = Annuler la fusion locale
+settings-search-entry-worktrees-merging-local-merge-strategy-label = Stratégie de fusion locale
+settings-search-entry-worktrees-merging-local-merge-strategy-description = Comment Fusionner dans la cible combine un worktree avec sa branche cible sans pull request.
+settings-repository-local-merge-label = Stratégie de fusion locale
+settings-repository-local-merge-description = Remplace la valeur par défaut globale pour ce dépôt.
+settings-repository-local-merge-inherit = Hériter ({ $strategy })
+settings-search-section-merging = Fusion
+settings-section-merging = Fusion
+toast-issue-ambiguous = #{ $number } correspond à plusieurs outils de suivi ; précisez l’un d’eux : { $choices }
