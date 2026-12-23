@@ -1764,6 +1764,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } ورک ٹریز
 }
 workbench-more-rows = مزید { $count }
+workbench-without-pr = { $count ->
+    [one] { $count } بغیر PR
+   *[other] { $count } بغیر PR
+}
+workbench-stack-based-on = { $reference } پر
 workbench-show-fewer = کم دکھائیں
 workbench-no-worktree = کوئی ورک ٹری نہیں
 workbench-create-worktree = ورک ٹری بنائیں

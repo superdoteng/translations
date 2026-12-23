@@ -1813,6 +1813,13 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } рабочих дерева
 }
 workbench-more-rows = Ещё { $count }
+workbench-without-pr = { $count ->
+    [one] { $count } без PR
+    [few] { $count } без PR
+    [many] { $count } без PR
+   *[other] { $count } без PR
+}
+workbench-stack-based-on = на основе { $reference }
 workbench-show-fewer = Показать меньше
 workbench-no-worktree = Нет рабочего дерева
 workbench-create-worktree = Создать рабочее дерево

@@ -1847,6 +1847,15 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } شجرة عمل
 }
 workbench-more-rows = { $count } أخرى
+workbench-without-pr = { $count ->
+    [zero] { $count } بدون PR
+    [one] { $count } بدون PR
+    [two] { $count } بدون PR
+    [few] { $count } بدون PR
+    [many] { $count } بدون PR
+   *[other] { $count } بدون PR
+}
+workbench-stack-based-on = مبني على { $reference }
 workbench-show-fewer = عرض أقل
 workbench-no-worktree = لا شجرة عمل
 workbench-create-worktree = إنشاء شجرة عمل

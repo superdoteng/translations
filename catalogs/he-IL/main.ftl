@@ -1785,6 +1785,12 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } עצי עבודה
 }
 workbench-more-rows = עוד { $count }
+workbench-without-pr = { $count ->
+    [one] { $count } ללא PR
+    [two] { $count } ללא PR
+   *[other] { $count } ללא PR
+}
+workbench-stack-based-on = על גבי { $reference }
 workbench-show-fewer = הצג פחות
 workbench-no-worktree = אין עץ עבודה
 workbench-create-worktree = צור עץ עבודה

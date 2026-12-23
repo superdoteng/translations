@@ -1763,6 +1763,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } worktrees
 }
 workbench-more-rows = Mais { $count }
+workbench-without-pr = { $count ->
+    [one] { $count } sem PR
+   *[other] { $count } sem PR
+}
+workbench-stack-based-on = sobre { $reference }
 workbench-show-fewer = Mostrar menos
 workbench-no-worktree = Sem worktree
 workbench-create-worktree = Criar worktree

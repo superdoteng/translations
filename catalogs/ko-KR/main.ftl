@@ -3084,6 +3084,10 @@ workbench-worktrees-count = { $count ->
    *[other] 워크트리 { $count }개
 }
 workbench-more-rows = { $count }개 더
+workbench-without-pr = { $count ->
+   *[other] PR 없음 { $count }개
+}
+workbench-stack-based-on = { $reference } 기반
 workbench-show-fewer = 간단히 보기
 workbench-no-worktree = 워크트리 없음
 workbench-create-worktree = 워크트리 만들기

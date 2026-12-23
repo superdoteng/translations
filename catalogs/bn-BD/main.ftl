@@ -1754,6 +1754,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count }টি ওয়ার্কট্রি
 }
 workbench-more-rows = আরও { $count }টি
+workbench-without-pr = { $count ->
+    [one] PR ছাড়া { $count }টি
+   *[other] PR ছাড়া { $count }টি
+}
+workbench-stack-based-on = { $reference }-এর উপর
 workbench-show-fewer = কম দেখান
 workbench-no-worktree = কোনো ওয়ার্কট্রি নেই
 workbench-create-worktree = ওয়ার্কট্রি তৈরি করুন

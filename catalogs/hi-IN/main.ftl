@@ -1760,6 +1760,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } वर्कट्री
 }
 workbench-more-rows = { $count } और
+workbench-without-pr = { $count ->
+    [one] PR के बिना { $count }
+   *[other] PR के बिना { $count }
+}
+workbench-stack-based-on = { $reference } पर
 workbench-show-fewer = कम दिखाएँ
 workbench-no-worktree = कोई वर्कट्री नहीं
 workbench-create-worktree = वर्कट्री बनाएँ
