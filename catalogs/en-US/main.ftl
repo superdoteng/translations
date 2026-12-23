@@ -4321,6 +4321,13 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } worktrees
 }
 workbench-more-rows = { $count } more
+# Row that folds a card's worktrees that have no pull request yet.
+workbench-without-pr = { $count ->
+    [one] 1 without a PR
+   *[other] { $count } without a PR
+}
+# Beside a pull request in a stack; $reference is the pull request it builds on, such as "#12".
+workbench-stack-based-on = on { $reference }
 workbench-show-fewer = Show fewer
 workbench-no-worktree = No worktree
 workbench-create-worktree = Create worktree

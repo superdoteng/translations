@@ -1814,6 +1814,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } ŵôŕķţŕëëš
 }
 workbench-more-rows = [!! { $count } môŕë !!]
+workbench-without-pr = { $count ->
+    [one] 1 ŵîţħôûţ à ÞŔ
+   *[other] { $count } ŵîţħôûţ à ÞŔ
+}
+workbench-stack-based-on = [!! ôñ { $reference } !!]
 workbench-show-fewer = [!! Šħôŵ ƒëŵëŕ !!]
 workbench-no-worktree = [!! Ñô ŵôŕķţŕëë !!]
 workbench-create-worktree = [!! Çŕëàţë ŵôŕķţŕëë !!]

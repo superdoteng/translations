@@ -1773,6 +1773,12 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } worktrees
 }
 workbench-more-rows = { $count } de plus
+workbench-without-pr = { $count ->
+    [one] { $count } sans PR
+    [many] { $count } sans PR
+   *[other] { $count } sans PR
+}
+workbench-stack-based-on = sur { $reference }
 workbench-show-fewer = Afficher moins
 workbench-no-worktree = Aucun worktree
 workbench-create-worktree = Créer un worktree

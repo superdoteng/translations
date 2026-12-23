@@ -1754,6 +1754,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } çalışma ağacı
 }
 workbench-more-rows = { $count } tane daha
+workbench-without-pr = { $count ->
+    [one] PR'siz { $count } tane
+   *[other] PR'siz { $count } tane
+}
+workbench-stack-based-on = { $reference } üzerinde
 workbench-show-fewer = Daha az göster
 workbench-no-worktree = Çalışma ağacı yok
 workbench-create-worktree = Çalışma ağacı oluştur

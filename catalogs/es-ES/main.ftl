@@ -1767,6 +1767,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } árboles de trabajo
 }
 workbench-more-rows = { $count } más
+workbench-without-pr = { $count ->
+    [one] { $count } sin PR
+   *[other] { $count } sin PR
+}
+workbench-stack-based-on = sobre { $reference }
 workbench-show-fewer = Mostrar menos
 workbench-no-worktree = Sin árbol de trabajo
 workbench-create-worktree = Crear árbol de trabajo
