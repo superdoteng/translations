@@ -1762,6 +1762,11 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } ورک‌تری
 }
 workbench-more-rows = { $count } مورد دیگر
+workbench-without-pr = { $count ->
+    [one] { $count } بدون PR
+   *[other] { $count } بدون PR
+}
+workbench-stack-based-on = روی { $reference }
 workbench-show-fewer = نمایش کمتر
 workbench-no-worktree = بدون ورک‌تری
 workbench-create-worktree = ایجاد ورک‌تری

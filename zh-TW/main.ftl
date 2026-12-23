@@ -1790,6 +1790,10 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } 個工作樹
 }
 workbench-more-rows = 另外 { $count } 項
+workbench-without-pr = { $count ->
+   *[other] { $count } 個無 PR
+}
+workbench-stack-based-on = 基於 { $reference }
 workbench-show-fewer = 收合
 workbench-no-worktree = 無工作樹
 workbench-create-worktree = 建立工作樹

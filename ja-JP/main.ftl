@@ -2831,6 +2831,10 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } 個のワークツリー
 }
 workbench-more-rows = ほか { $count } 件
+workbench-without-pr = { $count ->
+   *[other] PR なし { $count } 件
+}
+workbench-stack-based-on = { $reference } がベース
 workbench-show-fewer = 表示を減らす
 workbench-no-worktree = ワークツリーなし
 workbench-create-worktree = ワークツリーを作成

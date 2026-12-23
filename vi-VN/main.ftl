@@ -1743,6 +1743,10 @@ workbench-worktrees-count = { $count ->
    *[other] { $count } cây làm việc
 }
 workbench-more-rows = { $count } mục khác
+workbench-without-pr = { $count ->
+   *[other] { $count } chưa có PR
+}
+workbench-stack-based-on = trên { $reference }
 workbench-show-fewer = Hiện ít hơn
 workbench-no-worktree = Không có cây làm việc
 workbench-create-worktree = Tạo cây làm việc
