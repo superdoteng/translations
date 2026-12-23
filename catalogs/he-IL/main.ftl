@@ -71,6 +71,9 @@ chrome-menu-theme-dark = חושך
 chrome-menu-theme-system = מערכת
 chrome-menu-customize-theme = התאם את הנושא...
 chrome-menu-reset-theme = איפוס הנושא
+chrome-menu-reset-light-theme = אפס את המצב הבהיר
+chrome-menu-reset-dark-theme = אפס את המצב הכהה
+chrome-menu-reset-both-themes = אפס את שניהם
 chrome-menu-new-section = החלק החדש
 icon-picker-tab-emoji = אימוג'י
 icon-picker-tab-projects = פרויקטים
@@ -90,6 +93,11 @@ chat-team-message-label = הודעת צוות
 terminal-starting = מתחיל טרמינל...
 terminal-show-output = הצג פלט
 terminal-start-failed = נכשל בהפעלת הטרמינל
+terminal-session-ended = הסשן הסתיים
+terminal-reconnect = התחבר מחדש
+terminal-reconnect-with-shortcut = התחבר מחדש ↵
+terminal-reconnecting = מתחבר מחדש…
+terminal-reconnect-failed = לא ניתן היה לחבר מחדש את הטרמינל.
 terminal-paste-image-failed = לא הצלחתי להדביק תמונה
 review-comment-author = מחבר
 review-comment-unresolve = תגובה של ביטול פתרון
@@ -129,6 +137,14 @@ action-steer = הגה
 action-dismiss = דחה
 file-menu-copy-path = נתיב העתק
 file-menu-move-to-trash = מעבר לפח
+file-menu-remote-delete-title = למחוק לצמיתות מהמארח המרוחק?
+file-menu-remote-delete-detail =
+    { $count ->
+        [one] הפח אינו זמין עבור הפריט הזה. לא ניתן לבטל את המחיקה.
+        [two] הפח אינו זמין עבור שני הפריטים האלה. לא ניתן לבטל את המחיקה.
+       *[other] הפח אינו זמין עבור { $count } הפריטים האלה. לא ניתן לבטל את המחיקה.
+    }
+file-menu-delete-permanently = מחק לצמיתות
 file-menu-new-file = קובץ חדש...
 file-menu-new-folder = תיקייה חדשה...
 file-menu-preview-in-browser = תצוגה מקדימה בדפדפן
@@ -404,6 +420,8 @@ workspace-pull-back-count = Pull Back ({ $count })
 workspace-tab-in-pip = הלשונית הזו נמצאת במצב PiP
 history-loading = טוען היסטוריה...
 history-loading-more = טוען עוד...
+history-search-older = חיפוש בשיחות ישנות יותר
+history-no-loaded-matches = אין התאמות בשיחות שנטענו
 action-run = רוץ
 composer-unknown-command = פקודה לא ידועה { $command }.
 composer-unknown-command-with-available = פקודה לא ידועה { $command }. זמין: { $available }
@@ -469,7 +487,6 @@ notification-agents-running =
        *[other] { $count } סוכנים עובדים
     }
 notification-empty-running = אין שיחות בעבודה
-notification-empty-open = אין צ׳אטים פתוחים
 notification-input-needed = נדרש קלט
 notification-input-needed-description = בחר את האפשרות שצריכה להישלח חזרה לסשן הריצה.
 notification-keyboard-shortcuts = קיצורי מקלדת
@@ -494,8 +511,6 @@ notification-remind-canceled = התזכורת בוטלה
 notification-remind-undone = קביעת התזכורת בוטלה
 notification-remind-time-passed = השעה הזו כבר עברה
 notification-status-reminder = תזכורת
-notification-open-close-description = לצ׳אטים ב״פתוח״ אין התראה לביטול, ולכן ביטול של אחד מהם סוגר את הכרטיסייה שלו.
-notification-open-close-title = לסגור את הכרטיסייה של הצ׳אט הזה?
 notification-queue-title = תור ההתראות
 notification-select-one-or-more = בחר אפשרות אחת או יותר.
 notification-shortcut-close-chat = סגור את הכרטיסייה של הצ'אט שנבחר והסר אותו מהתור
@@ -506,14 +521,15 @@ notification-shortcut-expand-worktree = הרחב או כווץ את הצ'אטי�
 notification-shortcut-jump-ends = קפיצה להתראה האחרונה או הראשונה
 notification-shortcut-mark-unread = סמן את ההתראה שנבחרה לא נקראה
 notification-shortcut-move = העברת התראות
-notification-shortcut-newest = קפוץ להודעה החדשה ביותר
-notification-shortcut-oldest = קפוץ להודעה הוותיקה ביותר
-notification-shortcut-open-queue = פתח את תור ההתראות
+notification-shortcut-newest = מעבר לפריט הקודם
+notification-shortcut-oldest = מעבר לפריט הבא
+notification-shortcut-open-queue = מיקוד בתור או בלוח העבודה
 notification-shortcut-open-selected = פתח את ההתראה שנבחרה
+notification-tab-to-answer = הקש Tab כדי לענות
 notification-shortcut-peek = להציץ בלי לעזוב את ההקשר הנוכחי שלך
-notification-shortcut-remove-chat = הסר את הצ'אט הנוכחי מהתור
+notification-shortcut-remove-chat = הסרת הצ׳אט או עץ העבודה הנוכחי
 notification-shortcut-send-advance = שלח את ההודעה שלך והתקדם
-notification-shortcut-send-unread = שלח את הצ'אט הנוכחי לתור כלא נקרא
+notification-shortcut-send-unread = הוספת הצ׳אט או עץ העבודה הנוכחי
 notification-shortcut-source-chat = גש לצ'אט המקור
 notification-shortcut-toggle-all = הרחב או כווץ את כל מה שבדף הזה
 notification-shortcut-toggle-grouping = קבץ כרטיסים לפי פיצ׳ר או לפי צ׳אט
@@ -524,7 +540,6 @@ notification-shortcuts-in-queue = בתור
 notification-shortcuts-switcher-hint = החזק ⌘⌥ והקש J או K כדי לעבור · שחרר כדי לפתוח
 notification-shortcuts-while-peeking = תוך כדי הצצה
 notification-undo-dismissal = בטל
-notification-view-open = פתוח
 notification-view-ready = מוכן
 notification-view-running = בעבודה
 onboarding-install-link = התקנה ↗
@@ -740,6 +755,7 @@ settings-category-keyboard-shortcuts = קיצורי מקלדת
 settings-category-appearance = מראה
 settings-category-notifications = התראות
 settings-category-command-palette = פלטת פיקוד
+settings-category-storage = אחסון
 settings-category-privacy = פרטיות
 settings-category-secrets = סודות
 settings-category-worktrees = עצי עבודה
@@ -1019,6 +1035,12 @@ settings-ai-prompts-group-git = Git וקומיטים
 settings-ai-prompts-group-pr-ci = בקשות משיכה ו־CI
 settings-ai-prompts-group-review = סקירת קוד
 settings-ai-prompts-group-composer = עורך ההודעות
+settings-ai-prompts-injected-state-on = פועל
+settings-ai-prompts-injected-state-off = כבוי
+settings-ai-prompts-injected-copy = העתק
+settings-ai-prompts-injected-copied = הועתק
+settings-ai-prompts-injected-link-chat-artifacts = תוצרי צ׳אט
+settings-ai-prompts-injected-link-prompt-improve = שיפור הפרומפט
 settings-ai-prompts-branch-name = שם ענף
 settings-ai-prompts-feature-label = תווית פיצ׳ר
 settings-ai-prompts-feature-label-description = נותנת שם לעץ העבודה בסרגל הצד ובמחליף הלשוניות.
@@ -1304,6 +1326,9 @@ settings-ai-refresh-model-caches = רענון מטמוני מודלים
 plan-executing = הוצאה להורג
 plan-executing-plan = ביצוע התוכנית
 chat-fast-mode-with-rate = מצב מהיר: פי 1.5 מהיר יותר, צורך { $rate } קרדיטים.
+chat-cyber-access = גישת סייבר
+chat-cyber-automatic = אוטומטית
+chat-cyber-standard = רגילה
 chat-fast-mode = מצב מהיר
 chat-fast = מהיר
 chat-queued-until-setup-finishes = עמדו בתור עד לסיום ההתקנה
@@ -1326,6 +1351,7 @@ review-resolved-count = נפתר ({ $count })
 right-panel-setup = הכנה
 action-stop = עצור
 action-resume = המשך
+action-pause = השהה
 right-panel-terminal = טרמינל
 setup-run = הגדרת הריצה
 setup-empty-title = הוספת סקריפט הכנה
@@ -1469,24 +1495,75 @@ chat-thinking-summary = חושב · { $summary }
 chat-working-for = עובד במשך
 chat-agent-wait-caption =
     { $count ->
-        [one] { $model } ימשיך כשהסוכן יסיים
-       *[other] { $model } ימשיך כשהסוכנים יסיימו
+        [one] ממתין לסוכן אחד · { $model } ימשיך כשהוא יסיים
+        [two] ממתין לשני סוכנים · { $model } ימשיך כשהם יסיימו
+       *[other] ממתין ל־{ $count } סוכנים · { $model } ימשיך כשהם יסיימו
     }
-chat-agent-wait-counted-caption = { $count ->
-    [one] { $model } ימשיך כשיסיים סוכן אחד
-    [two] { $model } ימשיך כשיסיימו שני סוכנים
-   *[other] { $model } ימשיך כשיסיימו { $count } סוכנים
-}
-chat-agent-wait-reports-caption = { $count ->
-    [one] { $model } ימשיך כשיגיע דוח אחד
-    [two] { $model } ימשיך כשיגיעו שני דוחות
-   *[other] { $model } ימשיך כשיגיעו { $count } דוחות
-}
-chat-agent-wait-needs-input = { $count ->
-    [one] { $agent } צריך אותך
-    [two] { $count } סוכנים צריכים אותך
-   *[other] { $count } סוכנים צריכים אותך
-}
+chat-agent-wait-reports =
+    { $count ->
+        [0] מקבל תוצאות
+        [one] ממתין לדוח אחד
+        [two] ממתין לשני דוחות
+       *[other] ממתין ל־{ $count } דוחות
+    }
+chat-background-commands =
+    { $count ->
+        [one] פקודה אחת פועלת ברקע
+        [two] שתי פקודות פועלות ברקע
+       *[other] { $count } פקודות פועלות ברקע
+    }
+chat-background-work = עובד ברקע
+chat-stop-agent = עצור סוכן
+chat-agents-launched = סוכנים שהופעלו מהצ׳אט הזה
+chat-agents-running =
+    { $count ->
+        [one] סוכן אחד פועל
+        [two] שני סוכנים פועלים
+       *[other] { $count } סוכנים פועלים
+    }
+chat-agents-need-input =
+    { $count ->
+        [one] סוכן אחד
+        [two] שני סוכנים
+       *[other] { $count } סוכנים
+    } · { $needs ->
+        [one] אחד צריך אותך
+        [two] שניים צריכים אותך
+       *[other] { $needs } צריכים אותך
+    }
+chat-stop-options = אפשרויות עצירה
+chat-stop-this-chat = עצור את הצ׳אט הזה
+chat-stop-agents-continue =
+    { $count ->
+        [one] הסוכן ממשיך לעבוד.
+        [two] שני הסוכנים ממשיכים לעבוד.
+       *[other] כל { $count } הסוכנים ממשיכים לעבוד.
+    }
+chat-stop-agents =
+    { $count ->
+        [one] עצור את הסוכן
+        [two] עצור שני סוכנים
+       *[other] עצור { $count } סוכנים
+    }
+chat-stop-chat-continues = הצ׳אט הזה ממשיך לעבוד.
+chat-stop-all =
+    { $count ->
+        [one] עצור את שניהם
+        [two] עצור הכול ({ $total })
+       *[other] עצור הכול ({ $total })
+    }
+chat-stop-all-detail =
+    { $count ->
+        [one] עוצר את הצ׳אט הזה ואת הסוכן.
+        [two] עוצר את הצ׳אט הזה ואת שני הסוכנים.
+       *[other] עוצר את הצ׳אט הזה ואת כל { $count } הסוכנים.
+    }
+chat-stop-settled =
+    { $count ->
+        [one] סוכן אחד כבר לא פועל.
+        [two] שני סוכנים כבר לא פועלים.
+       *[other] { $count } סוכנים כבר לא פועלים.
+    }
 chat-stop-waiting-agents = { $count ->
     [one] עצור סוכן אחד
     [two] עצור שני סוכנים
@@ -1501,7 +1578,6 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = מושהה
-chat-agent-wait-lead-paused = { $model } מושהה
 chat-agent-wait-stop-confirm-kept = העבודה שנעשתה עד כה נשמרת
 chat-agent-wait-stop-confirm-lead = { $model } לא ימשיך
 chat-agent-wait-stop-not-listed = { $count ->
@@ -1540,7 +1616,6 @@ chat-agent-wait-held-working = { $working ->
     [one] { $working } עדיין עובד
    *[other] { $working } עדיין עובדים
 }
-chat-background-work-wait-caption = { $model } ימשיך כשהעבודה ברקע תסתיים
 chat-worked-for = עבד במשך { $duration }
 chat-worked = עבד
 plan-proposed = תוכנית מוצעת
@@ -1565,6 +1640,13 @@ tool-result-lines = { $count ->
    *[other] { $count } שורות
 }
 common-you = אתה
+changes-unstaged = לא מבוים
+changes-stage-hunk = הוסף מקטע ל־stage
+changes-unstage-hunk = הסר מקטע מה־stage
+changes-discard-hunk = השלך מקטע
+changes-discard-hunk-confirm = להשליך את המקטע הזה ב־⁨{ $file }⁩, שלא נוסף ל־stage? לא ניתן לבטל את הפעולה.
+changes-hunk-failed = לא ניתן היה להחיל את המקטע
+changes-amend-confirm = להחליף את הקומיט האחרון בהודעה הזו ובשינויים שב־stage? הפעולה משכתבת את ההיסטוריה המקומית.
 changes-staged = מבוים
 changes-uncommitted = לא מחויב
 changes-committed = מחויב
@@ -1584,6 +1666,8 @@ file-preview-line-too-long = תור ארוך מדי בשביל תצוגה מקד
 file-preview-invalid-utf8 = הקובץ אינו תקף UTF-8
 file-preview-load-failed = נכשל בטעינת הקובץ
 image-preview-load-failed = נכשל בטעינת התמונה
+svg-preview-before = לפני
+svg-preview-after = אחרי
 hosted-tab-unavailable = לא ניתן להציג את הכרטיסייה הזו כי התכונה שלה אינה זמינה.
 file-tree-new-file = קובץ חדש
 file-tree-new-folder = תיקייה חדשה
@@ -1696,6 +1780,8 @@ focus-status-permission = אישור
 focus-status-question = שאלה
 focus-status-review = מוכן
 focus-status-draft = טיוטה
+focus-status-waiting = בהמתנה
+focus-status-waiting-on-agents = ממתין לסוכנים
 focus-action-pin = הצמד
 focus-action-generate-label = יצירת תווית
 focus-action-generating-label = יוצר תווית…
@@ -1730,8 +1816,8 @@ focus-scope-n-workspaces = { $count } סביבות עבודה
 focus-scope-no-matches = אין פרויקטים תואמים
 focus-options-show-header = הצג בתור
 focus-options-worktrees = עצי עבודה
-focus-options-chats = צ׳אטים בודדים
-focus-options-layout-header = פריסה
+focus-options-chats = צ׳אטים
+focus-options-layout-header = מיון לפי
 focus-options-flat = שטוח (לפי עדכניות)
 focus-options-by-project = קבץ לפי פרויקט
 focus-options-collapse-working = כיווץ צ׳אטים בעבודה
@@ -1754,6 +1840,12 @@ focus-shared-mrs-count = { $count ->
     [two] שתי בקשות מיזוג
    *[other] { $count } בקשות מיזוג
 }
+focus-shared-reviews-count =
+    { $count ->
+        [one] סקירה אחת
+        [two] שתי סקירות
+       *[other] { $count } סקירות
+    }
 focus-shared-inactive-repos = + { $count } לא פעילים
 focus-shared-hide-inactive-repos = הסתר מאגרים לא פעילים
 focus-shared-add-repo = הוסף
@@ -1764,6 +1856,13 @@ workbench-issues-count = { $count ->
     [two] שתי בעיות
    *[other] { $count } בעיות
 }
+workbench-issues-open-count = { $count } פתוחות
+workbench-issues-resolved-count = { $count } נפתרו
+workbench-issues-tooltip =
+    בעיות: { $open } פתוחות, { $resolved } נפתרו, { $state ->
+        [expanded] מורחב
+       *[collapsed] מכווץ
+    }
 workbench-issues-working = בעבודה
 workbench-issues-not-started = לא התחילו
 workbench-issues-suggested = מוצעות
@@ -1794,7 +1893,6 @@ workbench-stack-based-on = על גבי { $reference }
 workbench-show-fewer = הצג פחות
 workbench-no-worktree = אין עץ עבודה
 workbench-create-worktree = צור עץ עבודה
-workspace-chrome-more-tools = כלים נוספים
 focus-mode-show-focus = הצג את לוח העבודה
 focus-mode-show-worktrees = הצג עצי עבודה
 sort-recent-activity = פעילות אחרונה
@@ -2036,8 +2134,7 @@ settings-experimental-non-git-projects-label = פרויקטים שאינם Git
 settings-experimental-non-git-projects-description = אפשר להוסיף תיקיות בלי Git מטא-דאטה. פרויקטים קיימים בתיקיות רגילות נשארים גלויים אם זה מושבת.
 settings-experimental-review-label = סקירה
 settings-experimental-review-description = הרץ שליחות סקירה במסופי ספק ללא ראש ושמור היסטוריית משימות AI.
-settings-experimental-focus-mode-label = לוח העבודה
-settings-experimental-focus-mode-description = מוסיף לסרגל הצד השמאלי תצוגת לוח העבודה חוצת סביבות עבודה, למעקב אחר עצי עבודה וצ׳אטים פעילים עד שתדחה אותם, עם כפתור בשורת הכותרת למעבר אליה.
+settings-experimental-remote-access-label = גישה מרחוק
 settings-storage-conversation-label = אחסון שיחות
 settings-storage-status-label = סטטוס
 settings-storage-analyze = ניתוח
@@ -2168,6 +2265,9 @@ settings-search-section-updates = עדכונים
 settings-search-section-behavior = התנהגות
 settings-search-section-open-in-apps = אפליקציות פתוחות
 settings-search-section-storage = אחסון
+settings-search-section-keep-history = שמירת היסטוריה
+settings-search-section-free-up-space = פינוי מקום
+settings-search-section-by-project = לפי פרויקט
 settings-search-section-diagnostics = אבחון
 settings-search-section-theme = נושא
 settings-search-section-layout = פריסה
@@ -2277,18 +2377,9 @@ settings-search-entry-general-open-in-apps-open-in-apps-label = אפליקציו
 settings-search-entry-general-open-in-apps-open-in-apps-description = בחר איזו מהאפליקציות המותקנות שלך מופיעה בבחירת Open In, ואת הסדר שלהן.
 settings-search-entry-general-open-in-apps-custom-app-label = אפליקציה מותאמת אישית
 settings-search-entry-general-open-in-apps-custom-app-description = הוסף אפליקציה מותקנת לבחירת Open In.
-settings-search-entry-general-storage-conversation-storage-label = אחסון שיחות
-settings-search-entry-general-storage-conversation-storage-description = גודל מסד נתונים, דחיסה, גיזום שיחה ריקה, ושחזור חיתוך תמונות.
-settings-search-entry-general-storage-storage-status-label = מצב אחסון
-settings-search-entry-general-storage-storage-status-description = ניתוח אחסון נוכחי, דחיסה או מצב ניקוי.
-settings-search-entry-general-storage-reclaimable-space-label = שטח שניתן לשיבוש
-settings-search-entry-general-storage-reclaimable-space-description = דחיסת המרחב יכולה לחזור לדיסק.
-settings-search-entry-general-storage-empty-conversations-label = שיחות ריקות
-settings-search-entry-general-storage-empty-conversations-description = גזום קליפות שיחות ריקות.
-settings-search-entry-general-storage-restore-snapshots-label = שחזור תמונות מצב
-settings-search-entry-general-storage-restore-snapshots-description = חתוך תמונות שחזור כפולות לפני דחיסה.
-settings-search-entry-general-storage-compact-database-label = מסד נתונים קומפקטי
-settings-search-entry-general-storage-compact-database-description = אחסון שיחות מקומי קומפקטיבי.
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = כשעץ עבודה נמחק
+settings-search-entry-storage-free-up-space-tidy-up-storage-label = סידור האחסון
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = ניקוי לפי פרויקט או עץ עבודה
 settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex עוזר ניקוי
 settings-search-entry-general-diagnostics-codex-helper-cleanup-description = בדוק עוזרים Codex MCP חשודים ותבצע ניקוי מאושר.
 settings-search-entry-general-diagnostics-diagnostics-bundle-label = חבילת אבחון
@@ -2323,6 +2414,13 @@ settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = 
 settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = גודל הטקסט לטרמינלים של הגדרה, ריצה ו-shell בסרגל הצד הימני.
 settings-search-entry-appearance-layout-workspace-tabs-label = לשוניות Workspace
 settings-search-entry-appearance-layout-workspace-tabs-description = בחר היכן מופיעות לשוניות הצ'אט ו-workspace.
+settings-search-entry-appearance-layout-worktree-label-label = הצגת תווית עץ העבודה
+settings-search-entry-appearance-layout-worktree-label-description = בחר מתי להציג את תווית הפיצ׳ר של עץ העבודה הנוכחי. במצב ״אוטומטי״ היא מוצגת כשסרגל הצד מוסתר או כשהלשוניות אינן למעלה.
+settings-search-entry-appearance-layout-floating-worktree-label-label = תווית צפה מעל הצ׳אטים
+settings-search-entry-appearance-layout-floating-worktree-label-description = העבר את תווית עץ העבודה מסרגל הלשוניות לפינה השמאלית העליונה של כל צ׳אט. ההודעות נגללות מאחוריה. במצב ״אוטומטי״ היא תוצג אז רק כשסרגל הצד מוסתר.
+settings-worktree-label-always = תמיד
+settings-worktree-label-automatic = אוטומטי
+settings-worktree-label-never = אף פעם
 settings-search-entry-appearance-layout-pinned-tab-style-label = סגנון לשונית מוצמד
 settings-search-entry-appearance-layout-pinned-tab-style-description = בחר טאבים של אייקונים קומפקטיים או תוויות שתמיד נראות לעין.
 settings-search-entry-appearance-layout-left-sidebar-layout-label = פריסת סרגל הצד השמאלי
@@ -2342,11 +2440,14 @@ settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description
 settings-search-entry-appearance-layout-show-live-edits-in-chat-label = הצג עריכות חיות בצ'אט
 settings-search-entry-appearance-layout-show-live-edits-in-chat-description = הצגת עריכת קובץ הבדלים בתוך שיחות בצ'אט.
 settings-search-entry-appearance-layout-expand-thinking-by-default-label = הרחב חשיבה כברירת מחדל
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = השאר בלוקי חשיבה והיגיון מורחבים אחרי סיום התור.
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-label = הרחב קריאות כלים כברירת מחדל
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-description = הרחב סיכומי הרצת כלים מקובצים, כגון "הורצו 3 פקודות, נערכו 2 קבצים".
+settings-search-entry-appearance-layout-expand-thinking-by-default-description = פתח בלוקי חשיבה אוטומטית כשהם גלויים.
+settings-chat-activity-summary = סיכום
+settings-chat-activity-updates = עדכונים
+settings-chat-activity-all = הכול
+settings-search-entry-chat-appearance-live-activity-label = פעילות חיה
+settings-search-entry-chat-appearance-live-activity-description = הצג תצוגה מקדימה של העדכון האחרון, את כל ההתקדמות והחשיבה, או גם קריאות כלים.
 settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = השאר פעילות כלים שהושלמה מורחבת
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = השאר את פעילות הכלים גלויה לאחר סיום התור, במקום לכווץ אותה למפריד.
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = הצג את כל עדכוני ההתקדמות וקריאות הכלים אחרי שהתשובה מסתיימת.
 settings-search-entry-appearance-layout-media-in-replies-label = מדיה בתשובות
 settings-search-entry-appearance-layout-media-in-replies-description = הצג את התמונות והסרטונים שתשובה מזכירה בשורה קומפקטית אחת, או כל אחד ברוחב הצ׳אט.
 settings-reply-media-size-compact = קומפקטי
@@ -2361,6 +2462,8 @@ settings-search-entry-notifications-delivery-persistent-alerts-label = התרע�
 settings-search-entry-notifications-delivery-persistent-alerts-description = כדי להשאיר התראות על המסך עד שיבטלו, הגדר את סגנון ההתראות להתראות בהגדרות macOS.
 settings-search-entry-notifications-delivery-break-through-focus-label = פרוץ דרך פוקוס
 settings-search-entry-notifications-delivery-break-through-focus-description = שלח התראות גם כשמצב פוקוס פעיל.
+settings-search-entry-notifications-delivery-dock-badge-label = תג ב־Dock
+settings-search-entry-notifications-delivery-dock-badge-description = הצג על סמל ה־Dock את מספר הצ׳אטים שממתינים לך: תורות שהסתיימו ועוד לא פתחת, אישורים ושאלות.
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = ניקוי תור פריטים בביקור בלשונית
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = כאשר הוא פועל, בחירת פריט בתור מסמנת שהוא קרא וביקור בלשונית שלו מסיר אותו.
 settings-search-entry-notifications-delivery-next-queue-item-label = הפריט הבא בתור
@@ -2604,7 +2707,7 @@ settings-keybinding-action-new-tab = טאב חדש
 settings-keybinding-action-new-tab-in = טאב חדש
 settings-keybinding-action-choose-open-app = בחר באפליקציה פתוחה
 settings-keybinding-action-custom-commands = פקודות מותאמות אישית
-settings-keybinding-action-notifications-show-queue = תור / לוח העבודה: הצגה או מיקוד
+settings-keybinding-action-notifications-show-queue = מיקוד בתור או בלוח העבודה
 settings-keybinding-action-notifications-jump-latest = תור / לוח העבודה: קפיצה לאחרון
 settings-keybinding-action-notifications-add-chat = תור: הוספת הצ'אט הנוכחי כלא נקרא
 settings-keybinding-action-notifications-toggle-unread = תור: החלפת מצב לא נקרא של הפריט הנבחר
@@ -2619,7 +2722,7 @@ settings-keybinding-action-notifications-go-to-source = תור: פתיחת הצ'
 settings-keybinding-action-notifications-dismiss = תור: ביטול הפריט הנבחר
 settings-keybinding-action-notifications-remind = תור: הזכר לי
 settings-keybinding-action-notifications-remove-current-chat = תור: הסרת הצ'אט הנוכחי
-settings-keybinding-action-toggle-workbench = לוח העבודה: הצגה/הסתרה של סרגל הצד
+settings-keybinding-action-toggle-workbench = הצגה או הסתרה של לוח העבודה
 settings-keybinding-action-focus-workbench = לוח העבודה: מיקוד
 settings-keybinding-action-focus-workbench-next = לוח העבודה: מיקוד בפריט הפעיל הבא
 settings-keybinding-action-submit-and-focus-workbench = לוח העבודה: שליחה ומעבר / הישארות
@@ -2717,6 +2820,7 @@ chat-add-menu-paste-as-secret = הדבק כסוד
 chat-change-profile = שינוי פרופיל
 chat-copy-command = פקודת העתק
 chat-copy-output = פלט העתק
+chat-copy-message = העתק הודעה
 chat-copy-output-modifier-hint = העתקת פלט (החזקת מודיפייר לפקודה)
 subagent-transcript-unavailable-provider = התמליל עדיין לא זמין לספק זה
 plan-step-count = { $completed }/{ $total } שלבים
@@ -2727,12 +2831,13 @@ reasoning-effort-high = גבוה
 reasoning-effort-extra-high = אקסטרה היי
 reasoning-effort-max = מקס
 reasoning-effort-ultra = אולטרה
+reasoning-effort-persistent = מתמשך
 reasoning-effort-tooltip = מאמץ ההסברה: { $effort }
 sidebar-delete-without-confirmation = מחק ללא אישור
 sidebar-delete-worktree = מחק עץ עבודה
 sidebar-toggle-both-panels = החלפת שני הפאנלים
 sidebar-toggle-left-panel = החלפת פאנל שמאלי
-sidebar-toggle-right-panel = החלפת פאנל ימין
+sidebar-toggle-right-panel = הצגה או הסתרה של פאנל הכלים
 sidebar-new-worktree-from = עץ עבודה חדש מ
 sidebar-new-worktree = עץ עבודה חדש
 sidebar-copy-review-request-url = העתק { $kind } URL
@@ -2795,19 +2900,61 @@ file-menu-open-folder = תיקייה פתוחה...
 file-menu-open-file = קובץ פתוח...
 file-menu-copy-path-count = נתיב העתק ({ $count })
 file-menu-move-items-to-trash = מעבר לפח ({ $count })
+git-action-in-new-tab = { $action } בלשונית חדשה
 git-run-action-in-new-tab = הרץ פעולה בלשונית חדשה
 git-run-action = פעולת ריצה
 right-panel-new-terminal = טרמינל חדש
+terminal-menu-hide = הסתר טרמינל
+terminal-menu-show = הצג טרמינל
+terminal-position = מיקום הטרמינל
+terminal-position-stacked = מוערם
+terminal-position-side = זה לצד זה
+terminal-position-bottom = למטה
+terminal-position-floating = צף כשסרגל הצד סגור.
 setup-stop-script = סקריפט עצירת ההגדרה
+run-app-simulators =
+    { $count ->
+        [one] מכשיר אחד
+        [two] שני מכשירים
+       *[other] { $count } מכשירים
+    }
 run-stop-script = סקריפט עצירת ריצה
 run-rerun-workspace = הפעלה מחדש של מרחב העבודה
 workspace-close-tab = סגור את הטאב
+workspace-delete-conversation = מחק שיחה…
+conversation-delete-confirm-title = למחוק את השיחה?
+conversation-delete-confirm-body = פעולה זו מסירה לצמיתות את הצ׳אט ואת הקבצים המצורפים שלו מ־super.engineering, ולא ניתן לבטל אותה.
+conversation-delete-untitled = שיחה ללא כותרת
+conversation-delete-loss-running-agent = סוכן פועל כרגע בצ׳אט הזה וייעצר.
+conversation-delete-loss-open-tab = הצ׳אט הזה פתוח כרגע והלשונית שלו תיסגר.
+conversation-delete-loss-reminders =
+    { $count ->
+        [one] לצ׳אט הזה יש תזכורת פעילה אחת, והיא תבוטל.
+        [two] לצ׳אט הזה יש שתי תזכורות פעילות, והן יבוטלו.
+       *[other] לצ׳אט הזה יש { $count } תזכורות פעילות, והן יבוטלו.
+    }
+conversation-delete-loss-bookmarks =
+    { $count ->
+        [one] כולל הודעה אחת עם סימנייה, שתימחק גם היא.
+        [two] כולל שתי הודעות עם סימנייה, שיימחקו גם הן.
+       *[other] כולל { $count } הודעות עם סימנייה, שיימחקו גם הן.
+    }
+conversation-delete-loss-subagents =
+    { $count ->
+        [one] כולל צ׳אט אחד של תת־סוכן, שיימחק גם הוא.
+        [two] כולל שני צ׳אטים של תת־סוכנים, שיימחקו גם הם.
+       *[other] כולל { $count } צ׳אטים של תת־סוכנים, שיימחקו גם הם.
+    }
+conversation-deleted-toast-title = השיחה נמחקה
+conversation-deleted-toast-body = הוסרה מההיסטוריה של super.engineering.
 workspace-expand-tab-rail = הרחב את סרגל הלשוניות
 workspace-collapse-tab-rail = כווץ את סרגל הלשוניות
 workspace-launched-agents-header = סוכנים שהופעלו
 workspace-launched-by = הופעל על ידי { $tab_title }
 workspace-automation-run = הורץ על ידי { $automation }
 workspace-open-launched-tab = פתיחה כטאב
+workspace-make-independent = הפוך לעצמאי
+workspace-hand-back-to-parent = החזר לצ׳אט האב
 notification-launched-agent-title = { $title } · מתוך { $parent }
 launched-agents-summary = { $state ->
     [permission] { $count ->
@@ -2853,8 +3000,8 @@ theme-direction = כיוון
 theme-auto = אוטומטי
 theme-eyedropper-tooltip = בחר צבע מכל מקום במסך.
 theme-hex = Hex
-theme-hex-adjusted = הותאם כדי שהטקסט יישאר קריא
-theme-hex-invalid = זה לא צבע הקסדצימלי
+theme-hex-adjusted = הותאם לשיפור הקריאות · ⁨{ $hex }⁩
+theme-hex-invalid = הזן צבע הקסדצימלי בן 3 או 6 ספרות
 theme-adjust = התאמה
 theme-advanced = מתקדם
 theme-slider-reset-hint = לחץ פעמיים על מחוון כדי לאפס אותו.
@@ -2862,6 +3009,11 @@ theme-adjust-summary-background = צבע { $color }%   זכוכית { $glass }%
 theme-adjust-summary-prominence = בולטות { $prominence }%
 theme-brightness-sidebar-note = נקבע לפי הצבע שלמעלה
 theme-chip-current = נוכחי
+theme-chip-silver-and-slate = כסף וצפחה
+theme-chip-smoke = עשן
+theme-chip-moonlight = אור ירח
+theme-chip-obsidian = אובסידיאן
+theme-chip-mist-and-amber = ערפל וענבר
 theme-chip-pick = בחירה
 theme-chip-workspace-tooltip = מסביבת העבודה { $name }
 theme-chip-glade = קרחת יער
@@ -2975,6 +3127,15 @@ time-years-compact = { $count } שנה
 git-action-checks = צ'קים
 git-action-commit-and-push = התחייבות ודחיפה
 git-action-commit = התחייבות
+git-force-with-lease = דחיפה בכוח עם lease
+git-force-confirm = להחליף את ⁨origin/{ $branch }⁩ בענף המקומי שלך? הדחיפה תיכשל אם הענף המרוחק כבר לא נמצא ב־⁨{ $lease }⁩.
+git-clean-worktree-required = בצע קומיט לשינויים המקומיים או השלך אותם לפני rebase או מיזוג.
+git-merge-into-current = מזג לענף הנוכחי…
+git-merge-confirm = למזג את ⁨{ $target }⁩ לתוך ⁨{ $branch }⁩?
+git-rebase = Rebase
+git-rebase-onto = Rebase על גבי…
+git-rebase-confirm = להחיל מחדש את ⁨{ $branch }⁩ על גבי ⁨{ $target }⁩? הפעולה משכתבת את ההיסטוריה המקומית.
+git-operation-complete = הפעולה הושלמה: { $action }
 git-action-push = דחף
 git-action-pull-and-push = משיכה ודחיפה
 git-action-pull = משוך
@@ -3011,8 +3172,6 @@ git-action-marking-ready = סימון מוכן
 git-action-merging = מיזוג
 git-action-deleting = מחיקה
 git-action-preparing-review-request = הכנה { $kind }
-git-issue-closes-on-merge = יצירת { $kind } תסגור אותו במיזוג
-git-issue-checking-status = בודק סטטוס
 git-issue-status-unavailable = לא ניתן היה לבדוק את הסטטוס שלו
 git-issue-status-connect-linear = חבר את Linear כדי לראות את הסטטוס שלו
 git-issue-assignee-you = אתה
@@ -3115,7 +3274,9 @@ sidebar-collapse-all-projects = כווץ את כל הפרויקטים
 sidebar-expand-all-projects = הרחב את כל הפרויקטים
 file-menu-open-in-terminal = פתוח בטרמינל
 shared-context-edit-projects = עריכה: פרויקטים...
-history-load-backfill = היסטוריית טעינה / מילוי חוזר
+history-load-backfill = ייבוא היסטוריה מהספק
+history-current-worktree = עץ העבודה הנוכחי
+settings-history-import-confirm = ייבא
 workspace-separate-tab-from-split = לשונית נפרדת מ-Split
 workspace-rename-tab = לשונית שינוי שם
 workspace-copy-full-transcript = העתק תמלול מלא
@@ -3123,6 +3284,9 @@ workspace-open-current-tab-split = פתוח בפיצול הלשונית הנוכ
 workspace-open-new-view = פתוח בתצוגה חדשה
 workspace-separate-all-tabs = הפרד את כל הלשוניות
 workspace-tab-layout = פריסת טאבים
+workspace-label-move-to-tabs = העבר לסרגל הלשוניות
+workspace-label-automatic = הצג אוטומטית
+workspace-label-hide = הסתר תווית
 workspace-reset-layout-default = איפוס לברירת מחדל
 palette-command-new-worktree = עץ עבודה חדש
 palette-command-add-project = הוספת פרויקט
@@ -3218,6 +3382,15 @@ settings-storage-status-compacted-refreshing = הדחיסה הסתיימה. מי
 settings-storage-status-trimmed-snapshots = צילומי שחזור מ-{ $count } שיחה, משחררים בערך { $size } לפני דחיסה.
 settings-storage-status-optimized = האופטימיזציה הסתיימה: נדחסו { $assets } נכסים, הוסרו { $orphans } יתומים ו־{ $commands } פקודות ישנות, ושוחררו כ־{ $size } לפני הדחיסה. לחץ על ״קומפקט״ כדי לפנות שטח בדיסק.
 settings-storage-status-pruned-empty = גזום { $count } שיחות ריקות מהמורשת.
+settings-storage-deleted-worktrees-policy-label = כשעץ עבודה נמחק
+settings-storage-clear-action = נקה…
+settings-storage-clear-menu-action = נקה
+settings-storage-filter-all = כל עצי העבודה
+settings-storage-clearing-action = מנקה…
+settings-storage-tidy-label = סידור האחסון
+settings-storage-tidying-action = מסדר…
+settings-storage-missing-folders-label = תיקיות חסרות
+settings-storage-other-folders-label = תיקיות אחרות
 settings-storage-database-initializing = מסד הנתונים עדיין מאתחל.
 settings-storage-database-unavailable = מסד הנתונים אינו זמין.
 settings-diagnostics-helper-cleaning = מנקה Codex עוזרים...
@@ -3479,7 +3652,6 @@ hover-card-no-review-request =
         [gitlab] אין בקשת מיזוג
        *[other] אין בקשת משיכה
     }
-hover-card-checks-running = בדיקות רצות, { $passed } מתוך { $total } עברו
 hover-card-more-running = עוד { $count } פועלים
 hover-card-stopping = עוצר
 hover-card-main-checkout = עותק ראשי
@@ -3828,6 +4000,8 @@ terminal-selection-no-destination = פתח לשונית צ׳אט או הפעל �
 terminal-selection-too-large = בחר פחות פלט טרמינל כדי לשלוח אותו לצ׳אט
 terminal-selection-send-to-chat = שלח לצ׳אט
 terminal-selection-new-chat = צ׳אט חדש
+simulator-consent-title = לאפשר לסוכנים לשלוט ב־Simulator בתוך ״{ $workspace_name }״?
+simulator-consent-description = { $asked_by } ביקש להריץ ⁨se simulator { $spelling }⁩ בסביבת העבודה הזו. האישור מעניק לכל סוכן בסביבת העבודה הזו הרשאה קבועה — לפקודה הזו ולכל פקודת ⁨act⁩ של Simulator בעתיד, ולא רק לזו — להקיש, להקליד, לסובב, להתחבר למכשירי Simulator, להתנתק מהם או לכבות אותם. פקודות לקריאה בלבד אינן דורשות אישור. ההרשאה נשמרת עבור סביבת העבודה, ואפשר לבטל אותה בכל עת בהגדרות.
 browser-consent-title = לאפשר לסוכנים לשלוט בדפדפן ב־״{ $workspace_name }״?
 browser-consent-asked-by-agent = סוכן
 browser-consent-asked-by-worktree = סוכן שעובד ב־״{ $caller_label }״
@@ -3954,6 +4128,12 @@ settings-mobile-host-name-placeholder = שם ה־Mac הזה
 settings-mobile-rename-action = שנה שם
 settings-mobile-save-name-action = שמור
 settings-mobile-device-name-placeholder = השתמש בשם הטלפון
+settings-mobile-copy-install-link = העתק קישור התקנה
+settings-mobile-pair-another = שייך טלפון נוסף
+settings-mobile-status-unreachable = לא נגיש
+settings-mobile-check-again = בדוק שוב
+settings-mobile-new-code = קוד חדש
+settings-mobile-local-and-remote = מקומי ומרחוק
 settings-mobile-testflight-label = קבל את היישום לנייד
 settings-mobile-testflight-description = סרוק במצלמת ה־iPhone כדי להתקין את גרסת TestFlight לפני השיוך.
 settings-mobile-local-network-label = רשת מקומית
@@ -4001,6 +4181,18 @@ settings-mobile-device-detail = { $status } · שויך ב־{ $paired } · נר�
 settings-mobile-revoke-action = בטל הרשאה
 settings-mobile-revoking-action = מבטל הרשאה…
 settings-mobile-confirm-revoke-action = אשר ביטול הרשאה
+settings-mobile-status-connected = מחובר
+settings-mobile-status-connecting = מתחבר…
+settings-mobile-remote-access-label = גישה מרחוק
+settings-mobile-remote-access-status-on = פועלת
+settings-mobile-remote-access-status-waiting = בהמתנה
+settings-mobile-remote-access-detail-turning-on = מפעיל…
+settings-mobile-remote-access-detail-connecting = מתחבר לשרת הממסר…
+settings-mobile-remote-access-detail-update = הגרסה הזו ישנה מדי לגישה מרחוק. עדכן את super.engineering.
+settings-mobile-remote-access-detail-custom-connected = מחובר לשרת הממסר שלך בכתובת ⁨{ $address }⁩.
+settings-mobile-remote-access-detail-custom-connecting = מתחבר לשרת הממסר שלך בכתובת ⁨{ $address }⁩…
+settings-mobile-remote-access-reset-action = אפס…
+settings-mobile-remote-access-resetting = מאפס…
 settings-project-icon-paste-clipboard = הדבק תמונה מהלוח
 settings-project-icon-paste-empty = הלוח אינו מכיל תמונה
 settings-workspace-automation-section = אוטומציית דפדפן
@@ -4090,6 +4282,7 @@ settings-experimental-automations-description = צור אוטומציות מתו
 settings-experimental-extensions-label = הרחבות
 settings-experimental-extensions-description = בנה תצוגות עם הסוכן שלך ופתח אותן ככרטיסיות, חלוניות ודיאלוגים. תצוגה מקדימה מוקדמת, עדיין לא נבדקה במלואה. נכנס לתוקף אחרי הפעלה מחדש.
 settings-experimental-extensions-restart = הפעל מחדש את super.engineering כדי להחיל את השינוי.
+settings-experimental-ios-simulator-label = iOS Simulator
 settings-experimental-notes-label = פתקים
 settings-experimental-notes-description = יומן יומי עם דפים מקושרים, שנשמר כקובצי Markdown שאפשר לפתוח גם ב־Obsidian.
 settings-experimental-chat-artifacts-label = תוצרי צ׳אט
@@ -4140,7 +4333,6 @@ conversation-cost-current-worktree = ה־Worktree הנוכחי
 settings-conversation-cost-scope-all-open = כל החלונות הפתוחים
 settings-conversation-cost-scope-lifetime = היסטוריה מלאה
 conversation-cost-title = עלות שיחה
-conversation-cost-tooltip = עלות { $scope }
 conversation-cost-last-seven-days = 7 הימים האחרונים
 conversation-cost-last-thirty-days = 30 הימים האחרונים
 conversation-cost-last-ninety-days = 90 הימים האחרונים
@@ -4198,10 +4390,8 @@ settings-account-reauthenticate = אמת מחדש
 settings-account-description = השתמש בהתחברות הקיימת ל־CLI, או הוסף חשבון כדי להיכנס עם המינוי שלך. יש תמיכה גם במפתחות API ובפרופילים מותאמים.
 settings-account-routing = היכן משתמשים בפרופילים
 settings-account-routing-description = ב״ניתוב״, בחר כללי, סביבת עבודה או פרויקט, ואז בחר פרופיל לברירת המחדל לסשן או לפעולות נפרדות. פרופיל שנבחר בניתוב גובר על ברירת המחדל הכללית שהוגדרה כאן.
-settings-account-loading = קורא חשבון…
 settings-account-email-unavailable = כתובת הדוא״ל של החשבון אינה זמינה
 settings-account-api-key-label = מפתח API · מחויב בנפרד
-settings-account-no-saved-login = אין זהות חשבון שמורה
 settings-account-signing-in = השלם את הכניסה בדפדפן…
 settings-account-api-key-placeholder = הדבק את מפתח ה־API שלך ל־{ $provider }
 settings-account-api-key-description = צור פרופיל באמצעות מפתח API משלך ל־{ $provider }. שימוש ב־API מחויב בנפרד ממינויים. המפתח נשמר מקומית; שמירתו אינה מאמתת שהוא עובד.
@@ -4215,7 +4405,7 @@ settings-account-cancelled = הכניסה בוטלה.
 settings-account-identity-unavailable = הכניסה הסתיימה, אך לא ניתן לקרוא את החשבון השמור. נסה שוב או השתמש בפרופיל קיים.
 settings-account-invalid-key = הזן מפתח API שאינו ריק, ללא מעברי שורה.
 settings-section-mobile-access = גישה מהנייד
-settings-section-connection-status = מצב החיבור
+settings-section-connection-status = חיבורים
 settings-section-pairing = שיוך
 settings-ai-default-routes = נתיבי ברירת מחדל
 settings-ai-default-routes-description = פעולות יורשות את בחירות הספק והמודל האלה, אלא אם תתאים נתיב למטה.
@@ -4235,12 +4425,18 @@ settings-ai-predictions-label = חיזויים
 settings-ai-predictions-description = ההודעה הבאה שלך, כתובה עוד לפני שתקליד אותה: מהתשובה, ממה שעץ העבודה הזה צריך, או מהמודל שלך. הקש Tab כדי לקבל, ואז Enter כדי לשלוח.
 settings-ai-free-predictions-label = חיזוי מעץ העבודה הזה
 settings-ai-free-predictions-description = השלמת קבצים שהשתנו, צ׳אטים, סקריפטים, עצי עבודה, בקשות משיכה וטרמינלים בזמן ההקלדה. הצעת הצעד הבא שהתשובה מציעה, בדיקה שנכשלה או הערות ביקורת חדשות. ללא טוקנים.
-settings-ai-model-predictions-label = שאל את המודל שלך כשאין ודאות
-settings-ai-model-predictions-description = כשהתשובה ועץ העבודה לא מציעים דבר, Claude או Codex חוזים את ההודעה הבאה שלך מתוך השיחה. משתמש במעט מהתוכנית שלך, אף פעם לא בזמן שאתה מקליד, ומושהה כשמתקרבים למגבלת התוכנית.
+settings-ai-model-predictions-label = חיזוי בעזרת המודל שלך
+settings-ai-model-predictions-description = Claude ו־Codex משתמשים בתוכנית שלך כדי להציע הודעות המשך. הם חולקים תקציב יומי של 100 בקשות ו־2 מיליון טוקנים לפי הערכה, כולל קלט שמור במטמון. התקציב מתאפס בחצות לפי שעון UTC.
 settings-ai-prediction-spend-asked = התבקשו
 settings-ai-prediction-spend-accepted = התקבלו
 settings-ai-prediction-spend-tokens = טוקנים
 settings-ai-prediction-spend-cost = עלות
+settings-ai-prediction-useful =
+    { $count ->
+        [one] הודעה אחת נשלחה עם מעט עריכות או בלי עריכות
+        [two] שתי הודעות נשלחו עם מעט עריכות או בלי עריכות
+       *[other] { $count } הודעות נשלחו עם מעט עריכות או בלי עריכות
+    } · עלות ממוצעת להודעה שנשלחה ⁨{ $cost }⁩
 settings-ai-prediction-spend-note = 7 הימים האחרונים במחירי API. ≈ Claude לא מדווח על טוקנים של חיזויים, ולכן הנתונים שלו משוערים.
 settings-ai-provider-fx-description = הפעל תמיכה בצ׳אט ובטרמינל של fx (נדרשת התקנת CLI של fx בשם ⁨`fx`⁩).
 workspace-fx-remote-history-unsupported = טרמינלים מרוחקים של FX עדיין אינם תומכים בהיסטוריית סשנים או בהמשך סשן.
@@ -4308,6 +4504,8 @@ chat-notice-level-error = שגיאה
 chat-notice-jobs-finished = { $count } משימות רקע הסתיימו
 chat-send-failed = לא ניתן לשלוח לצ׳אט הזה. נסה לשלוח שוב.
 chat-send-failed-draft-restored = לא ניתן לשלוח לצ׳אט הזה. ההודעה שלך עדיין בתיבת הכתיבה.
+chat-memory-attached = צורף זיכרון
+chat-memory-count = זיכרון { $count }
 chat-open-in-new-tab = פתח בכרטיסייה חדשה
 chat-open-in-split-tab = פתח בכרטיסייה מפוצלת
 chat-open-in-split-view = פתח בתצוגה מפוצלת
@@ -4328,6 +4526,14 @@ notification-codex-thread-archive-done = { $count ->
         [two] הועברו לארכיון שני שרשורי Codex מעצי עבודה שנמחקו
        *[other] הועברו לארכיון { $count } שרשורי Codex מעצי עבודה שנמחקו
     }
+notification-codex-super-engineering-thread-archive-started = מעביר לארכיון שרשורי Codex של super.engineering…
+notification-codex-super-engineering-thread-archive-done =
+    { $count ->
+        [one] שרשור Codex אחד הועבר לארכיון
+        [two] שני שרשורי Codex הועברו לארכיון
+       *[other] { $count } שרשורי Codex הועברו לארכיון
+    }
+notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. עדכן את Codex כדי שיוכל לזהות צ׳אטים שנוצרו על ידי super.engineering
 notification-codex-thread-archive-failed = חלק משרשורי Codex לא הועברו לארכיון
 notification-installing-update = מתקין עדכון. היישום יופעל מחדש בסיום.
 notification-update-installed = העדכון הותקן. מופעל מחדש
@@ -4387,6 +4593,7 @@ reasoning-effort-high-short = גבוה
 reasoning-effort-extra-high-short = גבוה מאוד
 reasoning-effort-max-short = מקס
 reasoning-effort-ultra-short = אולטרה
+reasoning-effort-persistent-short = מתמשך
 theme-restore-builtin-default = שחזר מובנית
 theme-share-copied = הועתק
 theme-share-pasted = הודבק
@@ -4542,8 +4749,8 @@ project-search-all-projects = חיפוש בכל הפרויקטים
 project-search-hand-off-hint = כל הפרויקטים
 project-search-section-worktrees = עצי עבודה
 project-search-section-filter-hint = אפשר לנסות מקטע, running, open או #number
-history-empty-title = כל שיחה שנסגרה, במרחק לחיצה
-history-empty-hint = שיחות שנסגרות בעץ העבודה הזה מופיעות כאן, מוכנות להמשך מהמקום שבו עצרת.
+history-empty-title = אין צ׳אטים סגורים בעץ העבודה הזה
+history-empty-hint = צ׳אטים שתסגור כאן יופיעו בהיסטוריה. אפשר גם לייבא שיחות שהתחילו בטרמינל.
 history-empty-filtered-title = אין עדיין שיחות עם { $agent }
 history-show-all-agents = הצגת כל הסוכנים
 settings-keybinding-action-toggle-bookmarks = הצגה או הסתרה של סימניות
@@ -4672,6 +4879,7 @@ palette-action-open-tab = פתיחת לשונית
 palette-action-preview = תצוגה מקדימה
 palette-action-close-tab = סגירת לשונית
 palette-action-open-conversation = פתיחת שיחה
+palette-action-delete-conversation = מחיקת שיחה…
 palette-action-open-in = פתיחה ב…
 palette-action-show-ignored = הצגת קבצים שמתעלמים מהם
 palette-action-run-command = הרצת פקודה
@@ -5075,6 +5283,7 @@ changes-row-no-longer-executable = כבר לא בר־הרצה
 changes-row-now-symlink = עכשיו קישור סימבולי
 changes-row-now-file = עכשיו קובץ
 changes-row-now-submodule = עכשיו תת־מודול
+changes-row-partial = חלקי
 changes-row-staged = מבוים
 changes-row-conflict = התנגשות
 changes-row-lockfile = קובץ נעילה, { $counts }
@@ -5256,6 +5465,21 @@ right-sidebar-turn-open-chat = פתח את הצ׳אט בתור הזה
 right-sidebar-other-changes = שינויים אחרים
 right-sidebar-probable-caption = כנראה מהתור הזה
 resources-title = משאבים
+resources-processes = תהליכים
+resources-process-search = חיפוש לפי תהליך, ⁨:port⁩, PID, סוכן או עץ עבודה
+resources-process-worktrees = עצי העבודה שלך
+resources-process-app = אפליקציה וסוכנים
+resources-process-machine-ports = פורטים נוספים ב־Mac הזה
+resources-process-machine = במקומות אחרים ב־Mac הזה
+resources-process-no-tab = אין לשונית פתוחה
+resources-process-open-port = פתח בלשונית דפדפן
+resources-process-stop-run = עצור הרצה
+resources-process-stop-leftover = ב־⁨{ $tree }⁩, לא מלשונית פתוחה
+resources-process-stopping = עוצר…
+resources-process-still-running = תהליך עדיין פועל אחרי העצירה. ייתכן שהוא מסיים את עבודתו או מתעלם מהבקשה.
+resources-process-failed = לא ניתן היה לעצור את התהליך הזה. ייתכן שהוא הסתיים או השתנה.
+resources-process-ports-unavailable = פורטים מאזינים אינם זמינים.
+resources-process-no-results = אין תהליכים תואמים.
 resources-search = חיפוש משאבים או פרויקטים
 resources-search-tooltip = חיפוש
 resources-remote = מרוחק
@@ -5274,6 +5498,11 @@ resources-freed = שוחררו { $memory }
 resources-sleep = שינה
 resources-sleep-tooltip = משחרר את התהליכים שלו. מתעורר עם ההיסטוריה שלו כשתפתח אותו.
 resources-wake = הוצאה משינה
+resources-simulator-keep-awake = השאר ער
+resources-simulator-allow-sleep = אפשר מצב שינה
+resources-simulator-idle-tooltip = מצב השינה האוטומטי מכבה את המכשיר אחרי 15 דקות שבהן הוא מוסתר, או 5 דקות כשהזיכרון בלחץ. ההגדרה חלה על כל הלשוניות של המכשיר הזה.
+resources-simulator-sleep-confirm = לכבות את { $name }?
+resources-simulator-sleep-consequence = סוגר אפליקציות וניפוי באגים בכל הלשוניות. פתח מחדש כדי להפעיל.
 resources-stop = עצירה
 resources-stop-confirm = לעצור את { $name }?
 resources-stop-consequence = עבודה שרצה תיקטע.
@@ -5359,6 +5588,8 @@ resources-info-agents-hint = הסוכן של כל צ׳אט והכלים שהוא
 resources-info-browser = לשוניות דפדפן
 resources-info-browser-hint = כל דף רץ בתהליך משלו
 resources-info-terminals-hint = מעטפות, סקריפטי ריצה ומה שהם הפעילו
+resources-info-simulators = iOS Simulator
+resources-info-simulators-hint = מכשירים מחוברים מופיעים מתחת לעצי העבודה שלהם ב״הכול״
 resources-info-extensions-hint = הרחבות בתוך האפליקציה, סביבות הריצה שלהן, דפי אינטרנט ופקודות שהן מריצות
 resources-info-remote = עצי עבודה מרוחקים עדיין לא נמדדים.
 resources-pressure-warning = הזיכרון של ה־Mac בלחץ. super.engineering משתמשת ב־{ $used } מתוך { $ram }.
@@ -5502,6 +5733,14 @@ extension-open = פתח
 extension-open-split = פתח בתצוגה מפוצלת
 extension-open-sidebar = פתח בסרגל הצד
 sidebar-extension-close = סגור
+tool-add-extension-page = דפי הרחבות
+tool-terminal-hide-hint = הסתרה
+tools-hide-tools-and-icons = הסתר כלים וסמלים
+tools-keep-tool-icons-shown = השאר את סמלי הכלים כשהפאנל סגור
+tools-hide-panel = הסתר כלים
+tools-show-panel = הצג כלים
+tools-collapse-to-toolbar = כווץ לסרגל הכלים
+tools-hide-toolbar = הסתר את סרגל הכלים
 sidebar-extension-header = השאר בסרגל הצד
 sidebar-extension-scope-worktree = רק בעץ העבודה הזה
 sidebar-extension-pin = הצמד לסרגל הצד
@@ -5652,10 +5891,15 @@ settings-mcp-quieted-servers-caption = השרתים האלה אינם מוזכר
 
 review-delete-thread-confirm = למחוק את השרשור הזה ואת כל התגובות בו, כולל תגובות של אחרים?
 notes-toggle = פתקים
+automations-page-title = אוטומציות
+automations-run-now = הרץ עכשיו
 settings-keybinding-action-toggle-notes = הצגה/הסתרה של פתקים
 settings-keybinding-action-open-worktree-note = פתיחת הפתק של עץ העבודה
 settings-keybinding-action-reveal-notes-vault = הצגת כספת הפתקים ב־Finder
+settings-keybinding-action-notes-focus-search = פתקים: חיפוש בפתקים
+settings-keybinding-action-notes-show-todos = פתקים: הצגת משימות
 notes-today = היום
+notes-calendar = לוח שנה
 notes-timeline = ציר זמן
 notes-pages = דפים
 notes-filter-placeholder = חיפוש בפתקים
@@ -5682,7 +5926,7 @@ notes-conflict-reveal = הצג
 notes-save-failed = לא ניתן לשמור את הפתק הזה: { $reason }
 notes-scan-failed = לא ניתן לפתוח את כספת הפתקים: { $reason }
 notes-invalid-title = ״{ $title }״ לא יכול להיות שם של דף.
-notes-worktree-note-title = פתק עץ העבודה
+notes-worktree-note-title = פתק פיצ׳ר
 notes-tab-title = פתק
 notes-project = פרויקט
 notes-project-add = הוסף לפרויקט
@@ -5766,7 +6010,6 @@ notes-hooks-edit = ערוך
 notes-hooks-run = הרץ
 notes-hooks-test-run = הרצת ניסיון על היום
 notes-hooks-save = שמור הוק
-notes-worktree-note-primary = לעץ העבודה הראשי אין פתק. בחר עץ עבודה של פיצ׳ר כדי לפתוח את הפתק שלו.
 notes-new-page = דף חדש
 notes-untitled = ללא כותרת
 notes-rename-taken = כבר קיים דף בשם ״{ $title }״.
@@ -5795,6 +6038,11 @@ notes-copy-link = העתק קישור
 notes-reveal-page = הצג ב־Finder
 notes-page-actions = פעולות דף
 notes-todos = משימות
+notes-todos-new = משימה חדשה
+notes-todos-open-note = פתח פתק
+notes-todos-choose-note = בחר פתק
+notes-todos-progress = { $open } פתוחות · { $done } הושלמו
+notes-todos-capture = מה צריך לעשות?
 notes-todos-filter-placeholder = סנן משימות
 notes-todos-scope-all = הכול
 notes-todos-scope-daily = יומיים
@@ -5802,11 +6050,84 @@ notes-todos-scope-features = פיצ׳רים
 notes-todos-scope-pages = דפים
 notes-todos-by-note = לפי פתק
 notes-todos-by-date = לפי תאריך
+notes-todos-collapse-all = כווץ הכול
+notes-todos-expand-all = הרחב הכול
 notes-todos-earlier = מוקדם יותר
 notes-todos-completed = הושלמו
 notes-todos-empty = הקלד + בכל פתק כדי להוסיף משימה. רשימות סימון (⁨- [ ]⁩) נשארות בפתק שלהן.
 notes-todos-no-matches = אין משימות תואמות.
 notes-todos-all-done = אין משימות פתוחות.
+notes-memory = זיכרון
+notes-memory-filter-placeholder = חיפוש בזיכרון
+notes-memory-feature-note = פתק פיצ׳ר
+notes-memory-project = פרויקט · ⁨{ $repo }⁩
+notes-memory-projects = פרויקטים
+notes-memory-profile = פרופיל
+notes-memory-superseded = הוחלף
+notes-memory-archived = בארכיון
+notes-memory-last-capture = מסירה אחרונה · ⁨{ $provider }⁩ · ⁨{ $time }⁩
+notes-memory-no-capture = עדיין אין מסירות בעותק הזה
+notes-memory-last-note = פתק הפיצ׳ר עודכן · { $time }
+notes-memory-older-note = המסירה האחרונה חדשה יותר מפתק הפיצ׳ר
+notes-memory-no-note = אין פתק פיצ׳ר באינדקס
+notes-memory-empty = פתקים שמורים מופיעים כאן. מסירות של סשנים נשמרות בנפרד.
+notes-memory-no-matches = אין התאמות בזיכרון.
+notes-memory-strip-packet = ⁨{ $size } KB⁩ בתחילת הסשן
+notes-memory-strip-packet-title = מה נמסר לסשן חדש כאן
+notes-memory-strip-copy = העתק
+notes-memory-strip-omitted = הושמט מחוסר מקום
+notes-memory-update = עדכן את זיכרון הפיצ׳ר
+notes-memory-update-queued = Claude יבדוק אם יש עדכונים כשעץ העבודה לא יהיה פעיל.
+notes-memory-promote = קדם את זיכרון הפיצ׳ר
+notes-memory-reviewed = סמן כנסקר
+notes-memory-review-open = פתח קודם פתק של פרויקט או סביבת עבודה.
+notes-memory-review-error = לא ניתן היה לסמן את הפתק הזה כנסקר.
+notes-memory-promote-queued = Claude יחפש בפתק הפיצ׳ר ידע שכדאי לשמור לפרויקט לטווח ארוך.
+notes-memory-actions = פעולות זיכרון
+notes-memory-sent = נכלל עבור ⁨{ $provider }⁩ · ⁨{ $time }⁩
+notes-memory-no-inclusion = עדיין לא תועד סשן
+notes-memory-remember = זכור את זה…
+notes-memory-context = הצג את הקשר הסוכן
+notes-memory-search = חפש בזיכרון
+notes-memory-remember-detail = כתוב פתק ובחר את ההיקף שלו
+notes-memory-open-detail = הצג או ערוך את הפתק של הפיצ׳ר הזה
+notes-memory-update-detail = בקש מ־Claude לעדכן את פתק הפיצ׳ר לפי העבודה האחרונה
+notes-memory-promote-detail = בקש מ־Claude לשמור החלטות ומוסכמות קבועות מהפיצ׳ר הזה
+notes-memory-reviewed-detail = סמן כנסקר את הפתק הפתוח של הפרויקט או סביבת העבודה
+notes-memory-context-detail = ראה את הזיכרון שנשלח לצ׳אט הזה
+notes-memory-search-detail = מצא פתקים לפי טקסט או נתיב קובץ
+notes-memory-title = כותרת הפתק
+notes-memory-feature-scope = הפיצ׳ר הזה
+notes-memory-project-scope = הפרויקט הזה
+notes-memory-workspace-scope = סביבת העבודה הזו
+notes-memory-profile-scope = הפרופיל שלי
+notes-memory-feature-hint = תעד את המטרה, החלטות מרכזיות, אילוצים או השלבים הבאים. סשנים חדשים רואים את תחילת הפתק הזה.
+notes-memory-workspace-hint = שמור הנחיות לכל הפרויקטים ועצי העבודה בסביבת העבודה הזו.
+notes-memory-project-hint = שמור בכספת האישית שלך הנחיות לשימוש חוזר בפרויקט הזה.
+notes-memory-profile-hint = שמור העדפה עבור סוכנים בכל הפרויקטים שלך.
+notes-memory-context-title = הזיכרון שנשלח לצ׳אט הזה
+notes-memory-context-empty = אין זיכרון מצורף זמין לצ׳אט הזה.
+notes-memory-body = תוכן הדף (Markdown)
+notes-memory-save = שמור דף
+notes-memory-write-ai = כתוב עם AI
+notes-memory-edit-ai = ערוך עם AI
+notes-memory-hide-ai = הסתר צ׳אט
+notes-memory-writer = כתיבה עם Claude
+notes-memory-writer-intro = ספר ל־Claude מה סוכנים צריכים לזכור, או בקש ממנו ללטש את הטיוטה שלך. רק הטיוטה, ההיקף והשיחה הזו נשלחים.
+notes-memory-writer-placeholder = הוסף הקשר או בקש שינוי…
+notes-memory-writer-draft = לטש את הטיוטה הזו
+notes-memory-writer-prompt = הפוך את הטיוטה הזו להנחיות תמציתיות לסוכנים עתידיים. שאל אותי על כל דבר לא ברור.
+notes-memory-writer-send = שלח
+notes-memory-writer-stop = עצור
+notes-memory-writer-busy = Claude כותב…
+notes-memory-writer-review = עבור על הטיוטה לפני השמירה. השיחה שלך לא נכנסת לפתק.
+notes-memory-writer-save = שמור שינויים
+notes-memory-writer-unavailable = הפתק הזה עדיין נטען או שאינו זמין.
+notes-memory-close = סגור
+notes-memory-resume-draft = חזרה לטיוטת הזיכרון
+notes-memory-expired = פג תוקף
+notes-memory-unreviewed = לא נסקר
+notes-memory-show-archived = הצג פתקים בארכיון
 notes-move-to-trash = העבר לפח
 notes-trash = פח
 notes-empty-trash = רוקן את הפח
@@ -5867,3 +6188,19 @@ settings-repository-local-merge-inherit = יורש ({ $strategy })
 settings-search-section-merging = מיזוג
 settings-section-merging = מיזוג
 toast-issue-ambiguous = ⁨#{ $number }⁩ תואם לכמה מערכות מעקב; ציין אחת מהן: { $choices }
+settings-category-notes = פתקים
+settings-category-notes-description = כספת Markdown אישית וזיכרון משותף לכל הספקים.
+settings-search-section-memory = זיכרון
+settings-notes-choose = בחר…
+settings-account-connected = מחובר
+settings-account-sign-in-on = היכן להתחבר
+settings-account-local-mac = ה־Mac הזה
+settings-account-local-host = המחשב הזה
+settings-account-sign-in-again = התחבר שוב
+settings-account-ssh-unavailable = לא ניתן היה להגיע אל המארח או לקרוא את פרטי החשבון שלו.
+settings-account-ssh-default-name = חשבון ⁨{ $host }⁩
+settings-account-ssh-login-title = התחברות ל־{ $provider } ב־⁨{ $host }⁩
+settings-account-location-mac = פרטי ההתחברות שלך שמורים ב־⁨{ $host }⁩, לא ב־Mac הזה.
+settings-account-location = פרטי ההתחברות שלך שמורים ב־⁨{ $host }⁩, לא במחשב הזה.
+chat-accounts-on-host = חשבונות { $provider } ב־⁨{ $host }⁩
+chat-add-account-on-host = הוסף חשבון ב־⁨{ $host }⁩…
