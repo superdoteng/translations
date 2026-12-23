@@ -64,6 +64,9 @@ chrome-menu-theme-dark = অন্ধকার
 chrome-menu-theme-system = সিস্টেম
 chrome-menu-customize-theme = থিম কাস্টমাইজ করুন...
 chrome-menu-reset-theme = থিম রিসেট করুন
+chrome-menu-reset-light-theme = হালকা মোড রিসেট করুন
+chrome-menu-reset-dark-theme = গাঢ় মোড রিসেট করুন
+chrome-menu-reset-both-themes = দুটিই রিসেট করুন
 chrome-menu-new-section = নতুন বিভাগ
 icon-picker-tab-emoji = ইমোজি
 icon-picker-tab-projects = প্রকল্প
@@ -83,6 +86,11 @@ chat-team-message-label = টিম বার্তা
 terminal-starting = টার্মিনাল শুরু হচ্ছে...
 terminal-show-output = আউটপুট দেখান
 terminal-start-failed = টার্মিনাল শুরু করতে ব্যর্থ হয়েছে৷
+terminal-session-ended = সেশন শেষ হয়েছে
+terminal-reconnect = আবার সংযোগ করুন
+terminal-reconnect-with-shortcut = আবার সংযোগ করুন ↵
+terminal-reconnecting = আবার সংযোগ করা হচ্ছে…
+terminal-reconnect-failed = টার্মিনালে আবার সংযোগ করা যায়নি।
 terminal-paste-image-failed = ছবি আটকাতে ব্যর্থ হয়েছে৷
 review-comment-author = লেখক
 review-comment-unresolve = অমীমাংসিত মন্তব্য
@@ -122,6 +130,13 @@ action-steer = বাহা
 action-dismiss = খারিজ
 file-menu-copy-path = পাথ কপি করুন
 file-menu-move-to-trash = ট্র্যাশে সরান
+file-menu-remote-delete-title = দূরবর্তী হোস্ট থেকে স্থায়ীভাবে মুছবেন?
+file-menu-remote-delete-detail =
+    { $count ->
+        [one] এই আইটেমের জন্য ট্র্যাশ উপলভ্য নয়। মুছলে তা আর ফেরানো যাবে না।
+       *[other] এই { $count }টি আইটেমের জন্য ট্র্যাশ উপলভ্য নয়। মুছলে সেগুলো আর ফেরানো যাবে না।
+    }
+file-menu-delete-permanently = স্থায়ীভাবে মুছুন
 file-menu-new-file = নতুন ফাইল...
 file-menu-new-folder = নতুন ফোল্ডার...
 file-menu-preview-in-browser = ব্রাউজারে পূর্বরূপ
@@ -393,6 +408,8 @@ workspace-pull-back-count = পুল ব্যাক ({ $count })
 workspace-tab-in-pip = এই ট্যাবটি PiP মোডে আছে
 history-loading = ইতিহাস লোড হচ্ছে...
 history-loading-more = আরো লোড হচ্ছে...
+history-search-older = পুরোনো কথোপকথন খুঁজুন
+history-no-loaded-matches = লোড করা কথোপকথনে কোনো মিল নেই
 action-run = চালান
 composer-unknown-command = অজানা কমান্ড { $command }।
 composer-unknown-command-with-available = অজানা কমান্ড { $command }। উপলব্ধ: { $available }
@@ -458,7 +475,6 @@ notification-agents-running =
        *[other] { $count } জন এজেন্ট কাজ করছে
     }
 notification-empty-running = কোনো কথোপকথন চলছে না
-notification-empty-open = কোনো খোলা চ্যাট নেই
 notification-input-needed = ইনপুট প্রয়োজন
 notification-input-needed-description = চলমান সেশনে ফেরত পাঠানো উচিত এমন বিকল্পটি বেছে নিন।
 notification-keyboard-shortcuts = কীবোর্ড শর্টকাট
@@ -483,8 +499,6 @@ notification-remind-canceled = রিমাইন্ডার বাতিল �
 notification-remind-undone = রিমাইন্ডার পূর্বাবস্থায় ফেরানো হয়েছে
 notification-remind-time-passed = সেই সময় ইতিমধ্যে পেরিয়ে গেছে
 notification-status-reminder = রিমাইন্ডার
-notification-open-close-description = খোলা চ্যাটগুলোতে খারিজ করার মতো কোনো বিজ্ঞপ্তি নেই, তাই খারিজ করলে চ্যাটের ট্যাব বন্ধ হয়ে যায়।
-notification-open-close-title = এই চ্যাটের ট্যাব বন্ধ করবেন?
 notification-queue-title = বিজ্ঞপ্তি সারি
 notification-select-one-or-more = এক বা একাধিক বিকল্প নির্বাচন করুন।
 notification-shortcut-close-chat = নির্বাচিত চ্যাটের ট্যাব বন্ধ করুন এবং সারি থেকে সরান
@@ -495,14 +509,15 @@ notification-shortcut-expand-worktree = নির্বাচিত ওয়া
 notification-shortcut-jump-ends = শেষ বা প্রথম বিজ্ঞপ্তিতে যান
 notification-shortcut-mark-unread = নির্বাচিত বিজ্ঞপ্তি অপঠিত চিহ্নিত করুন
 notification-shortcut-move = বিজ্ঞপ্তি মাধ্যমে সরান
-notification-shortcut-newest = নতুন বিজ্ঞপ্তিতে যান
-notification-shortcut-oldest = সবচেয়ে পুরনো বিজ্ঞপ্তিতে যান
-notification-shortcut-open-queue = বিজ্ঞপ্তি সারি খুলুন
+notification-shortcut-newest = আগের আইটেমে যান
+notification-shortcut-oldest = পরের আইটেমে যান
+notification-shortcut-open-queue = সারি বা ওয়ার্কবেঞ্চে ফোকাস করুন
 notification-shortcut-open-selected = নির্বাচিত বিজ্ঞপ্তি খুলুন
+notification-tab-to-answer = উত্তর দিতে Tab
 notification-shortcut-peek = আপনার বর্তমান প্রসঙ্গ না রেখে উঁকি দিন
-notification-shortcut-remove-chat = সারি থেকে বর্তমান চ্যাট সরান
+notification-shortcut-remove-chat = বর্তমান চ্যাট বা ওয়ার্কট্রি সরান
 notification-shortcut-send-advance = আপনার বার্তা এবং অগ্রিম পাঠান
-notification-shortcut-send-unread = বর্তমান চ্যাটটিকে অপঠিত হিসাবে সারিতে পাঠান
+notification-shortcut-send-unread = বর্তমান চ্যাট বা ওয়ার্কট্রি যোগ করুন
 notification-shortcut-source-chat = সোর্স চ্যাটে যান
 notification-shortcut-toggle-all = এই পৃষ্ঠার সবকিছু প্রসারিত বা সংকুচিত করুন
 notification-shortcut-toggle-grouping = কার্ডগুলো ফিচার বা চ্যাট অনুযায়ী সাজান
@@ -513,7 +528,6 @@ notification-shortcuts-in-queue = সারিতে
 notification-shortcuts-switcher-hint = ⌘⌥ ধরে রেখে বদলাতে J বা K চাপুন · খুলতে ছেড়ে দিন
 notification-shortcuts-while-peeking = উঁকি দেওয়ার সময়
 notification-undo-dismissal = পূর্বাবস্থায় ফেরান
-notification-view-open = খোলা
 notification-view-ready = প্রস্তুত
 notification-view-running = চলছে
 onboarding-install-link = ইনস্টল করুন ↗
@@ -729,6 +743,7 @@ settings-category-keyboard-shortcuts = কীবোর্ড শর্টকা�
 settings-category-appearance = চেহারা
 settings-category-notifications = বিজ্ঞপ্তি
 settings-category-command-palette = কমান্ড প্যালেট
+settings-category-storage = স্টোরেজ
 settings-category-privacy = গোপনীয়তা
 settings-category-secrets = গোপন তথ্য
 settings-category-worktrees = কাজের গাছ
@@ -1008,6 +1023,12 @@ settings-ai-prompts-group-git = Git ও কমিট
 settings-ai-prompts-group-pr-ci = পুল অনুরোধ ও CI
 settings-ai-prompts-group-review = কোড পর্যালোচনা
 settings-ai-prompts-group-composer = কম্পোজার
+settings-ai-prompts-injected-state-on = চালু
+settings-ai-prompts-injected-state-off = বন্ধ
+settings-ai-prompts-injected-copy = কপি করুন
+settings-ai-prompts-injected-copied = কপি করা হয়েছে
+settings-ai-prompts-injected-link-chat-artifacts = চ্যাট আর্টিফ্যাক্ট
+settings-ai-prompts-injected-link-prompt-improve = প্রম্পট উন্নত করুন
 settings-ai-prompts-branch-name = ব্রাঞ্চের নাম
 settings-ai-prompts-feature-label = ফিচার লেবেল
 settings-ai-prompts-feature-label-description = সাইডবার ও ট্যাব সুইচারে ওয়ার্কট্রির নাম দেয়।
@@ -1301,6 +1322,9 @@ settings-ai-refresh-model-caches = মডেল ক্যাশে রিফ্�
 plan-executing = সম্পাদন করা হচ্ছে
 plan-executing-plan = পরিকল্পনা বাস্তবায়ন
 chat-fast-mode-with-rate = দ্রুত মোড: 1.5x দ্রুত, { $rate } ক্রেডিট ব্যবহার করে।
+chat-cyber-access = সাইবার অ্যাক্সেস
+chat-cyber-automatic = স্বয়ংক্রিয়
+chat-cyber-standard = সাধারণ
 chat-fast-mode = দ্রুত মোড
 chat-fast = দ্রুত
 chat-queued-until-setup-finishes = সেটআপ শেষ না হওয়া অবধি সারিবদ্ধ
@@ -1323,6 +1347,7 @@ review-resolved-count = সমাধান করা হয়েছে ({ $coun
 right-panel-setup = সেটআপ
 action-stop = থামো
 action-resume = আবার চালু করুন
+action-pause = বিরতি দিন
 right-panel-terminal = টার্মিনাল
 setup-run = সেটআপ চালান
 setup-empty-title = একটি সেটআপ স্ক্রিপ্ট যোগ করুন
@@ -1466,19 +1491,64 @@ chat-thinking-summary = চিন্তা করছে · { $summary }
 chat-working-for = কাজ করছে
 chat-agent-wait-caption =
     { $count ->
-        [one] এটি শেষ হলে { $model } চালিয়ে যাবে
-       *[other] এগুলো শেষ হলে { $model } চালিয়ে যাবে
+        [one] { $count }টি এজেন্টের অপেক্ষায় · এটি শেষ হলে { $model } চালিয়ে যাবে
+       *[other] { $count }টি এজেন্টের অপেক্ষায় · এগুলো শেষ হলে { $model } চালিয়ে যাবে
     }
-chat-agent-wait-counted-caption = { $count ->
-   *[other] { $count }টি এজেন্ট শেষ হলে { $model } চালিয়ে যাবে
-}
-chat-agent-wait-reports-caption = { $count ->
-   *[other] { $count }টি রিপোর্ট এলে { $model } চালিয়ে যাবে
-}
-chat-agent-wait-needs-input = { $count ->
-    [one] { $agent }-এর আপনাকে দরকার
-   *[other] { $count }টি এজেন্টের আপনাকে দরকার
-}
+chat-agent-wait-reports =
+    { $count ->
+        [0] ফলাফল নেওয়া হচ্ছে
+        [one] { $count }টি রিপোর্টের অপেক্ষায়
+       *[other] { $count }টি রিপোর্টের অপেক্ষায়
+    }
+chat-background-commands =
+    { $count ->
+        [one] পটভূমিতে { $count }টি কমান্ড চলছে
+       *[other] পটভূমিতে { $count }টি কমান্ড চলছে
+    }
+chat-background-work = পটভূমিতে কাজ চলছে
+chat-stop-agent = এজেন্ট থামান
+chat-agents-launched = এই চ্যাট থেকে চালু করা এজেন্ট
+chat-agents-running =
+    { $count ->
+        [one] { $count }টি এজেন্ট চলছে
+       *[other] { $count }টি এজেন্ট চলছে
+    }
+chat-agents-need-input =
+    { $count ->
+        [one] { $count }টি এজেন্ট
+       *[other] { $count }টি এজেন্ট
+    } · { $needs ->
+        [one] { $needs }টির আপনাকে প্রয়োজন
+       *[other] { $needs }টির আপনাকে প্রয়োজন
+    }
+chat-stop-options = থামানোর বিকল্প
+chat-stop-this-chat = এই চ্যাট থামান
+chat-stop-agents-continue =
+    { $count ->
+        [one] এজেন্টটি কাজ চালিয়ে যাবে।
+       *[other] { $count }টি এজেন্টই কাজ চালিয়ে যাবে।
+    }
+chat-stop-agents =
+    { $count ->
+        [one] এজেন্টটি থামান
+       *[other] { $count }টি এজেন্ট থামান
+    }
+chat-stop-chat-continues = এই চ্যাট কাজ চালিয়ে যাবে।
+chat-stop-all =
+    { $count ->
+        [one] দুটিই থামান
+       *[other] { $total }টিই থামান
+    }
+chat-stop-all-detail =
+    { $count ->
+        [one] এই চ্যাট ও এজেন্টটি থামবে।
+       *[other] এই চ্যাট ও { $count }টি এজেন্টই থামবে।
+    }
+chat-stop-settled =
+    { $count ->
+        [one] { $count }টি এজেন্ট আর চলছে না।
+       *[other] { $count }টি এজেন্ট আর চলছে না।
+    }
 chat-stop-waiting-agents = { $count ->
     [one] 1টি এজেন্ট থামান
    *[other] { $count }টি এজেন্ট থামান
@@ -1491,7 +1561,6 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = বিরতিতে
-chat-agent-wait-lead-paused = { $model } বিরতিতে আছে
 chat-agent-wait-stop-confirm-kept = এ পর্যন্ত করা কাজ থেকে যাবে
 chat-agent-wait-stop-confirm-lead = { $model } চালিয়ে যাবে না
 chat-agent-wait-stop-not-listed = { $count ->
@@ -1515,7 +1584,6 @@ chat-agent-wait-held-finished = { $finished ->
    *[other] { $finished }টি ফলাফল অপেক্ষায়
 }
 chat-agent-wait-held-working = { $working }টি এখনও চলছে
-chat-background-work-wait-caption = ব্যাকগ্রাউন্ডের কাজ শেষ হলে { $model } চালিয়ে যাবে
 chat-worked-for = কাজ করেছে { $duration }
 chat-worked = কাজ করেছে
 plan-proposed = প্রস্তাবিত পরিকল্পনা
@@ -1540,7 +1608,14 @@ tool-result-lines = { $count ->
    *[other] { $count }টি লাইন
 }
 common-you = তুমি
-changes-staged = মঞ্চস্থ করা হয়েছে
+changes-unstaged = আনস্টেজড
+changes-stage-hunk = হাঙ্ক স্টেজ করুন
+changes-unstage-hunk = হাঙ্ক আনস্টেজ করুন
+changes-discard-hunk = হাঙ্ক বাতিল করুন
+changes-discard-hunk-confirm = { $file }-এর এই আনস্টেজড হাঙ্কটি বাতিল করবেন? এটি পূর্বাবস্থায় ফেরানো যাবে না।
+changes-hunk-failed = হাঙ্ক প্রয়োগ করা যায়নি
+changes-amend-confirm = শেষ কমিটটি এই বার্তা ও স্টেজ করা পরিবর্তন দিয়ে প্রতিস্থাপন করবেন? এতে স্থানীয় ইতিহাস নতুন করে লেখা হয়।
+changes-staged = স্টেজ করা
 changes-uncommitted = প্রতিশ্রুতিবদ্ধ নয়
 changes-committed = প্রতিশ্রুতিবদ্ধ
 diff-loading-submodule-changes = সাবমডিউল লোড করা হচ্ছে পরিবর্তন...
@@ -1548,7 +1623,7 @@ diff-hide-submodule-changes = সাবমডিউল পরিবর্তন�
 diff-show-submodule-changes = সাবমডিউলের ভিতরে পরিবর্তনগুলি দেখান
 chat-open-in-new-chat = নতুন চ্যাটে খুলুন
 chat-recovery-context-available = আগের কথোপকথনের সাম্প্রতিক প্রসঙ্গ এই চ্যাটে উপলভ্য।
-review-stage-in-chat = চ্যাটে স্টেজ
+review-stage-in-chat = চ্যাটে যোগ করুন
 review-run-in-background = ব্যাকগ্রাউন্ডে দৌড়ান
 review-run-in-background-provider = ব্যাকগ্রাউন্ডে দৌড়ান: { $provider }
 review-ask-ai = AI জিজ্ঞাসা করুন
@@ -1559,6 +1634,8 @@ file-preview-line-too-long = নিরাপদে পূর্বরূপ দ�
 file-preview-invalid-utf8 = ফাইলটি বৈধ নয় UTF-8
 file-preview-load-failed = ফাইল লোড করতে ব্যর্থ হয়েছে
 image-preview-load-failed = চিত্র লোড করতে ব্যর্থ হয়েছে
+svg-preview-before = আগে
+svg-preview-after = পরে
 hosted-tab-unavailable = এই ট্যাবটি দেখানো যাচ্ছে না কারণ এর বৈশিষ্ট্যটি উপলব্ধ নয়।
 file-tree-new-file = নতুন ফাইল
 file-tree-new-folder = নতুন ফোল্ডার
@@ -1671,6 +1748,8 @@ focus-status-permission = অনুমোদন
 focus-status-question = প্রশ্ন
 focus-status-review = প্রস্তুত
 focus-status-draft = খসড়া
+focus-status-waiting = অপেক্ষায়
+focus-status-waiting-on-agents = এজেন্টদের অপেক্ষায়
 focus-action-pin = পিন করুন
 focus-action-generate-label = লেবেল তৈরি করুন
 focus-action-generating-label = লেবেল তৈরি হচ্ছে…
@@ -1705,8 +1784,8 @@ focus-scope-n-workspaces = { $count }টি ওয়ার্কস্পেস
 focus-scope-no-matches = মিলে যাওয়া কোনো প্রকল্প নেই
 focus-options-show-header = যেভাবে দেখাবে
 focus-options-worktrees = ওয়ার্কট্রি
-focus-options-chats = আলাদা আলাদা চ্যাট
-focus-options-layout-header = বিন্যাস
+focus-options-chats = চ্যাট
+focus-options-layout-header = যে অনুযায়ী সাজাবেন
 focus-options-flat = সমতল (সাম্প্রতিকতা অনুযায়ী)
 focus-options-by-project = প্রকল্প অনুযায়ী গ্রুপ করুন
 focus-options-collapse-working = চলমান চ্যাট সংকুচিত করুন
@@ -1726,6 +1805,7 @@ focus-shared-mrs-count = { $count ->
     [one] { $count }টি MR
    *[other] { $count }টি MR
 }
+focus-shared-reviews-count = { $count }টি পর্যালোচনা
 focus-shared-inactive-repos = + { $count }টি নিষ্ক্রিয়
 focus-shared-hide-inactive-repos = নিষ্ক্রিয় রিপো লুকান
 focus-shared-add-repo = যোগ করুন
@@ -1735,6 +1815,13 @@ workbench-issues-count = { $count ->
     [one] { $count }টি ইস্যু
    *[other] { $count }টি ইস্যু
 }
+workbench-issues-open-count = { $count }টি খোলা
+workbench-issues-resolved-count = { $count }টি সমাধান হয়েছে
+workbench-issues-tooltip =
+    ইস্যু, { $open }টি খোলা, { $resolved }টি সমাধান হয়েছে, { $state ->
+        [expanded] প্রসারিত
+       *[collapsed] সংকুচিত
+    }
 workbench-issues-working = কাজ চলছে
 workbench-issues-not-started = শুরু হয়নি
 workbench-issues-suggested = প্রস্তাবিত
@@ -1762,7 +1849,6 @@ workbench-stack-based-on = { $reference }-এর উপর
 workbench-show-fewer = কম দেখান
 workbench-no-worktree = কোনো ওয়ার্কট্রি নেই
 workbench-create-worktree = ওয়ার্কট্রি তৈরি করুন
-workspace-chrome-more-tools = আরও টুল
 focus-mode-show-focus = ওয়ার্কবেঞ্চ দেখান
 focus-mode-show-worktrees = ওয়ার্কট্রি দেখান
 sort-recent-activity = সাম্প্রতিক কার্যকলাপ
@@ -2003,8 +2089,7 @@ settings-experimental-non-git-projects-label = Git বহির্ভূত প�
 settings-experimental-non-git-projects-description = Git মেটাডেটা ছাড়াই ফোল্ডারগুলি যোগ করার অনুমতি দিন। বিদ্যমান প্লেইন-ফোল্ডার প্রকল্পগুলি নিষ্ক্রিয় থাকলে দৃশ্যমান থাকবে।
 settings-experimental-review-label = পর্যালোচনা
 settings-experimental-review-description = হেডলেস সরবরাহকারী টার্মিনালে পর্যালোচনা প্রেরণগুলি চালান এবং একটি AI টাস্ক ইতিহাস রাখুন।
-settings-experimental-focus-mode-label = ওয়ার্কবেঞ্চ
-settings-experimental-focus-mode-description = বাম সাইডবারে সব ওয়ার্কস্পেস জুড়ে একটি ওয়ার্কবেঞ্চ ভিউ যোগ করে, যেখানে সক্রিয় ওয়ার্কট্রি ও চ্যাটগুলো আপনি খারিজ না করা পর্যন্ত থাকে, আর সেখানে যেতে শিরোনাম বারে একটি বোতাম থাকে।
+settings-experimental-remote-access-label = দূরবর্তী অ্যাক্সেস
 settings-storage-conversation-label = কথোপকথন স্টোরেজ
 settings-storage-status-label = স্ট্যাটাস
 settings-storage-analyze = বিশ্লেষণ করুন
@@ -2134,6 +2219,9 @@ settings-search-section-updates = আপডেট
 settings-search-section-behavior = আচরণ
 settings-search-section-open-in-apps = অ্যাপস খুলুন
 settings-search-section-storage = স্টোরেজ
+settings-search-section-keep-history = ইতিহাস রাখুন
+settings-search-section-free-up-space = জায়গা খালি করুন
+settings-search-section-by-project = প্রকল্প অনুযায়ী
 settings-search-section-diagnostics = ডায়াগনস্টিকস
 settings-search-section-theme = থিম
 settings-search-section-layout = বিন্যাস
@@ -2243,18 +2331,9 @@ settings-search-entry-general-open-in-apps-open-in-apps-label = অ্যাপ�
 settings-search-entry-general-open-in-apps-open-in-apps-description = ওপেন ইন পিকারে আপনার ইনস্টল করা অ্যাপগুলির মধ্যে কোনটি উপস্থিত হবে এবং সেগুলির ক্রম চয়ন করুন।
 settings-search-entry-general-open-in-apps-custom-app-label = কাস্টম অ্যাপ
 settings-search-entry-general-open-in-apps-custom-app-description = ওপেন ইন পিকারে একটি ইনস্টল করা অ্যাপ্লিকেশন যোগ করুন।
-settings-search-entry-general-storage-conversation-storage-label = কথোপকথন স্টোরেজ
-settings-search-entry-general-storage-conversation-storage-description = ডাটাবেসের আকার, সংকোচন, খালি কথোপকথন ছাঁটাই এবং স্ন্যাপশট ছাঁটাই পুনরুদ্ধার করুন।
-settings-search-entry-general-storage-storage-status-label = স্টোরেজ স্ট্যাটাস
-settings-search-entry-general-storage-storage-status-description = বর্তমান সঞ্চয়স্থান বিশ্লেষণ, সংকোচন বা পরিস্কারের স্থিতি।
-settings-search-entry-general-storage-reclaimable-space-label = পুনরুদ্ধারযোগ্য স্থান
-settings-search-entry-general-storage-reclaimable-space-description = স্পেস কম্প্যাকশন ডিস্কে ফিরে যেতে পারে।
-settings-search-entry-general-storage-empty-conversations-label = ফাঁকা কথোপকথন
-settings-search-entry-general-storage-empty-conversations-description = খালি কথোপকথনের শেলগুলি ছাঁটাই করুন।
-settings-search-entry-general-storage-restore-snapshots-label = স্ন্যাপশটগুলি পুনরুদ্ধার করুন
-settings-search-entry-general-storage-restore-snapshots-description = সংকোচনের আগে ডুপ্লিকেট পুনরুদ্ধার স্ন্যাপশটগুলি ছাঁটাই করুন।
-settings-search-entry-general-storage-compact-database-label = কমপ্যাক্ট ডাটাবেস
-settings-search-entry-general-storage-compact-database-description = কমপ্যাক্ট স্থানীয় কথোপকথন স্টোরেজ।
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = ওয়ার্কট্রি মুছে ফেলা হলে
+settings-search-entry-storage-free-up-space-tidy-up-storage-label = স্টোরেজ গুছিয়ে নিন
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = প্রকল্প বা ওয়ার্কট্রি অনুযায়ী পরিষ্কার করুন
 settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex সহায়ক পরিচ্ছন্নতা
 settings-search-entry-general-diagnostics-codex-helper-cleanup-description = সন্দেহজনক উত্তরাধিকার Codex MCP সহায়কদের পর্যালোচনা করুন এবং নিশ্চিত পরিষ্কার চালান।
 settings-search-entry-general-diagnostics-diagnostics-bundle-label = ডায়াগনস্টিক বান্ডেল
@@ -2289,6 +2368,13 @@ settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = 
 settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = ডান সাইডবারে সেটআপ, রান এবং শেল টার্মিনালগুলির জন্য পাঠ্যের আকার।
 settings-search-entry-appearance-layout-workspace-tabs-label = কর্মক্ষেত্র ট্যাব
 settings-search-entry-appearance-layout-workspace-tabs-description = চ্যাট এবং ওয়ার্কস্পেস ট্যাবগুলি কোথায় উপস্থিত হবে তা চয়ন করুন।
+settings-search-entry-appearance-layout-worktree-label-label = ওয়ার্কট্রি লেবেল দেখান
+settings-search-entry-appearance-layout-worktree-label-description = বর্তমান ওয়ার্কট্রির ফিচার লেবেল কখন দেখাবে তা বেছে নিন। “স্বয়ংক্রিয়” থাকলে সাইডবার লুকানো থাকলে বা ট্যাবগুলো উপরে না থাকলে এটি দেখা যায়।
+settings-search-entry-appearance-layout-floating-worktree-label-label = লেবেল চ্যাটের উপরে ভাসমান রাখুন
+settings-search-entry-appearance-layout-floating-worktree-label-description = ওয়ার্কট্রি লেবেলটি ট্যাব বার থেকে সরিয়ে প্রতিটি চ্যাটের উপরে বাঁ কোণে রাখুন। বার্তাগুলো এর পেছন দিয়ে স্ক্রল হয়। তখন “স্বয়ংক্রিয়” থাকলে শুধু সাইডবার লুকানো থাকলেই এটি দেখা যায়।
+settings-worktree-label-always = সবসময়
+settings-worktree-label-automatic = স্বয়ংক্রিয়
+settings-worktree-label-never = কখনো নয়
 settings-search-entry-appearance-layout-pinned-tab-style-label = পিন করা ট্যাব শৈলী
 settings-search-entry-appearance-layout-pinned-tab-style-description = কমপ্যাক্ট আইকন ট্যাব বা সর্বদা দৃশ্যমান লেবেলগুলি চয়ন করুন।
 settings-search-entry-appearance-layout-left-sidebar-layout-label = বাম সাইডবার বিন্যাস
@@ -2308,11 +2394,14 @@ settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description
 settings-search-entry-appearance-layout-show-live-edits-in-chat-label = চ্যাটে লাইভ সম্পাদনা দেখান
 settings-search-entry-appearance-layout-show-live-edits-in-chat-description = চ্যাট কথোপকথনে ইনলাইনে ফাইল সম্পাদনা পার্থক্য প্রদর্শন করুন।
 settings-search-entry-appearance-layout-expand-thinking-by-default-label = ডিফল্টভাবে চিন্তা প্রসারিত রাখুন
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = একটি টার্ন শেষ হওয়ার পরে চিন্তা ও যুক্তির ব্লকগুলো প্রসারিত রাখুন।
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-label = ডিফল্টভাবে টুল কল প্রসারিত করুন
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-description = “৩টি কমান্ড চালানো হয়েছে, ২টি ফাইল সম্পাদনা করা হয়েছে”-এর মতো দলবদ্ধ টুল-রান সারাংশ প্রসারিত করুন।
+settings-search-entry-appearance-layout-expand-thinking-by-default-description = যুক্তির ব্লকগুলো দৃশ্যমান হলে স্বয়ংক্রিয়ভাবে খুলুন।
+settings-chat-activity-summary = সারাংশ
+settings-chat-activity-updates = আপডেট
+settings-chat-activity-all = সব
+settings-search-entry-chat-appearance-live-activity-label = লাইভ কার্যকলাপ
+settings-search-entry-chat-appearance-live-activity-description = শুধু সর্বশেষ আপডেটের ঝলক দেখুন, সব অগ্রগতি ও যুক্তি দেখান, অথবা টুল কলও অন্তর্ভুক্ত করুন।
 settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = সম্পন্ন টুল কার্যকলাপ প্রসারিত রাখুন
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = একটি টার্ন শেষ হওয়ার পর টুল কার্যকলাপকে বিভাজকে সংকুচিত না করে দৃশ্যমান রাখুন।
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = উত্তর শেষ হওয়ার পর সব অগ্রগতির আপডেট ও টুল কল দেখান।
 settings-search-entry-appearance-layout-media-in-replies-label = উত্তরে মিডিয়া
 settings-search-entry-appearance-layout-media-in-replies-description = কোনো উত্তর যে ছবি ও ভিডিওর নাম উল্লেখ করে, সেগুলো এক কমপ্যাক্ট সারিতে বা প্রতিটি চ্যাটের প্রস্থে দেখান।
 settings-reply-media-size-compact = কমপ্যাক্ট
@@ -2327,6 +2416,8 @@ settings-search-entry-notifications-delivery-persistent-alerts-label = অবি
 settings-search-entry-notifications-delivery-persistent-alerts-description = খারিজ না হওয়া অবধি স্ক্রিনে বিজ্ঞপ্তিগুলি রাখতে, macOS সেটিংসে সতর্কতাগুলিতে সতর্কতা শৈলী সেট করুন।
 settings-search-entry-notifications-delivery-break-through-focus-label = ফোকাসের মাধ্যমে ব্রেক করুন
 settings-search-entry-notifications-delivery-break-through-focus-description = এমনকি কোনও ফোকাস মোড সক্রিয় থাকলেও বিজ্ঞপ্তিগুলি বিতরণ করুন।
+settings-search-entry-notifications-delivery-dock-badge-label = Dock ব্যাজ
+settings-search-entry-notifications-delivery-dock-badge-description = আপনার অপেক্ষায় থাকা চ্যাটের সংখ্যা Dock আইকনে দেখান: শেষ হওয়া যে টার্নগুলো আপনি খোলেননি, অনুমোদন ও প্রশ্ন।
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = ট্যাব পরিদর্শনে সারি আইটেমগুলি পরিষ্কার করুন
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = চালু থাকাকালীন, সারিতে কোনও আইটেম নির্বাচন করা এটি পড়া চিহ্নিত করে এবং এর ট্যাবে গেলে এটি অপসারণ হয়।
 settings-search-entry-notifications-delivery-next-queue-item-label = সারির পরবর্তী আইটেম
@@ -2570,7 +2661,7 @@ settings-keybinding-action-new-tab = নতুন ট্যাব
 settings-keybinding-action-new-tab-in = নতুন ট্যাব ইন
 settings-keybinding-action-choose-open-app = ওপেন অ্যাপ বেছে নিন
 settings-keybinding-action-custom-commands = কাস্টম কমান্ড
-settings-keybinding-action-notifications-show-queue = সারি / ওয়ার্কবেঞ্চ: দেখান বা ফোকাস করুন
+settings-keybinding-action-notifications-show-queue = সারি বা ওয়ার্কবেঞ্চে ফোকাস করুন
 settings-keybinding-action-notifications-jump-latest = সারি / ওয়ার্কবেঞ্চ: সর্বশেষটিতে যান
 settings-keybinding-action-notifications-add-chat = সারি: বর্তমান চ্যাটটি অপঠিত হিসেবে যোগ করুন
 settings-keybinding-action-notifications-toggle-unread = সারি: নির্বাচিত আইটেমের অপঠিত অবস্থা টগল করুন
@@ -2585,7 +2676,7 @@ settings-keybinding-action-notifications-go-to-source = সারি: নির�
 settings-keybinding-action-notifications-dismiss = সারি: নির্বাচিত আইটেম খারিজ করুন
 settings-keybinding-action-notifications-remind = সারি: আমাকে মনে করিয়ে দিন
 settings-keybinding-action-notifications-remove-current-chat = সারি: বর্তমান চ্যাট সরান
-settings-keybinding-action-toggle-workbench = ওয়ার্কবেঞ্চ: সাইডবার টগল করুন
+settings-keybinding-action-toggle-workbench = ওয়ার্কবেঞ্চ টগল করুন
 settings-keybinding-action-focus-workbench = ওয়ার্কবেঞ্চ: ফোকাস করুন
 settings-keybinding-action-focus-workbench-next = ওয়ার্কবেঞ্চ: পরবর্তী সক্রিয় আইটেমে ফোকাস করুন
 settings-keybinding-action-submit-and-focus-workbench = ওয়ার্কবেঞ্চ: পাঠান ও এগিয়ে যান / থাকুন
@@ -2683,6 +2774,7 @@ chat-add-menu-paste-as-secret = গোপন তথ্য হিসেবে প
 chat-change-profile = প্রোফাইল পরিবর্তন করুন
 chat-copy-command = কমান্ড অনুলিপি করুন
 chat-copy-output = আউটপুট অনুলিপি করুন
+chat-copy-message = বার্তা কপি করুন
 chat-copy-output-modifier-hint = আউটপুট অনুলিপি করুন (কমান্ডের জন্য মডিফায়ার ধরে থাকুন)
 subagent-transcript-unavailable-provider = এই সরবরাহকারীর জন্য ট্রান্সক্রিপ্ট এখনও উপলভ্য নয়
 plan-step-count = { $completed }/{ $total } ধাপ
@@ -2693,12 +2785,13 @@ reasoning-effort-high = উচ্চ
 reasoning-effort-extra-high = অতিরিক্ত উচ্চ
 reasoning-effort-max = সর্বোচ্চ
 reasoning-effort-ultra = আল্ট্রা
+reasoning-effort-persistent = অবিরাম
 reasoning-effort-tooltip = যুক্তি প্রচেষ্টা: { $effort }
 sidebar-delete-without-confirmation = নিশ্চিতকরণ ছাড়াই মুছে ফেলুন
 sidebar-delete-worktree = ওয়ার্কট্রি মুছে ফেলুন
 sidebar-toggle-both-panels = উভয় প্যানেল টগল করুন
 sidebar-toggle-left-panel = বাম প্যানেল টগল করুন
-sidebar-toggle-right-panel = ডান প্যানেল টগল করুন
+sidebar-toggle-right-panel = টুল প্যানেল টগল করুন
 sidebar-new-worktree-from = থেকে নতুন ওয়ার্কট্রি
 sidebar-new-worktree = নতুন ওয়ার্কট্রি
 sidebar-copy-review-request-url = { $kind } URL অনুলিপি করুন
@@ -2746,8 +2839,8 @@ diff-view-mode-stacked = স্ট্যাকড
 diff-view-mode-split = বিভক্ত
 changes-repository-root = { $repository } (মূল)
 changes-open-in-app = অ্যাপে খুলুন
-changes-unstage-changes = আনস্টেজ পরিবর্তন
-changes-stage-changes = পর্যায় পরিবর্তন
+changes-unstage-changes = পরিবর্তন আনস্টেজ করুন
+changes-stage-changes = পরিবর্তন স্টেজ করুন
 changes-discard-changes = পরিবর্তনগুলি পরিত্যাগ করুন
 changes-show-flat-list = সমতল তালিকা দেখান
 changes-show-tree-view = বৃক্ষের দৃশ্য দেখান
@@ -2755,25 +2848,59 @@ changes-open-review-in-split-view = বিভাজন দৃশ্যে এক
 review-previous-comment = পূর্ববর্তী মন্তব্য
 review-next-comment = পরের মন্তব্য
 changes-unstage-all = সব আনস্টেজ করুন
-changes-stage-all = স্টেজ অল
+changes-stage-all = সব স্টেজ করুন
 changes-discard-all = সব পরিত্যাগ করুন
 file-menu-open-folder = ফোল্ডার খুলুন...
 file-menu-open-file = ফাইল খুলুন...
 file-menu-copy-path-count = অনুলিপি পথ ({ $count })
 file-menu-move-items-to-trash = ট্র্যাশে সরান ({ $count })
+git-action-in-new-tab = নতুন ট্যাবে { $action }
 git-run-action-in-new-tab = নতুন ট্যাবে ক্রিয়াকলাপ চালান
 git-run-action = ক্রিয়া চালান
 right-panel-new-terminal = নতুন টার্মিনাল
+terminal-menu-hide = টার্মিনাল লুকান
+terminal-menu-show = টার্মিনাল দেখান
+terminal-position = টার্মিনালের অবস্থান
+terminal-position-stacked = স্ট্যাকড
+terminal-position-side = পাশাপাশি
+terminal-position-bottom = নিচে
+terminal-position-floating = সাইডবার বন্ধ থাকলে ভেসে থাকে।
 setup-stop-script = সেটআপ স্ক্রিপ্ট বন্ধ করুন
+run-app-simulators = { $count }টি ডিভাইস
 run-stop-script = স্ক্রিপ্ট চালানো বন্ধ করুন
 run-rerun-workspace = কর্মক্ষেত্র পুনরায় চালান
 workspace-close-tab = ট্যাব বন্ধ করুন
+workspace-delete-conversation = কথোপকথন মুছুন…
+conversation-delete-confirm-title = কথোপকথন মুছবেন?
+conversation-delete-confirm-body = এতে চ্যাট ও তার সংযুক্তিগুলো super.engineering থেকে স্থায়ীভাবে মুছে যাবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।
+conversation-delete-untitled = শিরোনামহীন কথোপকথন
+conversation-delete-loss-running-agent = এই চ্যাটে এখন একটি এজেন্ট চলছে, সেটি থামানো হবে।
+conversation-delete-loss-open-tab = এই চ্যাটটি এখন খোলা আছে, এর ট্যাব বন্ধ করা হবে।
+conversation-delete-loss-reminders =
+    { $count ->
+        [one] এই চ্যাটে একটি সক্রিয় রিমাইন্ডার আছে, সেটি বাতিল হবে।
+       *[other] এই চ্যাটে { $count }টি সক্রিয় রিমাইন্ডার আছে, সেগুলো বাতিল হবে।
+    }
+conversation-delete-loss-bookmarks =
+    { $count ->
+        [one] এতে বুকমার্ক করা { $count }টি বার্তা আছে, সেটিও মুছে যাবে।
+       *[other] এতে বুকমার্ক করা { $count }টি বার্তা আছে, সেগুলোও মুছে যাবে।
+    }
+conversation-delete-loss-subagents =
+    { $count ->
+        [one] এতে { $count }টি সাবএজেন্ট চ্যাট আছে, সেটিও মুছে যাবে।
+       *[other] এতে { $count }টি সাবএজেন্ট চ্যাট আছে, সেগুলোও মুছে যাবে।
+    }
+conversation-deleted-toast-title = কথোপকথন মুছে ফেলা হয়েছে
+conversation-deleted-toast-body = super.engineering-এর ইতিহাস থেকে সরানো হয়েছে।
 workspace-expand-tab-rail = ট্যাব বার প্রসারিত করুন
 workspace-collapse-tab-rail = ট্যাব বার সংকুচিত করুন
 workspace-launched-agents-header = চালু করা এজেন্ট
 workspace-launched-by = { $tab_title } চালু করেছে
 workspace-automation-run = { $automation } চালিয়েছে
 workspace-open-launched-tab = ট্যাব হিসেবে খুলুন
+workspace-make-independent = স্বাধীন করুন
+workspace-hand-back-to-parent = মূল চ্যাটে ফিরিয়ে দিন
 notification-launched-agent-title = { $title } · { $parent } থেকে
 launched-agents-summary = { $state ->
     [permission] { $count }টি চালু করা এজেন্ট · ইনপুট প্রয়োজন
@@ -2807,8 +2934,8 @@ theme-direction = দিক
 theme-auto = স্বয়ংক্রিয়
 theme-eyedropper-tooltip = আপনার স্ক্রিনের যেকোনো জায়গা থেকে একটি রং বাছুন।
 theme-hex = Hex
-theme-hex-adjusted = লেখা পড়ার যোগ্য রাখতে সমন্বয় করা হয়েছে
-theme-hex-invalid = এটি কোনো হেক্স রং নয়
+theme-hex-adjusted = পড়ার সুবিধার জন্য সমন্বয় করা · { $hex }
+theme-hex-invalid = ৩ বা ৬ অঙ্কের একটি হেক্স রং লিখুন
 theme-adjust = সমন্বয়
 theme-advanced = উন্নত
 theme-slider-reset-hint = রিসেট করতে স্লাইডারে ডাবল-ক্লিক করুন।
@@ -2816,6 +2943,11 @@ theme-adjust-summary-background = রং { $color }%   কাচ { $glass }%
 theme-adjust-summary-prominence = খ্যাতি { $prominence }%
 theme-brightness-sidebar-note = উপরের রং দিয়ে নির্ধারিত
 theme-chip-current = বর্তমান
+theme-chip-silver-and-slate = রুপা ও স্লেট
+theme-chip-smoke = ধোঁয়া
+theme-chip-moonlight = জোছনা
+theme-chip-obsidian = অবসিডিয়ান
+theme-chip-mist-and-amber = কুয়াশা ও অ্যাম্বার
 theme-chip-pick = বাছুন
 theme-chip-workspace-tooltip = আপনার ওয়ার্কস্পেস { $name } থেকে
 theme-chip-glade = বনবীথি
@@ -2929,6 +3061,15 @@ time-years-compact = { $count } ব
 git-action-checks = চেক
 git-action-commit-and-push = প্রতিশ্রুতিবদ্ধ এবং ধাক্কা দিন
 git-action-commit = প্রতিশ্রুতিবদ্ধ
+git-force-with-lease = লিজসহ ফোর্স পুশ করুন
+git-force-confirm = origin/{ $branch }-কে আপনার স্থানীয় শাখা দিয়ে প্রতিস্থাপন করবেন? দূরবর্তী শাখা { $lease } থেকে সরে গিয়ে থাকলে পুশ ব্যর্থ হবে।
+git-clean-worktree-required = রিবেস বা মার্জ করার আগে স্থানীয় পরিবর্তন কমিট করুন বা বাতিল করুন।
+git-merge-into-current = বর্তমান শাখায় মার্জ করুন…
+git-merge-confirm = { $target }-কে { $branch }-এ মার্জ করবেন?
+git-rebase = রিবেস করুন
+git-rebase-onto = এর উপর রিবেস করুন…
+git-rebase-confirm = { $target }-এর উপর { $branch } নতুন করে প্রয়োগ করবেন? এতে স্থানীয় ইতিহাস নতুন করে লেখা হয়।
+git-operation-complete = { $action }: সম্পন্ন
 git-action-push = ধাক্কা দিন
 git-action-pull-and-push = পুল ও পুশ করুন
 git-action-pull = টানুন
@@ -2965,8 +3106,6 @@ git-action-marking-ready = চিহ্নিত করা প্রস্তু
 git-action-merging = মার্জ করা হচ্ছে
 git-action-deleting = মুছে ফেলা হচ্ছে
 git-action-preparing-review-request = { $kind } প্রস্তুত করা হচ্ছে
-git-issue-closes-on-merge = { $kind } তৈরি করলে মার্জের সময় এটি বন্ধ হবে
-git-issue-checking-status = স্ট্যাটাস যাচাই করা হচ্ছে
 git-issue-status-unavailable = এর স্ট্যাটাস যাচাই করা যায়নি
 git-issue-status-connect-linear = এর স্ট্যাটাস দেখতে Linear সংযুক্ত করুন
 git-issue-assignee-you = আপনি
@@ -3053,7 +3192,9 @@ sidebar-collapse-all-projects = সব প্রকল্প সংকুচি�
 sidebar-expand-all-projects = সব প্রকল্প প্রসারিত করুন
 file-menu-open-in-terminal = টার্মিনালে খুলুন
 shared-context-edit-projects = প্রকল্প সম্পাদনা করুন...
-history-load-backfill = লোড / ব্যাকফিল ইতিহাস
+history-load-backfill = প্রদানকারীর ইতিহাস আমদানি করুন
+history-current-worktree = বর্তমান ওয়ার্কট্রি
+settings-history-import-confirm = আমদানি করুন
 workspace-separate-tab-from-split = বিভাজন থেকে ট্যাবটি পৃথক করুন
 workspace-rename-tab = ট্যাব পুনঃনামকরণ করুন
 workspace-copy-full-transcript = সম্পূর্ণ প্রতিলিপি অনুলিপি করুন
@@ -3061,6 +3202,9 @@ workspace-open-current-tab-split = বর্তমান ট্যাব বি�
 workspace-open-new-view = নতুন ভিউতে খুলুন
 workspace-separate-all-tabs = সকল ট্যাব আলাদা করুন
 workspace-tab-layout = ট্যাব বিন্যাস
+workspace-label-move-to-tabs = ট্যাব বারে সরান
+workspace-label-automatic = স্বয়ংক্রিয়ভাবে দেখান
+workspace-label-hide = লেবেল লুকান
 workspace-reset-layout-default = ডিফল্টে রিসেট করুন
 palette-command-new-worktree = নতুন ওয়ার্কট্রি
 palette-command-add-project = প্রকল্প যোগ করুন
@@ -3156,6 +3300,15 @@ settings-storage-status-compacted-refreshing = কম্প্যাকশন �
 settings-storage-status-trimmed-snapshots = ছাঁটাই করা { $count } কথোপকথন (গুলি) থেকে স্ন্যাপশটগুলি পুনরুদ্ধার করুন, সংকোচনের আগে প্রায় { $size } মুক্ত করুন।
 settings-storage-status-optimized = অপটিমাইজেশন শেষ: { $assets }টি অ্যাসেট সংকুচিত করা হয়েছে, { $orphans }টি অনাথ আইটেম ও { $commands }টি পুরোনো কমান্ড সরানো হয়েছে, কম্প্যাকশনের আগে প্রায় { $size } খালি হয়েছে। ডিস্কের জায়গা ফেরত পেতে কমপ্যাক্ট-এ ক্লিক করুন।
 settings-storage-status-pruned-empty = উত্তরাধিকার খালি কথোপকথন (গুলি) { $count } ছাঁটাই করা হয়েছে।
+settings-storage-deleted-worktrees-policy-label = ওয়ার্কট্রি মুছে ফেলা হলে
+settings-storage-clear-action = পরিষ্কার করুন…
+settings-storage-clear-menu-action = পরিষ্কার করুন
+settings-storage-filter-all = সব ওয়ার্কট্রি
+settings-storage-clearing-action = পরিষ্কার করা হচ্ছে…
+settings-storage-tidy-label = স্টোরেজ গুছিয়ে নিন
+settings-storage-tidying-action = গোছানো হচ্ছে…
+settings-storage-missing-folders-label = খুঁজে না পাওয়া ফোল্ডার
+settings-storage-other-folders-label = অন্যান্য ফোল্ডার
 settings-storage-database-initializing = ডাটাবেস এখনও আরম্ভ করা হচ্ছে।
 settings-storage-database-unavailable = ডেটাবেস অনুপলব্ধ।
 settings-diagnostics-helper-cleaning = Codex হেল্পারদের পরিষ্কার করা হচ্ছে...
@@ -3397,7 +3550,6 @@ hover-card-no-review-request =
         [gitlab] কোনো মার্জ অনুরোধ নেই
        *[other] কোনো পুল অনুরোধ নেই
     }
-hover-card-checks-running = চেক চলছে, { $total }টির মধ্যে { $passed }টি পাস করেছে
 hover-card-more-running = আরও { $count }টি চলছে
 hover-card-stopping = থামছে
 hover-card-main-checkout = মূল চেকআউট
@@ -3705,6 +3857,8 @@ terminal-selection-no-destination = নির্বাচন পাঠাতে 
 terminal-selection-too-large = চ্যাটে পাঠাতে টার্মিনাল আউটপুটের কম অংশ নির্বাচন করুন
 terminal-selection-send-to-chat = চ্যাটে পাঠান
 terminal-selection-new-chat = নতুন চ্যাট
+simulator-consent-title = “{ $workspace_name }”-এ এজেন্টদের Simulator নিয়ন্ত্রণ করতে দেবেন?
+simulator-consent-description = { $asked_by } এই ওয়ার্কস্পেসে se simulator { $spelling } চালাতে চেয়েছে। অনুমতি দিলে এই ওয়ার্কস্পেসের প্রতিটি এজেন্ট স্থায়ী অনুমতি পাবে—শুধু এই একটির জন্য নয়, এই এবং ভবিষ্যতের প্রতিটি Simulator act কমান্ডের জন্য—Simulator ডিভাইসে ট্যাপ ও টাইপ করার, ডিভাইস ঘোরানোর, যুক্ত বা বিচ্ছিন্ন করার এবং বন্ধ করার। শুধু পড়ার কমান্ডের অনুমোদন লাগে না। এই অনুমতি ওয়ার্কস্পেসের জন্য বজায় থাকে এবং সেটিংস থেকে যেকোনো সময় প্রত্যাহার করা যায়।
 browser-consent-title = “{ $workspace_name }”-এ এজেন্টদের ব্রাউজার নিয়ন্ত্রণ করতে দেবেন?
 browser-consent-asked-by-agent = একজন এজেন্ট
 browser-consent-asked-by-worktree = “{ $caller_label }”-এ কাজ করা একজন এজেন্ট
@@ -3825,6 +3979,12 @@ settings-mobile-host-name-placeholder = এই Mac-এর নাম
 settings-mobile-rename-action = নাম পরিবর্তন করুন
 settings-mobile-save-name-action = সংরক্ষণ করুন
 settings-mobile-device-name-placeholder = ফোনের নাম ব্যবহার করুন
+settings-mobile-copy-install-link = ইনস্টল লিঙ্ক কপি করুন
+settings-mobile-pair-another = আরেকটি ফোন জোড়া লাগান
+settings-mobile-status-unreachable = পৌঁছানো যাচ্ছে না
+settings-mobile-check-again = আবার যাচাই করুন
+settings-mobile-new-code = নতুন কোড
+settings-mobile-local-and-remote = স্থানীয় ও দূরবর্তী
 settings-mobile-testflight-label = মোবাইল অ্যাপ নিন
 settings-mobile-testflight-description = জোড়া লাগানোর আগে TestFlight সংস্করণ ইনস্টল করতে iPhone ক্যামেরা দিয়ে স্ক্যান করুন।
 settings-mobile-local-network-label = স্থানীয় নেটওয়ার্ক
@@ -3871,6 +4031,18 @@ settings-mobile-device-detail = { $status } · জোড়া লাগান�
 settings-mobile-revoke-action = অনুমতি প্রত্যাহার করুন
 settings-mobile-revoking-action = অনুমতি প্রত্যাহার হচ্ছে…
 settings-mobile-confirm-revoke-action = প্রত্যাহার নিশ্চিত করুন
+settings-mobile-status-connected = সংযুক্ত
+settings-mobile-status-connecting = সংযোগ করা হচ্ছে…
+settings-mobile-remote-access-label = দূরবর্তী অ্যাক্সেস
+settings-mobile-remote-access-status-on = চালু
+settings-mobile-remote-access-status-waiting = অপেক্ষায়
+settings-mobile-remote-access-detail-turning-on = চালু করা হচ্ছে…
+settings-mobile-remote-access-detail-connecting = রিলেতে সংযোগ করা হচ্ছে…
+settings-mobile-remote-access-detail-update = দূরবর্তী অ্যাক্সেসের জন্য এই সংস্করণটি বেশি পুরোনো। super.engineering আপডেট করুন।
+settings-mobile-remote-access-detail-custom-connected = { $address }-এ আপনার রিলের সঙ্গে সংযুক্ত।
+settings-mobile-remote-access-detail-custom-connecting = { $address }-এ আপনার রিলেতে সংযোগ করা হচ্ছে…
+settings-mobile-remote-access-reset-action = রিসেট করুন…
+settings-mobile-remote-access-resetting = রিসেট করা হচ্ছে…
 settings-project-icon-paste-clipboard = ক্লিপবোর্ড থেকে ছবি পেস্ট করুন
 settings-project-icon-paste-empty = ক্লিপবোর্ডে ছবি নেই
 settings-workspace-automation-section = ব্রাউজার অটোমেশন
@@ -3960,6 +4132,7 @@ settings-experimental-automations-description = সময়সূচি ও ই
 settings-experimental-extensions-label = এক্সটেনশন
 settings-experimental-extensions-description = আপনার এজেন্টের সাথে ভিউ তৈরি করুন এবং সেগুলো ট্যাব, প্যান ও ডায়ালগ হিসেবে খুলুন। প্রাথমিক প্রিভিউ, এখনও পুরোপুরি পরীক্ষিত নয়। রিস্টার্টের পরে প্রযোজ্য হয়।
 settings-experimental-extensions-restart = এই পরিবর্তন প্রয়োগ করতে super.engineering রিস্টার্ট করুন।
+settings-experimental-ios-simulator-label = iOS Simulator
 settings-experimental-notes-label = নোট
 settings-experimental-notes-description = লিংক করা পাতাসহ একটি দৈনিক জার্নাল, যা Markdown ফাইল হিসেবে সংরক্ষিত হয় এবং আপনি Obsidian-এও খুলতে পারেন।
 settings-experimental-chat-artifacts-label = চ্যাট আর্টিফ্যাক্ট
@@ -4010,7 +4183,6 @@ conversation-cost-current-worktree = বর্তমান ওয়ার্ক
 settings-conversation-cost-scope-all-open = সব খোলা উইন্ডো
 settings-conversation-cost-scope-lifetime = সমগ্র ইতিহাস
 conversation-cost-title = কথোপকথনের খরচ
-conversation-cost-tooltip = { $scope } খরচ
 conversation-cost-last-seven-days = গত ৭ দিন
 conversation-cost-last-thirty-days = গত ৩০ দিন
 conversation-cost-last-ninety-days = গত ৯০ দিন
@@ -4067,10 +4239,8 @@ settings-account-reauthenticate = আবার প্রমাণীকরণ �
 settings-account-description = বিদ্যমান CLI লগইন ব্যবহার করুন, অথবা সাবস্ক্রিপশন দিয়ে সাইন ইন করতে অ্যাকাউন্ট যোগ করুন। API কী ও কাস্টম প্রোফাইলও সমর্থিত।
 settings-account-routing = প্রোফাইল যেখানে ব্যবহৃত হয়
 settings-account-routing-description = রাউটিংয়ে গ্লোবাল, ওয়ার্কস্পেস বা প্রকল্প বেছে নিন, তারপর সেশনের ডিফল্ট বা আলাদা কাজের জন্য প্রোফাইল বাছুন। রাউটিংয়ে নির্বাচিত প্রোফাইল এখানকার গ্লোবাল ডিফল্টের বদলে ব্যবহৃত হয়।
-settings-account-loading = অ্যাকাউন্ট পড়া হচ্ছে…
 settings-account-email-unavailable = অ্যাকাউন্টের ইমেইল উপলভ্য নয়
 settings-account-api-key-label = API কী · আলাদা বিল হয়
-settings-account-no-saved-login = সংরক্ষিত অ্যাকাউন্ট পরিচয় নেই
 settings-account-signing-in = ব্রাউজারে সাইন ইন সম্পূর্ণ করুন…
 settings-account-api-key-placeholder = আপনার { $provider } API কী পেস্ট করুন
 settings-account-api-key-description = আপনার নিজের { $provider } API কী দিয়ে প্রোফাইল তৈরি করুন। API ব্যবহারের বিল সাবস্ক্রিপশন থেকে আলাদা। কী স্থানীয়ভাবে রাখা হয়; সংরক্ষণ করলে তা কাজ করে কি না যাচাই করা হয় না।
@@ -4084,7 +4254,7 @@ settings-account-cancelled = সাইন ইন বাতিল হয়েছ
 settings-account-identity-unavailable = সাইন ইন শেষ হলেও সংরক্ষিত অ্যাকাউন্ট পড়া যায়নি। আবার চেষ্টা করুন বা বিদ্যমান প্রোফাইল ব্যবহার করুন।
 settings-account-invalid-key = লাইন বিরতি ছাড়া একটি অখালি API কী দিন।
 settings-section-mobile-access = মোবাইল অ্যাক্সেস
-settings-section-connection-status = সংযোগের অবস্থা
+settings-section-connection-status = সংযোগ
 settings-section-pairing = জোড়া লাগানো
 settings-ai-default-routes = ডিফল্ট রুট
 settings-ai-default-routes-description = নিচে কোনো রুট কাস্টমাইজ না করলে কাজগুলো প্রদানকারী ও মডেলের এই নির্বাচন পায়।
@@ -4104,12 +4274,13 @@ settings-ai-predictions-label = পূর্বাভাস
 settings-ai-predictions-description = আপনার পরবর্তী বার্তা, আপনি লেখার আগেই লেখা: উত্তর থেকে, এই ওয়ার্কট্রির প্রয়োজন থেকে, অথবা আপনার মডেল থেকে। গ্রহণ করতে Tab চাপুন, তারপর পাঠাতে Enter।
 settings-ai-free-predictions-label = এই ওয়ার্কট্রি থেকে পূর্বাভাস দিন
 settings-ai-free-predictions-description = লেখার সময় পরিবর্তিত ফাইল, চ্যাট, স্ক্রিপ্ট, ওয়ার্কট্রি, PR ও টার্মিনালের নাম সম্পূর্ণ করে। উত্তরে প্রস্তাবিত পরবর্তী ধাপ, ব্যর্থ কোনো চেক বা নতুন পর্যালোচনা মন্তব্য প্রস্তাব করে। কোনো টোকেন লাগে না।
-settings-ai-model-predictions-label = নিশ্চিত না হলে আপনার মডেলকে জিজ্ঞাসা করুন
-settings-ai-model-predictions-description = উত্তর ও ওয়ার্কট্রি থেকে কিছু না মিললে, Claude বা Codex কথোপকথন থেকে আপনার পরবর্তী বার্তার পূর্বাভাস দেয়। আপনার প্ল্যানের সামান্য অংশ ব্যবহার করে, আপনি লেখার সময় কখনো নয়, এবং প্ল্যানের সীমার কাছাকাছি গেলে থেমে যায়।
+settings-ai-model-predictions-label = আপনার মডেল দিয়ে পূর্বাভাস দিন
+settings-ai-model-predictions-description = পরবর্তী বার্তার পরামর্শ দিতে Claude ও Codex আপনার প্ল্যান ব্যবহার করে। দুটির জন্য একটিই দৈনিক বাজেট: ১০০টি অনুরোধ ও আনুমানিক ২০ লাখ টোকেন, ক্যাশ করা ইনপুটসহ। বাজেট UTC মধ্যরাতে রিসেট হয়।
 settings-ai-prediction-spend-asked = অনুরোধ
 settings-ai-prediction-spend-accepted = গৃহীত
 settings-ai-prediction-spend-tokens = টোকেন
 settings-ai-prediction-spend-cost = খরচ
+settings-ai-prediction-useful = সামান্য বা কোনো সম্পাদনা ছাড়া পাঠানো { $count }টি · প্রতিবার পাঠানোর গড় খরচ { $cost }
 settings-ai-prediction-spend-note = শেষ ৭ দিন, API মূল্যে। ≈ Claude পূর্বাভাসের টোকেন জানায় না, তাই এর সংখ্যাগুলো আনুমানিক।
 settings-ai-provider-fx-description = fx চ্যাট ও টার্মিনাল সমর্থন চালু করুন (fx CLI `fx` ইনস্টল থাকা প্রয়োজন)।
 workspace-fx-remote-history-unsupported = FX দূরবর্তী টার্মিনালে এখনও সেশনের ইতিহাস বা পুনরায় চালানো সমর্থিত নয়।
@@ -4177,6 +4348,8 @@ chat-notice-level-error = ত্রুটি
 chat-notice-jobs-finished = { $count }টি ব্যাকগ্রাউন্ড কাজ শেষ হয়েছে
 chat-send-failed = এই চ্যাটে পাঠানো যাচ্ছে না। আবার পাঠানোর চেষ্টা করুন।
 chat-send-failed-draft-restored = এই চ্যাটে পাঠানো যাচ্ছে না। আপনার বার্তা এখনও লেখার ঘরে আছে।
+chat-memory-attached = মেমরি সংযুক্ত
+chat-memory-count = মেমরি { $count }
 chat-open-in-new-tab = নতুন ট্যাবে খুলুন
 chat-open-in-split-tab = বিভক্ত ট্যাবে খুলুন
 chat-open-in-split-view = বিভক্ত ভিউতে খুলুন
@@ -4196,6 +4369,13 @@ notification-codex-thread-archive-done = { $count ->
         [one] মুছে ফেলা ওয়ার্কট্রি থেকে { $count }টি Codex থ্রেড আর্কাইভ হয়েছে
        *[other] মুছে ফেলা ওয়ার্কট্রি থেকে { $count }টি Codex থ্রেড আর্কাইভ হয়েছে
     }
+notification-codex-super-engineering-thread-archive-started = super.engineering-এর Codex থ্রেড আর্কাইভ হচ্ছে…
+notification-codex-super-engineering-thread-archive-done =
+    { $count ->
+        [one] { $count }টি Codex থ্রেড আর্কাইভ হয়েছে
+       *[other] { $count }টি Codex থ্রেড আর্কাইভ হয়েছে
+    }
+notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }। Codex আপডেট করুন, যাতে এটি super.engineering-এ তৈরি চ্যাট শনাক্ত করতে পারে
 notification-codex-thread-archive-failed = কিছু Codex থ্রেড আর্কাইভ হয়নি
 notification-installing-update = আপডেট ইনস্টল হচ্ছে। শেষ হলে অ্যাপ পুনরায় চালু হবে।
 notification-update-installed = আপডেট ইনস্টল হয়েছে। পুনরায় চালু হচ্ছে
@@ -4250,6 +4430,7 @@ reasoning-effort-high-short = উচ্চ
 reasoning-effort-extra-high-short = খুব বেশি
 reasoning-effort-max-short = সর্বোচ্চ
 reasoning-effort-ultra-short = অতি
+reasoning-effort-persistent-short = অবি.
 theme-restore-builtin-default = বিল্ট-ইন থিম ফেরান
 theme-share-copied = কপি হয়েছে
 theme-share-pasted = পেস্ট হয়েছে
@@ -4440,9 +4621,9 @@ project-search-section-worktrees = ওয়ার্কট্রি
 
 project-search-section-filter-hint = কোনো বিভাগ, running, open বা #নম্বর দিয়ে চেষ্টা করুন
 
-history-empty-title = বন্ধ করা প্রতিটি চ্যাট এক ক্লিকেই ফিরে পান
+history-empty-title = এই ওয়ার্কট্রিতে কোনো বন্ধ চ্যাট নেই
 
-history-empty-hint = এই ওয়ার্কট্রিতে বন্ধ করা চ্যাট এখানে দেখা যায়, যাতে যেখানে থেমেছিলেন সেখান থেকেই চালিয়ে যেতে পারেন।
+history-empty-hint = এখানে বন্ধ করা চ্যাট ইতিহাসে দেখা যায়। টার্মিনালে শুরু করা কথোপকথনও আমদানি করতে পারেন।
 
 history-empty-filtered-title = এখনও কোনো { $agent } চ্যাট নেই
 
@@ -4657,6 +4838,7 @@ palette-action-preview = পূর্বরূপ
 palette-action-close-tab = ট্যাব বন্ধ করুন
 
 palette-action-open-conversation = কথোপকথন খুলুন
+palette-action-delete-conversation = কথোপকথন মুছুন…
 
 palette-action-open-in = অন্য অ্যাপে খুলুন…
 
@@ -5216,6 +5398,7 @@ changes-row-no-longer-executable = আর এক্সিকিউটেবল �
 changes-row-now-symlink = এখন একটি সিমলিংক
 changes-row-now-file = এখন একটি ফাইল
 changes-row-now-submodule = এখন একটি সাবমডিউল
+changes-row-partial = আংশিক
 changes-row-staged = স্টেজ করা
 changes-row-conflict = কনফ্লিক্ট
 changes-row-lockfile = লকফাইল, { $counts }
@@ -5389,6 +5572,21 @@ right-sidebar-turn-open-chat = এই টার্নে চ্যাট খু�
 right-sidebar-other-changes = অন্যান্য পরিবর্তন
 right-sidebar-probable-caption = সম্ভবত এই টার্ন থেকে
 resources-title = রিসোর্স
+resources-processes = প্রক্রিয়া
+resources-process-search = প্রক্রিয়া, :port, PID, এজেন্ট বা ওয়ার্কট্রি দিয়ে খুঁজুন
+resources-process-worktrees = আপনার ওয়ার্কট্রি
+resources-process-app = অ্যাপ ও এজেন্ট
+resources-process-machine-ports = এই Mac-এর অন্যান্য পোর্ট
+resources-process-machine = এই Mac-এর অন্যত্র
+resources-process-no-tab = কোনো খোলা ট্যাব নেই
+resources-process-open-port = ব্রাউজার ট্যাবে খুলুন
+resources-process-stop-run = রান থামান
+resources-process-stop-leftover = { $tree }-এ, কোনো খোলা ট্যাব থেকে নয়
+resources-process-stopping = থামানো হচ্ছে…
+resources-process-still-running = থামানোর পরও একটি প্রক্রিয়া চলছে। হয়তো এটি কাজ শেষ করছে বা অনুরোধ উপেক্ষা করছে।
+resources-process-failed = এই প্রক্রিয়াটি থামানো যায়নি। হয়তো এটি বন্ধ হয়ে গেছে বা বদলে গেছে।
+resources-process-ports-unavailable = লিসেনিং পোর্টের তথ্য উপলভ্য নয়।
+resources-process-no-results = মিলে যাওয়া কোনো প্রক্রিয়া নেই।
 resources-search = রিসোর্স বা প্রকল্প খুঁজুন
 resources-search-tooltip = খুঁজুন
 resources-remote = রিমোট
@@ -5406,6 +5604,11 @@ resources-freed = { $memory } মুক্ত হয়েছে
 resources-sleep = ঘুম পাড়ান
 resources-sleep-tooltip = এর প্রক্রিয়াগুলো মুক্ত করে। খুললে এটি ইতিহাসসহ জেগে ওঠে।
 resources-wake = জাগান
+resources-simulator-keep-awake = জাগিয়ে রাখুন
+resources-simulator-allow-sleep = ঘুমাতে দিন
+resources-simulator-idle-tooltip = ১৫ মিনিট লুকানো থাকলে, অথবা মেমরির চাপ থাকলে ৫ মিনিটেই, স্বয়ংক্রিয় ঘুম ডিভাইসটি বন্ধ করে দেয়। এই সেটিং এই ডিভাইসের সব ট্যাবে প্রযোজ্য।
+resources-simulator-sleep-confirm = { $name } বন্ধ করবেন?
+resources-simulator-sleep-consequence = সব ট্যাবে অ্যাপ ও ডিবাগিং বন্ধ হয়ে যাবে। চালু করতে আবার খুলুন।
 resources-stop = থামান
 resources-stop-confirm = { $name } থামাবেন?
 resources-stop-consequence = চলমান কাজ বাধাগ্রস্ত হবে।
@@ -5487,6 +5690,8 @@ resources-info-agents-hint = প্রতিটি চ্যাটের এজ�
 resources-info-browser = ব্রাউজার ট্যাব
 resources-info-browser-hint = প্রতিটি পেজ নিজস্ব প্রক্রিয়ায় চলে
 resources-info-terminals-hint = শেল, রান স্ক্রিপ্ট ও সেগুলো যা চালু করেছে
+resources-info-simulators = iOS Simulator
+resources-info-simulators-hint = সংযুক্ত ডিভাইসগুলো “সব”-এ নিজ নিজ ওয়ার্কট্রির নিচে পাবেন
 resources-info-extensions-hint = অ্যাপের ভেতরের এক্সটেনশন, তাদের রানটাইম, ওয়েব পৃষ্ঠা এবং তারা যে কমান্ড চালায়
 resources-info-remote = রিমোট ওয়ার্কট্রি এখনও পরিমাপ করা হয় না।
 resources-pressure-warning = Mac-এর মেমরি চাপে আছে। super.engineering { $ram }-এর মধ্যে { $used } ব্যবহার করছে।
@@ -5622,6 +5827,14 @@ extension-open = খুলুন
 extension-open-split = স্প্লিট ভিউতে খুলুন
 extension-open-sidebar = সাইডবারে খুলুন
 sidebar-extension-close = বন্ধ করুন
+tool-add-extension-page = এক্সটেনশন পাতা
+tool-terminal-hide-hint = লুকান
+tools-hide-tools-and-icons = টুল ও আইকন লুকান
+tools-keep-tool-icons-shown = বন্ধ থাকলেও টুল আইকন দেখান
+tools-hide-panel = টুল লুকান
+tools-show-panel = টুল দেখান
+tools-collapse-to-toolbar = টুলবারে সংকুচিত করুন
+tools-hide-toolbar = টুলবার লুকান
 sidebar-extension-header = সাইডবারে রাখুন
 sidebar-extension-scope-worktree = শুধু এই ওয়ার্কট্রি
 sidebar-extension-pin = সাইডবারে পিন করুন
@@ -5768,10 +5981,15 @@ settings-mcp-quieted-servers-caption = এই সার্ভারগুলো 
 
 review-delete-thread-confirm = এই থ্রেড এবং এর সব উত্তর, অন্যদের উত্তরসহ, মুছবেন?
 notes-toggle = নোট
+automations-page-title = অটোমেশন
+automations-run-now = এখনই চালান
 settings-keybinding-action-toggle-notes = নোট টগল করুন
 settings-keybinding-action-open-worktree-note = ওয়ার্কট্রি নোট খুলুন
 settings-keybinding-action-reveal-notes-vault = নোট ভল্ট ফাইন্ডারে দেখান
+settings-keybinding-action-notes-focus-search = নোট: নোট খুঁজুন
+settings-keybinding-action-notes-show-todos = নোট: করণীয় দেখান
 notes-today = আজ
+notes-calendar = ক্যালেন্ডার
 notes-timeline = টাইমলাইন
 notes-pages = পাতা
 notes-filter-placeholder = নোট খুঁজুন
@@ -5797,7 +6015,7 @@ notes-conflict-reveal = অবস্থান দেখান
 notes-save-failed = এই নোটটি সংরক্ষণ করা যায়নি: { $reason }
 notes-scan-failed = নোট ভল্ট খোলা যায়নি: { $reason }
 notes-invalid-title = “{ $title }” পাতার নাম হতে পারে না।
-notes-worktree-note-title = ওয়ার্কট্রি নোট
+notes-worktree-note-title = ফিচার নোট
 notes-tab-title = নোট
 notes-project = প্রকল্প
 notes-project-add = কোনো প্রকল্পে যোগ করুন
@@ -5876,7 +6094,6 @@ notes-hooks-edit = সম্পাদনা করুন
 notes-hooks-run = চালান
 notes-hooks-test-run = আজকের নোটে পরীক্ষামূলকভাবে চালান
 notes-hooks-save = হুক সংরক্ষণ করুন
-notes-worktree-note-primary = প্রাথমিক ওয়ার্কট্রির কোনো নোট নেই। এর নোট খুলতে একটি ফিচার ওয়ার্কট্রি নির্বাচন করুন।
 notes-new-page = নতুন পাতা
 notes-untitled = শিরোনামহীন
 notes-rename-taken = “{ $title }” নামে একটি পাতা আগে থেকেই আছে।
@@ -5903,6 +6120,11 @@ notes-copy-link = লিংক কপি করুন
 notes-reveal-page = ফাইন্ডারে দেখান
 notes-page-actions = পাতার অ্যাকশন
 notes-todos = করণীয়
+notes-todos-new = নতুন করণীয়
+notes-todos-open-note = নোট খুলুন
+notes-todos-choose-note = নোট বেছে নিন
+notes-todos-progress = { $open }টি বাকি · { $done }টি সম্পন্ন
+notes-todos-capture = কী করতে হবে?
 notes-todos-filter-placeholder = করণীয় ফিল্টার করুন
 notes-todos-scope-all = সব
 notes-todos-scope-daily = দৈনিক
@@ -5910,11 +6132,84 @@ notes-todos-scope-features = ফিচার
 notes-todos-scope-pages = পাতা
 notes-todos-by-note = নোট অনুযায়ী
 notes-todos-by-date = তারিখ অনুযায়ী
+notes-todos-collapse-all = সব সংকুচিত করুন
+notes-todos-expand-all = সব প্রসারিত করুন
 notes-todos-earlier = আগের
 notes-todos-completed = সম্পন্ন
 notes-todos-empty = করণীয় যোগ করতে যেকোনো নোটে + টাইপ করুন। চেকলিস্ট (- [ ]) তাদের নোটেই থাকে।
 notes-todos-no-matches = কোনো করণীয় মেলেনি।
 notes-todos-all-done = সব কাজ শেষ।
+notes-memory = মেমরি
+notes-memory-filter-placeholder = মেমরি খুঁজুন
+notes-memory-feature-note = ফিচার নোট
+notes-memory-project = প্রকল্প · { $repo }
+notes-memory-projects = প্রকল্প
+notes-memory-profile = প্রোফাইল
+notes-memory-superseded = প্রতিস্থাপিত
+notes-memory-archived = আর্কাইভ করা
+notes-memory-last-capture = শেষ হ্যান্ডঅফ · { $provider } · { $time }
+notes-memory-no-capture = এই চেকআউটে এখনও কোনো হ্যান্ডঅফ নেই
+notes-memory-last-note = ফিচার নোট আপডেট হয়েছে · { $time }
+notes-memory-older-note = সর্বশেষ হ্যান্ডঅফ ফিচার নোটের চেয়ে নতুন
+notes-memory-no-note = কোনো ফিচার নোট ইনডেক্স করা হয়নি
+notes-memory-empty = সংরক্ষিত নোট এখানে দেখা যায়। সেশনের হ্যান্ডঅফ আলাদাভাবে সংরক্ষিত হয়।
+notes-memory-no-matches = মেমরিতে কোনো মিল নেই।
+notes-memory-strip-packet = সেশনের শুরুতে { $size } KB
+notes-memory-strip-packet-title = এখানে নতুন সেশনকে যা জানানো হয়
+notes-memory-strip-copy = কপি করুন
+notes-memory-strip-omitted = জায়গার অভাবে বাদ
+notes-memory-update = ফিচার মেমরি আপডেট করুন
+notes-memory-update-queued = ওয়ার্কট্রি নিষ্ক্রিয় হলে Claude আপডেট আছে কি না দেখবে।
+notes-memory-promote = ফিচার মেমরি প্রকল্পে তুলে নিন
+notes-memory-reviewed = পর্যালোচিত চিহ্নিত করুন
+notes-memory-review-open = আগে কোনো প্রকল্প বা ওয়ার্কস্পেসের নোট খুলুন।
+notes-memory-review-error = এই নোটটি পর্যালোচিত হিসেবে চিহ্নিত করা যায়নি।
+notes-memory-promote-queued = Claude ফিচার নোটে প্রকল্পের জন্য দীর্ঘমেয়াদে কাজে লাগার মতো তথ্য খুঁজবে।
+notes-memory-actions = মেমরির অ্যাকশন
+notes-memory-sent = { $provider }-এর জন্য অন্তর্ভুক্ত · { $time }
+notes-memory-no-inclusion = এখনও কোনো সেশন রেকর্ড হয়নি
+notes-memory-remember = এটি মনে রাখুন…
+notes-memory-context = এজেন্টের প্রসঙ্গ দেখান
+notes-memory-search = মেমরি খুঁজুন
+notes-memory-remember-detail = একটি নোট লিখুন ও তার পরিধি বেছে নিন
+notes-memory-open-detail = এই ফিচারের নোট দেখুন বা সম্পাদনা করুন
+notes-memory-update-detail = Claude-কে সাম্প্রতিক কাজ থেকে ফিচার নোট আপডেট করতে বলুন
+notes-memory-promote-detail = Claude-কে এই ফিচারের স্থায়ী সিদ্ধান্ত ও রীতি সংরক্ষণ করতে বলুন
+notes-memory-reviewed-detail = খোলা প্রকল্প বা ওয়ার্কস্পেসের নোটটি পর্যালোচিত হিসেবে চিহ্নিত করুন
+notes-memory-context-detail = এই চ্যাটে পাঠানো মেমরি দেখুন
+notes-memory-search-detail = টেক্সট বা ফাইলের পাথ দিয়ে নোট খুঁজুন
+notes-memory-title = নোটের শিরোনাম
+notes-memory-feature-scope = এই ফিচার
+notes-memory-project-scope = এই প্রকল্প
+notes-memory-workspace-scope = এই ওয়ার্কস্পেস
+notes-memory-profile-scope = আমার প্রোফাইল
+notes-memory-feature-hint = লক্ষ্য, মূল সিদ্ধান্ত, সীমাবদ্ধতা বা পরবর্তী ধাপ লিখে রাখুন। নতুন সেশন এই নোটের শুরুর অংশ দেখতে পায়।
+notes-memory-workspace-hint = এই ওয়ার্কস্পেসের সব প্রকল্প ও ওয়ার্কট্রির জন্য নির্দেশনা সংরক্ষণ করুন।
+notes-memory-project-hint = এই প্রকল্পে বারবার কাজে লাগার মতো নির্দেশনা আপনার ব্যক্তিগত ভল্টে সংরক্ষণ করুন।
+notes-memory-profile-hint = আপনার সব প্রকল্পে এজেন্টদের জন্য একটি পছন্দ সংরক্ষণ করুন।
+notes-memory-context-title = এই চ্যাটে পাঠানো মেমরি
+notes-memory-context-empty = এই চ্যাটের জন্য কোনো সংযুক্ত মেমরি নেই।
+notes-memory-body = পাতার বিষয়বস্তু (Markdown)
+notes-memory-save = পাতা সংরক্ষণ করুন
+notes-memory-write-ai = AI দিয়ে লিখুন
+notes-memory-edit-ai = AI দিয়ে সম্পাদনা করুন
+notes-memory-hide-ai = চ্যাট লুকান
+notes-memory-writer = Claude-এর সঙ্গে লিখুন
+notes-memory-writer-intro = এজেন্টদের কী মনে রাখা উচিত তা Claude-কে বলুন, অথবা আপনার খসড়া পরিমার্জন করতে বলুন। শুধু খসড়া, পরিধি ও এই কথোপকথন পাঠানো হয়।
+notes-memory-writer-placeholder = প্রসঙ্গ যোগ করুন বা পরিবর্তন করতে বলুন…
+notes-memory-writer-draft = এই খসড়া পরিমার্জন করুন
+notes-memory-writer-prompt = এই খসড়াটিকে ভবিষ্যতের এজেন্টদের জন্য সংক্ষিপ্ত নির্দেশনায় রূপ দিন। কিছু অস্পষ্ট হলে আমাকে জিজ্ঞাসা করুন।
+notes-memory-writer-send = পাঠান
+notes-memory-writer-stop = থামান
+notes-memory-writer-busy = Claude লিখছে…
+notes-memory-writer-review = সংরক্ষণের আগে খসড়াটি পর্যালোচনা করুন। আপনার কথোপকথন নোটে যোগ হয় না।
+notes-memory-writer-save = পরিবর্তন সংরক্ষণ করুন
+notes-memory-writer-unavailable = এই নোটটি এখনও লোড হচ্ছে বা উপলভ্য নয়।
+notes-memory-close = বন্ধ করুন
+notes-memory-resume-draft = মেমরির খসড়ায় ফিরুন
+notes-memory-expired = মেয়াদোত্তীর্ণ
+notes-memory-unreviewed = পর্যালোচনা হয়নি
+notes-memory-show-archived = আর্কাইভ করা নোট দেখান
 notes-move-to-trash = ট্র্যাশে সরান
 notes-trash = ট্র্যাশ
 notes-empty-trash = ট্র্যাশ খালি করুন
@@ -5973,3 +6268,19 @@ settings-repository-local-merge-inherit = ডিফল্ট অনুসরণ 
 settings-search-section-merging = মার্জ
 settings-section-merging = মার্জ
 toast-issue-ambiguous = #{ $number } একাধিক ট্র্যাকারের সাথে মেলে; এগুলোর একটি বেছে নিন: { $choices }
+settings-category-notes = নোট
+settings-category-notes-description = ব্যক্তিগত Markdown ভল্ট ও সব প্রদানকারীর জন্য অভিন্ন মেমরি।
+settings-search-section-memory = মেমরি
+settings-notes-choose = বেছে নিন…
+settings-account-connected = সংযুক্ত
+settings-account-sign-in-on = যেখানে সাইন ইন করবেন
+settings-account-local-mac = এই Mac
+settings-account-local-host = এই কম্পিউটার
+settings-account-sign-in-again = আবার সাইন ইন করুন
+settings-account-ssh-unavailable = হোস্টে পৌঁছানো যায়নি বা এর অ্যাকাউন্টের তথ্য পড়া যায়নি।
+settings-account-ssh-default-name = { $host } অ্যাকাউন্ট
+settings-account-ssh-login-title = { $host }-এ { $provider }-এ সাইন ইন করুন
+settings-account-location-mac = আপনার লগইন এই Mac-এ নয়, { $host }-এ সংরক্ষিত আছে।
+settings-account-location = আপনার লগইন এই কম্পিউটারে নয়, { $host }-এ সংরক্ষিত আছে।
+chat-accounts-on-host = { $host }-এ { $provider } অ্যাকাউন্ট
+chat-add-account-on-host = { $host }-এ অ্যাকাউন্ট যোগ করুন…

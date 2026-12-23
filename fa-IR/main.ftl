@@ -64,6 +64,9 @@ chrome-menu-theme-dark = تاریک
 chrome-menu-theme-system = سیستم
 chrome-menu-customize-theme = سفارشی کردن تم…
 chrome-menu-reset-theme = بازنشانی تم
+chrome-menu-reset-light-theme = بازنشانی حالت روشن
+chrome-menu-reset-dark-theme = بازنشانی حالت تاریک
+chrome-menu-reset-both-themes = بازنشانی هر دو
 chrome-menu-new-section = بخش جدید
 icon-picker-tab-emoji = ایموجی
 icon-picker-tab-projects = پروژه ها
@@ -83,6 +86,11 @@ chat-team-message-label = پیام تیم
 terminal-starting = شروع ترمینال...
 terminal-show-output = نمایش خروجی
 terminal-start-failed = ترمینال راه اندازی نشد
+terminal-session-ended = نشست پایان یافت
+terminal-reconnect = اتصال دوباره
+terminal-reconnect-with-shortcut = اتصال دوباره ↵
+terminal-reconnecting = در حال اتصال دوباره…
+terminal-reconnect-failed = اتصال دوبارهٔ ترمینال ممکن نشد.
 terminal-paste-image-failed = چسباندن تصویر ناموفق بود
 review-comment-author = نویسنده
 review-comment-unresolve = نظر حل نشده
@@ -122,6 +130,13 @@ action-steer = هدایت کنید
 action-dismiss = رد کردن
 file-menu-copy-path = مسیر کپی
 file-menu-move-to-trash = به سطل زباله بروید
+file-menu-remote-delete-title = برای همیشه از میزبان راه دور حذف شود؟
+file-menu-remote-delete-detail =
+    { $count ->
+        [one] سطل زباله برای این مورد در دسترس نیست. حذف آن قابل بازگشت نیست.
+       *[other] سطل زباله برای این { $count } مورد در دسترس نیست. حذف آن‌ها قابل بازگشت نیست.
+    }
+file-menu-delete-permanently = حذف دائمی
 file-menu-new-file = فایل جدید...
 file-menu-new-folder = پوشه جدید...
 file-menu-preview-in-browser = پیش نمایش در مرورگر
@@ -393,6 +408,8 @@ workspace-pull-back-count = عقب بکش ({ $count })
 workspace-tab-in-pip = این تب در حالت PiP است
 history-loading = در حال بارگیری تاریخچه...
 history-loading-more = در حال بارگیری بیشتر...
+history-search-older = جستجو در گفت‌وگوهای قدیمی‌تر
+history-no-loaded-matches = در گفت‌وگوهای بارگذاری‌شده موردی پیدا نشد
 action-run = اجرا کنید
 composer-unknown-command = دستور ناشناخته { $command }.
 composer-unknown-command-with-available = دستور ناشناخته { $command }. موجود: { $available }
@@ -458,7 +475,6 @@ notification-agents-running =
        *[other] { $count } عامل در حال کار
     }
 notification-empty-running = هیچ گفت‌وگویی در حال کار نیست
-notification-empty-open = هیچ گفتگوی بازی وجود ندارد
 notification-input-needed = ورودی مورد نیاز است
 notification-input-needed-description = گزینه ای را انتخاب کنید که باید به جلسه در حال اجرا بازگردانده شود.
 notification-keyboard-shortcuts = میانبرهای صفحه کلید
@@ -483,8 +499,6 @@ notification-remind-canceled = یادآوری لغو شد
 notification-remind-undone = یادآوری واگرد شد
 notification-remind-time-passed = این زمان گذشته است
 notification-status-reminder = یادآوری
-notification-open-close-description = گفتگوهای «باز» اعلانی برای رد کردن ندارند، بنابراین رد کردن یکی از آن‌ها زبانه‌اش را می‌بندد.
-notification-open-close-title = زبانهٔ این گفتگو بسته شود؟
 notification-queue-title = صف اعلان
 notification-select-one-or-more = یک یا چند گزینه را انتخاب کنید.
 notification-shortcut-close-chat = بستن زبانه چت انتخاب‌شده و حذف آن از صف
@@ -495,14 +509,15 @@ notification-shortcut-expand-worktree = باز یا بسته کردن چت‌ه�
 notification-shortcut-jump-ends = پرش به آخرین یا نخستین اعلان
 notification-shortcut-mark-unread = اعلان انتخاب شده را به عنوان خوانده نشده علامت بزنید
 notification-shortcut-move = حرکت از طریق اعلان ها
-notification-shortcut-newest = پرش به جدیدترین اعلان
-notification-shortcut-oldest = به قدیمی ترین اعلان بروید
-notification-shortcut-open-queue = صف نوتیفیکیشن را باز کنید
+notification-shortcut-newest = رفتن به مورد قبلی
+notification-shortcut-oldest = رفتن به مورد بعدی
+notification-shortcut-open-queue = تمرکز روی صف یا میز کار
 notification-shortcut-open-selected = اعلان انتخاب شده را باز کنید
+notification-tab-to-answer = Tab برای پاسخ
 notification-shortcut-peek = بدون ترک بافت فعلی خود نگاه کنید
-notification-shortcut-remove-chat = چت فعلی را از صف حذف کنید
+notification-shortcut-remove-chat = حذف گفت‌وگو یا ورک‌تری فعلی
 notification-shortcut-send-advance = پیام خود را ارسال کنید و پیش بروید
-notification-shortcut-send-unread = چت فعلی را به عنوان خوانده نشده به صف ارسال کنید
+notification-shortcut-send-unread = افزودن گفت‌وگو یا ورک‌تری فعلی
 notification-shortcut-source-chat = به چت منبع بروید
 notification-shortcut-toggle-all = باز یا بسته کردن همه موارد این صفحه
 notification-shortcut-toggle-grouping = گروه‌بندی کارت‌ها بر اساس قابلیت یا گفت‌وگو
@@ -513,7 +528,6 @@ notification-shortcuts-in-queue = در صف
 notification-shortcuts-switcher-hint = ⌘⌥ را نگه دارید و برای جابه‌جایی J یا K را بزنید · برای باز کردن رها کنید
 notification-shortcuts-while-peeking = در حین نگاه کردن
 notification-undo-dismissal = واگرد
-notification-view-open = باز
 notification-view-ready = آماده
 notification-view-running = در حال کار
 onboarding-install-link = ↗ را نصب کنید
@@ -729,6 +743,7 @@ settings-category-keyboard-shortcuts = میانبرهای صفحه کلید
 settings-category-appearance = ظاهر
 settings-category-notifications = اطلاعیه ها
 settings-category-command-palette = پالت فرمان
+settings-category-storage = فضای ذخیره‌سازی
 settings-category-privacy = حریم خصوصی
 settings-category-secrets = اطلاعات محرمانه
 settings-category-worktrees = درختان کار
@@ -1008,6 +1023,12 @@ settings-ai-prompts-group-git = Git و کامیت‌ها
 settings-ai-prompts-group-pr-ci = درخواست‌های کشش و CI
 settings-ai-prompts-group-review = بازبینی کد
 settings-ai-prompts-group-composer = کادر نوشتن
+settings-ai-prompts-injected-state-on = روشن
+settings-ai-prompts-injected-state-off = خاموش
+settings-ai-prompts-injected-copy = کپی
+settings-ai-prompts-injected-copied = کپی شد
+settings-ai-prompts-injected-link-chat-artifacts = آرتیفکت‌های گفت‌وگو
+settings-ai-prompts-injected-link-prompt-improve = بهبود پرامپت
 settings-ai-prompts-branch-name = نام شاخه
 settings-ai-prompts-feature-label = برچسب قابلیت
 settings-ai-prompts-feature-label-description = نام ورک‌تری را در نوار کناری و تعویض‌گر زبانه تعیین می‌کند.
@@ -1301,6 +1322,9 @@ settings-ai-refresh-model-caches = کش مدل های تازه سازی
 plan-executing = اجرای حکم
 plan-executing-plan = اجرای طرح
 chat-fast-mode-with-rate = حالت سریع: ۱.۵ برابر سریع تر، { $rate } اعتبار مصرف می کند.
+chat-cyber-access = دسترسی سایبری
+chat-cyber-automatic = خودکار
+chat-cyber-standard = استاندارد
 chat-fast-mode = حالت سریع
 chat-fast = سریع
 chat-queued-until-setup-finishes = تا پایان راه اندازی در صف می ماند
@@ -1323,6 +1347,7 @@ review-resolved-count = حل شده ({ $count })
 right-panel-setup = راه اندازی
 action-stop = بس کن
 action-resume = ادامه
+action-pause = مکث
 right-panel-terminal = ترمینال
 setup-run = راه اندازی اجرا
 setup-empty-title = افزودن اسکریپت راه‌اندازی
@@ -1466,21 +1491,64 @@ chat-thinking-summary = در حال فکر · { $summary }
 chat-working-for = در حال کار برای
 chat-agent-wait-caption =
     { $count ->
-        [one] { $model } پس از پایان کار آن ادامه می‌دهد
-       *[other] { $model } پس از پایان کار آن‌ها ادامه می‌دهد
+        [one] در انتظار { $count } عامل · { $model } پس از پایان کار آن ادامه می‌دهد
+       *[other] در انتظار { $count } عامل · { $model } پس از پایان کار آن‌ها ادامه می‌دهد
     }
-chat-agent-wait-counted-caption = { $count ->
-    [one] { $model } پس از پایان کار یک عامل ادامه می‌دهد
-   *[other] { $model } پس از پایان کار { $count } عامل ادامه می‌دهد
-}
-chat-agent-wait-reports-caption = { $count ->
-    [one] { $model } پس از رسیدن یک گزارش ادامه می‌دهد
-   *[other] { $model } پس از رسیدن { $count } گزارش ادامه می‌دهد
-}
-chat-agent-wait-needs-input = { $count ->
-    [one] { $agent } به شما نیاز دارد
-   *[other] { $count } عامل به شما نیاز دارند
-}
+chat-agent-wait-reports =
+    { $count ->
+        [0] در حال دریافت نتایج
+        [one] در انتظار { $count } گزارش
+       *[other] در انتظار { $count } گزارش
+    }
+chat-background-commands =
+    { $count ->
+        [one] { $count } فرمان در پس‌زمینه در حال اجراست
+       *[other] { $count } فرمان در پس‌زمینه در حال اجرا هستند
+    }
+chat-background-work = در حال کار در پس‌زمینه
+chat-stop-agent = توقف عامل
+chat-agents-launched = عامل‌هایی که این گفت‌وگو راه‌اندازی کرده است
+chat-agents-running =
+    { $count ->
+        [one] { $count } عامل در حال اجراست
+       *[other] { $count } عامل در حال اجرا هستند
+    }
+chat-agents-need-input =
+    { $count ->
+        [one] { $count } عامل
+       *[other] { $count } عامل
+    } · { $needs ->
+        [one] { $needs } مورد به شما نیاز دارد
+       *[other] { $needs } مورد به شما نیاز دارند
+    }
+chat-stop-options = گزینه‌های توقف
+chat-stop-this-chat = توقف این گفت‌وگو
+chat-stop-agents-continue =
+    { $count ->
+        [one] عامل به کار خود ادامه می‌دهد.
+       *[other] هر { $count } عامل به کار خود ادامه می‌دهند.
+    }
+chat-stop-agents =
+    { $count ->
+        [one] توقف عامل
+       *[other] توقف { $count } عامل
+    }
+chat-stop-chat-continues = این گفت‌وگو به کار خود ادامه می‌دهد.
+chat-stop-all =
+    { $count ->
+        [one] توقف هر دو
+       *[other] توقف هر { $total } مورد
+    }
+chat-stop-all-detail =
+    { $count ->
+        [one] این گفت‌وگو و عامل آن را متوقف می‌کند.
+       *[other] این گفت‌وگو و هر { $count } عامل را متوقف می‌کند.
+    }
+chat-stop-settled =
+    { $count ->
+        [one] { $count } عامل دیگر در حال اجرا نیست.
+       *[other] { $count } عامل دیگر در حال اجرا نیستند.
+    }
 chat-stop-waiting-agents = { $count ->
     [one] توقف یک عامل
    *[other] توقف { $count } عامل
@@ -1493,7 +1561,6 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = موقتاً متوقف
-chat-agent-wait-lead-paused = { $model } موقتاً متوقف است
 chat-agent-wait-stop-confirm-kept = کار انجام‌شده تا اینجا حفظ می‌شود
 chat-agent-wait-stop-confirm-lead = { $model } ادامه نمی‌دهد
 chat-agent-wait-stop-not-listed = { $count ->
@@ -1523,7 +1590,6 @@ chat-agent-wait-held-finished = { $finished ->
    *[other] { $finished } نتیجه در انتظار
 }
 chat-agent-wait-held-working = { $working } همچنان در حال کار
-chat-background-work-wait-caption = { $model } پس از پایان کار پس‌زمینه ادامه می‌دهد
 chat-worked-for = کار کرد برای { $duration }
 chat-worked = کار کرد
 plan-proposed = طرح پیشنهادی
@@ -1548,7 +1614,14 @@ tool-result-lines = { $count ->
    *[other] { $count } خط
 }
 common-you = تو
-changes-staged = صحنه سازی شده
+changes-unstaged = استیج‌نشده
+changes-stage-hunk = استیج کردن قطعه
+changes-unstage-hunk = خارج کردن قطعه از استیج
+changes-discard-hunk = کنار گذاشتن قطعه
+changes-discard-hunk-confirm = این قطعهٔ استیج‌نشده در ⁨{ $file }⁩ کنار گذاشته شود؟ این کار قابل بازگشت نیست.
+changes-hunk-failed = اعمال قطعه ممکن نشد
+changes-amend-confirm = آخرین کامیت با این پیام و تغییرات استیج‌شده جایگزین شود؟ این کار تاریخچهٔ محلی را بازنویسی می‌کند.
+changes-staged = استیج‌شده
 changes-uncommitted = بدون تعهد
 changes-committed = متعهد
 diff-loading-submodule-changes = تغییرات زیرماژول در حال بارگذاری...
@@ -1556,7 +1629,7 @@ diff-hide-submodule-changes = پنهان کردن تغییرات زیرماژو�
 diff-show-submodule-changes = تغییرات داخل زیرماژول را نمایش دهید
 chat-open-in-new-chat = باز کردن در چت جدید
 chat-recovery-context-available = زمینهٔ اخیر از گفت‌وگوی قبلی در این گپ در دسترس است.
-review-stage-in-chat = مرحله در چت
+review-stage-in-chat = افزودن به گفت‌وگو
 review-run-in-background = اجرای در پس زمینه
 review-run-in-background-provider = اجرای پس زمینه: { $provider }
 review-ask-ai = از AI بپرس
@@ -1567,6 +1640,8 @@ file-preview-line-too-long = صف برای پیش نمایش ایمن خیلی �
 file-preview-invalid-utf8 = فایل معتبر نیست UTF-8
 file-preview-load-failed = بارگذاری فایل ناموفق بود
 image-preview-load-failed = بارگذاری تصویر شکست خورد
+svg-preview-before = قبل
+svg-preview-after = بعد
 hosted-tab-unavailable = این زبانه نمایش داده نمی‌شود چون قابلیت آن در دسترس نیست.
 file-tree-new-file = پرونده جدید
 file-tree-new-folder = پوشه جدید
@@ -1679,6 +1754,8 @@ focus-status-permission = تأیید
 focus-status-question = پرسش
 focus-status-review = آماده
 focus-status-draft = پیش‌نویس
+focus-status-waiting = در انتظار
+focus-status-waiting-on-agents = در انتظار عامل‌ها
 focus-action-pin = پین کردن
 focus-action-generate-label = ساخت برچسب
 focus-action-generating-label = در حال ساخت برچسب…
@@ -1713,8 +1790,8 @@ focus-scope-n-workspaces = { $count } فضای کاری
 focus-scope-no-matches = پروژهٔ مطابقی نیست
 focus-options-show-header = نمایش به‌صورت
 focus-options-worktrees = ورک‌تری‌ها
-focus-options-chats = گفت‌وگوهای جداگانه
-focus-options-layout-header = چیدمان
+focus-options-chats = گفت‌وگوها
+focus-options-layout-header = مرتب‌سازی بر اساس
 focus-options-flat = ساده (بر اساس تازگی)
 focus-options-by-project = گروه‌بندی بر اساس پروژه
 focus-options-collapse-working = بستن گفت‌وگوهای در حال کار
@@ -1734,6 +1811,7 @@ focus-shared-mrs-count = { $count ->
     [one] { $count } MR
    *[other] { $count } MR
 }
+focus-shared-reviews-count = { $count } بازبینی
 focus-shared-inactive-repos = + { $count } غیرفعال
 focus-shared-hide-inactive-repos = پنهان کردن مخزن‌های غیرفعال
 focus-shared-add-repo = افزودن
@@ -1743,6 +1821,13 @@ workbench-issues-count = { $count ->
     [one] { $count } مسئله
    *[other] { $count } مسئله
 }
+workbench-issues-open-count = { $count } باز
+workbench-issues-resolved-count = { $count } حل‌شده
+workbench-issues-tooltip =
+    مسائل، { $open } باز، { $resolved } حل‌شده، { $state ->
+        [expanded] گسترده
+       *[collapsed] جمع‌شده
+    }
 workbench-issues-working = در حال کار
 workbench-issues-not-started = شروع‌نشده
 workbench-issues-suggested = پیشنهادی
@@ -1770,7 +1855,6 @@ workbench-stack-based-on = روی { $reference }
 workbench-show-fewer = نمایش کمتر
 workbench-no-worktree = بدون ورک‌تری
 workbench-create-worktree = ایجاد ورک‌تری
-workspace-chrome-more-tools = ابزارهای بیشتر
 focus-mode-show-focus = نمایش میز کار
 focus-mode-show-worktrees = نمایش ورک‌تری‌ها
 sort-recent-activity = فعالیت های اخیر
@@ -2011,8 +2095,7 @@ settings-experimental-non-git-projects-label = پروژه های غیر Git
 settings-experimental-non-git-projects-description = اجازه دهید پوشه ها بدون متادیتا Git اضافه شوند. پروژه های موجود با پوشه های ساده در صورت غیرفعال شدن این قابلیت قابل مشاهده باقی می مانند.
 settings-experimental-review-label = بررسی
 settings-experimental-review-description = ارسال های بازبینی را در ترمینال های ارائه دهنده بدون هد اجرا کنید و تاریخچه وظایف AI را نگه دارید.
-settings-experimental-focus-mode-label = میز کار
-settings-experimental-focus-mode-description = نمای «میز کار» را که همهٔ فضاهای کاری را در بر می‌گیرد به نوار کناری چپ اضافه می‌کند تا ورک‌تری‌ها و گفت‌وگوهای فعال را تا وقتی که آن‌ها را رد کنید دنبال کنید، همراه با دکمه‌ای در نوار عنوان برای رفتن به آن.
+settings-experimental-remote-access-label = دسترسی از راه دور
 settings-storage-conversation-label = ذخیره سازی مکالمات
 settings-storage-status-label = وضعیت
 settings-storage-analyze = تحلیل
@@ -2142,6 +2225,9 @@ settings-search-section-updates = به روزرسانی ها
 settings-search-section-behavior = رفتار
 settings-search-section-open-in-apps = برنامه های Open In
 settings-search-section-storage = ذخیره سازی
+settings-search-section-keep-history = نگه‌داشتن تاریخچه
+settings-search-section-free-up-space = آزاد کردن فضا
+settings-search-section-by-project = بر اساس پروژه
 settings-search-section-diagnostics = تشخیص ها
 settings-search-section-theme = تم
 settings-search-section-layout = چیدمان
@@ -2251,18 +2337,9 @@ settings-search-entry-general-open-in-apps-open-in-apps-label = برنامه ه�
 settings-search-entry-general-open-in-apps-open-in-apps-description = انتخاب کنید کدام یک از برنامه های نصب شده شما در انتخاب کننده Open In ظاهر شود و ترتیب آن ها را انتخاب کنید.
 settings-search-entry-general-open-in-apps-custom-app-label = اپلیکیشن سفارشی
 settings-search-entry-general-open-in-apps-custom-app-description = یک برنامه نصب شده را به انتخاب کننده Open In اضافه کنید.
-settings-search-entry-general-storage-conversation-storage-label = ذخیره سازی مکالمات
-settings-search-entry-general-storage-conversation-storage-description = اندازه پایگاه داده، فشرده سازی، هرس مکالمات خالی و برش اسنپ شات را بازیابی کنید.
-settings-search-entry-general-storage-storage-status-label = وضعیت ذخیره سازی
-settings-search-entry-general-storage-storage-status-description = وضعیت تحلیل فعلی ذخیره سازی، فشرده سازی یا پاک سازی.
-settings-search-entry-general-storage-reclaimable-space-label = فضای قابل بازیابی
-settings-search-entry-general-storage-reclaimable-space-description = فشردگی فضا می تواند به دیسک بازگردد.
-settings-search-entry-general-storage-empty-conversations-label = گفتگوهای پوچ
-settings-search-entry-general-storage-empty-conversations-description = پوسته های خالی مکالمه را هرس کنید.
-settings-search-entry-general-storage-restore-snapshots-label = بازیابی اسنپ شات ها
-settings-search-entry-general-storage-restore-snapshots-description = قبل از فشردگی، اسنپ شات های تکراری را برش دهید و بازیابی کنید.
-settings-search-entry-general-storage-compact-database-label = پایگاه داده فشرده
-settings-search-entry-general-storage-compact-database-description = فضای ذخیره سازی مکالمه محلی فشرده.
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = هنگام حذف ورک‌تری
+settings-search-entry-storage-free-up-space-tidy-up-storage-label = مرتب‌سازی فضای ذخیره‌سازی
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = پاک کردن بر اساس پروژه یا ورک‌تری
 settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex تمیزکاری کمک کننده
 settings-search-entry-general-diagnostics-codex-helper-cleanup-description = کمک کننده های مشکوک Codex MCP قدیمی را بررسی کنید و پاک سازی تأیید شده را اجرا کنید.
 settings-search-entry-general-diagnostics-diagnostics-bundle-label = بسته تشخیصی
@@ -2297,6 +2374,13 @@ settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = 
 settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = اندازه متن برای راه اندازی، اجرا و ترمینال های شل در نوار کناری سمت راست.
 settings-search-entry-appearance-layout-workspace-tabs-label = تب های Workspace
 settings-search-entry-appearance-layout-workspace-tabs-description = محل ظاهر شدن تب های چت و فضای کاری را انتخاب کنید.
+settings-search-entry-appearance-layout-worktree-label-label = نمایش برچسب ورک‌تری
+settings-search-entry-appearance-layout-worktree-label-description = انتخاب کنید برچسب قابلیت ورک‌تری فعلی چه زمانی نمایش داده شود. حالت خودکار آن را وقتی نشان می‌دهد که نوار کناری پنهان باشد یا زبانه‌ها در بالا نباشند.
+settings-search-entry-appearance-layout-floating-worktree-label-label = برچسب شناور روی گفت‌وگوها
+settings-search-entry-appearance-layout-floating-worktree-label-description = برچسب ورک‌تری را از نوار زبانه‌ها به بالا سمت چپ هر گفت‌وگو منتقل می‌کند. پیام‌ها از پشت آن می‌گذرند. در این صورت حالت خودکار آن را فقط وقتی نشان می‌دهد که نوار کناری پنهان باشد.
+settings-worktree-label-always = همیشه
+settings-worktree-label-automatic = خودکار
+settings-worktree-label-never = هرگز
 settings-search-entry-appearance-layout-pinned-tab-style-label = سبک تب پین شده
 settings-search-entry-appearance-layout-pinned-tab-style-description = تب های آیکون فشرده یا برچسب های همیشه قابل مشاهده را انتخاب کنید.
 settings-search-entry-appearance-layout-left-sidebar-layout-label = چیدمان نوار کناری سمت چپ
@@ -2316,11 +2400,14 @@ settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description
 settings-search-entry-appearance-layout-show-live-edits-in-chat-label = ویرایش های زنده را در چت نمایش دهید
 settings-search-entry-appearance-layout-show-live-edits-in-chat-description = نمایش ویرایش فایل در مکالمات چت به صورت درون خطی تفاوت دارد.
 settings-search-entry-appearance-layout-expand-thinking-by-default-label = گسترش تفکر به‌صورت پیش‌فرض
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = بلوک‌های تفکر و استدلال را پس از پایان نوبت باز نگه دارید.
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-label = گسترش فراخوانی ابزارها به‌صورت پیش‌فرض
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-description = خلاصه‌های گروه‌بندی‌شدهٔ اجرای ابزار، مانند «۳ فرمان اجرا شد، ۲ فایل ویرایش شد» را گسترش دهید.
+settings-search-entry-appearance-layout-expand-thinking-by-default-description = بلوک‌های استدلال را هنگام نمایش به‌طور خودکار باز می‌کند.
+settings-chat-activity-summary = خلاصه
+settings-chat-activity-updates = به‌روزرسانی‌ها
+settings-chat-activity-all = همه
+settings-search-entry-chat-appearance-live-activity-label = فعالیت زنده
+settings-search-entry-chat-appearance-live-activity-description = آخرین به‌روزرسانی را پیش‌نمایش کنید، همهٔ پیشرفت و استدلال را ببینید، یا فراخوانی‌های ابزار را هم اضافه کنید.
 settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = باز نگه‌داشتن فعالیت تکمیل‌شدهٔ ابزار
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = پس از پایان نوبت، فعالیت ابزار را به‌جای جمع‌کردن در یک جداکننده، قابل مشاهده نگه دارید.
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = پس از پایان پاسخ، همهٔ به‌روزرسانی‌های پیشرفت و فراخوانی‌های ابزار را نشان می‌دهد.
 settings-search-entry-appearance-layout-media-in-replies-label = رسانه در پاسخ‌ها
 settings-search-entry-appearance-layout-media-in-replies-description = تصاویر و ویدیوهایی را که یک پاسخ نام می‌برد در یک ردیف فشرده، یا هر کدام به عرض گفتگو نشان بده.
 settings-reply-media-size-compact = فشرده
@@ -2335,6 +2422,8 @@ settings-search-entry-notifications-delivery-persistent-alerts-label = هشدا�
 settings-search-entry-notifications-delivery-persistent-alerts-description = برای نگه داشتن اعلان ها روی صفحه تا زمان لغو شدن، سبک هشدار را در تنظیمات macOS روی هشدارها تنظیم کنید.
 settings-search-entry-notifications-delivery-break-through-focus-label = شکستن فوکوس
 settings-search-entry-notifications-delivery-break-through-focus-description = حتی زمانی که حالت فوکوس فعال است، اعلان ها را ارسال کنید.
+settings-search-entry-notifications-delivery-dock-badge-label = نشان Dock
+settings-search-entry-notifications-delivery-dock-badge-description = تعداد گفت‌وگوهای منتظر شما را روی نماد Dock نشان می‌دهد: نوبت‌های تمام‌شده‌ای که باز نکرده‌اید، تأییدها و پرسش‌ها.
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = آیتم های صف را هنگام بازدید از تب پاک کنید
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = وقتی فعال است، انتخاب یک آیتم در صف علامت هایی که خوانده شده و مراجعه به تب آن را حذف می کند.
 settings-search-entry-notifications-delivery-next-queue-item-label = مورد بعدی صف
@@ -2578,7 +2667,7 @@ settings-keybinding-action-new-tab = تب جدید
 settings-keybinding-action-new-tab-in = تب این جدید
 settings-keybinding-action-choose-open-app = گزینه Open App
 settings-keybinding-action-custom-commands = دستورات سفارشی
-settings-keybinding-action-notifications-show-queue = صف / میز کار: نمایش یا تمرکز
+settings-keybinding-action-notifications-show-queue = تمرکز روی صف یا میز کار
 settings-keybinding-action-notifications-jump-latest = صف / میز کار: پرش به جدیدترین
 settings-keybinding-action-notifications-add-chat = صف: افزودن چت فعلی به‌عنوان خوانده‌نشده
 settings-keybinding-action-notifications-toggle-unread = صف: تغییر وضعیت خوانده‌نشده مورد انتخاب‌شده
@@ -2593,7 +2682,7 @@ settings-keybinding-action-notifications-go-to-source = صف: باز کردن چ
 settings-keybinding-action-notifications-dismiss = صف: رد کردن مورد انتخاب‌شده
 settings-keybinding-action-notifications-remind = صف: به من یادآوری کن
 settings-keybinding-action-notifications-remove-current-chat = صف: حذف چت فعلی
-settings-keybinding-action-toggle-workbench = میز کار: نمایش/پنهان کردن نوار کناری
+settings-keybinding-action-toggle-workbench = نمایش/پنهان کردن میز کار
 settings-keybinding-action-focus-workbench = میز کار: تمرکز
 settings-keybinding-action-focus-workbench-next = میز کار: تمرکز روی مورد فعال بعدی
 settings-keybinding-action-submit-and-focus-workbench = میز کار: ارسال و رفتن به بعدی / ماندن
@@ -2691,6 +2780,7 @@ chat-add-menu-paste-as-secret = چسباندن به‌عنوان اطلاعات 
 chat-change-profile = تغییر پروفایل
 chat-copy-command = دستور کپی
 chat-copy-output = خروجی کپی
+chat-copy-message = کپی پیام
 chat-copy-output-modifier-hint = کپی خروجی (نگه داشتن اصلاح کننده برای دستور)
 subagent-transcript-unavailable-provider = رونوشت برای این ارائه دهنده هنوز در دسترس نیست
 plan-step-count = { $completed }/{ $total } مرحله
@@ -2701,12 +2791,13 @@ reasoning-effort-high = بالا
 reasoning-effort-extra-high = اکسترا های
 reasoning-effort-max = مکس
 reasoning-effort-ultra = اولترا
+reasoning-effort-persistent = مداوم
 reasoning-effort-tooltip = تلاش استدلال: { $effort }
 sidebar-delete-without-confirmation = حذف بدون تأیید
 sidebar-delete-worktree = حذف درخت کاری
 sidebar-toggle-both-panels = هر دو پنل را تغییر دهید
 sidebar-toggle-left-panel = پنل چپ را تغییر دهید
-sidebar-toggle-right-panel = پنل سمت راست را تغییر دهید
+sidebar-toggle-right-panel = نمایش/پنهان کردن پنل ابزارها
 sidebar-new-worktree-from = درخت کاری جدید از
 sidebar-new-worktree = درخت کاری جدید
 sidebar-copy-review-request-url = کپی { $kind } URL
@@ -2754,34 +2845,68 @@ diff-view-mode-stacked = انباشته شده
 diff-view-mode-split = انشعاب
 changes-repository-root = { $repository } (ریشه)
 changes-open-in-app = باز کردن درون برنامه
-changes-unstage-changes = تغییرات بدون صحنه
-changes-stage-changes = تغییرات صحنه
+changes-unstage-changes = خارج کردن تغییرات از استیج
+changes-stage-changes = استیج کردن تغییرات
 changes-discard-changes = تغییرات دور انداختن
 changes-show-flat-list = فهرست تخت نمایش
 changes-show-tree-view = نمای درخت نمایش
 changes-open-review-in-split-view = یک نقد را در نمای تقسیم شده باز کنید
 review-previous-comment = نظر قبلی
 review-next-comment = نظر بعدی
-changes-unstage-all = همه صحنه را از صحنه خارج کنید
-changes-stage-all = همه صحنه ها
+changes-unstage-all = خارج کردن همه از استیج
+changes-stage-all = استیج کردن همه
 changes-discard-all = همه را دور بیندازد
 file-menu-open-folder = پوشه را باز کن...
 file-menu-open-file = فایل باز...
 file-menu-copy-path-count = مسیر کپی ({ $count })
 file-menu-move-items-to-trash = انتقال به زباله ({ $count })
+git-action-in-new-tab = { $action } در زبانهٔ جدید
 git-run-action-in-new-tab = اجرای عمل در تب جدید
 git-run-action = عملیات دویدن
 right-panel-new-terminal = ترمینال جدید
+terminal-menu-hide = پنهان کردن ترمینال
+terminal-menu-show = نمایش ترمینال
+terminal-position = جای ترمینال
+terminal-position-stacked = انباشته
+terminal-position-side = کنار هم
+terminal-position-bottom = پایین
+terminal-position-floating = وقتی نوار کناری بسته است، شناور می‌شود.
 setup-stop-script = اسکریپت توقف راه اندازی
+run-app-simulators = { $count } دستگاه
 run-stop-script = اسکریپت توقف اجرا
 run-rerun-workspace = اجرای مجدد فضای کاری
 workspace-close-tab = بستن تب
+workspace-delete-conversation = حذف گفت‌وگو…
+conversation-delete-confirm-title = گفت‌وگو حذف شود؟
+conversation-delete-confirm-body = این کار گفت‌وگو و پیوست‌های آن را برای همیشه از super.engineering پاک می‌کند و قابل بازگشت نیست.
+conversation-delete-untitled = گفت‌وگوی بدون عنوان
+conversation-delete-loss-running-agent = یک عامل در این گفت‌وگو در حال اجراست و متوقف خواهد شد.
+conversation-delete-loss-open-tab = این گفت‌وگو اکنون باز است و زبانهٔ آن بسته خواهد شد.
+conversation-delete-loss-reminders =
+    { $count ->
+        [one] این گفت‌وگو یک یادآوری فعال دارد که لغو خواهد شد.
+       *[other] این گفت‌وگو { $count } یادآوری فعال دارد که لغو خواهند شد.
+    }
+conversation-delete-loss-bookmarks =
+    { $count ->
+        [one] شامل { $count } پیام نشانک‌گذاری‌شده است که آن هم حذف خواهد شد.
+       *[other] شامل { $count } پیام نشانک‌گذاری‌شده است که آن‌ها هم حذف خواهند شد.
+    }
+conversation-delete-loss-subagents =
+    { $count ->
+        [one] شامل { $count } گفت‌وگوی زیرعامل است که آن هم حذف خواهد شد.
+       *[other] شامل { $count } گفت‌وگوی زیرعامل است که آن‌ها هم حذف خواهند شد.
+    }
+conversation-deleted-toast-title = گفت‌وگو حذف شد
+conversation-deleted-toast-body = از تاریخچهٔ super.engineering پاک شد.
 workspace-expand-tab-rail = باز کردن نوار زبانه‌ها
 workspace-collapse-tab-rail = جمع کردن نوار زبانه‌ها
 workspace-launched-agents-header = عامل‌های اجراشده
 workspace-launched-by = اجراشده توسط { $tab_title }
 workspace-automation-run = اجراشده توسط { $automation }
 workspace-open-launched-tab = باز کردن به‌صورت برگه
+workspace-make-independent = مستقل کردن
+workspace-hand-back-to-parent = بازگرداندن به گفت‌وگوی والد
 notification-launched-agent-title = { $title } · از { $parent }
 launched-agents-summary = { $state ->
     [permission] { $count } عامل اجراشده · نیاز به پاسخ
@@ -2815,8 +2940,8 @@ theme-direction = جهت
 theme-auto = خودکار
 theme-eyedropper-tooltip = رنگی را از هر جای صفحه‌نمایش برگزینید.
 theme-hex = Hex
-theme-hex-adjusted = برای خوانا ماندن متن تنظیم شد
-theme-hex-invalid = رنگ هگز معتبری نیست
+theme-hex-adjusted = برای خوانایی تنظیم شد · ⁨{ $hex }⁩
+theme-hex-invalid = یک رنگ هگز ۳ یا ۶ رقمی وارد کنید
 theme-adjust = تنظیم
 theme-advanced = پیشرفته
 theme-slider-reset-hint = برای بازنشانی یک لغزنده، روی آن دوبار کلیک کنید.
@@ -2824,6 +2949,11 @@ theme-adjust-summary-background = رنگ { $color }%   شیشه { $glass }%
 theme-adjust-summary-prominence = برجستگی { $prominence }%
 theme-brightness-sidebar-note = با رنگ بالا تعیین می‌شود
 theme-chip-current = فعلی
+theme-chip-silver-and-slate = نقره و سنگ لوح
+theme-chip-smoke = دود
+theme-chip-moonlight = مهتاب
+theme-chip-obsidian = ابسیدین
+theme-chip-mist-and-amber = مه و کهربا
 theme-chip-pick = برداشتن
 theme-chip-workspace-tooltip = از فضای کاری { $name }
 theme-chip-glade = بیشه
@@ -2937,6 +3067,15 @@ time-years-compact = { $count } سال
 git-action-checks = چک ها
 git-action-commit-and-push = تعهد و فشار آوردن
 git-action-commit = تعهد
+git-force-with-lease = پوش اجباری با lease
+git-force-confirm = شاخهٔ محلی شما جایگزین ⁨origin/{ $branch }⁩ شود؟ اگر شاخهٔ راه دور از ⁨{ $lease }⁩ جلوتر رفته باشد، پوش ناموفق خواهد بود.
+git-clean-worktree-required = پیش از ریبیس یا ادغام، تغییرات محلی را کامیت کنید یا کنار بگذارید.
+git-merge-into-current = ادغام در شاخهٔ فعلی…
+git-merge-confirm = ⁨{ $target }⁩ در ⁨{ $branch }⁩ ادغام شود؟
+git-rebase = ریبیس
+git-rebase-onto = ریبیس روی…
+git-rebase-confirm = کامیت‌های ⁨{ $branch }⁩ دوباره روی ⁨{ $target }⁩ اعمال شوند؟ این کار تاریخچهٔ محلی را بازنویسی می‌کند.
+git-operation-complete = { $action } انجام شد
 git-action-push = هل بده
 git-action-pull-and-push = دریافت و ارسال
 git-action-pull = بکش
@@ -2973,8 +3112,6 @@ git-action-marking-ready = آماده علامت گذاری
 git-action-merging = ادغام
 git-action-deleting = حذف
 git-action-preparing-review-request = آماده سازی { $kind }
-git-issue-closes-on-merge = ایجاد { $kind } هنگام ادغام آن را می‌بندد
-git-issue-checking-status = در حال بررسی وضعیت
 git-issue-status-unavailable = بررسی وضعیت آن ممکن نشد
 git-issue-status-connect-linear = برای دیدن وضعیت آن، Linear را متصل کنید
 git-issue-assignee-you = شما
@@ -3061,7 +3198,9 @@ sidebar-collapse-all-projects = جمع کردن همه پروژه‌ها
 sidebar-expand-all-projects = گسترش همه پروژه‌ها
 file-menu-open-in-terminal = باز شدن در ترمینال
 shared-context-edit-projects = ویرایش پروژه ها...
-history-load-backfill = تاریخچه بارگذاری / پرکردن مجدد
+history-load-backfill = درون‌ریزی تاریخچهٔ ارائه‌دهنده
+history-current-worktree = ورک‌تری فعلی
+settings-history-import-confirm = درون‌ریزی
 workspace-separate-tab-from-split = تب جدا از اسپلیت
 workspace-rename-tab = تب تغییر نام
 workspace-copy-full-transcript = متن کامل مصاحبه
@@ -3069,6 +3208,9 @@ workspace-open-current-tab-split = باز کردن در تقسیم تب فعلی
 workspace-open-new-view = باز شدن در نمای جدید
 workspace-separate-all-tabs = تمام تب ها را جدا کنید
 workspace-tab-layout = چیدمان تب
+workspace-label-move-to-tabs = انتقال به نوار زبانه‌ها
+workspace-label-automatic = نمایش خودکار
+workspace-label-hide = پنهان کردن برچسب
 workspace-reset-layout-default = بازنشانی به حالت پیش فرض
 palette-command-new-worktree = درخت کاری جدید
 palette-command-add-project = افزودن پروژه
@@ -3164,6 +3306,15 @@ settings-storage-status-compacted-refreshing = فشرده سازی تمام شد
 settings-storage-status-trimmed-snapshots = تصاویر بازیابی کوتاه شده از مکالمه(ها) { $count } و آزاد کردن حدود { $size } قبل از فشرده سازی.
 settings-storage-status-optimized = بهینه‌سازی تمام شد: { $assets } دارایی فشرده شد، { $orphans } مورد یتیم و { $commands } فرمان منسوخ حذف شد و حدود { $size } پیش از فشرده‌سازی آزاد شد. برای بازپس‌گیری فضای دیسک روی «کامپکت» کلیک کنید.
 settings-storage-status-pruned-empty = هرس شده { $count } مکالم(های) پوچ میراثی.
+settings-storage-deleted-worktrees-policy-label = هنگام حذف ورک‌تری
+settings-storage-clear-action = پاک کردن…
+settings-storage-clear-menu-action = پاک کردن
+settings-storage-filter-all = همهٔ ورک‌تری‌ها
+settings-storage-clearing-action = در حال پاک کردن…
+settings-storage-tidy-label = مرتب‌سازی فضای ذخیره‌سازی
+settings-storage-tidying-action = در حال مرتب‌سازی…
+settings-storage-missing-folders-label = پوشه‌های گم‌شده
+settings-storage-other-folders-label = پوشه‌های دیگر
 settings-storage-database-initializing = پایگاه داده هنوز در حال مقداردهی اولیه است.
 settings-storage-database-unavailable = پایگاه داده در دسترس نیست.
 settings-diagnostics-helper-cleaning = تمیزکاری Codex کمک کنندگان...
@@ -3405,7 +3556,6 @@ hover-card-no-review-request =
         [gitlab] بدون درخواست ادغام
        *[other] بدون درخواست کشش
     }
-hover-card-checks-running = بررسی‌ها در حال اجرا، { $passed } از { $total } موفق
 hover-card-more-running = { $count } مورد دیگر در حال اجرا
 hover-card-stopping = در حال توقف
 hover-card-main-checkout = نسخهٔ اصلی
@@ -3529,8 +3679,8 @@ tool-verb-inspected = بازرسی کرد
 tool-verb-inspecting = در حال بازرسی
 tool-verb-reviewed = بازبینی کرد
 tool-verb-reviewing = در حال بازبینی
-tool-verb-staged = مرحله‌بندی کرد
-tool-verb-staging = در حال مرحله‌بندی
+tool-verb-staged = استیج کرد
+tool-verb-staging = در حال استیج
 tool-verb-committed = ثبت کرد
 tool-verb-committing = در حال ثبت
 tool-verb-pushed = پوش کرد
@@ -3713,6 +3863,8 @@ terminal-selection-no-destination = برای ارسال متن انتخاب‌ش
 terminal-selection-too-large = برای ارسال به گفت‌وگو، خروجی کمتری از ترمینال انتخاب کنید
 terminal-selection-send-to-chat = ارسال به گفت‌وگو
 terminal-selection-new-chat = گفت‌وگوی جدید
+simulator-consent-title = به عامل‌ها اجازه می‌دهید Simulator را در «{ $workspace_name }» کنترل کنند؟
+simulator-consent-description = { $asked_by } درخواست اجرای ⁨se simulator { $spelling }⁩ را در این فضای کاری داده است. با موافقت شما، همهٔ عامل‌های این فضای کاری برای این فرمان و تمام فرمان‌های ⁨act⁩ آیندهٔ Simulator، نه فقط این مورد، اجازهٔ دائمی ضربه زدن، تایپ، چرخاندن، اتصال، قطع اتصال یا خاموش کردن دستگاه‌های Simulator را خواهند داشت. فرمان‌های فقط‌خواندنی به تأیید نیاز ندارند. این اجازه برای فضای کاری باقی می‌ماند و هر زمان می‌توانید آن را در تنظیمات لغو کنید.
 browser-consent-title = به عامل‌ها اجازه می‌دهید مرورگر «{ $workspace_name }» را کنترل کنند؟
 browser-consent-asked-by-agent = یک عامل
 browser-consent-asked-by-worktree = عاملی که در «{ $caller_label }» کار می‌کند
@@ -3833,6 +3985,12 @@ settings-mobile-host-name-placeholder = نام این Mac
 settings-mobile-rename-action = تغییر نام
 settings-mobile-save-name-action = ذخیره
 settings-mobile-device-name-placeholder = استفاده از نام تلفن
+settings-mobile-copy-install-link = کپی پیوند نصب
+settings-mobile-pair-another = جفت کردن تلفن دیگر
+settings-mobile-status-unreachable = خارج از دسترس
+settings-mobile-check-again = بررسی دوباره
+settings-mobile-new-code = کد جدید
+settings-mobile-local-and-remote = محلی و راه دور
 settings-mobile-testflight-label = دریافت برنامهٔ موبایل
 settings-mobile-testflight-description = پیش از جفت‌سازی، با دوربین iPhone اسکن کنید تا نسخهٔ TestFlight نصب شود.
 settings-mobile-local-network-label = شبکهٔ محلی
@@ -3879,6 +4037,18 @@ settings-mobile-device-detail = { $status } · جفت‌شده در { $paired } 
 settings-mobile-revoke-action = لغو دسترسی
 settings-mobile-revoking-action = در حال لغو دسترسی…
 settings-mobile-confirm-revoke-action = تأیید لغو دسترسی
+settings-mobile-status-connected = متصل
+settings-mobile-status-connecting = در حال اتصال…
+settings-mobile-remote-access-label = دسترسی از راه دور
+settings-mobile-remote-access-status-on = روشن
+settings-mobile-remote-access-status-waiting = در انتظار
+settings-mobile-remote-access-detail-turning-on = در حال روشن شدن…
+settings-mobile-remote-access-detail-connecting = در حال اتصال به رله…
+settings-mobile-remote-access-detail-update = این نسخه برای دسترسی از راه دور خیلی قدیمی است. super.engineering را به‌روزرسانی کنید.
+settings-mobile-remote-access-detail-custom-connected = به رلهٔ شما در ⁨{ $address }⁩ متصل است.
+settings-mobile-remote-access-detail-custom-connecting = در حال اتصال به رلهٔ شما در ⁨{ $address }⁩…
+settings-mobile-remote-access-reset-action = بازنشانی…
+settings-mobile-remote-access-resetting = در حال بازنشانی…
 settings-project-icon-paste-clipboard = چسباندن تصویر از کلیپ‌بورد
 settings-project-icon-paste-empty = کلیپ‌بورد تصویری ندارد
 settings-workspace-automation-section = خودکارسازی مرورگر
@@ -3968,6 +4138,7 @@ settings-experimental-automations-description = خودکارسازی‌های ز
 settings-experimental-extensions-label = افزونه‌ها
 settings-experimental-extensions-description = با عامل خود نما بسازید و آن‌ها را به‌صورت زبانه، پنل و کادر گفت‌وگو باز کنید. پیش‌نمایشی اولیه است و هنوز کاملاً آزمایش نشده است. پس از راه‌اندازی دوباره اعمال می‌شود.
 settings-experimental-extensions-restart = برای اعمال این تغییر، super.engineering را دوباره راه‌اندازی کنید.
+settings-experimental-ios-simulator-label = iOS Simulator
 settings-experimental-notes-label = یادداشت‌ها
 settings-experimental-notes-description = یک دفتر روزانه با صفحه‌های پیوندی که به‌صورت فایل‌های Markdown ذخیره می‌شود و می‌توانید آن‌ها را در Obsidian هم باز کنید.
 settings-experimental-chat-artifacts-label = آرتیفکت‌های گفتگو
@@ -4018,7 +4189,6 @@ conversation-cost-current-worktree = ورک‌تری فعلی
 settings-conversation-cost-scope-all-open = همهٔ پنجره‌های باز
 settings-conversation-cost-scope-lifetime = کل تاریخچه
 conversation-cost-title = هزینهٔ گفت‌وگو
-conversation-cost-tooltip = هزینهٔ { $scope }
 conversation-cost-last-seven-days = ۷ روز گذشته
 conversation-cost-last-thirty-days = ۳۰ روز گذشته
 conversation-cost-last-ninety-days = ۹۰ روز گذشته
@@ -4075,10 +4245,8 @@ settings-account-reauthenticate = احراز هویت دوباره
 settings-account-description = از ورود فعلی CLI استفاده کنید یا حسابی اضافه کنید تا با اشتراک خود وارد شوید. کلید API و نمایه‌های سفارشی هم پشتیبانی می‌شوند.
 settings-account-routing = محل استفاده از نمایه‌ها
 settings-account-routing-description = در «مسیریابی»، سراسری، فضای کاری یا پروژه را انتخاب کنید، سپس برای پیش‌فرض نشست یا کارهای جداگانه یک نمایه برگزینید. نمایهٔ انتخابی در مسیریابی بر پیش‌فرض سراسری اینجا مقدم است.
-settings-account-loading = در حال خواندن حساب…
 settings-account-email-unavailable = ایمیل حساب در دسترس نیست
 settings-account-api-key-label = کلید API · هزینهٔ جداگانه
-settings-account-no-saved-login = هویت حساب ذخیره‌شده‌ای نیست
 settings-account-signing-in = ورود را در مرورگر خود کامل کنید…
 settings-account-api-key-placeholder = کلید API خود برای { $provider } را بچسبانید
 settings-account-api-key-description = با کلید API خود برای { $provider } نمایه‌ای بسازید. هزینهٔ استفاده از API جدا از اشتراک محاسبه می‌شود. کلید محلی ذخیره می‌شود؛ ذخیرهٔ آن به‌معنای تأیید کارکرد آن نیست.
@@ -4092,7 +4260,7 @@ settings-account-cancelled = ورود لغو شد.
 settings-account-identity-unavailable = ورود تمام شد، اما حساب ذخیره‌شده خوانده نشد. دوباره تلاش کنید یا از نمایهٔ موجود استفاده کنید.
 settings-account-invalid-key = کلید API غیرخالی و بدون شکست خط وارد کنید.
 settings-section-mobile-access = دسترسی موبایل
-settings-section-connection-status = وضعیت اتصال
+settings-section-connection-status = اتصال‌ها
 settings-section-pairing = جفت‌سازی
 settings-ai-default-routes = مسیرهای پیش‌فرض
 settings-ai-default-routes-description = کارها این انتخاب‌های ارائه‌دهنده و مدل را به ارث می‌برند، مگر اینکه مسیری در پایین سفارشی کنید.
@@ -4112,12 +4280,13 @@ settings-ai-predictions-label = پیش‌بینی‌ها
 settings-ai-predictions-description = پیام بعدی شما، پیش از آنکه تایپش کنید: از روی پاسخ، از آنچه این ورک‌تری نیاز دارد، یا از مدل شما. برای پذیرفتن Tab و برای ارسال Enter را بزنید.
 settings-ai-free-predictions-label = پیش‌بینی از این ورک‌تری
 settings-ai-free-predictions-description = هنگام تایپ، فایل‌های تغییریافته، گفت‌وگوها، اسکریپت‌ها، ورک‌تری‌ها، درخواست‌های کشش و ترمینال‌ها را کامل می‌کند. گام بعدی پیشنهادی پاسخ، یک بررسی ناموفق یا نظرهای بررسی جدید را پیشنهاد می‌دهد. بدون مصرف توکن.
-settings-ai-model-predictions-label = پرسیدن از مدل هنگام تردید
-settings-ai-model-predictions-description = وقتی پاسخ و ورک‌تری چیزی پیشنهاد نمی‌دهند، Claude یا Codex پیام بعدی شما را از روی گفت‌وگو پیش‌بینی می‌کند. کمی از طرح شما را مصرف می‌کند، هرگز هنگام تایپ، و نزدیک سقف طرح شما متوقف می‌شود.
+settings-ai-model-predictions-label = پیش‌بینی با مدل شما
+settings-ai-model-predictions-description = Claude و Codex با استفاده از طرح شما پیام‌های بعدی را پیشنهاد می‌دهند. هر دو از یک بودجهٔ روزانهٔ مشترک استفاده می‌کنند: ۱۰۰ درخواست و ۲ میلیون توکن تخمینی، شامل ورودی کش‌شده. این بودجه نیمه‌شب به وقت UTC بازنشانی می‌شود.
 settings-ai-prediction-spend-asked = درخواست‌شده
 settings-ai-prediction-spend-accepted = پذیرفته‌شده
 settings-ai-prediction-spend-tokens = توکن
 settings-ai-prediction-spend-cost = هزینه
+settings-ai-prediction-useful = { $count } پیام با ویرایش اندک یا بدون ویرایش ارسال شد · میانگین هزینهٔ هر ارسال { $cost }
 settings-ai-prediction-spend-note = ۷ روز اخیر با قیمت‌های API. ≈ Claude توکن‌های پیش‌بینی را گزارش نمی‌دهد، پس ارقام آن تخمینی است.
 settings-ai-provider-fx-description = پشتیبانی از گفت‌وگو و پایانهٔ fx را فعال کنید (نیازمند نصب CLI با نام ⁨`fx`⁩).
 workspace-fx-remote-history-unsupported = پایانه‌های راه دور FX هنوز از تاریخچه یا ادامهٔ نشست پشتیبانی نمی‌کنند.
@@ -4185,6 +4354,8 @@ chat-notice-level-error = خطا
 chat-notice-jobs-finished = { $count } کار پس‌زمینه تمام شد
 chat-send-failed = ارسال به این گفت‌وگو ممکن نیست. دوباره ارسال کنید.
 chat-send-failed-draft-restored = ارسال به این گفت‌وگو ممکن نیست. پیام شما هنوز در کادر نوشتن است.
+chat-memory-attached = حافظه پیوست شد
+chat-memory-count = حافظه { $count }
 chat-open-in-new-tab = باز کردن در زبانهٔ جدید
 chat-open-in-split-tab = باز کردن در زبانهٔ تقسیم‌شده
 chat-open-in-split-view = باز کردن در نمای تقسیم‌شده
@@ -4204,6 +4375,13 @@ notification-codex-thread-archive-done = { $count ->
         [one] { $count } رشتهٔ Codex از ورک‌تری‌های حذف‌شده بایگانی شد
        *[other] { $count } رشتهٔ Codex از ورک‌تری‌های حذف‌شده بایگانی شد
     }
+notification-codex-super-engineering-thread-archive-started = در حال بایگانی رشته‌های Codex مربوط به super.engineering…
+notification-codex-super-engineering-thread-archive-done =
+    { $count ->
+        [one] { $count } رشتهٔ Codex بایگانی شد
+       *[other] { $count } رشتهٔ Codex بایگانی شدند
+    }
+notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Codex را به‌روزرسانی کنید تا بتواند گفت‌وگوهای ساخته‌شده با super.engineering را تشخیص دهد
 notification-codex-thread-archive-failed = برخی رشته‌های Codex بایگانی نشدند
 notification-installing-update = در حال نصب به‌روزرسانی. برنامه پس از پایان دوباره راه‌اندازی می‌شود.
 notification-update-installed = به‌روزرسانی نصب شد. در حال راه‌اندازی دوباره
@@ -4258,6 +4436,7 @@ reasoning-effort-high-short = بالا
 reasoning-effort-extra-high-short = بسیار زیاد
 reasoning-effort-max-short = بیشینه
 reasoning-effort-ultra-short = فوق‌العاده
+reasoning-effort-persistent-short = مداوم
 theme-restore-builtin-default = بازگردانی پوستهٔ داخلی
 theme-share-copied = کپی شد
 theme-share-pasted = جای‌گذاری شد
@@ -4409,8 +4588,8 @@ project-search-all-projects = جستجو در همهٔ پروژه‌ها
 project-search-hand-off-hint = همهٔ پروژه‌ها
 project-search-section-worktrees = درخت‌های کاری
 project-search-section-filter-hint = یک بخش، running، open یا #number را امتحان کنید
-history-empty-title = هر گفتگوی بسته‌شده، تنها با یک کلیک
-history-empty-hint = گفتگوهایی که در این درخت کاری می‌بندید اینجا نمایش داده می‌شوند تا از همان‌جا ادامه دهید.
+history-empty-title = هیچ گفت‌وگوی بسته‌شده‌ای در این ورک‌تری نیست
+history-empty-hint = گفت‌وگوهایی که اینجا می‌بندید در تاریخچه نمایش داده می‌شوند. می‌توانید گفت‌وگوهای شروع‌شده در ترمینال را هم درون‌ریزی کنید.
 history-empty-filtered-title = هنوز گفتگویی با { $agent } وجود ندارد
 history-show-all-agents = نمایش همهٔ عامل‌ها
 settings-keybinding-action-toggle-bookmarks = نمایش/پنهان کردن نشانک‌ها
@@ -4524,6 +4703,7 @@ palette-action-open-tab = باز کردن زبانه
 palette-action-preview = پیش‌نمایش
 palette-action-close-tab = بستن زبانه
 palette-action-open-conversation = باز کردن گفتگو
+palette-action-delete-conversation = حذف گفت‌وگو…
 palette-action-open-in = باز کردن در…
 palette-action-show-ignored = نمایش فایل‌های نادیده‌گرفته‌شده
 palette-action-run-command = اجرای فرمان
@@ -4906,6 +5086,7 @@ changes-row-no-longer-executable = دیگر اجرایی نیست
 changes-row-now-symlink = اکنون یک پیوند نمادین است
 changes-row-now-file = اکنون یک فایل است
 changes-row-now-submodule = اکنون یک زیرماژول است
+changes-row-partial = جزئی
 changes-row-staged = استیج‌شده
 changes-row-conflict = تعارض
 changes-row-lockfile = فایل قفل، { $counts }
@@ -5079,6 +5260,21 @@ right-sidebar-turn-open-chat = باز کردن گفت‌وگو در این نو�
 right-sidebar-other-changes = تغییرات دیگر
 right-sidebar-probable-caption = احتمالاً از این نوبت
 resources-title = منابع
+resources-processes = فرایندها
+resources-process-search = جستجو بر اساس فرایند، ⁨:port⁩، PID، عامل یا ورک‌تری
+resources-process-worktrees = ورک‌تری‌های شما
+resources-process-app = برنامه و عامل‌ها
+resources-process-machine-ports = پورت‌های دیگر این Mac
+resources-process-machine = جاهای دیگر این Mac
+resources-process-no-tab = بدون زبانهٔ باز
+resources-process-open-port = باز کردن در زبانهٔ مرورگر
+resources-process-stop-run = توقف اجرا
+resources-process-stop-leftover = در { $tree }، نه از یک زبانهٔ باز
+resources-process-stopping = در حال توقف…
+resources-process-still-running = یک فرایند پس از توقف همچنان در حال اجراست. شاید در حال تمام کردن کارش باشد یا درخواست را نادیده بگیرد.
+resources-process-failed = توقف این فرایند ممکن نشد. شاید خارج شده یا تغییر کرده باشد.
+resources-process-ports-unavailable = پورت‌های در حال گوش دادن در دسترس نیستند.
+resources-process-no-results = فرایند منطبقی پیدا نشد.
 resources-search = جستجوی منابع یا پروژه‌ها
 resources-search-tooltip = جستجو
 resources-remote = راه دور
@@ -5096,6 +5292,11 @@ resources-freed = { $memory } آزاد شد
 resources-sleep = خواباندن
 resources-sleep-tooltip = فرایندهایش را آزاد می‌کند. وقتی بازش کنید، با تاریخچه‌اش بیدار می‌شود.
 resources-wake = بیدار کردن
+resources-simulator-keep-awake = بیدار نگه‌داشتن
+resources-simulator-allow-sleep = اجازهٔ خواب
+resources-simulator-idle-tooltip = خواب خودکار، دستگاه را پس از ۱۵ دقیقه پنهان بودن، یا ۵ دقیقه هنگام فشار حافظه، خاموش می‌کند. این تنظیم برای همهٔ زبانه‌های این دستگاه اعمال می‌شود.
+resources-simulator-sleep-confirm = { $name } خاموش شود؟
+resources-simulator-sleep-consequence = برنامه‌ها و اشکال‌زدایی در همهٔ زبانه‌ها پایان می‌یابد. برای راه‌اندازی، دوباره بازش کنید.
 resources-stop = توقف
 resources-stop-confirm = { $name } متوقف شود؟
 resources-stop-consequence = کار در حال اجرا قطع می‌شود.
@@ -5177,6 +5378,8 @@ resources-info-agents-hint = عامل هر گفت‌وگو و ابزارهایی
 resources-info-browser = زبانه‌های مرورگر
 resources-info-browser-hint = هر صفحه در فرایند خودش اجرا می‌شود
 resources-info-terminals-hint = پوسته‌ها، اسکریپت‌های اجرا و هر چیزی که راه‌اندازی کرده‌اند
+resources-info-simulators = iOS Simulator
+resources-info-simulators-hint = دستگاه‌های متصل را در «همه»، زیر ورک‌تری‌هایشان پیدا کنید
 resources-info-extensions-hint = افزونه‌های درون برنامه، محیط‌های اجرای آن‌ها، صفحه‌های وب و فرمان‌هایی که اجرا می‌کنند
 resources-info-remote = ورک‌تری‌های راه دور هنوز اندازه‌گیری نمی‌شوند.
 resources-pressure-warning = حافظهٔ Mac تحت فشار است. super.engineering از { $ram }، { $used } را استفاده می‌کند.
@@ -5312,6 +5515,14 @@ extension-open = باز کردن
 extension-open-split = باز کردن در نمای تقسیم‌شده
 extension-open-sidebar = باز کردن در نوار کناری
 sidebar-extension-close = بستن
+tool-add-extension-page = صفحه‌های افزونه
+tool-terminal-hide-hint = پنهان کردن
+tools-hide-tools-and-icons = پنهان کردن ابزارها و نمادها
+tools-keep-tool-icons-shown = نگه‌داشتن نمادهای ابزار هنگام بسته بودن
+tools-hide-panel = پنهان کردن ابزارها
+tools-show-panel = نمایش ابزارها
+tools-collapse-to-toolbar = جمع کردن به نوار ابزار
+tools-hide-toolbar = پنهان کردن نوار ابزار
 sidebar-extension-header = نگه‌داشتن در نوار کناری
 sidebar-extension-scope-worktree = فقط این ورک‌تری
 sidebar-extension-pin = پین کردن به نوار کناری
@@ -5458,10 +5669,15 @@ settings-mcp-quieted-servers-caption = وقتی این سرورها در حال 
 
 review-delete-thread-confirm = این رشته و همهٔ پاسخ‌هایش، از جمله پاسخ‌های دیگران، حذف شود؟
 notes-toggle = یادداشت‌ها
+automations-page-title = خودکارسازی‌ها
+automations-run-now = اجرای فوری
 settings-keybinding-action-toggle-notes = نمایش/پنهان کردن یادداشت‌ها
 settings-keybinding-action-open-worktree-note = باز کردن یادداشت ورک‌تری
 settings-keybinding-action-reveal-notes-vault = نمایش گنجینهٔ یادداشت‌ها در Finder
+settings-keybinding-action-notes-focus-search = یادداشت‌ها: جستجوی یادداشت‌ها
+settings-keybinding-action-notes-show-todos = یادداشت‌ها: نمایش کارها
 notes-today = امروز
+notes-calendar = تقویم
 notes-timeline = خط زمانی
 notes-pages = صفحه‌ها
 notes-filter-placeholder = جستجوی یادداشت‌ها
@@ -5487,7 +5703,7 @@ notes-conflict-reveal = نمایش
 notes-save-failed = ذخیرهٔ این یادداشت ممکن نبود: { $reason }
 notes-scan-failed = باز کردن گنجینهٔ یادداشت‌ها ممکن نبود: { $reason }
 notes-invalid-title = «{ $title }» نمی‌تواند نام صفحه باشد.
-notes-worktree-note-title = یادداشت ورک‌تری
+notes-worktree-note-title = یادداشت قابلیت
 notes-tab-title = یادداشت
 notes-project = پروژه
 notes-project-add = افزودن به یک پروژه
@@ -5566,7 +5782,6 @@ notes-hooks-edit = ویرایش
 notes-hooks-run = اجرا
 notes-hooks-test-run = اجرای آزمایشی روی امروز
 notes-hooks-save = ذخیرهٔ هوک
-notes-worktree-note-primary = ورک‌تری اصلی یادداشت ندارد. یک ورک‌تری قابلیت را انتخاب کنید تا یادداشت آن باز شود.
 notes-new-page = صفحهٔ جدید
 notes-untitled = بدون عنوان
 notes-rename-taken = صفحه‌ای با نام «{ $title }» از قبل وجود دارد.
@@ -5593,6 +5808,11 @@ notes-copy-link = کپی پیوند
 notes-reveal-page = نمایش در Finder
 notes-page-actions = کنش‌های صفحه
 notes-todos = کارها
+notes-todos-new = کار جدید
+notes-todos-open-note = باز کردن یادداشت
+notes-todos-choose-note = انتخاب یادداشت
+notes-todos-progress = { $open } باز · { $done } انجام‌شده
+notes-todos-capture = چه کاری باید انجام شود؟
 notes-todos-filter-placeholder = فیلتر کارها
 notes-todos-scope-all = همه
 notes-todos-scope-daily = روزانه
@@ -5600,11 +5820,84 @@ notes-todos-scope-features = قابلیت‌ها
 notes-todos-scope-pages = صفحه‌ها
 notes-todos-by-note = بر اساس یادداشت
 notes-todos-by-date = بر اساس تاریخ
+notes-todos-collapse-all = جمع کردن همه
+notes-todos-expand-all = گسترش همه
 notes-todos-earlier = قبل‌تر
 notes-todos-completed = انجام‌شده
 notes-todos-empty = برای افزودن کار، در هر یادداشتی + را تایپ کنید. چک‌لیست‌ها (- [ ]) در یادداشت خودشان می‌مانند.
 notes-todos-no-matches = هیچ کاری مطابقت ندارد.
 notes-todos-all-done = همه‌چیز انجام شده.
+notes-memory = حافظه
+notes-memory-filter-placeholder = جستجو در حافظه
+notes-memory-feature-note = یادداشت قابلیت
+notes-memory-project = پروژه · { $repo }
+notes-memory-projects = پروژه‌ها
+notes-memory-profile = نمایه
+notes-memory-superseded = جایگزین‌شده
+notes-memory-archived = بایگانی‌شده
+notes-memory-last-capture = آخرین واگذاری · { $provider } · { $time }
+notes-memory-no-capture = هنوز در این نسخهٔ کاری واگذاری‌ای ثبت نشده است
+notes-memory-last-note = یادداشت قابلیت به‌روز شد · { $time }
+notes-memory-older-note = آخرین واگذاری از یادداشت قابلیت جدیدتر است
+notes-memory-no-note = یادداشت قابلیتی فهرست نشده است
+notes-memory-empty = یادداشت‌های ذخیره‌شده اینجا نمایش داده می‌شوند. واگذاری‌های نشست جداگانه ذخیره می‌شوند.
+notes-memory-no-matches = موردی در حافظه پیدا نشد.
+notes-memory-strip-packet = ⁨{ $size } KB⁩ در شروع نشست
+notes-memory-strip-packet-title = آنچه به نشست جدید در اینجا گفته می‌شود
+notes-memory-strip-copy = کپی
+notes-memory-strip-omitted = به‌دلیل کمبود جا گنجانده نشد
+notes-memory-update = به‌روزرسانی حافظهٔ قابلیت
+notes-memory-update-queued = وقتی ورک‌تری بیکار شود، Claude به‌روزرسانی‌ها را بررسی می‌کند.
+notes-memory-promote = ارتقای حافظهٔ قابلیت به پروژه
+notes-memory-reviewed = علامت‌گذاری به‌عنوان بازبینی‌شده
+notes-memory-review-open = ابتدا یک یادداشت پروژه یا فضای کاری را باز کنید.
+notes-memory-review-error = علامت‌گذاری این یادداشت به‌عنوان بازبینی‌شده ممکن نشد.
+notes-memory-promote-queued = Claude یادداشت قابلیت را برای یافتن دانش ماندگار پروژه بررسی می‌کند.
+notes-memory-actions = کارهای حافظه
+notes-memory-sent = گنجانده‌شده برای { $provider } · { $time }
+notes-memory-no-inclusion = هنوز نشستی ثبت نشده است
+notes-memory-remember = به خاطر سپردن این…
+notes-memory-context = نمایش زمینهٔ عامل
+notes-memory-search = جستجو در حافظه
+notes-memory-remember-detail = یادداشتی بنویسید و دامنهٔ آن را انتخاب کنید
+notes-memory-open-detail = مشاهده یا ویرایش یادداشت این قابلیت
+notes-memory-update-detail = از Claude بخواهید یادداشت قابلیت را بر اساس کارهای اخیر به‌روز کند
+notes-memory-promote-detail = از Claude بخواهید تصمیم‌ها و قراردادهای ماندگار این قابلیت را ذخیره کند
+notes-memory-reviewed-detail = یادداشت باز پروژه یا فضای کاری را بازبینی‌شده علامت بزنید
+notes-memory-context-detail = حافظهٔ ارسال‌شده به این گفت‌وگو را ببینید
+notes-memory-search-detail = یافتن یادداشت‌ها بر اساس متن یا مسیر فایل
+notes-memory-title = عنوان یادداشت
+notes-memory-feature-scope = این قابلیت
+notes-memory-project-scope = این پروژه
+notes-memory-workspace-scope = این فضای کاری
+notes-memory-profile-scope = نمایهٔ من
+notes-memory-feature-hint = هدف، تصمیم‌های کلیدی، محدودیت‌ها یا گام‌های بعدی را ثبت کنید. نشست‌های جدید ابتدای این یادداشت را می‌بینند.
+notes-memory-workspace-hint = راهنمایی‌هایی برای همهٔ پروژه‌ها و ورک‌تری‌های این فضای کاری ذخیره کنید.
+notes-memory-project-hint = راهنمایی‌های قابل استفادهٔ مجدد برای این پروژه را در گنجینهٔ شخصی خود ذخیره کنید.
+notes-memory-profile-hint = ترجیحی را برای عامل‌ها در همهٔ پروژه‌هایتان ذخیره کنید.
+notes-memory-context-title = حافظهٔ ارسال‌شده به این گفت‌وگو
+notes-memory-context-empty = حافظهٔ پیوست‌شده‌ای برای این گفت‌وگو در دسترس نیست.
+notes-memory-body = محتوای صفحه (Markdown)
+notes-memory-save = ذخیرهٔ صفحه
+notes-memory-write-ai = نوشتن با AI
+notes-memory-edit-ai = ویرایش با AI
+notes-memory-hide-ai = پنهان کردن گفت‌وگو
+notes-memory-writer = نوشتن با Claude
+notes-memory-writer-intro = به Claude بگویید عامل‌ها چه چیزی را به خاطر بسپارند یا از آن بخواهید پیش‌نویس شما را بهتر کند. فقط پیش‌نویس، دامنه و این گفت‌وگو ارسال می‌شوند.
+notes-memory-writer-placeholder = توضیحی اضافه کنید یا تغییری بخواهید…
+notes-memory-writer-draft = بهتر کردن این پیش‌نویس
+notes-memory-writer-prompt = این پیش‌نویس را به راهنمایی کوتاه و روشن برای عامل‌های آینده تبدیل کن. اگر چیزی مبهم است از من بپرس.
+notes-memory-writer-send = ارسال
+notes-memory-writer-stop = توقف
+notes-memory-writer-busy = Claude در حال نوشتن است…
+notes-memory-writer-review = پیش از ذخیره، پیش‌نویس را بازبینی کنید. گفت‌وگوی شما وارد یادداشت نمی‌شود.
+notes-memory-writer-save = ذخیرهٔ تغییرات
+notes-memory-writer-unavailable = این یادداشت هنوز در حال بارگذاری است یا در دسترس نیست.
+notes-memory-close = بستن
+notes-memory-resume-draft = بازگشت به پیش‌نویس حافظه
+notes-memory-expired = منقضی‌شده
+notes-memory-unreviewed = بازبینی‌نشده
+notes-memory-show-archived = نمایش یادداشت‌های بایگانی‌شده
 notes-move-to-trash = انتقال به سطل زباله
 notes-trash = سطل زباله
 notes-empty-trash = خالی کردن سطل زباله
@@ -5663,3 +5956,19 @@ settings-repository-local-merge-inherit = ارث‌بری ({ $strategy })
 settings-search-section-merging = ادغام
 settings-section-merging = ادغام
 toast-issue-ambiguous = #{ $number } با چند ردیاب مطابقت دارد؛ یکی را مشخص کنید: { $choices }
+settings-category-notes = یادداشت‌ها
+settings-category-notes-description = گنجینهٔ شخصی Markdown و حافظهٔ مشترک میان ارائه‌دهنده‌ها.
+settings-search-section-memory = حافظه
+settings-notes-choose = انتخاب…
+settings-account-connected = متصل
+settings-account-sign-in-on = ورود روی
+settings-account-local-mac = این Mac
+settings-account-local-host = این رایانه
+settings-account-sign-in-again = ورود دوباره
+settings-account-ssh-unavailable = دسترسی به میزبان یا خواندن جزئیات حساب آن ممکن نشد.
+settings-account-ssh-default-name = حساب ⁨{ $host }⁩
+settings-account-ssh-login-title = ورود به { $provider } روی ⁨{ $host }⁩
+settings-account-location-mac = اطلاعات ورود شما روی ⁨{ $host }⁩ ذخیره شده است، نه روی این Mac.
+settings-account-location = اطلاعات ورود شما روی ⁨{ $host }⁩ ذخیره شده است، نه روی این رایانه.
+chat-accounts-on-host = حساب‌های { $provider } روی ⁨{ $host }⁩
+chat-add-account-on-host = افزودن حساب روی ⁨{ $host }⁩…
