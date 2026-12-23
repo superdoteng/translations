@@ -71,6 +71,9 @@ chrome-menu-theme-dark = Karanlık
 chrome-menu-theme-system = Sistem
 chrome-menu-customize-theme = Temayı özelleştir...
 chrome-menu-reset-theme = Temayı sıfırla
+chrome-menu-reset-light-theme = Açık modu sıfırla
+chrome-menu-reset-dark-theme = Koyu modu sıfırla
+chrome-menu-reset-both-themes = İkisini de sıfırla
 chrome-menu-new-section = Yeni bölüm
 icon-picker-tab-emoji = Emoji
 icon-picker-tab-projects = Projeler
@@ -90,6 +93,11 @@ chat-team-message-label = Ekip mesajı
 terminal-starting = Terminal başlatılıyor...
 terminal-show-output = Çıktıyı göster
 terminal-start-failed = Terminali başlatamadım
+terminal-session-ended = Oturum sona erdi
+terminal-reconnect = Yeniden bağlan
+terminal-reconnect-with-shortcut = Yeniden bağlan ↵
+terminal-reconnecting = Yeniden bağlanıyor…
+terminal-reconnect-failed = Terminale yeniden bağlanılamadı.
 terminal-paste-image-failed = Görsel yapıştırılamadı
 review-comment-author = Yazar
 review-comment-unresolve = Çözülmemiş yorum
@@ -129,6 +137,13 @@ action-steer = Yönlendirme
 action-dismiss = Bırakın
 file-menu-copy-path = Kopyalama yolu
 file-menu-move-to-trash = Çöpe Geçiş
+file-menu-remote-delete-title = Uzak sunucudan kalıcı olarak silinsin mi?
+file-menu-remote-delete-detail =
+    { $count ->
+        [one] Bu öğe Çöp Sepetine taşınamıyor. Silme işlemi geri alınamaz.
+       *[other] Bu { $count } öğe Çöp Sepetine taşınamıyor. Silme işlemi geri alınamaz.
+    }
+file-menu-delete-permanently = Kalıcı olarak sil
 file-menu-new-file = Yeni Dosya...
 file-menu-new-folder = Yeni Klasör...
 file-menu-preview-in-browser = Tarayıcıda Önizleme
@@ -400,6 +415,8 @@ workspace-pull-back-count = Geri Çekilme ({ $count })
 workspace-tab-in-pip = Bu sekme PiP modunda
 history-loading = Geçmiş yükleniyor...
 history-loading-more = Daha fazla yükleniyor...
+history-search-older = Daha eski konuşmalarda ara
+history-no-loaded-matches = Yüklenen konuşmalarda eşleşme yok
 action-run = Koş
 composer-unknown-command = Bilinmeyen komuta { $command }.
 composer-unknown-command-with-available = Bilinmeyen komuta { $command }. Müsait olanlar: { $available }
@@ -465,7 +482,6 @@ notification-agents-running =
        *[other] { $count } ajan çalışıyor
     }
 notification-empty-running = Çalışan konuşma yok
-notification-empty-open = Açık sohbet yok
 notification-input-needed = Gerekli Girdi
 notification-input-needed-description = Çalışma oturumuna geri gönderilecek seçeneği seçin.
 notification-keyboard-shortcuts = Klavye kısayolları
@@ -490,8 +506,6 @@ notification-remind-canceled = Hatırlatıcı iptal edildi
 notification-remind-undone = Hatırlatıcı geri alındı
 notification-remind-time-passed = Bu saat çoktan geçti
 notification-status-reminder = Hatırlatıcı
-notification-open-close-description = Açık bölümündeki sohbetlerin kapatılacak bildirimi yoktur; bu yüzden birini kapatmak sekmesini kapatır.
-notification-open-close-title = Bu sohbetin sekmesi kapatılsın mı?
 notification-queue-title = Bildirim Kuyruğu
 notification-select-one-or-more = Bir veya daha fazla seçenek seçin.
 notification-shortcut-close-chat = Seçili sohbetin sekmesini kapat ve kuyruktan kaldır
@@ -502,14 +516,15 @@ notification-shortcut-expand-worktree = Seçili çalışma ağacının sohbetler
 notification-shortcut-jump-ends = Son veya ilk bildirime atla
 notification-shortcut-mark-unread = Seçilen bildirimi okunmamış olarak işaretle
 notification-shortcut-move = Bildirimler üzerinden geçiş
-notification-shortcut-newest = En yeni bildirime geç
-notification-shortcut-oldest = En eski bildirime geç
-notification-shortcut-open-queue = Bildirim kuyruğunu açın
+notification-shortcut-newest = Önceki öğeye geç
+notification-shortcut-oldest = Sonraki öğeye geç
+notification-shortcut-open-queue = Kuyruğa veya Çalışma Masasına odaklan
 notification-shortcut-open-selected = Seçilen bildirimi aç
+notification-tab-to-answer = Yanıtlamak için Tab
 notification-shortcut-peek = Mevcut bağlamından çıkmadan göz atın
-notification-shortcut-remove-chat = Mevcut sohbeti kuyruktan kaldırın
+notification-shortcut-remove-chat = Geçerli sohbeti veya çalışma ağacını kaldır
 notification-shortcut-send-advance = Mesajınızı gönderin ve ilerleyin
-notification-shortcut-send-unread = Mevcut sohbeti okunmamış olarak kuyruğa gönder
+notification-shortcut-send-unread = Geçerli sohbeti veya çalışma ağacını ekle
 notification-shortcut-source-chat = Kaynak sohbetine git
 notification-shortcut-toggle-all = Bu sayfadaki her şeyi genişlet veya daralt
 notification-shortcut-toggle-grouping = Kartları özelliğe veya sohbete göre grupla
@@ -520,7 +535,6 @@ notification-shortcuts-in-queue = Kuyruğun içinde
 notification-shortcuts-switcher-hint = Geçiş yapmak için ⌘⌥ tuşlarını basılı tutup J veya K'ye dokunun · açmak için bırakın
 notification-shortcuts-while-peeking = Göz atırken
 notification-undo-dismissal = Geri al
-notification-view-open = Açık
 notification-view-ready = Hazır
 notification-view-running = Çalışıyor
 onboarding-install-link = Kurulum ↗
@@ -736,6 +750,7 @@ settings-category-keyboard-shortcuts = Klavye Kısayolları
 settings-category-appearance = Görünüm
 settings-category-notifications = Bildirimler
 settings-category-command-palette = Komut Paleti
+settings-category-storage = Depolama
 settings-category-privacy = Gizlilik
 settings-category-secrets = Gizli Bilgiler
 settings-category-worktrees = Çalışma Ağaçları
@@ -1015,6 +1030,12 @@ settings-ai-prompts-group-git = Git ve Commit'ler
 settings-ai-prompts-group-pr-ci = Pull Request'ler ve CI
 settings-ai-prompts-group-review = Kod İncelemesi
 settings-ai-prompts-group-composer = Yazma alanı
+settings-ai-prompts-injected-state-on = Açık
+settings-ai-prompts-injected-state-off = Kapalı
+settings-ai-prompts-injected-copy = Kopyala
+settings-ai-prompts-injected-copied = Kopyalandı
+settings-ai-prompts-injected-link-chat-artifacts = Sohbet yapıtları
+settings-ai-prompts-injected-link-prompt-improve = İstemi iyileştir
 settings-ai-prompts-branch-name = Dal adı
 settings-ai-prompts-feature-label = Özellik etiketi
 settings-ai-prompts-feature-label-description = Kenar çubuğunda ve sekme değiştiricide çalışma ağacını adlandırır.
@@ -1300,6 +1321,9 @@ settings-ai-refresh-model-caches = Model önbelleklerini yenile
 plan-executing = Yürütme
 plan-executing-plan = Uygulama Planı
 chat-fast-mode-with-rate = Hızlı mod: 1.5 kat daha hızlı, { $rate } kredi kullanıyor.
+chat-cyber-access = Siber güvenlik erişimi
+chat-cyber-automatic = Otomatik
+chat-cyber-standard = Standart
 chat-fast-mode = Hızlı mod
 chat-fast = Hızlı
 chat-queued-until-setup-finishes = Kurulum bitene kadar kuyruk tutuldu
@@ -1322,6 +1346,7 @@ review-resolved-count = Çözüldü ({ $count })
 right-panel-setup = Kurulum
 action-stop = Dur
 action-resume = Sürdür
+action-pause = Duraklat
 right-panel-terminal = Terminal
 setup-run = Çalıştırma kurulumu
 setup-empty-title = Kurulum betiği ekle
@@ -1465,19 +1490,64 @@ chat-thinking-summary = Düşünüyor · { $summary }
 chat-working-for = Şu süredir çalışıyor
 chat-agent-wait-caption =
     { $count ->
-        [one] { $model }, iş bittiğinde devam edecek
-       *[other] { $model }, hepsi bittiğinde devam edecek
+        [one] 1 ajan bekleniyor · Bitince { $model } devam edecek
+       *[other] { $count } ajan bekleniyor · Hepsi bitince { $model } devam edecek
     }
-chat-agent-wait-counted-caption = { $count ->
-   *[other] { $model }, { $count } ajan işini bitirdiğinde devam edecek
-}
-chat-agent-wait-reports-caption = { $count ->
-   *[other] { $model }, { $count } rapor geldiğinde devam edecek
-}
-chat-agent-wait-needs-input = { $count ->
-    [one] { $agent } sizi bekliyor
-   *[other] { $count } ajan sizi bekliyor
-}
+chat-agent-wait-reports =
+    { $count ->
+        [0] Sonuçlar alınıyor
+        [one] 1 rapor bekleniyor
+       *[other] { $count } rapor bekleniyor
+    }
+chat-background-commands =
+    { $count ->
+        [one] Arka planda 1 komut çalışıyor
+       *[other] Arka planda { $count } komut çalışıyor
+    }
+chat-background-work = Arka planda çalışıyor
+chat-stop-agent = Ajanı durdur
+chat-agents-launched = Bu sohbetin başlattığı ajanlar
+chat-agents-running =
+    { $count ->
+        [one] 1 ajan çalışıyor
+       *[other] { $count } ajan çalışıyor
+    }
+chat-agents-need-input =
+    { $count ->
+        [one] 1 ajan
+       *[other] { $count } ajan
+    } · { $needs ->
+        [one] 1 tanesi sizi bekliyor
+       *[other] { $needs } tanesi sizi bekliyor
+    }
+chat-stop-options = Durdurma seçenekleri
+chat-stop-this-chat = Bu sohbeti durdur
+chat-stop-agents-continue =
+    { $count ->
+        [one] Ajan çalışmaya devam eder.
+       *[other] { $count } ajanın tümü çalışmaya devam eder.
+    }
+chat-stop-agents =
+    { $count ->
+        [one] Ajanı durdur
+       *[other] { $count } ajanı durdur
+    }
+chat-stop-chat-continues = Bu sohbet çalışmaya devam eder.
+chat-stop-all =
+    { $count ->
+        [one] İkisini de durdur
+       *[other] Tümünü durdur ({ $total })
+    }
+chat-stop-all-detail =
+    { $count ->
+        [one] Bu sohbeti ve ajanı durdurur.
+       *[other] Bu sohbeti ve { $count } ajanın tümünü durdurur.
+    }
+chat-stop-settled =
+    { $count ->
+        [one] 1 ajan artık çalışmıyor.
+       *[other] { $count } ajan artık çalışmıyor.
+    }
 chat-stop-waiting-agents = { $count ->
     [one] 1 ajanı durdur
    *[other] { $count } ajanı durdur
@@ -1490,7 +1560,6 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = Duraklatıldı
-chat-agent-wait-lead-paused = { $model } duraklatıldı
 chat-agent-wait-stop-confirm-kept = Şimdiye kadar yapılan iş korunur
 chat-agent-wait-stop-confirm-lead = { $model } devam etmeyecek
 chat-agent-wait-stop-not-listed = { $count ->
@@ -1515,7 +1584,6 @@ chat-agent-wait-held-finished = { $finished ->
    *[other] { $finished } sonuç bekliyor
 }
 chat-agent-wait-held-working = { $working } hâlâ çalışıyor
-chat-background-work-wait-caption = { $model }, arka plan işi bitince devam edecek
 chat-worked-for = { $duration } çalıştı
 chat-worked = Çalıştı
 plan-proposed = ÖNERILEN PLAN
@@ -1540,7 +1608,14 @@ tool-result-lines = { $count ->
    *[other] { $count } satır
 }
 common-you = Sen
-changes-staged = Sahnelendi
+changes-unstaged = Hazırlanmadı
+changes-stage-hunk = Parçayı hazırla
+changes-unstage-hunk = Parçayı hazırlıktan çıkar
+changes-discard-hunk = Parçayı at
+changes-discard-hunk-confirm = { $file } dosyasındaki bu hazırlanmamış parça atılsın mı? Bu işlem geri alınamaz.
+changes-hunk-failed = Parça uygulanamadı
+changes-amend-confirm = Son commit bu mesajla ve hazırlanan değişikliklerle değiştirilsin mi? Bu işlem yerel geçmişi yeniden yazar.
+changes-staged = Hazırlandı
 changes-uncommitted = Taahhüt Edilmedi
 changes-committed = Taahhüt Edildi
 diff-loading-submodule-changes = Alt modül değişiklikleri yükleniyor...
@@ -1548,7 +1623,7 @@ diff-hide-submodule-changes = Alt modül değişikliklerini gizle
 diff-show-submodule-changes = Alt modül içindeki değişiklikleri göster
 chat-open-in-new-chat = Yeni sohbette aç
 chat-recovery-context-available = Önceki konuşmanın yakın bağlamı bu sohbette kullanılabilir.
-review-stage-in-chat = Sohbette sahne
+review-stage-in-chat = Sohbete ekle
 review-run-in-background = Arka planda yayın
 review-run-in-background-provider = Arka planda koştur: { $provider }
 review-ask-ai = Sorun AI
@@ -1559,6 +1634,8 @@ file-preview-line-too-long = Sıra, güvenli bir önizleme için çok uzun
 file-preview-invalid-utf8 = Dosya geçerli değil UTF-8
 file-preview-load-failed = Dosya yüklenemedi
 image-preview-load-failed = Görüntü yüklenemedi
+svg-preview-before = Önce
+svg-preview-after = Sonra
 hosted-tab-unavailable = Bu sekmenin özelliği kullanılamadığı için sekme gösterilemiyor.
 file-tree-new-file = Yeni Dosya
 file-tree-new-folder = Yeni Klasör
@@ -1671,6 +1748,8 @@ focus-status-permission = Onay
 focus-status-question = Soru
 focus-status-review = Hazır
 focus-status-draft = Taslak
+focus-status-waiting = Bekliyor
+focus-status-waiting-on-agents = Ajanları bekliyor
 focus-action-pin = Sabitle
 focus-action-generate-label = Etiket oluştur
 focus-action-generating-label = Etiket oluşturuluyor…
@@ -1705,8 +1784,8 @@ focus-scope-n-workspaces = { $count } çalışma alanı
 focus-scope-no-matches = Eşleşen proje yok
 focus-options-show-header = Şu şekilde göster
 focus-options-worktrees = Çalışma ağaçları
-focus-options-chats = Tek tek sohbetler
-focus-options-layout-header = Düzen
+focus-options-chats = Sohbetler
+focus-options-layout-header = Sıralama ölçütü
 focus-options-flat = Düz (yeniliğe göre)
 focus-options-by-project = Projeye göre grupla
 focus-options-collapse-working = Çalışan sohbetleri daralt
@@ -1726,6 +1805,7 @@ focus-shared-mrs-count = { $count ->
     [one] 1 MR
    *[other] { $count } MR
 }
+focus-shared-reviews-count = { $count } PR/MR
 focus-shared-inactive-repos = + { $count } etkin olmayan
 focus-shared-hide-inactive-repos = Etkin olmayan depoları gizle
 focus-shared-add-repo = Ekle
@@ -1735,6 +1815,13 @@ workbench-issues-count = { $count ->
     [one] 1 sorun
    *[other] { $count } sorun
 }
+workbench-issues-open-count = { $count } açık
+workbench-issues-resolved-count = { $count } çözüldü
+workbench-issues-tooltip =
+    Sorunlar, { $open } açık, { $resolved } çözüldü, { $state ->
+        [expanded] genişletilmiş
+       *[collapsed] daraltılmış
+    }
 workbench-issues-working = Üzerinde çalışılıyor
 workbench-issues-not-started = Başlanmadı
 workbench-issues-suggested = Önerilen
@@ -1762,7 +1849,6 @@ workbench-stack-based-on = { $reference } üzerinde
 workbench-show-fewer = Daha az göster
 workbench-no-worktree = Çalışma ağacı yok
 workbench-create-worktree = Çalışma ağacı oluştur
-workspace-chrome-more-tools = Diğer araçlar
 focus-mode-show-focus = Çalışma Masasını göster
 focus-mode-show-worktrees = Çalışma Ağaçlarını Göster
 sort-recent-activity = Son faaliyetler
@@ -2003,8 +2089,7 @@ settings-experimental-non-git-projects-label = Git dışı projeler
 settings-experimental-non-git-projects-description = Meta veri olmayan klasörlerin eklenmesine Git izin verin. Mevcut düz klasör projeleri, bu engel edildiğinde görünür kalır.
 settings-experimental-review-label = İnceleme
 settings-experimental-review-description = Başsız sağlayıcı terminallerinde inceleme göndermeleri çalıştırın ve AI görev geçmişi tutun.
-settings-experimental-focus-mode-label = Çalışma Masası
-settings-experimental-focus-mode-description = Sol kenar çubuğuna, etkin çalışma ağaçlarını ve sohbetleri siz kapatana kadar izlemek için tüm çalışma alanlarını kapsayan bir Çalışma Masası görünümü ve ona geçmek için bir başlık çubuğu düğmesi ekler.
+settings-experimental-remote-access-label = Uzaktan erişim
 settings-storage-conversation-label = Konuşma depolama
 settings-storage-status-label = Durum
 settings-storage-analyze = Analiz et
@@ -2135,6 +2220,9 @@ settings-search-section-updates = Güncellemeler
 settings-search-section-behavior = Davranış
 settings-search-section-open-in-apps = Open In Apps
 settings-search-section-storage = Depolama
+settings-search-section-keep-history = Geçmişi sakla
+settings-search-section-free-up-space = Yer aç
+settings-search-section-by-project = Projeye göre
 settings-search-section-diagnostics = Tanı
 settings-search-section-theme = Tema
 settings-search-section-layout = Düzen
@@ -2244,18 +2332,9 @@ settings-search-entry-general-open-in-apps-open-in-apps-label = Open In uygulama
 settings-search-entry-general-open-in-apps-open-in-apps-description = Yüklenmiş uygulamalarınızdan hangilerinin Open In seçicisinde göründüğünü ve sırasını seçin.
 settings-search-entry-general-open-in-apps-custom-app-label = Özel uygulama
 settings-search-entry-general-open-in-apps-custom-app-description = Open In seçiciye yüklü bir uygulama ekleyin.
-settings-search-entry-general-storage-conversation-storage-label = Konuşma depolama
-settings-search-entry-general-storage-conversation-storage-description = Veritabanı boyutu, sıkıştırma, boş konuşma budama ve geri yükleme anlık görüntü kırpma.
-settings-search-entry-general-storage-storage-status-label = Depolama durumu
-settings-search-entry-general-storage-storage-status-description = Güncel depolama analizi, sıkıştırma veya temizlik durumu.
-settings-search-entry-general-storage-reclaimable-space-label = Geri kazanılabilir alan
-settings-search-entry-general-storage-reclaimable-space-description = Uzay sıkıştırması diske geri dönebilir.
-settings-search-entry-general-storage-empty-conversations-label = Boş sohbetler
-settings-search-entry-general-storage-empty-conversations-description = Boş konuşma kabuklarını kır.
-settings-search-entry-general-storage-restore-snapshots-label = Snapshot'ları geri getir
-settings-search-entry-general-storage-restore-snapshots-description = Sıkıştırmadan önce kopya geri yükleme anlık görüntülerini kırpın.
-settings-search-entry-general-storage-compact-database-label = Kompakt veritabanı
-settings-search-entry-general-storage-compact-database-description = Kompakt yerel konuşma depolama alanı.
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = Bir çalışma ağacı silindiğinde
+settings-search-entry-storage-free-up-space-tidy-up-storage-label = Depolamayı düzenle
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = Projeye veya çalışma ağacına göre temizle
 settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex yardımcı temizliği
 settings-search-entry-general-diagnostics-codex-helper-cleanup-description = Şüpheli eski Codex MCP yardımcıları gözden geçirin ve onaylanmış temizlik işlemi yapın.
 settings-search-entry-general-diagnostics-diagnostics-bundle-label = Tanı demeti
@@ -2290,6 +2369,13 @@ settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = 
 settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = Kurulum, çalıştırma ve shell terminalleri için metin boyutu sağ yan panelde.
 settings-search-entry-appearance-layout-workspace-tabs-label = Çalışma alanı sekmeleri
 settings-search-entry-appearance-layout-workspace-tabs-description = Sohbet ve çalışma alanı sekmelerinin nerede göründüğünü seçin.
+settings-search-entry-appearance-layout-worktree-label-label = Çalışma ağacı etiketini göster
+settings-search-entry-appearance-layout-worktree-label-description = Geçerli çalışma ağacının özellik etiketinin ne zaman gösterileceğini seçin. Otomatik, etiketi kenar çubuğu gizliyken veya sekmeler üstte değilken gösterir.
+settings-search-entry-appearance-layout-floating-worktree-label-label = Etiketi sohbetlerin üzerinde yüzdür
+settings-search-entry-appearance-layout-floating-worktree-label-description = Çalışma ağacı etiketini sekme çubuğundan her sohbetin sol üst köşesine taşıyın. Mesajlar etiketin arkasından kayar. Bu durumda Otomatik, etiketi yalnızca kenar çubuğu gizliyken gösterir.
+settings-worktree-label-always = Her zaman
+settings-worktree-label-automatic = Otomatik
+settings-worktree-label-never = Hiçbir zaman
 settings-search-entry-appearance-layout-pinned-tab-style-label = Sabitlenmiş sekme stili
 settings-search-entry-appearance-layout-pinned-tab-style-description = Kompakt simge sekmeleri veya her zaman görünür etiketleri seçin.
 settings-search-entry-appearance-layout-left-sidebar-layout-label = Sol kenar çubuğu düzeni
@@ -2309,11 +2395,14 @@ settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description
 settings-search-entry-appearance-layout-show-live-edits-in-chat-label = Canlı düzenlemeleri sohbette göster
 settings-search-entry-appearance-layout-show-live-edits-in-chat-description = Dosya düzenleme farklılıklarını sohbet sohbetlerinde satır içinde göster.
 settings-search-entry-appearance-layout-expand-thinking-by-default-label = Düşünmeyi varsayılan olarak genişlet
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = Bir tur bittikten sonra düşünme ve akıl yürütme bloklarını genişletilmiş tut.
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-label = Araç çağrılarını varsayılan olarak genişlet
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-description = “3 komut çalıştırıldı, 2 dosya düzenlendi” gibi gruplanmış araç çalıştırma özetlerini genişlet.
+settings-search-entry-appearance-layout-expand-thinking-by-default-description = Akıl yürütme blokları görünür olduğunda bunları otomatik olarak açın.
+settings-chat-activity-summary = Özet
+settings-chat-activity-updates = Güncellemeler
+settings-chat-activity-all = Tümü
+settings-search-entry-chat-appearance-live-activity-label = Canlı etkinlik
+settings-search-entry-chat-appearance-live-activity-description = En son güncellemeyi önizleyin, tüm ilerlemeyi ve akıl yürütmeyi gösterin veya araç çağrılarını da ekleyin.
 settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = Tamamlanan araç etkinliğini genişletilmiş tut
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = Bir tur bittikten sonra araç etkinliğini ayırıcıya daraltmak yerine görünür bırak.
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = Yanıt tamamlandıktan sonra tüm ilerleme güncellemelerini ve araç çağrılarını gösterin.
 settings-search-entry-appearance-layout-media-in-replies-label = Yanıtlardaki medya
 settings-search-entry-appearance-layout-media-in-replies-description = Bir yanıtın andığı resim ve videoları tek bir kompakt satırda ya da her birini sohbet genişliğinde göster.
 settings-reply-media-size-compact = Kompakt
@@ -2328,6 +2417,8 @@ settings-search-entry-notifications-delivery-persistent-alerts-label = Sürekli 
 settings-search-entry-notifications-delivery-persistent-alerts-description = Bildirimleri ekranda tutmak için macOS ayarlarında Uyarılar olarak uyarı stili ayarlayın.
 settings-search-entry-notifications-delivery-break-through-focus-label = Odak Kırılması
 settings-search-entry-notifications-delivery-break-through-focus-description = Odak modu aktifken bile bildirimler iletin.
+settings-search-entry-notifications-delivery-dock-badge-label = Dock rozeti
+settings-search-entry-notifications-delivery-dock-badge-description = Sizi bekleyen sohbetlerin sayısını Dock simgesinde gösterin: açmadığınız tamamlanmış turlar, onaylar ve sorular.
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = Sekmedeki sıradaki öğeleri temizleme
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = Açıkken, kuyruktan bir öğe seçildiğinde okunduğunu işaretler ve sekmesine gitmek onu kaldırır.
 settings-search-entry-notifications-delivery-next-queue-item-label = Sonraki kuyruk öğesi
@@ -2571,7 +2662,7 @@ settings-keybinding-action-new-tab = Yeni Sekme
 settings-keybinding-action-new-tab-in = Yeni Sekme Girişi
 settings-keybinding-action-choose-open-app = Açık Uygulamayı Seç
 settings-keybinding-action-custom-commands = Özel Komutlar
-settings-keybinding-action-notifications-show-queue = Kuyruk / Çalışma Masası: Göster veya Odakla
+settings-keybinding-action-notifications-show-queue = Kuyruğa veya Çalışma Masasına Odaklan
 settings-keybinding-action-notifications-jump-latest = Kuyruk / Çalışma Masası: En Yeniye Atla
 settings-keybinding-action-notifications-add-chat = Kuyruk: Mevcut Sohbeti Okunmamış Olarak Ekle
 settings-keybinding-action-notifications-toggle-unread = Kuyruk: Seçilinin Okunmamış Durumunu Değiştir
@@ -2586,7 +2677,7 @@ settings-keybinding-action-notifications-go-to-source = Kuyruk: Seçili Sohbeti 
 settings-keybinding-action-notifications-dismiss = Kuyruk: Seçiliyi Kapat
 settings-keybinding-action-notifications-remind = Kuyruk: Bana Hatırlat
 settings-keybinding-action-notifications-remove-current-chat = Kuyruk: Mevcut Sohbeti Kaldır
-settings-keybinding-action-toggle-workbench = Çalışma Masası: Kenar Çubuğunu Aç/Kapat
+settings-keybinding-action-toggle-workbench = Çalışma Masasını Aç/Kapat
 settings-keybinding-action-focus-workbench = Çalışma Masası: Odaklan
 settings-keybinding-action-focus-workbench-next = Çalışma Masası: Sonraki Etkin Öğeye Odaklan
 settings-keybinding-action-submit-and-focus-workbench = Çalışma Masası: Gönder ve İlerle / Kal
@@ -2684,6 +2775,7 @@ chat-add-menu-paste-as-secret = Gizli bilgi olarak yapıştır
 chat-change-profile = Profili değiştir
 chat-copy-command = Kopyalama komutu
 chat-copy-output = Kopya çıktısı
+chat-copy-message = Mesajı kopyala
 chat-copy-output-modifier-hint = Çıkışı kopyala (komut için değiştiriciyi basılı tut)
 subagent-transcript-unavailable-provider = Bu sağlayıcı için transkript henüz mevcut değil
 plan-step-count = { $completed }/{ $total } adımları
@@ -2694,12 +2786,13 @@ reasoning-effort-high = Yüksek
 reasoning-effort-extra-high = Ekstra Yüksek
 reasoning-effort-max = Max
 reasoning-effort-ultra = Ultra
+reasoning-effort-persistent = Sürekli
 reasoning-effort-tooltip = Gerekçe oluşturma çabası: { $effort }
 sidebar-delete-without-confirmation = Onay olmadan sil
 sidebar-delete-worktree = Çalışma ağacını sil
 sidebar-toggle-both-panels = Her iki paneli de kapatın
 sidebar-toggle-left-panel = Sol paneli aç
-sidebar-toggle-right-panel = Sağ paneli aç
+sidebar-toggle-right-panel = Araç panelini aç/kapat
 sidebar-new-worktree-from = Yeni çalışma ağacı
 sidebar-new-worktree = Yeni çalışma ağacı
 sidebar-copy-review-request-url = Anlaşıldı { $kind } URL
@@ -2747,34 +2840,68 @@ diff-view-mode-stacked = Stacked
 diff-view-mode-split = Bölünme
 changes-repository-root = { $repository } (kök)
 changes-open-in-app = Uygulamada aç
-changes-unstage-changes = Sahne dışı değişiklikler
-changes-stage-changes = Sahne değişiklikleri
+changes-unstage-changes = Değişiklikleri hazırlıktan çıkar
+changes-stage-changes = Değişiklikleri hazırla
 changes-discard-changes = Atma değişiklikleri
 changes-show-flat-list = Göster düz listesi
 changes-show-tree-view = Ağaç görünümünü göster
 changes-open-review-in-split-view = Bölünmüş görünümde inceleme aç
 review-previous-comment = Önceki yorum
 review-next-comment = Sonraki yorum
-changes-unstage-all = Hepsini sahneye çıkar
-changes-stage-all = Sahne tamamı
+changes-unstage-all = Tümünü hazırlıktan çıkar
+changes-stage-all = Tümünü hazırla
 changes-discard-all = Hepsini atma
 file-menu-open-folder = Aç klasör...
 file-menu-open-file = Dosyayı aç...
 file-menu-copy-path-count = Kopyalama yolu ({ $count })
 file-menu-move-items-to-trash = Çöpe Geçiş ({ $count })
+git-action-in-new-tab = { $action } (yeni sekmede)
 git-run-action-in-new-tab = Yeni sekmede eylemi çalıştır
 git-run-action = Koşu aksiyonu
 right-panel-new-terminal = Yeni terminal
+terminal-menu-hide = Terminali gizle
+terminal-menu-show = Terminali göster
+terminal-position = Terminal konumu
+terminal-position-stacked = Üst üste
+terminal-position-side = Yan yana
+terminal-position-bottom = Altta
+terminal-position-floating = Kenar çubuğu kapalıyken yüzer.
 setup-stop-script = Stop setup script
+run-app-simulators = { $count } cihaz
 run-stop-script = Stop çalıştır scripti
 run-rerun-workspace = Çalışma alanını yeniden çalıştır
 workspace-close-tab = Kapatma sekmesi
+workspace-delete-conversation = Konuşmayı sil…
+conversation-delete-confirm-title = Konuşma silinsin mi?
+conversation-delete-confirm-body = Bu işlem, sohbeti ve eklerini super.engineering’den kalıcı olarak kaldırır. Geri alınamaz.
+conversation-delete-untitled = Başlıksız konuşma
+conversation-delete-loss-running-agent = Bu sohbette şu anda bir ajan çalışıyor ve durdurulacak.
+conversation-delete-loss-open-tab = Bu sohbet şu anda açık ve sekmesi kapatılacak.
+conversation-delete-loss-reminders =
+    { $count ->
+        [one] Bu sohbette etkin bir hatırlatıcı var ve iptal edilecek.
+       *[other] Bu sohbette { $count } etkin hatırlatıcı var ve iptal edilecek.
+    }
+conversation-delete-loss-bookmarks =
+    { $count ->
+        [one] Yer işareti eklenmiş 1 mesaj da silinecek.
+       *[other] Yer işareti eklenmiş { $count } mesaj da silinecek.
+    }
+conversation-delete-loss-subagents =
+    { $count ->
+        [one] 1 alt ajan sohbeti de silinecek.
+       *[other] { $count } alt ajan sohbeti de silinecek.
+    }
+conversation-deleted-toast-title = Konuşma silindi
+conversation-deleted-toast-body = super.engineering geçmişinden kaldırıldı.
 workspace-expand-tab-rail = Sekme çubuğunu genişlet
 workspace-collapse-tab-rail = Sekme çubuğunu daralt
 workspace-launched-agents-header = Başlatılan ajanlar
 workspace-launched-by = { $tab_title } tarafından başlatıldı
 workspace-automation-run = { $automation } tarafından çalıştırıldı
 workspace-open-launched-tab = Sekme olarak aç
+workspace-make-independent = Bağımsız yap
+workspace-hand-back-to-parent = Üst sohbete geri ver
 notification-launched-agent-title = { $title } · { $parent } kaynaklı
 launched-agents-summary = { $state ->
     [permission] { $count } başlatılan ajan · yanıt bekliyor
@@ -2808,8 +2935,8 @@ theme-direction = Yön
 theme-auto = Otomatik
 theme-eyedropper-tooltip = Ekranınızın herhangi bir yerinden renk seçin.
 theme-hex = Hex
-theme-hex-adjusted = Metin okunaklı kalsın diye ayarlandı
-theme-hex-invalid = Geçerli bir hex rengi değil
+theme-hex-adjusted = Okunabilirlik için ayarlandı · { $hex }
+theme-hex-invalid = 3 veya 6 haneli bir hex renk kodu girin
 theme-adjust = Ayarla
 theme-advanced = Gelişmiş
 theme-slider-reset-hint = Sıfırlamak için bir kaydırıcıya çift tıklayın.
@@ -2817,6 +2944,11 @@ theme-adjust-summary-background = Renk %{ $color }   Cam %{ $glass }
 theme-adjust-summary-prominence = Önemi %{ $prominence }
 theme-brightness-sidebar-note = Yukarıdaki renkle belirlenir
 theme-chip-current = Geçerli
+theme-chip-silver-and-slate = Gümüş ve Arduvaz
+theme-chip-smoke = Duman
+theme-chip-moonlight = Ay Işığı
+theme-chip-obsidian = Obsidyen
+theme-chip-mist-and-amber = Sis ve Kehribar
 theme-chip-pick = Seç
 theme-chip-workspace-tooltip = { $name } çalışma alanınızdan
 theme-chip-glade = Açıklık
@@ -2930,6 +3062,15 @@ time-years-compact = { $count } yıl
 git-action-checks = Çekler
 git-action-commit-and-push = Commit et ve push
 git-action-commit = Commit
+git-force-with-lease = Force push (with lease)
+git-force-confirm = origin/{ $branch } yerel dalınızla değiştirilsin mi? Uzak dal artık { $lease } konumunda değilse push başarısız olur.
+git-clean-worktree-required = Rebase veya birleştirme öncesinde yerel değişiklikleri commit edin ya da atın.
+git-merge-into-current = Geçerli dala birleştir…
+git-merge-confirm = { $target }, { $branch } dalına birleştirilsin mi?
+git-rebase = Rebase
+git-rebase-onto = Şunun üzerine rebase et…
+git-rebase-confirm = { $branch }, { $target } üzerine rebase edilsin mi? Bu işlem yerel geçmişi yeniden yazar.
+git-operation-complete = Tamamlandı: { $action }
 git-action-push = İtmek
 git-action-pull-and-push = Çek ve gönder
 git-action-pull = Çek
@@ -2966,8 +3107,6 @@ git-action-marking-ready = İşaretleme hazır
 git-action-merging = Birleşme
 git-action-deleting = Silme
 git-action-preparing-review-request = Hazırlanma { $kind }
-git-issue-closes-on-merge = { $kind } oluşturmak, birleştirildiğinde bunu kapatır
-git-issue-checking-status = Durum denetleniyor
 git-issue-status-unavailable = Durumu denetlenemedi
 git-issue-status-connect-linear = Durumunu görmek için Linear'ı bağlayın
 git-issue-assignee-you = Siz
@@ -3054,7 +3193,9 @@ sidebar-collapse-all-projects = Tüm projeleri daralt
 sidebar-expand-all-projects = Tüm projeleri genişlet
 file-menu-open-in-terminal = Terminalde Açık
 shared-context-edit-projects = Projeleri düzenle...
-history-load-backfill = Yükleme / Doldurma Geçmişi
+history-load-backfill = Sağlayıcı geçmişini içe aktar
+history-current-worktree = Geçerli çalışma ağacı
+settings-history-import-confirm = İçe aktar
 workspace-separate-tab-from-split = Sekmeyi Split'ten Ayır
 workspace-rename-tab = Yeniden Adlandırma Sekmesi
 workspace-copy-full-transcript = Tam metnini kopyalayın
@@ -3062,6 +3203,9 @@ workspace-open-current-tab-split = Mevcut sekmede aç
 workspace-open-new-view = Yeni Görünüm'de Aç
 workspace-separate-all-tabs = Tüm sekmeleri ayır
 workspace-tab-layout = Sekme düzeni
+workspace-label-move-to-tabs = Sekme çubuğuna taşı
+workspace-label-automatic = Otomatik göster
+workspace-label-hide = Etiketi gizle
 workspace-reset-layout-default = Varsayılan rejime sıfırlama
 palette-command-new-worktree = Yeni çalışma ağacı
 palette-command-add-project = Proje ekle
@@ -3157,6 +3301,15 @@ settings-storage-status-compacted-refreshing = Sıkıştırma bitti. Tazeleyici 
 settings-storage-status-trimmed-snapshots = Kesilmiş { $count } konuşma(lar)dan anlık görüntüleri geri kazandırdım, sıkıştırmadan önce yaklaşık { $size } serbest bıraktı.
 settings-storage-status-optimized = Optimizasyon tamamlandı: { $assets } varlık sıkıştırıldı, { $orphans } sahipsiz öğe ve { $commands } eski komut kaldırıldı; sıkıştırmadan önce yaklaşık { $size } yer açıldı. Disk alanını geri kazanmak için Kompakt'a tıklayın.
 settings-storage-status-pruned-empty = Kesilmiş { $count } miras boş sohbet(ler).
+settings-storage-deleted-worktrees-policy-label = Bir çalışma ağacı silindiğinde
+settings-storage-clear-action = Temizle…
+settings-storage-clear-menu-action = Temizle
+settings-storage-filter-all = Tüm çalışma ağaçları
+settings-storage-clearing-action = Temizleniyor…
+settings-storage-tidy-label = Depolamayı düzenle
+settings-storage-tidying-action = Düzenleniyor…
+settings-storage-missing-folders-label = Eksik klasörler
+settings-storage-other-folders-label = Diğer klasörler
 settings-storage-database-initializing = Veritabanı hâlâ başlatılıyor.
 settings-storage-database-unavailable = Veritabanı erişilemez.
 settings-diagnostics-helper-cleaning = Yardımcıları Codex temizlemek...
@@ -3398,7 +3551,6 @@ hover-card-no-review-request =
         [gitlab] Birleştirme talebi yok
        *[other] Pull request yok
     }
-hover-card-checks-running = Kontroller çalışıyor, { $total } kontrolden { $passed } tanesi geçti
 hover-card-more-running = { $count } tane daha çalışıyor
 hover-card-stopping = Durduruluyor
 hover-card-main-checkout = Ana çalışma kopyası
@@ -3706,6 +3858,8 @@ terminal-selection-no-destination = Seçimi göndermek için bir sohbet sekmesi 
 terminal-selection-too-large = Sohbete göndermek için daha az terminal çıktısı seçin
 terminal-selection-send-to-chat = Sohbete gönder
 terminal-selection-new-chat = Yeni sohbet
+simulator-consent-title = Ajanların “{ $workspace_name }” içindeki Simulator’ı kontrol etmesine izin verilsin mi?
+simulator-consent-description = { $asked_by }, bu çalışma alanında se simulator { $spelling } çalıştırmak istedi. İzin vermek, bu çalışma alanındaki tüm ajanlara — yalnızca bu komut için değil, bu ve gelecekteki tüm Simulator act komutları için — Simulator cihazlarında dokunma, yazma, döndürme, cihazlara bağlanma, bağlantıyı kesme veya cihazları kapatma konusunda kalıcı izin verir. Salt okunur komutlar onay gerektirmez. Bu izin çalışma alanı için geçerli kalır ve istediğiniz zaman Ayarlar’dan iptal edilebilir.
 browser-consent-title = Ajanların “{ $workspace_name }” içindeki tarayıcıyı kontrol etmesine izin verilsin mi?
 browser-consent-asked-by-agent = Bir ajan
 browser-consent-asked-by-worktree = “{ $caller_label }” içinde çalışan bir ajan
@@ -3826,6 +3980,12 @@ settings-mobile-host-name-placeholder = Bu Mac'in adı
 settings-mobile-rename-action = Yeniden adlandır
 settings-mobile-save-name-action = Kaydet
 settings-mobile-device-name-placeholder = Telefonun adını kullan
+settings-mobile-copy-install-link = Yükleme bağlantısını kopyala
+settings-mobile-pair-another = Başka bir telefon eşleştir
+settings-mobile-status-unreachable = Erişilemiyor
+settings-mobile-check-again = Yeniden denetle
+settings-mobile-new-code = Yeni kod
+settings-mobile-local-and-remote = Yerel ve uzak
 settings-mobile-testflight-label = Mobil uygulamayı edin
 settings-mobile-testflight-description = Eşleştirmeden önce TestFlight sürümünü yüklemek için iPhone kameranızla tarayın.
 settings-mobile-local-network-label = Yerel ağ
@@ -3872,6 +4032,18 @@ settings-mobile-device-detail = { $status } · Eşleştirme: { $paired } · Son 
 settings-mobile-revoke-action = Yetkiyi kaldır
 settings-mobile-revoking-action = Yetki kaldırılıyor…
 settings-mobile-confirm-revoke-action = Yetkiyi kaldırmayı onayla
+settings-mobile-status-connected = Bağlı
+settings-mobile-status-connecting = Bağlanıyor…
+settings-mobile-remote-access-label = Uzaktan erişim
+settings-mobile-remote-access-status-on = Açık
+settings-mobile-remote-access-status-waiting = Bekliyor
+settings-mobile-remote-access-detail-turning-on = Açılıyor…
+settings-mobile-remote-access-detail-connecting = Aktarma sunucusuna bağlanıyor…
+settings-mobile-remote-access-detail-update = Bu sürüm uzaktan erişim için çok eski. super.engineering’i güncelleyin.
+settings-mobile-remote-access-detail-custom-connected = { $address } adresindeki aktarma sunucunuza bağlı.
+settings-mobile-remote-access-detail-custom-connecting = { $address } adresindeki aktarma sunucunuza bağlanıyor…
+settings-mobile-remote-access-reset-action = Sıfırla…
+settings-mobile-remote-access-resetting = Sıfırlanıyor…
 settings-project-icon-paste-clipboard = Panodan resim yapıştır
 settings-project-icon-paste-empty = Panoda resim yok
 settings-workspace-automation-section = Tarayıcı otomasyonu
@@ -3961,6 +4133,7 @@ settings-experimental-automations-description = Zamanlanmış ve olay tabanlı o
 settings-experimental-extensions-label = Uzantılar
 settings-experimental-extensions-description = Ajanınızla görünümler oluşturun ve bunları sekme, bölme ve iletişim kutusu olarak açın. Erken önizleme, henüz tam test edilmedi. Yeniden başlatmadan sonra uygulanır.
 settings-experimental-extensions-restart = Bu değişikliği uygulamak için super.engineering'i yeniden başlatın.
+settings-experimental-ios-simulator-label = iOS Simulator
 settings-experimental-notes-label = Notlar
 settings-experimental-notes-description = Obsidian’da da açabileceğiniz Markdown dosyaları olarak saklanan, bağlantılı sayfalara sahip bir günlük.
 settings-experimental-chat-artifacts-label = Sohbet yapıtları
@@ -4011,7 +4184,6 @@ conversation-cost-current-worktree = Geçerli çalışma ağacı
 settings-conversation-cost-scope-all-open = Tüm açık pencereler
 settings-conversation-cost-scope-lifetime = Tüm geçmiş
 conversation-cost-title = Konuşma maliyeti
-conversation-cost-tooltip = { $scope } maliyeti
 conversation-cost-last-seven-days = Son 7 gün
 conversation-cost-last-thirty-days = Son 30 gün
 conversation-cost-last-ninety-days = Son 90 gün
@@ -4068,10 +4240,8 @@ settings-account-reauthenticate = Yeniden kimlik doğrula
 settings-account-description = Mevcut CLI oturumunuzu kullanın veya aboneliğinizle oturum açmak için hesap ekleyin. API anahtarları ve özel profiller de desteklenir.
 settings-account-routing = Profillerin kullanıldığı yerler
 settings-account-routing-description = Yönlendirme'de Genel, Çalışma alanı veya Proje'yi seçin; ardından Oturum varsayılanı veya eylemler için profil seçin. Yönlendirme'de seçilen profil, burada ayarlanan genel varsayılanı geçersiz kılar.
-settings-account-loading = Hesap okunuyor…
 settings-account-email-unavailable = Hesap e-postası kullanılamıyor
 settings-account-api-key-label = API anahtarı · ayrıca faturalandırılır
-settings-account-no-saved-login = Kayıtlı hesap kimliği yok
 settings-account-signing-in = Tarayıcınızda oturum açmayı tamamlayın…
 settings-account-api-key-placeholder = { $provider } API anahtarınızı yapıştırın
 settings-account-api-key-description = Kendi { $provider } API anahtarınızla profil oluşturun. API kullanımı abonelikten ayrı faturalandırılır. Anahtar yerel saklanır; kaydetmek çalıştığını doğrulamaz.
@@ -4085,7 +4255,7 @@ settings-account-cancelled = Oturum açma iptal edildi.
 settings-account-identity-unavailable = Oturum açma tamamlandı, ancak kayıtlı hesap okunamadı. Yeniden deneyin veya mevcut bir profili kullanın.
 settings-account-invalid-key = Satır sonu içermeyen, boş olmayan bir API anahtarı girin.
 settings-section-mobile-access = Mobil erişim
-settings-section-connection-status = Bağlantı durumu
+settings-section-connection-status = Bağlantılar
 settings-section-pairing = Eşleştirme
 settings-ai-default-routes = Varsayılan yollar
 settings-ai-default-routes-description = Aşağıda bir yolu özelleştirmediğiniz sürece eylemler bu sağlayıcı ve model seçimlerini devralır.
@@ -4105,12 +4275,13 @@ settings-ai-predictions-label = Tahminler
 settings-ai-predictions-description = Siz yazmadan önce yazılmış bir sonraki mesajınız: yanıttan, bu çalışma ağacının ihtiyaçlarından veya modelinizden. Kabul etmek için Tab'a, göndermek için Enter'a basın.
 settings-ai-free-predictions-label = Bu çalışma ağacından tahmin et
 settings-ai-free-predictions-description = Siz yazarken değişen dosyaları, sohbetleri, betikleri, çalışma ağaçlarını, PR'ları ve terminalleri tamamlar. Yanıtın önerdiği sonraki adımı, başarısız bir kontrolü veya yeni inceleme yorumlarını önerir. Token harcamaz.
-settings-ai-model-predictions-label = Emin olunamadığında modelinize sorun
-settings-ai-model-predictions-description = Yanıt ve çalışma ağacı bir şey önermediğinde Claude veya Codex, sohbetten bir sonraki mesajınızı tahmin eder. Planınızdan biraz kullanır, siz yazarken asla çalışmaz ve planınızın sınırına yaklaşınca duraklar.
+settings-ai-model-predictions-label = Kendi modelinizle tahmin edin
+settings-ai-model-predictions-description = Claude ve Codex, sonraki mesajları önermek için planınızı kullanır. Önbelleğe alınan girdi dahil, günlük 100 istek ve tahmini 2 milyon token’lık ortak bir bütçeleri vardır. Bütçe her gün UTC gece yarısında sıfırlanır.
 settings-ai-prediction-spend-asked = İstenen
 settings-ai-prediction-spend-accepted = Kabul edilen
 settings-ai-prediction-spend-tokens = Token
 settings-ai-prediction-spend-cost = Maliyet
+settings-ai-prediction-useful = { $count } tanesi az düzenlemeyle veya düzenlenmeden gönderildi · Gönderim başına ortalama maliyet { $cost }
 settings-ai-prediction-spend-note = Son 7 gün, API fiyatlarıyla. ≈ Claude tahmin tokenlarını bildirmez, bu yüzden rakamları tahminidir.
 settings-ai-provider-fx-description = fx sohbet ve terminal desteğini etkinleştirin (fx CLI `fx` kurulu olmalıdır).
 workspace-fx-remote-history-unsupported = FX uzak terminalleri henüz oturum geçmişini veya sürdürmeyi desteklemiyor.
@@ -4178,6 +4349,8 @@ chat-notice-level-error = Hata
 chat-notice-jobs-finished = { $count } arka plan işi tamamlandı
 chat-send-failed = Bu sohbete gönderilemiyor. Yeniden göndermeyi deneyin.
 chat-send-failed-draft-restored = Bu sohbete gönderilemiyor. İletiniz hâlâ yazma alanında.
+chat-memory-attached = Bellek eklendi
+chat-memory-count = Bellek { $count }
 chat-open-in-new-tab = Yeni sekmede aç
 chat-open-in-split-tab = Bölünmüş sekmede aç
 chat-open-in-split-view = Bölünmüş görünümde aç
@@ -4197,6 +4370,13 @@ notification-codex-thread-archive-done = { $count ->
     [one] Silinen çalışma ağaçlarından { $count } Codex konuşması arşivlendi
    *[other] Silinen çalışma ağaçlarından { $count } Codex konuşması arşivlendi
 }
+notification-codex-super-engineering-thread-archive-started = super.engineering’e ait Codex konuşmaları arşivleniyor…
+notification-codex-super-engineering-thread-archive-done =
+    { $count ->
+        [one] { $count } Codex konuşması arşivlendi
+       *[other] { $count } Codex konuşması arşivlendi
+    }
+notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. super.engineering’in oluşturduğu sohbetleri tanıyabilmesi için Codex’i güncelleyin
 notification-codex-thread-archive-failed = Bazı Codex konuşmaları arşivlenemedi
 notification-installing-update = Güncelleme yükleniyor. Tamamlandığında uygulama yeniden başlayacak.
 notification-update-installed = Güncelleme yüklendi. Yeniden başlatılıyor
@@ -4251,6 +4431,7 @@ reasoning-effort-high-short = Yüksek
 reasoning-effort-extra-high-short = Çok yüksek
 reasoning-effort-max-short = Max
 reasoning-effort-ultra-short = Ultra
+reasoning-effort-persistent-short = Sür.
 theme-restore-builtin-default = Yerleşik temayı geri yükle
 theme-share-copied = Kopyalandı
 theme-share-pasted = Yapıştırıldı
@@ -4405,8 +4586,8 @@ project-search-all-projects = Tüm projelerde ara
 project-search-hand-off-hint = Tüm projeler
 project-search-section-worktrees = Çalışma ağaçları
 project-search-section-filter-hint = Bir bölüm, running, open veya #numara deneyin
-history-empty-title = Kapatılan her sohbet bir tık uzağınızda
-history-empty-hint = Bu çalışma ağacında kapattığınız sohbetler burada görünür; kaldığınız yerden devam edebilirsiniz.
+history-empty-title = Bu çalışma ağacında kapatılmış sohbet yok
+history-empty-hint = Burada kapattığınız sohbetler Geçmiş’te görünür. Terminalde başlattığınız konuşmaları da içe aktarabilirsiniz.
 history-empty-filtered-title = Henüz { $agent } sohbeti yok
 history-show-all-agents = Tüm ajanları göster
 settings-keybinding-action-toggle-bookmarks = Yer işaretlerini aç/kapat
@@ -4535,6 +4716,7 @@ palette-action-open-tab = Sekmeyi aç
 palette-action-preview = Önizleme
 palette-action-close-tab = Sekmeyi kapat
 palette-action-open-conversation = Görüşmeyi aç
+palette-action-delete-conversation = Konuşmayı sil…
 palette-action-open-in = Şununla aç…
 palette-action-show-ignored = Yok sayılan dosyaları göster
 palette-action-run-command = Komutu çalıştır
@@ -4920,6 +5102,7 @@ changes-row-no-longer-executable = artık yürütülebilir değil
 changes-row-now-symlink = artık sembolik bağlantı
 changes-row-now-file = artık dosya
 changes-row-now-submodule = artık alt modül
+changes-row-partial = kısmen
 changes-row-staged = hazırlandı
 changes-row-conflict = çakışma
 changes-row-lockfile = kilit dosyası, { $counts }
@@ -5093,6 +5276,21 @@ right-sidebar-turn-open-chat = Sohbeti bu turda aç
 right-sidebar-other-changes = Diğer değişiklikler
 right-sidebar-probable-caption = Muhtemelen bu turdan
 resources-title = Kaynaklar
+resources-processes = İşlemler
+resources-process-search = İşlem, :port, PID, ajan veya çalışma ağacına göre ara
+resources-process-worktrees = Çalışma ağaçlarınız
+resources-process-app = Uygulama ve ajanlar
+resources-process-machine-ports = Bu Mac’teki diğer portlar
+resources-process-machine = Bu Mac’teki diğer işlemler
+resources-process-no-tab = Açık sekme yok
+resources-process-open-port = Tarayıcı sekmesinde aç
+resources-process-stop-run = Çalıştırmayı durdur
+resources-process-stop-leftover = { $tree } içinde, açık bir sekmeden değil
+resources-process-stopping = Durduruluyor…
+resources-process-still-running = Durdurma isteğinden sonra hâlâ çalışan bir işlem var. İşini bitiriyor veya isteği yok sayıyor olabilir.
+resources-process-failed = Bu işlem durdurulamadı. Sonlanmış veya değişmiş olabilir.
+resources-process-ports-unavailable = Dinlenen portlar alınamıyor.
+resources-process-no-results = Eşleşen işlem yok.
 resources-search = Kaynak veya proje ara
 resources-search-tooltip = Ara
 resources-remote = Uzak
@@ -5110,6 +5308,11 @@ resources-freed = { $memory } boşaltıldı
 resources-sleep = Uyut
 resources-sleep-tooltip = Süreçlerini serbest bırakır. Açtığınızda geçmişiyle birlikte uyanır.
 resources-wake = Uyandır
+resources-simulator-keep-awake = Uyanık tut
+resources-simulator-allow-sleep = Uyumasına izin ver
+resources-simulator-idle-tooltip = Otomatik uyku, cihazı 15 dakika gizli kaldıktan sonra, bellek sıkışıksa 5 dakika sonra kapatır. Bu ayar, cihazı kullanan tüm sekmeler için geçerlidir.
+resources-simulator-sleep-confirm = { $name } kapatılsın mı?
+resources-simulator-sleep-consequence = Tüm sekmelerdeki uygulamaları ve hata ayıklamayı sonlandırır. Başlatmak için yeniden açın.
 resources-stop = Durdur
 resources-stop-confirm = { $name } durdurulsun mu?
 resources-stop-consequence = Devam eden iş kesintiye uğrayacak.
@@ -5191,6 +5394,8 @@ resources-info-agents-hint = Her sohbetin ajanı ve çalıştırdığı araçlar
 resources-info-browser = Tarayıcı sekmeleri
 resources-info-browser-hint = Her sayfa kendi sürecinde çalışır
 resources-info-terminals-hint = Kabuklar, çalıştırma betikleri ve bunların başlattıkları
+resources-info-simulators = iOS Simulator
+resources-info-simulators-hint = Bağlı cihazları Tümü bölümünde, ait oldukları çalışma ağacının altında bulun
 resources-info-extensions-hint = Uygulama içi uzantılar, çalışma zamanları, web sayfaları ve çalıştırdıkları komutlar
 resources-info-remote = Uzak çalışma ağaçları henüz ölçülmüyor.
 resources-pressure-warning = Mac’in belleği sıkışık. super.engineering { $ram } belleğin { $used } kadarını kullanıyor.
@@ -5323,6 +5528,14 @@ extension-open = Aç
 extension-open-split = Bölünmüş görünümde aç
 extension-open-sidebar = Kenar çubuğunda aç
 sidebar-extension-close = Kapat
+tool-add-extension-page = Uzantı sayfaları
+tool-terminal-hide-hint = gizle
+tools-hide-tools-and-icons = Araçları ve simgeleri gizle
+tools-keep-tool-icons-shown = Kapalıyken araç simgelerini göster
+tools-hide-panel = Araçları gizle
+tools-show-panel = Araçları göster
+tools-collapse-to-toolbar = Araç çubuğuna daralt
+tools-hide-toolbar = Araç çubuğunu gizle
 sidebar-extension-header = Kenar çubuğunda tut
 sidebar-extension-scope-worktree = Yalnızca bu çalışma ağacı
 sidebar-extension-pin = Kenar çubuğuna sabitle
@@ -5469,10 +5682,15 @@ settings-mcp-quieted-servers-caption = Bu sunucular çalışmıyorken sohbette a
 
 review-delete-thread-confirm = Bu konu ve başkalarının yanıtları da dahil olmak üzere tüm yanıtlar silinsin mi?
 notes-toggle = Notlar
+automations-page-title = Otomasyonlar
+automations-run-now = Şimdi çalıştır
 settings-keybinding-action-toggle-notes = Notları Aç/Kapat
 settings-keybinding-action-open-worktree-note = Çalışma Ağacı Notunu Aç
 settings-keybinding-action-reveal-notes-vault = Not Kasasını Finder’da Göster
+settings-keybinding-action-notes-focus-search = Notlar: Notlarda Ara
+settings-keybinding-action-notes-show-todos = Notlar: Yapılacakları Göster
 notes-today = Bugün
+notes-calendar = Takvim
 notes-timeline = Zaman çizelgesi
 notes-pages = Sayfalar
 notes-filter-placeholder = Notlarda ara
@@ -5498,7 +5716,7 @@ notes-conflict-reveal = Göster
 notes-save-failed = Bu not kaydedilemedi: { $reason }
 notes-scan-failed = Not kasası açılamadı: { $reason }
 notes-invalid-title = “{ $title }” bir sayfa adı olamaz.
-notes-worktree-note-title = Çalışma ağacı notu
+notes-worktree-note-title = Özellik notu
 notes-tab-title = Not
 notes-project = Proje
 notes-project-add = Bir projeye ekle
@@ -5577,7 +5795,6 @@ notes-hooks-edit = Düzenle
 notes-hooks-run = Çalıştır
 notes-hooks-test-run = Bugün üzerinde dene
 notes-hooks-save = Hook'u kaydet
-notes-worktree-note-primary = Birincil çalışma ağacının notu yok. Notunu açmak için bir özellik çalışma ağacı seçin.
 notes-new-page = Yeni sayfa
 notes-untitled = Başlıksız
 notes-rename-taken = “{ $title }” adlı bir sayfa zaten var.
@@ -5604,6 +5821,11 @@ notes-copy-link = Bağlantıyı Kopyala
 notes-reveal-page = Finder’da Göster
 notes-page-actions = Sayfa eylemleri
 notes-todos = Yapılacaklar
+notes-todos-new = Yeni yapılacak
+notes-todos-open-note = Notu aç
+notes-todos-choose-note = Not seç
+notes-todos-progress = { $open } açık · { $done } tamamlandı
+notes-todos-capture = Ne yapılması gerekiyor?
 notes-todos-filter-placeholder = Yapılacakları filtrele
 notes-todos-scope-all = Tümü
 notes-todos-scope-daily = Günlük
@@ -5611,11 +5833,84 @@ notes-todos-scope-features = Özellikler
 notes-todos-scope-pages = Sayfalar
 notes-todos-by-note = Nota göre
 notes-todos-by-date = Tarihe göre
+notes-todos-collapse-all = Tümünü daralt
+notes-todos-expand-all = Tümünü genişlet
 notes-todos-earlier = Daha önce
 notes-todos-completed = Tamamlananlar
 notes-todos-empty = Yapılacak eklemek için herhangi bir nota + yazın. Kontrol listeleri (- [ ]) kendi notlarında kalır.
 notes-todos-no-matches = Eşleşen yapılacak yok.
 notes-todos-all-done = Her şey tamam.
+notes-memory = Bellek
+notes-memory-filter-placeholder = Bellekte ara
+notes-memory-feature-note = Özellik notu
+notes-memory-project = Proje · { $repo }
+notes-memory-projects = Projeler
+notes-memory-profile = Profil
+notes-memory-superseded = yerine yenisi geçti
+notes-memory-archived = arşivlendi
+notes-memory-last-capture = Son devir notu · { $provider } · { $time }
+notes-memory-no-capture = Bu çalışma kopyasında henüz devir notu yok
+notes-memory-last-note = Özellik notu güncellendi · { $time }
+notes-memory-older-note = Son devir notu, özellik notundan daha yeni
+notes-memory-no-note = Dizine eklenmiş özellik notu yok
+notes-memory-empty = Kaydedilen notlar burada görünür. Oturum devir notları ayrı kaydedilir.
+notes-memory-no-matches = Bellekte eşleşme yok.
+notes-memory-strip-packet = Oturum başında { $size } KB
+notes-memory-strip-packet-title = Buradaki yeni bir oturuma aktarılanlar
+notes-memory-strip-copy = Kopyala
+notes-memory-strip-omitted = yer olmadığı için atlandı
+notes-memory-update = Özellik belleğini güncelle
+notes-memory-update-queued = Claude, çalışma ağacı boştayken güncelleme olup olmadığına bakacak.
+notes-memory-promote = Özellik belleğini projeye aktar
+notes-memory-reviewed = İncelendi olarak işaretle
+notes-memory-review-open = Önce bir proje veya çalışma alanı notu açın.
+notes-memory-review-error = Bu not incelendi olarak işaretlenemedi.
+notes-memory-promote-queued = Claude, özellik notunda kalıcı proje bilgisi arayacak.
+notes-memory-actions = Bellek eylemleri
+notes-memory-sent = { $provider } için eklendi · { $time }
+notes-memory-no-inclusion = Henüz kayıtlı oturum yok
+notes-memory-remember = Bunu hatırla…
+notes-memory-context = Ajan bağlamını göster
+notes-memory-search = Bellekte ara
+notes-memory-remember-detail = Bir not yazın ve kapsamını seçin
+notes-memory-open-detail = Bu özelliğin notunu görüntüleyin veya düzenleyin
+notes-memory-update-detail = Claude’dan özellik notunu son çalışmalara göre güncellemesini isteyin
+notes-memory-promote-detail = Claude’dan bu özellikteki kalıcı kararları ve kuralları kaydetmesini isteyin
+notes-memory-reviewed-detail = Açık proje veya çalışma alanı notunu incelendi olarak işaretleyin
+notes-memory-context-detail = Bu sohbete gönderilen belleği görün
+notes-memory-search-detail = Notları metne veya dosya yoluna göre bulun
+notes-memory-title = Not başlığı
+notes-memory-feature-scope = Bu özellik
+notes-memory-project-scope = Bu proje
+notes-memory-workspace-scope = Bu çalışma alanı
+notes-memory-profile-scope = Profilim
+notes-memory-feature-hint = Hedefi, önemli kararları, kısıtlamaları veya sonraki adımları yazın. Yeni oturumlar bu notun başını görür.
+notes-memory-workspace-hint = Bu çalışma alanındaki tüm projeler ve çalışma ağaçları için yönergeler kaydedin.
+notes-memory-project-hint = Bu proje için yeniden kullanılabilir yönergeleri kişisel kasanıza kaydedin.
+notes-memory-profile-hint = Tüm projelerinizdeki ajanlar için bir tercih kaydedin.
+notes-memory-context-title = Bu sohbete gönderilen bellek
+notes-memory-context-empty = Bu sohbet için eklenmiş bellek yok.
+notes-memory-body = Sayfa içeriği (Markdown)
+notes-memory-save = Sayfayı kaydet
+notes-memory-write-ai = AI ile yaz
+notes-memory-edit-ai = AI ile düzenle
+notes-memory-hide-ai = Sohbeti gizle
+notes-memory-writer = Claude ile yaz
+notes-memory-writer-intro = Claude’a ajanların neyi hatırlaması gerektiğini söyleyin veya taslağınızı iyileştirmesini isteyin. Yalnızca taslak, kapsam ve bu konuşma gönderilir.
+notes-memory-writer-placeholder = Bağlam ekleyin veya değişiklik isteyin…
+notes-memory-writer-draft = Bu taslağı iyileştir
+notes-memory-writer-prompt = Bu taslağı gelecekteki ajanlar için kısa ve net yönergelere dönüştür. Belirsiz bir şey varsa bana sor.
+notes-memory-writer-send = Gönder
+notes-memory-writer-stop = Durdur
+notes-memory-writer-busy = Claude yazıyor…
+notes-memory-writer-review = Kaydetmeden önce taslağı gözden geçirin. Konuşmanız nota eklenmez.
+notes-memory-writer-save = Değişiklikleri kaydet
+notes-memory-writer-unavailable = Bu not hâlâ yükleniyor veya kullanılamıyor.
+notes-memory-close = Kapat
+notes-memory-resume-draft = Bellek taslağına dön
+notes-memory-expired = süresi doldu
+notes-memory-unreviewed = İncelenmedi
+notes-memory-show-archived = Arşivlenen notları göster
 notes-move-to-trash = Çöp Sepetine taşı
 notes-trash = Çöp Sepeti
 notes-empty-trash = Çöp Sepetini boşalt
@@ -5674,3 +5969,19 @@ settings-repository-local-merge-inherit = Devral ({ $strategy })
 settings-search-section-merging = Birleştirme
 settings-section-merging = Birleştirme
 toast-issue-ambiguous = #{ $number } birden fazla izleyiciyle eşleşiyor; şunlardan birini belirtin: { $choices }
+settings-category-notes = Notlar
+settings-category-notes-description = Kişisel Markdown kasası ve sağlayıcılar arası bellek.
+settings-search-section-memory = Bellek
+settings-notes-choose = Seç…
+settings-account-connected = Bağlı
+settings-account-sign-in-on = Oturum açılacak yer
+settings-account-local-mac = Bu Mac
+settings-account-local-host = Bu bilgisayar
+settings-account-sign-in-again = Yeniden oturum aç
+settings-account-ssh-unavailable = Sunucuya ulaşılamadı veya hesap bilgileri okunamadı.
+settings-account-ssh-default-name = { $host } hesabı
+settings-account-ssh-login-title = { $host } üzerinde { $provider } oturumu aç
+settings-account-location-mac = Oturum bilgileriniz bu Mac’te değil, { $host } üzerinde kayıtlı.
+settings-account-location = Oturum bilgileriniz bu bilgisayarda değil, { $host } üzerinde kayıtlı.
+chat-accounts-on-host = { $host } üzerindeki { $provider } hesapları
+chat-add-account-on-host = { $host } üzerinde hesap ekle…

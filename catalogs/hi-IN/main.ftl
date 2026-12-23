@@ -71,6 +71,9 @@ chrome-menu-theme-dark = अंधेरा
 chrome-menu-theme-system = प्रणाली
 chrome-menu-customize-theme = थीम को अनुकूलित करें...
 chrome-menu-reset-theme = थीम रीसेट करें
+chrome-menu-reset-light-theme = लाइट मोड रीसेट करें
+chrome-menu-reset-dark-theme = डार्क मोड रीसेट करें
+chrome-menu-reset-both-themes = दोनों रीसेट करें
 chrome-menu-new-section = नया खंड
 icon-picker-tab-emoji = इमोजी
 icon-picker-tab-projects = परियोजनाओं
@@ -90,6 +93,11 @@ chat-team-message-label = टीम संदेश
 terminal-starting = टर्मिनल शुरू कर रहा है...
 terminal-show-output = आउटपुट दिखाएँ
 terminal-start-failed = टर्मिनल प्रारंभ करने में विफल रहा
+terminal-session-ended = सत्र समाप्त हुआ
+terminal-reconnect = फिर से कनेक्ट करें
+terminal-reconnect-with-shortcut = फिर से कनेक्ट करें ↵
+terminal-reconnecting = फिर से कनेक्ट हो रहा है…
+terminal-reconnect-failed = टर्मिनल फिर से कनेक्ट नहीं हो सका।
 terminal-paste-image-failed = छवि चिपकाने में विफल रहा
 review-comment-author = रचयिता
 review-comment-unresolve = अनसुलझी टिप्पणी
@@ -129,6 +137,13 @@ action-steer = चलाने वाला
 action-dismiss = खारिज करें
 file-menu-copy-path = पथ कॉपी करें
 file-menu-move-to-trash = ट्रैश में ले जाएँ
+file-menu-remote-delete-title = रिमोट होस्ट से स्थायी रूप से हटाएँ?
+file-menu-remote-delete-detail =
+    { $count ->
+        [one] इस आइटम के लिए ट्रैश उपलब्ध नहीं है। हटाने के बाद इसे वापस नहीं लाया जा सकता।
+       *[other] इन { $count } आइटम के लिए ट्रैश उपलब्ध नहीं है। हटाने के बाद इन्हें वापस नहीं लाया जा सकता।
+    }
+file-menu-delete-permanently = स्थायी रूप से हटाएँ
 file-menu-new-file = नई फ़ाइल...
 file-menu-new-folder = नया फ़ोल्डर...
 file-menu-preview-in-browser = ब्राउज़र में पूर्वावलोकन
@@ -400,6 +415,8 @@ workspace-pull-back-count = पीछे खींचो ({ $count })
 workspace-tab-in-pip = यह टैब PiP मोड में है
 history-loading = इतिहास लोड हो रहा है...
 history-loading-more = अधिक लोड हो रहा है ...
+history-search-older = पुरानी बातचीत खोजें
+history-no-loaded-matches = लोड की गई बातचीत में कोई मिलान नहीं
 action-run = चलाना
 composer-unknown-command = अज्ञात आदेश { $command }।
 composer-unknown-command-with-available = अज्ञात आदेश { $command }। उपलब्ध: { $available }
@@ -465,7 +482,6 @@ notification-agents-running =
        *[other] { $count } एजेंट काम कर रहे हैं
     }
 notification-empty-running = कोई बातचीत नहीं चल रही है
-notification-empty-open = कोई खुली चैट नहीं
 notification-input-needed = इनपुट की आवश्यकता है
 notification-input-needed-description = वह विकल्प चुनें जिसे चल रहे सत्र में वापस भेजा जाना चाहिए।
 notification-keyboard-shortcuts = कीबोर्ड शॉर्टकट
@@ -490,8 +506,6 @@ notification-remind-canceled = रिमाइंडर रद्द किय�
 notification-remind-undone = रिमाइंडर पूर्ववत किया गया
 notification-remind-time-passed = वह समय पहले ही बीत चुका है
 notification-status-reminder = रिमाइंडर
-notification-open-close-description = खुली चैट में खारिज करने के लिए कोई सूचना नहीं होती, इसलिए किसी को खारिज करने पर उसका टैब बंद हो जाता है।
-notification-open-close-title = इस चैट का टैब बंद करें?
 notification-queue-title = अधिसूचना कतार
 notification-select-one-or-more = एक या अधिक विकल्पों का चयन करें.
 notification-shortcut-close-chat = चयनित चैट का टैब बंद करें और उसे कतार से हटाएं
@@ -502,14 +516,15 @@ notification-shortcut-expand-worktree = चयनित वर्कट्री
 notification-shortcut-jump-ends = आखिरी या पहली सूचना पर जाएं
 notification-shortcut-mark-unread = चयनित अधिसूचना को अपठित चिह्नित करें
 notification-shortcut-move = सूचनाओं के माध्यम से आगे बढ़ें
-notification-shortcut-newest = नवीनतम अधिसूचना पर जाएं
-notification-shortcut-oldest = सबसे पुरानी अधिसूचना पर जाएं
-notification-shortcut-open-queue = सूचना कतार खोलें
+notification-shortcut-newest = पिछले आइटम पर जाएँ
+notification-shortcut-oldest = अगले आइटम पर जाएँ
+notification-shortcut-open-queue = कतार या वर्कबेंच पर फ़ोकस करें
 notification-shortcut-open-selected = चयनित अधिसूचना खोलें
+notification-tab-to-answer = जवाब देने के लिए Tab
 notification-shortcut-peek = अपने वर्तमान संदर्भ को छोड़े बिना झांकें
-notification-shortcut-remove-chat = मौजूदा चैट को कतार से हटाना
+notification-shortcut-remove-chat = मौजूदा चैट या वर्कट्री हटाएँ
 notification-shortcut-send-advance = अपना संदेश भेजें और अग्रिम करें
-notification-shortcut-send-unread = वर्तमान चैट को अपठित के रूप में कतार में भेजें
+notification-shortcut-send-unread = मौजूदा चैट या वर्कट्री जोड़ें
 notification-shortcut-source-chat = स्रोत चैट पर जाएँ
 notification-shortcut-toggle-all = इस पेज पर सब कुछ विस्तृत या संक्षिप्त करें
 notification-shortcut-toggle-grouping = कार्ड को फ़ीचर या चैट के अनुसार समूहित करें
@@ -520,7 +535,6 @@ notification-shortcuts-in-queue = कतार में
 notification-shortcuts-switcher-hint = ⌘⌥ दबाए रखें और बदलने के लिए J या K दबाएं · खोलने के लिए छोड़ें
 notification-shortcuts-while-peeking = झाँकते समय
 notification-undo-dismissal = पूर्ववत करें
-notification-view-open = खुले
 notification-view-ready = तैयार
 notification-view-running = चल रहे
 onboarding-install-link = पदासीन करना ↗
@@ -736,6 +750,7 @@ settings-category-keyboard-shortcuts = कीबोर्ड शॉर्टक�
 settings-category-appearance = प्रकाशन
 settings-category-notifications = सूचनाएं
 settings-category-command-palette = कमांड पैलेट
+settings-category-storage = स्टोरेज
 settings-category-privacy = गोपनीयता
 settings-category-secrets = गोपनीय जानकारी
 settings-category-worktrees = वर्कट्री
@@ -1015,6 +1030,12 @@ settings-ai-prompts-group-git = Git और कमिट
 settings-ai-prompts-group-pr-ci = पुल रिक्वेस्ट और CI
 settings-ai-prompts-group-review = कोड समीक्षा
 settings-ai-prompts-group-composer = कंपोज़र
+settings-ai-prompts-injected-state-on = चालू
+settings-ai-prompts-injected-state-off = बंद
+settings-ai-prompts-injected-copy = कॉपी करें
+settings-ai-prompts-injected-copied = कॉपी किया गया
+settings-ai-prompts-injected-link-chat-artifacts = चैट आर्टिफ़ैक्ट
+settings-ai-prompts-injected-link-prompt-improve = प्रॉम्प्ट बेहतर करें
 settings-ai-prompts-branch-name = शाखा का नाम
 settings-ai-prompts-feature-label = फ़ीचर लेबल
 settings-ai-prompts-feature-label-description = साइडबार और टैब स्विचर में वर्कट्री को नाम देता है।
@@ -1300,6 +1321,9 @@ settings-ai-refresh-model-caches = मॉडल कैश ताज़ा कर
 plan-executing = निष्पादन
 plan-executing-plan = योजना को निष्पादित करना
 chat-fast-mode-with-rate = फास्ट मोड: 1.5x तेज, { $rate } क्रेडिट का उपयोग करता है।
+chat-cyber-access = साइबर एक्सेस
+chat-cyber-automatic = स्वचालित
+chat-cyber-standard = मानक
 chat-fast-mode = फास्ट मोड
 chat-fast = फास्ट
 chat-queued-until-setup-finishes = सेटअप समाप्त होने तक कतारबद्ध
@@ -1322,6 +1346,7 @@ review-resolved-count = हल किया गया ({ $count })
 right-panel-setup = सेट अप
 action-stop = रुको
 action-resume = फिर से शुरू करें
+action-pause = विराम दें
 right-panel-terminal = टर्मिनल
 setup-run = सेटअप चलाएँ
 setup-empty-title = सेटअप स्क्रिप्ट जोड़ें
@@ -1465,20 +1490,64 @@ chat-thinking-summary = सोच रहा है · { $summary }
 chat-working-for = काम कर रहा है
 chat-agent-wait-caption =
     { $count ->
-        [one] इसके पूरा होने पर { $model } आगे बढ़ेगा
-       *[other] इनके पूरा होने पर { $model } आगे बढ़ेगा
+        [one] { $count } एजेंट की प्रतीक्षा · इसके पूरा होने पर { $model } आगे बढ़ेगा
+       *[other] { $count } एजेंटों की प्रतीक्षा · इनके पूरा होने पर { $model } आगे बढ़ेगा
     }
-chat-agent-wait-counted-caption = { $count ->
-    [one] { $count } एजेंट के पूरा होने पर { $model } आगे बढ़ेगा
-   *[other] { $count } एजेंटों के पूरा होने पर { $model } आगे बढ़ेगा
-}
-chat-agent-wait-reports-caption = { $count ->
-   *[other] { $count } रिपोर्ट आने पर { $model } आगे बढ़ेगा
-}
-chat-agent-wait-needs-input = { $count ->
-    [one] { $agent } को आपकी ज़रूरत है
-   *[other] { $count } एजेंट को आपकी ज़रूरत है
-}
+chat-agent-wait-reports =
+    { $count ->
+        [0] परिणाम मिल रहे हैं
+        [one] { $count } रिपोर्ट की प्रतीक्षा
+       *[other] { $count } रिपोर्टों की प्रतीक्षा
+    }
+chat-background-commands =
+    { $count ->
+        [one] पृष्ठभूमि में { $count } कमांड चल रही है
+       *[other] पृष्ठभूमि में { $count } कमांड चल रही हैं
+    }
+chat-background-work = पृष्ठभूमि में काम चल रहा है
+chat-stop-agent = एजेंट रोकें
+chat-agents-launched = इस चैट से शुरू किए गए एजेंट
+chat-agents-running =
+    { $count ->
+        [one] { $count } एजेंट चल रहा है
+       *[other] { $count } एजेंट चल रहे हैं
+    }
+chat-agents-need-input =
+    { $count ->
+        [one] { $count } एजेंट
+       *[other] { $count } एजेंट
+    } · { $needs ->
+        [one] { $needs } को आपकी ज़रूरत है
+       *[other] { $needs } को आपकी ज़रूरत है
+    }
+chat-stop-options = रोकने के विकल्प
+chat-stop-this-chat = यह चैट रोकें
+chat-stop-agents-continue =
+    { $count ->
+        [one] एजेंट काम करता रहेगा।
+       *[other] सभी { $count } एजेंट काम करते रहेंगे।
+    }
+chat-stop-agents =
+    { $count ->
+        [one] एजेंट रोकें
+       *[other] { $count } एजेंट रोकें
+    }
+chat-stop-chat-continues = यह चैट काम करती रहेगी।
+chat-stop-all =
+    { $count ->
+        [one] दोनों रोकें
+       *[other] सभी { $total } रोकें
+    }
+chat-stop-all-detail =
+    { $count ->
+        [one] यह चैट और एजेंट, दोनों रुक जाएँगे।
+       *[other] यह चैट और सभी { $count } एजेंट रुक जाएँगे।
+    }
+chat-stop-settled =
+    { $count ->
+        [one] { $count } एजेंट अब नहीं चल रहा है।
+       *[other] { $count } एजेंट अब नहीं चल रहे हैं।
+    }
 chat-stop-waiting-agents = { $count ->
     [one] 1 एजेंट रोकें
    *[other] { $count } एजेंट रोकें
@@ -1491,7 +1560,6 @@ chat-stop-waiting-agents-remote = { $count ->
     }
 }
 chat-agent-wait-paused = रुका हुआ
-chat-agent-wait-lead-paused = { $model } रुका हुआ है
 chat-agent-wait-stop-confirm-kept = अब तक का काम बना रहेगा
 chat-agent-wait-stop-confirm-lead = { $model } आगे नहीं बढ़ेगा
 chat-agent-wait-stop-not-listed = { $count ->
@@ -1521,7 +1589,6 @@ chat-agent-wait-held-finished = { $finished ->
    *[other] { $finished } नतीजे इंतज़ार में
 }
 chat-agent-wait-held-working = { $working } अभी चल रहे
-chat-background-work-wait-caption = बैकग्राउंड का काम पूरा होने पर { $model } आगे बढ़ेगा
 chat-worked-for = { $duration } तक काम किया
 chat-worked = काम किया
 plan-proposed = प्रस्तावित योजना
@@ -1546,7 +1613,14 @@ tool-result-lines = { $count ->
    *[other] { $count } पंक्तियाँ
 }
 common-you = आप
-changes-staged = मंचित
+changes-unstaged = अनस्टेज्ड
+changes-stage-hunk = हंक स्टेज करें
+changes-unstage-hunk = हंक अनस्टेज करें
+changes-discard-hunk = हंक त्यागें
+changes-discard-hunk-confirm = { $file } का यह अनस्टेज्ड हंक त्यागें? इसे पूर्ववत नहीं किया जा सकता।
+changes-hunk-failed = हंक लागू नहीं हो सका
+changes-amend-confirm = पिछले कमिट को इस संदेश और स्टेज किए गए बदलावों से बदलें? इससे स्थानीय इतिहास फिर से लिखा जाता है।
+changes-staged = स्टेज्ड
 changes-uncommitted = अप्रतिबद्ध
 changes-committed = प्रतिबद्घ
 diff-loading-submodule-changes = सबमॉड्यूल परिवर्तन लोड हो रहा है ...
@@ -1554,7 +1628,7 @@ diff-hide-submodule-changes = सबमॉड्यूल परिवर्त�
 diff-show-submodule-changes = सबमॉड्यूल के अंदर परिवर्तन दिखाएं
 chat-open-in-new-chat = नई चैट में खोलें
 chat-recovery-context-available = पिछली बातचीत का हाल का संदर्भ इस चैट में उपलब्ध है।
-review-stage-in-chat = चैट में चरण
+review-stage-in-chat = चैट में जोड़ें
 review-run-in-background = पृष्ठभूमि में चलाएँ
 review-run-in-background-provider = पृष्ठभूमि में चलाएँ: { $provider }
 review-ask-ai = AI पूछो
@@ -1565,6 +1639,8 @@ file-preview-line-too-long = सुरक्षित रूप से पूर
 file-preview-invalid-utf8 = फ़ाइल मान्य UTF-8 नहीं है
 file-preview-load-failed = फ़ाइल लोड करने में विफल रहा
 image-preview-load-failed = छवि लोड करने में विफल रहा
+svg-preview-before = पहले
+svg-preview-after = बाद में
 hosted-tab-unavailable = यह टैब नहीं दिखाया जा सकता क्योंकि इसकी सुविधा उपलब्ध नहीं है।
 file-tree-new-file = नई फ़ाइल
 file-tree-new-folder = नया फ़ोल्डर
@@ -1677,6 +1753,8 @@ focus-status-permission = स्वीकृति
 focus-status-question = सवाल
 focus-status-review = तैयार
 focus-status-draft = ड्राफ़्ट
+focus-status-waiting = प्रतीक्षा में
+focus-status-waiting-on-agents = एजेंटों की प्रतीक्षा में
 focus-action-pin = पिन करें
 focus-action-generate-label = लेबल बनाएँ
 focus-action-generating-label = लेबल बनाया जा रहा है…
@@ -1711,8 +1789,8 @@ focus-scope-n-workspaces = { $count } कार्यक्षेत्र
 focus-scope-no-matches = कोई मेल खाने वाली परियोजना नहीं
 focus-options-show-header = इस रूप में दिखाएँ
 focus-options-worktrees = वर्कट्री
-focus-options-chats = अलग-अलग चैट
-focus-options-layout-header = लेआउट
+focus-options-chats = चैट
+focus-options-layout-header = क्रम
 focus-options-flat = सपाट (हाल के क्रम में)
 focus-options-by-project = परियोजना के अनुसार समूह बनाएँ
 focus-options-collapse-working = चल रही चैट संक्षिप्त करें
@@ -1732,6 +1810,7 @@ focus-shared-mrs-count = { $count ->
     [one] { $count } MR
    *[other] { $count } MR
 }
+focus-shared-reviews-count = { $count } समीक्षाएँ
 focus-shared-inactive-repos = + { $count } निष्क्रिय
 focus-shared-hide-inactive-repos = निष्क्रिय रिपॉजिटरी छिपाएँ
 focus-shared-add-repo = जोड़ें
@@ -1741,6 +1820,13 @@ workbench-issues-count = { $count ->
     [one] { $count } इश्यू
    *[other] { $count } इश्यू
 }
+workbench-issues-open-count = { $count } खुले
+workbench-issues-resolved-count = { $count } हल हुए
+workbench-issues-tooltip =
+    इश्यू, { $open } खुले, { $resolved } हल हुए, { $state ->
+        [expanded] विस्तृत
+       *[collapsed] संक्षिप्त
+    }
 workbench-issues-working = काम चल रहा है
 workbench-issues-not-started = शुरू नहीं हुए
 workbench-issues-suggested = सुझाए गए
@@ -1768,7 +1854,6 @@ workbench-stack-based-on = { $reference } पर
 workbench-show-fewer = कम दिखाएँ
 workbench-no-worktree = कोई वर्कट्री नहीं
 workbench-create-worktree = वर्कट्री बनाएँ
-workspace-chrome-more-tools = और टूल
 focus-mode-show-focus = वर्कबेंच दिखाएँ
 focus-mode-show-worktrees = वर्कट्री दिखाएँ
 sort-recent-activity = हाल की गतिविधि
@@ -2009,8 +2094,7 @@ settings-experimental-non-git-projects-label = गैर-Git परियोज�
 settings-experimental-non-git-projects-description = Git मेटाडेटा के बिना फ़ोल्डर जोड़ने की अनुमति दें। यदि यह अक्षम है तो मौजूदा सादा-फ़ोल्डर प्रोजेक्ट दृश्यमान रहते हैं।
 settings-experimental-review-label = समीक्षा
 settings-experimental-review-description = हेडलेस प्रदाता टर्मिनलों में समीक्षा प्रेषण चलाएं और AI कार्य इतिहास रखें।
-settings-experimental-focus-mode-label = वर्कबेंच
-settings-experimental-focus-mode-description = बाएँ साइडबार में सभी कार्यक्षेत्रों का एक वर्कबेंच व्यू जोड़ें, जिसमें सक्रिय वर्कट्री और चैट तब तक दिखती रहें जब तक आप उन्हें खारिज न करें, और उस पर जाने के लिए शीर्षक पट्टी में एक बटन जोड़ें।
+settings-experimental-remote-access-label = रिमोट एक्सेस
 settings-storage-conversation-label = बातचीत का भंडारण
 settings-storage-status-label = स्थिति
 settings-storage-analyze = विश्लेषण करें
@@ -2140,6 +2224,9 @@ settings-search-section-updates = अपडेट
 settings-search-section-behavior = व्यवहार
 settings-search-section-open-in-apps = ऐप्स में खोलें
 settings-search-section-storage = भंडार
+settings-search-section-keep-history = इतिहास रखें
+settings-search-section-free-up-space = जगह खाली करें
+settings-search-section-by-project = प्रोजेक्ट के अनुसार
 settings-search-section-diagnostics = निदान
 settings-search-section-theme = थीम
 settings-search-section-layout = अभिन्यास
@@ -2249,18 +2336,9 @@ settings-search-entry-general-open-in-apps-open-in-apps-label = ऐप्स म
 settings-search-entry-general-open-in-apps-open-in-apps-description = चुनें कि आपके इंस्टॉल किए गए ऐप्स में से कौन सा ओपन इन पिकर में दिखाई देता है और उनका क्रम क्या है.
 settings-search-entry-general-open-in-apps-custom-app-label = कस्टम ऐप
 settings-search-entry-general-open-in-apps-custom-app-description = ओपन इन पिकर में एक स्थापित अनुप्रयोग जोड़ें।
-settings-search-entry-general-storage-conversation-storage-label = बातचीत का भंडारण
-settings-search-entry-general-storage-conversation-storage-description = डेटाबेस का आकार, संघनन, खाली वार्तालाप छंटाई, और स्नैपशॉट ट्रिमिंग को पुनर्स्थापित करें।
-settings-search-entry-general-storage-storage-status-label = भंडारण की स्थिति
-settings-search-entry-general-storage-storage-status-description = वर्तमान भंडारण विश्लेषण, संघनन, या सफाई की स्थिति।
-settings-search-entry-general-storage-reclaimable-space-label = पुनः प्राप्त करने योग्य स्थान
-settings-search-entry-general-storage-reclaimable-space-description = स्पेस कॉम्पैक्शन डिस्क पर वापस आ सकता है।
-settings-search-entry-general-storage-empty-conversations-label = खाली बातचीत
-settings-search-entry-general-storage-empty-conversations-description = खाली बातचीत के गोले की छंटाई करें।
-settings-search-entry-general-storage-restore-snapshots-label = स्नैपशॉट पुनर्स्थापित करें
-settings-search-entry-general-storage-restore-snapshots-description = संघनन से पहले डुप्लिकेट पुनर्स्थापना स्नैपशॉट ट्रिम करें।
-settings-search-entry-general-storage-compact-database-label = कॉम्पैक्ट डेटाबेस
-settings-search-entry-general-storage-compact-database-description = कॉम्पैक्ट स्थानीय वार्तालाप भंडारण।
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = वर्कट्री हटाए जाने पर
+settings-search-entry-storage-free-up-space-tidy-up-storage-label = स्टोरेज व्यवस्थित करें
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = प्रोजेक्ट या वर्कट्री के अनुसार साफ़ करें
 settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex सहायक सफाई
 settings-search-entry-general-diagnostics-codex-helper-cleanup-description = सहायकों Codex MCP संदिग्ध विरासत की समीक्षा करें और पुष्टि की गई सफाई चलाएं।
 settings-search-entry-general-diagnostics-diagnostics-bundle-label = डायग्नोस्टिक्स बंडल
@@ -2295,6 +2373,13 @@ settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = 
 settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = दाएँ साइडबार में सेटअप, रन और शेल टर्मिनलों के लिए टेक्स्ट का आकार।
 settings-search-entry-appearance-layout-workspace-tabs-label = कार्यस्थान टैब
 settings-search-entry-appearance-layout-workspace-tabs-description = चुनें कि चैट और कार्यस्थान टैब कहाँ दिखाई देते हैं.
+settings-search-entry-appearance-layout-worktree-label-label = वर्कट्री लेबल दिखाएँ
+settings-search-entry-appearance-layout-worktree-label-description = चुनें कि मौजूदा वर्कट्री का फ़ीचर लेबल कब दिखे। “स्वचालित” में यह तब दिखता है जब साइडबार छिपा हो या टैब सबसे ऊपर न हों।
+settings-search-entry-appearance-layout-floating-worktree-label-label = लेबल को चैट के ऊपर दिखाएँ
+settings-search-entry-appearance-layout-floating-worktree-label-description = वर्कट्री लेबल को टैब बार से हटाकर हर चैट के ऊपरी बाएँ कोने में रखें। संदेश इसके पीछे स्क्रॉल होते हैं। तब “स्वचालित” में यह सिर्फ़ साइडबार छिपा होने पर दिखता है।
+settings-worktree-label-always = हमेशा
+settings-worktree-label-automatic = स्वचालित
+settings-worktree-label-never = कभी नहीं
 settings-search-entry-appearance-layout-pinned-tab-style-label = पिन की गई टैब शैली
 settings-search-entry-appearance-layout-pinned-tab-style-description = कॉम्पैक्ट आइकन टैब या हमेशा दिखाई देने वाले लेबल चुनें.
 settings-search-entry-appearance-layout-left-sidebar-layout-label = बायां साइडबार लेआउट
@@ -2314,11 +2399,14 @@ settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description
 settings-search-entry-appearance-layout-show-live-edits-in-chat-label = चैट में लाइव संपादन दिखाएं
 settings-search-entry-appearance-layout-show-live-edits-in-chat-description = चैट वार्तालापों में फ़ाइल संपादन अंतर इनलाइन प्रदर्शित करें।
 settings-search-entry-appearance-layout-expand-thinking-by-default-label = डिफ़ॉल्ट रूप से सोच विस्तारित रखें
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = टर्न समाप्त होने के बाद सोच और तर्क ब्लॉकों को विस्तारित रखें।
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-label = टूल कॉल को डिफ़ॉल्ट रूप से विस्तृत करें
-settings-search-entry-appearance-layout-expand-tool-calls-by-default-description = “3 कमांड चलाए गए, 2 फ़ाइलें संपादित की गईं” जैसे समूहबद्ध टूल-रन सारांशों को विस्तृत करें।
+settings-search-entry-appearance-layout-expand-thinking-by-default-description = रीजनिंग ब्लॉक दिखने पर उन्हें अपने आप खोलें।
+settings-chat-activity-summary = सारांश
+settings-chat-activity-updates = अपडेट
+settings-chat-activity-all = सभी
+settings-search-entry-chat-appearance-live-activity-label = लाइव गतिविधि
+settings-search-entry-chat-appearance-live-activity-description = सिर्फ़ नवीनतम अपडेट की झलक देखें, पूरी प्रगति और रीजनिंग दिखाएँ, या टूल कॉल भी शामिल करें।
 settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = पूर्ण हो चुकी टूल गतिविधि को विस्तृत रखें
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = टर्न समाप्त होने के बाद टूल गतिविधि को विभाजक में संक्षिप्त करने के बजाय दृश्यमान रखें।
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = जवाब पूरा होने के बाद सभी प्रगति अपडेट और टूल कॉल दिखाएँ।
 settings-search-entry-appearance-layout-media-in-replies-label = जवाबों में मीडिया
 settings-search-entry-appearance-layout-media-in-replies-description = किसी जवाब में बताई गई तस्वीरें और वीडियो एक कॉम्पैक्ट पंक्ति में, या हर एक को चैट की चौड़ाई में दिखाएँ।
 settings-reply-media-size-compact = कॉम्पैक्ट
@@ -2333,6 +2421,8 @@ settings-search-entry-notifications-delivery-persistent-alerts-label = लगा
 settings-search-entry-notifications-delivery-persistent-alerts-description = खारिज होने तक सूचनाओं को स्क्रीन पर रखने के लिए, macOS सेटिंग्स में अलर्ट शैली पर अलर्ट शैली सेट करें।
 settings-search-entry-notifications-delivery-break-through-focus-label = फोकस के माध्यम से ब्रेक करें
 settings-search-entry-notifications-delivery-break-through-focus-description = फ़ोकस मोड सक्रिय होने पर भी सूचनाएँ वितरित करें।
+settings-search-entry-notifications-delivery-dock-badge-label = Dock बैज
+settings-search-entry-notifications-delivery-dock-badge-description = Dock आइकन पर उन चैट की गिनती दिखाएँ जो आपका इंतज़ार कर रही हैं: पूरे हो चुके टर्न जिन्हें आपने नहीं खोला, स्वीकृतियाँ और सवाल।
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = टैब विज़िट पर कतार आइटम साफ़ करें
 settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = चालू होने पर, कतार में किसी आइटम को चुनने पर उसे पढ़ा जाता है और उसके टैब पर जाने से वह हट जाता है।
 settings-search-entry-notifications-delivery-next-queue-item-label = कतार का अगला आइटम
@@ -2576,7 +2666,7 @@ settings-keybinding-action-new-tab = नया टैब
 settings-keybinding-action-new-tab-in = नया टैब इन
 settings-keybinding-action-choose-open-app = ऐप खोलें चुनें
 settings-keybinding-action-custom-commands = कस्टम आदेश
-settings-keybinding-action-notifications-show-queue = कतार / वर्कबेंच: दिखाएँ या फ़ोकस करें
+settings-keybinding-action-notifications-show-queue = कतार या वर्कबेंच पर फ़ोकस करें
 settings-keybinding-action-notifications-jump-latest = कतार / वर्कबेंच: नवीनतम पर जाएँ
 settings-keybinding-action-notifications-add-chat = कतार: मौजूदा चैट को अपठित के रूप में जोड़ें
 settings-keybinding-action-notifications-toggle-unread = कतार: चयनित की अपठित स्थिति टॉगल करें
@@ -2591,7 +2681,7 @@ settings-keybinding-action-notifications-go-to-source = कतार: चयन�
 settings-keybinding-action-notifications-dismiss = कतार: चयनित को खारिज करें
 settings-keybinding-action-notifications-remind = कतार: मुझे याद दिलाएँ
 settings-keybinding-action-notifications-remove-current-chat = कतार: मौजूदा चैट हटाएं
-settings-keybinding-action-toggle-workbench = वर्कबेंच: साइडबार टॉगल करें
+settings-keybinding-action-toggle-workbench = वर्कबेंच टॉगल करें
 settings-keybinding-action-focus-workbench = वर्कबेंच: फ़ोकस करें
 settings-keybinding-action-focus-workbench-next = वर्कबेंच: अगले सक्रिय आइटम पर फ़ोकस करें
 settings-keybinding-action-submit-and-focus-workbench = वर्कबेंच: भेजें और आगे बढ़ें / यहीं रहें
@@ -2689,6 +2779,7 @@ chat-add-menu-paste-as-secret = गोपनीय जानकारी के 
 chat-change-profile = प्रोफ़ाइल बदलें
 chat-copy-command = कमांड कॉपी करें
 chat-copy-output = कॉपी आउटपुट
+chat-copy-message = संदेश कॉपी करें
 chat-copy-output-modifier-hint = आउटपुट कॉपी करें (कमांड के लिए संशोधक को होल्ड करें)
 subagent-transcript-unavailable-provider = इस प्रदाता के लिए प्रतिलेख अभी तक उपलब्ध नहीं है
 plan-step-count = { $completed }/{ $total } चरण
@@ -2699,12 +2790,13 @@ reasoning-effort-high = उच्च
 reasoning-effort-extra-high = अतिरिक्त उच्च
 reasoning-effort-max = अधिकतम
 reasoning-effort-ultra = अति
+reasoning-effort-persistent = निरंतर
 reasoning-effort-tooltip = रीजनिंग प्रयास: { $effort }
 sidebar-delete-without-confirmation = पुष्टि के बिना हटाएं
 sidebar-delete-worktree = वर्कट्री हटाना
 sidebar-toggle-both-panels = दोनों पैनलों को टॉगल करें
 sidebar-toggle-left-panel = बाएँ पैनल को टॉगल करें
-sidebar-toggle-right-panel = दायां पैनल टॉगल करें
+sidebar-toggle-right-panel = टूल पैनल टॉगल करें
 sidebar-new-worktree-from = से नया वर्कट्री
 sidebar-new-worktree = नया वर्कट्री
 sidebar-copy-review-request-url = { $kind } URL कॉपी करें
@@ -2752,34 +2844,68 @@ diff-view-mode-stacked = स्टैक्ड
 diff-view-mode-split = विभाजित करना
 changes-repository-root = { $repository } (रूट)
 changes-open-in-app = ऐप में खोलें
-changes-unstage-changes = परिवर्तनों को अनस्टेज करें
-changes-stage-changes = चरण परिवर्तन
+changes-unstage-changes = बदलाव अनस्टेज करें
+changes-stage-changes = बदलाव स्टेज करें
 changes-discard-changes = परिवर्तन त्यागें
 changes-show-flat-list = फ्लैट सूची दिखाएं
 changes-show-tree-view = ट्री दृश्य दिखाएं
 changes-open-review-in-split-view = स्प्लिट व्यू में समीक्षा खोलें
 review-previous-comment = पिछली टिप्पणी
 review-next-comment = अगली टिप्पणी
-changes-unstage-all = सभी को अनस्टेज करें
-changes-stage-all = सभी चरण
+changes-unstage-all = सभी अनस्टेज करें
+changes-stage-all = सभी स्टेज करें
 changes-discard-all = सभी को त्यागें
 file-menu-open-folder = फ़ोल्डर खोलें...
 file-menu-open-file = फ़ाइल खोलें...
 file-menu-copy-path-count = कॉपी पथ ({ $count })
 file-menu-move-items-to-trash = ट्रैश ({ $count }) पर ले जाएं
+git-action-in-new-tab = नए टैब में { $action }
 git-run-action-in-new-tab = नए टैब में कार्रवाई चलाएँ
 git-run-action = कार्रवाई चलाएँ
 right-panel-new-terminal = नया टर्मिनल
+terminal-menu-hide = टर्मिनल छिपाएँ
+terminal-menu-show = टर्मिनल दिखाएँ
+terminal-position = टर्मिनल की जगह
+terminal-position-stacked = स्टैक्ड
+terminal-position-side = अगल-बगल
+terminal-position-bottom = नीचे
+terminal-position-floating = साइडबार बंद होने पर तैरता है।
 setup-stop-script = सेटअप स्क्रिप्ट रोकें
+run-app-simulators = { $count } डिवाइस
 run-stop-script = स्टॉप रन स्क्रिप्ट
 run-rerun-workspace = कार्यक्षेत्र को फिर से चलाएं
 workspace-close-tab = टैब बंद करें
+workspace-delete-conversation = बातचीत हटाएँ…
+conversation-delete-confirm-title = बातचीत हटाएँ?
+conversation-delete-confirm-body = यह चैट और इसके अटैचमेंट super.engineering से स्थायी रूप से हट जाएँगे। इसे पूर्ववत नहीं किया जा सकता।
+conversation-delete-untitled = शीर्षकहीन बातचीत
+conversation-delete-loss-running-agent = इस चैट में अभी एक एजेंट चल रहा है, जिसे रोक दिया जाएगा।
+conversation-delete-loss-open-tab = यह चैट अभी खुली है और इसका टैब बंद कर दिया जाएगा।
+conversation-delete-loss-reminders =
+    { $count ->
+        [one] इस चैट में एक सक्रिय रिमाइंडर है, जिसे रद्द कर दिया जाएगा।
+       *[other] इस चैट में { $count } सक्रिय रिमाइंडर हैं, जिन्हें रद्द कर दिया जाएगा।
+    }
+conversation-delete-loss-bookmarks =
+    { $count ->
+        [one] इसमें बुकमार्क किया गया { $count } संदेश है, वह भी हट जाएगा।
+       *[other] इसमें बुकमार्क किए गए { $count } संदेश हैं, वे भी हट जाएँगे।
+    }
+conversation-delete-loss-subagents =
+    { $count ->
+        [one] इसमें { $count } सबएजेंट चैट है, वह भी हट जाएगी।
+       *[other] इसमें { $count } सबएजेंट चैट हैं, वे भी हट जाएँगी।
+    }
+conversation-deleted-toast-title = बातचीत हटाई गई
+conversation-deleted-toast-body = super.engineering के इतिहास से हटा दी गई।
 workspace-expand-tab-rail = टैब बार फैलाएँ
 workspace-collapse-tab-rail = टैब बार समेटें
 workspace-launched-agents-header = शुरू किए गए एजेंट
 workspace-launched-by = { $tab_title } द्वारा शुरू किया गया
 workspace-automation-run = { $automation } द्वारा चलाया गया
 workspace-open-launched-tab = टैब के रूप में खोलें
+workspace-make-independent = स्वतंत्र बनाएँ
+workspace-hand-back-to-parent = मूल चैट को लौटाएँ
 notification-launched-agent-title = { $title } · { $parent } से
 launched-agents-summary = { $state ->
     [permission] { $count ->
@@ -2825,8 +2951,8 @@ theme-direction = दिशा
 theme-auto = स्वतः
 theme-eyedropper-tooltip = अपनी स्क्रीन पर कहीं से भी रंग चुनें।
 theme-hex = Hex
-theme-hex-adjusted = टेक्स्ट पढ़ने योग्य रखने के लिए समायोजित किया गया
-theme-hex-invalid = यह हेक्स रंग नहीं है
+theme-hex-adjusted = पढ़ने में आसानी के लिए समायोजित · { $hex }
+theme-hex-invalid = 3 या 6 अंकों का हेक्स रंग दर्ज करें
 theme-adjust = समायोजित करें
 theme-advanced = उन्नत
 theme-slider-reset-hint = किसी स्लाइडर को रीसेट करने के लिए उस पर डबल-क्लिक करें।
@@ -2834,6 +2960,11 @@ theme-adjust-summary-background = रंग { $color }%   ग्लास { $gla
 theme-adjust-summary-prominence = प्रमुखता { $prominence }%
 theme-brightness-sidebar-note = ऊपर के रंग से तय होता है
 theme-chip-current = मौजूदा
+theme-chip-silver-and-slate = चाँदी और स्लेट
+theme-chip-smoke = धुआँ
+theme-chip-moonlight = चाँदनी
+theme-chip-obsidian = ऑब्सीडियन
+theme-chip-mist-and-amber = धुंध और ऐंबर
 theme-chip-pick = चुनें
 theme-chip-workspace-tooltip = आपके वर्कस्पेस { $name } से
 theme-chip-glade = वनकुंज
@@ -2947,6 +3078,15 @@ time-years-compact = { $count } वर्ष
 git-action-checks = चेक
 git-action-commit-and-push = प्रतिबद्ध और धक्का दें
 git-action-commit = प्रतिबद्ध
+git-force-with-lease = लीज़ के साथ फ़ोर्स पुश करें
+git-force-confirm = origin/{ $branch } को अपनी स्थानीय शाखा से बदलें? अगर रिमोट { $lease } से आगे बढ़ चुका है, तो पुश विफल हो जाएगा।
+git-clean-worktree-required = रीबेस या मर्ज करने से पहले स्थानीय बदलाव कमिट करें या त्यागें।
+git-merge-into-current = मौजूदा शाखा में मर्ज करें…
+git-merge-confirm = { $target } को { $branch } में मर्ज करें?
+git-rebase = रीबेस करें
+git-rebase-onto = इस पर रीबेस करें…
+git-rebase-confirm = { $branch } को { $target } के ऊपर फिर से लागू करें? इससे स्थानीय इतिहास फिर से लिखा जाता है।
+git-operation-complete = { $action }: पूरा हुआ
 git-action-push = धक्का देना
 git-action-pull-and-push = पुल और पुश करें
 git-action-pull = खींचना
@@ -2983,8 +3123,6 @@ git-action-marking-ready = अंकन तैयार
 git-action-merging = विलय
 git-action-deleting = हटाना
 git-action-preparing-review-request = { $kind } की तैयारी
-git-issue-closes-on-merge = { $kind } बनाने पर मर्ज होते ही यह बंद हो जाएगा
-git-issue-checking-status = स्थिति जाँची जा रही है
 git-issue-status-unavailable = इसकी स्थिति नहीं जाँची जा सकी
 git-issue-status-connect-linear = इसकी स्थिति देखने के लिए Linear कनेक्ट करें
 git-issue-assignee-you = आप
@@ -3075,7 +3213,9 @@ sidebar-collapse-all-projects = सभी प्रोजेक्ट संक�
 sidebar-expand-all-projects = सभी प्रोजेक्ट विस्तृत करें
 file-menu-open-in-terminal = टर्मिनल में खोलें
 shared-context-edit-projects = परियोजनाओं को संपादित करें...
-history-load-backfill = लोड/बैकफ़िल इतिहास
+history-load-backfill = प्रदाता का इतिहास आयात करें
+history-current-worktree = मौजूदा वर्कट्री
+settings-history-import-confirm = आयात करें
 workspace-separate-tab-from-split = Tab को स्प्लिट से अलग करें
 workspace-rename-tab = टैब का नाम बदलें
 workspace-copy-full-transcript = पूरी प्रतिलेख कॉपी करें
@@ -3083,6 +3223,9 @@ workspace-open-current-tab-split = वर्तमान टैब स्प्�
 workspace-open-new-view = नए दृश्य में खोलें
 workspace-separate-all-tabs = सभी टैब अलग करें
 workspace-tab-layout = टैब लेआउट
+workspace-label-move-to-tabs = टैब बार में ले जाएँ
+workspace-label-automatic = अपने आप दिखाएँ
+workspace-label-hide = लेबल छिपाएँ
 workspace-reset-layout-default = डिफ़ॉल्ट पर रीसेट करें
 palette-command-new-worktree = नया वर्कट्री
 palette-command-add-project = प्रोजेक्ट जोड़ें
@@ -3178,6 +3321,15 @@ settings-storage-status-compacted-refreshing = संघनन समाप्�
 settings-storage-status-trimmed-snapshots = { $count } वार्तालाप से स्नैपशॉट को ट्रिम किया गया है, संघनन से पहले लगभग { $size } को मुक्त करता है।
 settings-storage-status-optimized = ऑप्टिमाइज़ेशन पूरा हुआ: { $assets } एसेट संपीड़ित किए, { $orphans } अनाथ और { $commands } पुराने कमांड हटाए, संघनन से पहले लगभग { $size } खाली किया। डिस्क स्थान वापस पाने के लिए सघन पर क्लिक करें।
 settings-storage-status-pruned-empty = विरासत { $count } खाली बातचीत (वार्तालों) की छंटाई की गई।
+settings-storage-deleted-worktrees-policy-label = वर्कट्री हटाए जाने पर
+settings-storage-clear-action = साफ़ करें…
+settings-storage-clear-menu-action = साफ़ करें
+settings-storage-filter-all = सभी वर्कट्री
+settings-storage-clearing-action = साफ़ हो रहा है…
+settings-storage-tidy-label = स्टोरेज व्यवस्थित करें
+settings-storage-tidying-action = व्यवस्थित हो रहा है…
+settings-storage-missing-folders-label = गुम फ़ोल्डर
+settings-storage-other-folders-label = अन्य फ़ोल्डर
 settings-storage-database-initializing = डेटाबेस अभी भी प्रारंभ हो रहा है।
 settings-storage-database-unavailable = डेटाबेस अनुपलब्ध है।
 settings-diagnostics-helper-cleaning = Codex सहायकों की सफाई ...
@@ -3427,7 +3579,6 @@ hover-card-no-review-request =
         [gitlab] कोई मर्ज रिक्वेस्ट नहीं
        *[other] कोई पुल रिक्वेस्ट नहीं
     }
-hover-card-checks-running = चेक चल रहे हैं, { $total } में से { $passed } पास
 hover-card-more-running = { $count } और चल रहे हैं
 hover-card-stopping = रुक रहा है
 hover-card-main-checkout = मुख्य चेकआउट
@@ -3764,6 +3915,8 @@ terminal-selection-no-destination = चयन भेजने के लिए �
 terminal-selection-too-large = चैट में भेजने के लिए टर्मिनल आउटपुट का कम हिस्सा चुनें
 terminal-selection-send-to-chat = चैट में भेजें
 terminal-selection-new-chat = नई चैट
+simulator-consent-title = “{ $workspace_name }” में एजेंटों को Simulator नियंत्रित करने दें?
+simulator-consent-description = { $asked_by } ने इस कार्यक्षेत्र में se simulator { $spelling } चलाने का अनुरोध किया है। अनुमति देने पर इस कार्यक्षेत्र के हर एजेंट को स्थायी अनुमति मिलेगी — सिर्फ़ इस कमांड के लिए नहीं, बल्कि इस और आगे के हर Simulator act कमांड के लिए — कि वह Simulator डिवाइस पर टैप करे, टाइप करे, उन्हें घुमाए, उनसे जुड़े, डिस्कनेक्ट करे या उन्हें बंद करे। केवल पढ़ने वाले कमांड को स्वीकृति नहीं चाहिए। यह अनुमति कार्यक्षेत्र के लिए बनी रहती है और सेटिंग्स में कभी भी रद्द की जा सकती है।
 browser-consent-title = “{ $workspace_name }” में एजेंटों को ब्राउज़र नियंत्रित करने दें?
 browser-consent-asked-by-agent = एक एजेंट
 browser-consent-asked-by-worktree = “{ $caller_label }” में काम कर रहा एजेंट
@@ -3884,6 +4037,12 @@ settings-mobile-host-name-placeholder = इस Mac का नाम
 settings-mobile-rename-action = नाम बदलें
 settings-mobile-save-name-action = सहेजें
 settings-mobile-device-name-placeholder = फ़ोन का नाम इस्तेमाल करें
+settings-mobile-copy-install-link = इंस्टॉल लिंक कॉपी करें
+settings-mobile-pair-another = एक और फ़ोन जोड़ें
+settings-mobile-status-unreachable = संपर्क नहीं हो पा रहा
+settings-mobile-check-again = फिर से जाँचें
+settings-mobile-new-code = नया कोड
+settings-mobile-local-and-remote = स्थानीय और रिमोट
 settings-mobile-testflight-label = मोबाइल ऐप लें
 settings-mobile-testflight-description = जोड़ने से पहले TestFlight संस्करण इंस्टॉल करने के लिए iPhone के कैमरे से स्कैन करें।
 settings-mobile-local-network-label = स्थानीय नेटवर्क
@@ -3930,6 +4089,18 @@ settings-mobile-device-detail = { $status } · जोड़ा गया { $pair
 settings-mobile-revoke-action = एक्सेस रद्द करें
 settings-mobile-revoking-action = एक्सेस रद्द हो रहा है…
 settings-mobile-confirm-revoke-action = एक्सेस रद्द करने की पुष्टि करें
+settings-mobile-status-connected = कनेक्टेड
+settings-mobile-status-connecting = कनेक्ट हो रहा है…
+settings-mobile-remote-access-label = रिमोट एक्सेस
+settings-mobile-remote-access-status-on = चालू
+settings-mobile-remote-access-status-waiting = प्रतीक्षा में
+settings-mobile-remote-access-detail-turning-on = चालू हो रहा है…
+settings-mobile-remote-access-detail-connecting = रिले से कनेक्ट हो रहा है…
+settings-mobile-remote-access-detail-update = यह संस्करण रिमोट एक्सेस के लिए बहुत पुराना है। super.engineering अपडेट करें।
+settings-mobile-remote-access-detail-custom-connected = { $address } पर आपके रिले से कनेक्टेड।
+settings-mobile-remote-access-detail-custom-connecting = { $address } पर आपके रिले से कनेक्ट हो रहा है…
+settings-mobile-remote-access-reset-action = रीसेट करें…
+settings-mobile-remote-access-resetting = रीसेट हो रहा है…
 settings-project-icon-paste-clipboard = क्लिपबोर्ड से चित्र पेस्ट करें
 settings-project-icon-paste-empty = क्लिपबोर्ड में चित्र नहीं है
 settings-workspace-automation-section = ब्राउज़र ऑटोमेशन
@@ -4019,6 +4190,7 @@ settings-experimental-automations-description = समयबद्ध और घ
 settings-experimental-extensions-label = एक्सटेंशन
 settings-experimental-extensions-description = अपने एजेंट के साथ व्यू बनाएँ और उन्हें टैब, पेन और डायलॉग के रूप में खोलें। शुरुआती प्रीव्यू, अभी पूरी तरह परखा नहीं गया। रीस्टार्ट के बाद लागू होता है।
 settings-experimental-extensions-restart = यह बदलाव लागू करने के लिए super.engineering को फिर से शुरू करें।
+settings-experimental-ios-simulator-label = iOS Simulator
 settings-experimental-notes-label = नोट्स
 settings-experimental-notes-description = लिंक किए गए पेजों वाली एक दैनिक डायरी, जो Markdown फ़ाइलों के रूप में सहेजी जाती है और जिसे आप Obsidian में भी खोल सकते हैं।
 settings-experimental-chat-artifacts-label = चैट आर्टिफ़ैक्ट
@@ -4069,7 +4241,6 @@ conversation-cost-current-worktree = मौजूदा वर्कट्री
 settings-conversation-cost-scope-all-open = सभी खुली विंडो
 settings-conversation-cost-scope-lifetime = पूरा इतिहास
 conversation-cost-title = बातचीत की लागत
-conversation-cost-tooltip = { $scope } की लागत
 conversation-cost-last-seven-days = पिछले 7 दिन
 conversation-cost-last-thirty-days = पिछले 30 दिन
 conversation-cost-last-ninety-days = पिछले 90 दिन
@@ -4126,10 +4297,8 @@ settings-account-reauthenticate = फिर प्रमाणित करे�
 settings-account-description = मौजूदा CLI लॉगिन इस्तेमाल करें या सदस्यता से साइन इन करने के लिए खाता जोड़ें। API कुंजी और कस्टम प्रोफ़ाइल भी समर्थित हैं।
 settings-account-routing = प्रोफ़ाइल कहाँ इस्तेमाल होती हैं
 settings-account-routing-description = रूटिंग में ग्लोबल, कार्यक्षेत्र या प्रोजेक्ट चुनें, फिर सत्र डिफ़ॉल्ट या अलग कार्रवाइयों के लिए प्रोफ़ाइल चुनें। रूटिंग में चुनी प्रोफ़ाइल यहाँ के ग्लोबल डिफ़ॉल्ट की जगह लेती है।
-settings-account-loading = खाता पढ़ा जा रहा है…
 settings-account-email-unavailable = खाते का ईमेल उपलब्ध नहीं
 settings-account-api-key-label = API कुंजी · अलग बिल बनता है
-settings-account-no-saved-login = खाते की पहचान सहेजी नहीं गई है
 settings-account-signing-in = ब्राउज़र में साइन इन पूरा करें…
 settings-account-api-key-placeholder = अपनी { $provider } API कुंजी पेस्ट करें
 settings-account-api-key-description = अपनी { $provider } API कुंजी से प्रोफ़ाइल बनाएँ। API उपयोग का बिल सदस्यता से अलग बनता है। कुंजी स्थानीय रूप से सहेजी जाती है; सहेजने से उसकी कार्यक्षमता की पुष्टि नहीं होती।
@@ -4143,7 +4312,7 @@ settings-account-cancelled = साइन इन रद्द किया ग�
 settings-account-identity-unavailable = साइन इन पूरा हुआ लेकिन सहेजा खाता पढ़ा नहीं जा सका। फिर आज़माएँ या मौजूदा प्रोफ़ाइल इस्तेमाल करें।
 settings-account-invalid-key = बिना पंक्ति-विराम वाली गैर-खाली API कुंजी दर्ज करें।
 settings-section-mobile-access = मोबाइल एक्सेस
-settings-section-connection-status = कनेक्शन की स्थिति
+settings-section-connection-status = कनेक्शन
 settings-section-pairing = पेयरिंग
 settings-ai-default-routes = डिफ़ॉल्ट रूट
 settings-ai-default-routes-description = नीचे रूट बदलने तक कार्रवाइयाँ इन प्रदाता और मॉडल विकल्पों को विरासत में लेती हैं।
@@ -4163,12 +4332,13 @@ settings-ai-predictions-label = पूर्वानुमान
 settings-ai-predictions-description = आपका अगला संदेश, आपके टाइप करने से पहले लिखा हुआ: जवाब से, इस वर्कट्री की ज़रूरत से, या आपके मॉडल से। स्वीकार करने के लिए Tab दबाएँ, फिर भेजने के लिए Enter।
 settings-ai-free-predictions-label = इस वर्कट्री से पूर्वानुमान लगाएँ
 settings-ai-free-predictions-description = टाइप करते समय बदली गई फ़ाइलें, चैट, स्क्रिप्ट, वर्कट्री, PR और टर्मिनल पूरे करें। जवाब में सुझाया गया अगला कदम, विफल जाँच या नई समीक्षा टिप्पणियाँ सुझाएँ। कोई टोकन नहीं।
-settings-ai-model-predictions-label = अनिश्चित होने पर अपने मॉडल से पूछें
-settings-ai-model-predictions-description = जब जवाब और वर्कट्री कुछ नहीं सुझाते, तो Claude या Codex बातचीत से आपके अगले संदेश का पूर्वानुमान लगाता है। आपके प्लान का थोड़ा हिस्सा उपयोग करता है, आपके टाइप करते समय कभी नहीं, और प्लान की सीमा के पास रुक जाता है।
+settings-ai-model-predictions-label = अपने मॉडल से पूर्वानुमान लगाएँ
+settings-ai-model-predictions-description = Claude और Codex आपके प्लान का उपयोग करके अगले संदेश सुझाते हैं। दोनों का एक ही दैनिक बजट है: 100 अनुरोध और अनुमानित 20 लाख टोकन, जिसमें कैश किया गया इनपुट शामिल है। बजट UTC की आधी रात को रीसेट होता है।
 settings-ai-prediction-spend-asked = अनुरोधित
 settings-ai-prediction-spend-accepted = स्वीकृत
 settings-ai-prediction-spend-tokens = टोकन
 settings-ai-prediction-spend-cost = लागत
+settings-ai-prediction-useful = { $count } बहुत कम या बिना बदलाव के भेजे गए · प्रति भेजे गए संदेश की औसत लागत { $cost }
 settings-ai-prediction-spend-note = पिछले 7 दिन, API कीमतों पर। ≈ Claude पूर्वानुमानों के टोकन नहीं बताता, इसलिए उसके आंकड़े अनुमानित हैं।
 settings-ai-provider-fx-description = fx चैट और टर्मिनल समर्थन चालू करें (fx CLI `fx` इंस्टॉल होना चाहिए)।
 workspace-fx-remote-history-unsupported = FX रिमोट टर्मिनल अभी सत्र इतिहास या फिर जारी करने का समर्थन नहीं करते।
@@ -4236,6 +4406,8 @@ chat-notice-level-error = त्रुटि
 chat-notice-jobs-finished = { $count } बैकग्राउंड जॉब पूरे हुए
 chat-send-failed = इस चैट में भेज नहीं सकते। फिर भेजने की कोशिश करें।
 chat-send-failed-draft-restored = इस चैट में भेज नहीं सकते। आपका संदेश अभी लिखने के बॉक्स में है।
+chat-memory-attached = मेमोरी जोड़ी गई
+chat-memory-count = मेमोरी { $count }
 chat-open-in-new-tab = नए टैब में खोलें
 chat-open-in-split-tab = विभाजित टैब में खोलें
 chat-open-in-split-view = विभाजित दृश्य में खोलें
@@ -4255,6 +4427,13 @@ notification-codex-thread-archive-done = { $count ->
     [one] हटाई गई वर्कट्री का { $count } Codex थ्रेड संग्रहित किया गया
    *[other] हटाई गई वर्कट्री के { $count } Codex थ्रेड संग्रहित किए गए
 }
+notification-codex-super-engineering-thread-archive-started = super.engineering के Codex थ्रेड संग्रहित हो रहे हैं…
+notification-codex-super-engineering-thread-archive-done =
+    { $count ->
+        [one] { $count } Codex थ्रेड संग्रहित किया गया
+       *[other] { $count } Codex थ्रेड संग्रहित किए गए
+    }
+notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }। Codex अपडेट करें ताकि वह super.engineering से बनाई गई चैट पहचान सके
 notification-codex-thread-archive-failed = कुछ Codex थ्रेड संग्रहित नहीं हुए
 notification-installing-update = अपडेट इंस्टॉल हो रहा है। पूरा होने पर ऐप फिर शुरू होगा।
 notification-update-installed = अपडेट इंस्टॉल हो गया। फिर शुरू हो रहा है
@@ -4309,6 +4488,7 @@ reasoning-effort-high-short = उच्च
 reasoning-effort-extra-high-short = अति उच्च
 reasoning-effort-max-short = अधिकतम
 reasoning-effort-ultra-short = अल्ट्रा
+reasoning-effort-persistent-short = निरं.
 theme-restore-builtin-default = अंतर्निहित थीम बहाल करें
 theme-share-copied = कॉपी किया गया
 theme-share-pasted = पेस्ट किया गया
@@ -4503,8 +4683,8 @@ project-search-filter-hint = running, open, merged या #number आज़म�
 project-search-all-projects = सभी प्रोजेक्ट में खोजें
 project-search-hand-off-hint = सभी प्रोजेक्ट
 project-search-section-filter-hint = कोई सेक्शन, running, open या #number आज़माएँ
-history-empty-title = हर बंद चैट, बस एक क्लिक दूर
-history-empty-hint = इस वर्कट्री में बंद की गई चैट यहाँ दिखाई देती हैं। जहाँ छोड़ा था, वहीं से फिर शुरू करें।
+history-empty-title = इस वर्कट्री में कोई बंद चैट नहीं
+history-empty-hint = यहाँ बंद की गई चैट इतिहास में दिखती हैं। आप टर्मिनल में शुरू की गई बातचीत भी आयात कर सकते हैं।
 history-empty-filtered-title = अभी तक { $agent } की कोई चैट नहीं
 history-show-all-agents = सभी एजेंट दिखाएँ
 settings-keybinding-action-toggle-bookmarks = बुकमार्क दिखाएँ/छिपाएँ
@@ -4609,6 +4789,7 @@ palette-action-open-pr = पुल अनुरोध #{ $number } खोले�
 palette-action-group-ask-agent = इस वर्कट्री में किसी एजेंट से पूछें
 palette-action-open-tab = टैब खोलें
 palette-action-open-conversation = बातचीत खोलें
+palette-action-delete-conversation = बातचीत हटाएँ…
 palette-action-show-ignored = अनदेखी फ़ाइलें दिखाएँ
 palette-action-run-command = कमांड चलाएँ
 palette-action-start-in = { $worktree } में शुरू करें
@@ -4979,6 +5160,7 @@ changes-row-no-longer-executable = अब निष्पादन योग्�
 changes-row-now-symlink = अब एक सिमलिंक
 changes-row-now-file = अब एक फ़ाइल
 changes-row-now-submodule = अब एक सबमॉड्यूल
+changes-row-partial = आंशिक
 changes-row-staged = स्टेज किया
 changes-row-conflict = टकराव
 changes-row-lockfile = लॉकफ़ाइल, { $counts }
@@ -5152,6 +5334,21 @@ right-sidebar-turn-open-chat = इस टर्न पर चैट खोले
 right-sidebar-other-changes = अन्य परिवर्तन
 right-sidebar-probable-caption = संभवतः इस टर्न से
 resources-title = संसाधन
+resources-processes = प्रक्रियाएँ
+resources-process-search = प्रक्रिया, :port, PID, एजेंट या वर्कट्री से खोजें
+resources-process-worktrees = आपकी वर्कट्री
+resources-process-app = ऐप और एजेंट
+resources-process-machine-ports = इस Mac के अन्य पोर्ट
+resources-process-machine = इस Mac पर अन्यत्र
+resources-process-no-tab = कोई खुला टैब नहीं
+resources-process-open-port = ब्राउज़र टैब में खोलें
+resources-process-stop-run = रन रोकें
+resources-process-stop-leftover = { $tree } में, किसी खुले टैब से नहीं
+resources-process-stopping = रोका जा रहा है…
+resources-process-still-running = रोकने के बाद भी एक प्रक्रिया चल रही है। हो सकता है वह अपना काम समेट रही हो या अनुरोध को अनदेखा कर रही हो।
+resources-process-failed = यह प्रक्रिया रोकी नहीं जा सकी। हो सकता है वह बंद हो चुकी हो या बदल गई हो।
+resources-process-ports-unavailable = लिसनिंग पोर्ट की जानकारी उपलब्ध नहीं है।
+resources-process-no-results = कोई मेल खाने वाली प्रक्रिया नहीं।
 resources-search = संसाधन या प्रोजेक्ट खोजें
 resources-search-tooltip = खोजें
 resources-remote = दूरस्थ
@@ -5169,6 +5366,11 @@ resources-freed = { $memory } खाली हुई
 resources-sleep = स्लीप करें
 resources-sleep-tooltip = इसकी प्रक्रियाएँ मुक्त करता है। खोलने पर यह अपने इतिहास के साथ जाग जाता है।
 resources-wake = जगाएँ
+resources-simulator-keep-awake = जगाए रखें
+resources-simulator-allow-sleep = स्लीप होने दें
+resources-simulator-idle-tooltip = ऑटो-स्लीप 15 मिनट तक छिपे रहने पर डिवाइस बंद कर देता है, या मेमोरी पर दबाव होने पर 5 मिनट में। यह सेटिंग इस डिवाइस के सभी टैब पर लागू होती है।
+resources-simulator-sleep-confirm = { $name } को बंद करें?
+resources-simulator-sleep-consequence = सभी टैब में ऐप और डीबगिंग बंद हो जाएँगे। चालू करने के लिए फिर से खोलें।
 resources-stop = रोकें
 resources-stop-confirm = { $name } को रोकें?
 resources-stop-consequence = चल रहा काम बीच में रुक जाएगा।
@@ -5250,6 +5452,8 @@ resources-info-agents-hint = हर चैट का एजेंट और उ�
 resources-info-browser = ब्राउज़र टैब
 resources-info-browser-hint = हर पेज अपनी अलग प्रक्रिया में चलता है
 resources-info-terminals-hint = शेल, रन स्क्रिप्ट और उनके शुरू किए प्रोग्राम
+resources-info-simulators = iOS Simulator
+resources-info-simulators-hint = कनेक्टेड डिवाइस “सभी” में अपनी-अपनी वर्कट्री के नीचे मिलेंगे
 resources-info-extensions-hint = ऐप के अंदर के एक्सटेंशन, उनके रनटाइम, वेब पेज और उनके चलाए गए कमांड
 resources-info-remote = दूरस्थ वर्कट्री अभी मापी नहीं जातीं।
 resources-pressure-warning = Mac की मेमोरी पर दबाव है। super.engineering { $ram } में से { $used } इस्तेमाल कर रहा है।
@@ -5385,6 +5589,14 @@ extension-open = खोलें
 extension-open-split = स्प्लिट व्यू में खोलें
 extension-open-sidebar = साइडबार में खोलें
 sidebar-extension-close = बंद करें
+tool-add-extension-page = एक्सटेंशन पेज
+tool-terminal-hide-hint = छिपाएँ
+tools-hide-tools-and-icons = टूल और आइकन छिपाएँ
+tools-keep-tool-icons-shown = बंद होने पर भी टूल आइकन दिखाएँ
+tools-hide-panel = टूल छिपाएँ
+tools-show-panel = टूल दिखाएँ
+tools-collapse-to-toolbar = टूलबार में समेटें
+tools-hide-toolbar = टूलबार छिपाएँ
 sidebar-extension-header = साइडबार में रखें
 sidebar-extension-scope-worktree = केवल यह वर्कट्री
 sidebar-extension-pin = साइडबार में पिन करें
@@ -5531,10 +5743,15 @@ settings-mcp-quieted-servers-caption = ये सर्वर न चल रह�
 
 review-delete-thread-confirm = यह थ्रेड और इसके सभी जवाब, दूसरों के जवाबों समेत, हटाएँ?
 notes-toggle = नोट्स
+automations-page-title = ऑटोमेशन
+automations-run-now = अभी चलाएँ
 settings-keybinding-action-toggle-notes = नोट्स टॉगल करें
 settings-keybinding-action-open-worktree-note = वर्कट्री नोट खोलें
 settings-keybinding-action-reveal-notes-vault = नोट्स वॉल्ट Finder में दिखाएँ
+settings-keybinding-action-notes-focus-search = नोट्स: नोट्स खोजें
+settings-keybinding-action-notes-show-todos = नोट्स: टू-डू दिखाएँ
 notes-today = आज
+notes-calendar = कैलेंडर
 notes-timeline = टाइमलाइन
 notes-pages = पेज
 notes-filter-placeholder = नोट्स खोजें
@@ -5560,7 +5777,7 @@ notes-conflict-reveal = दिखाएँ
 notes-save-failed = यह नोट सहेजा नहीं जा सका: { $reason }
 notes-scan-failed = नोट्स वॉल्ट खोला नहीं जा सका: { $reason }
 notes-invalid-title = “{ $title }” पेज का नाम नहीं हो सकता।
-notes-worktree-note-title = वर्कट्री नोट
+notes-worktree-note-title = फ़ीचर नोट
 notes-tab-title = नोट
 notes-project = परियोजना
 notes-project-add = किसी परियोजना में जोड़ें
@@ -5639,7 +5856,6 @@ notes-hooks-edit = संपादित करें
 notes-hooks-run = चलाएँ
 notes-hooks-test-run = आज पर टेस्ट रन
 notes-hooks-save = हुक सहेजें
-notes-worktree-note-primary = प्राथमिक वर्कट्री का कोई नोट नहीं है। उसका नोट खोलने के लिए कोई फ़ीचर वर्कट्री चुनें।
 notes-new-page = नया पेज
 notes-untitled = शीर्षकहीन
 notes-rename-taken = “{ $title }” नाम का पेज पहले से मौजूद है।
@@ -5666,6 +5882,11 @@ notes-copy-link = लिंक कॉपी करें
 notes-reveal-page = Finder में दिखाएँ
 notes-page-actions = पेज कार्रवाइयाँ
 notes-todos = टू-डू
+notes-todos-new = नया टू-डू
+notes-todos-open-note = नोट खोलें
+notes-todos-choose-note = नोट चुनें
+notes-todos-progress = { $open } बाकी · { $done } पूरे
+notes-todos-capture = क्या करना है?
 notes-todos-filter-placeholder = टू-डू फ़िल्टर करें
 notes-todos-scope-all = सभी
 notes-todos-scope-daily = दैनिक
@@ -5673,11 +5894,84 @@ notes-todos-scope-features = फ़ीचर
 notes-todos-scope-pages = पेज
 notes-todos-by-note = नोट के अनुसार
 notes-todos-by-date = तारीख के अनुसार
+notes-todos-collapse-all = सभी संक्षिप्त करें
+notes-todos-expand-all = सभी विस्तृत करें
 notes-todos-earlier = पहले के
 notes-todos-completed = पूरे हुए
 notes-todos-empty = टू-डू जोड़ने के लिए किसी भी नोट में + टाइप करें। चेकलिस्ट (- [ ]) अपने नोट में ही रहती हैं।
 notes-todos-no-matches = कोई टू-डू मेल नहीं खाता।
 notes-todos-all-done = सब पूरा हो गया।
+notes-memory = मेमोरी
+notes-memory-filter-placeholder = मेमोरी खोजें
+notes-memory-feature-note = फ़ीचर नोट
+notes-memory-project = प्रोजेक्ट · { $repo }
+notes-memory-projects = प्रोजेक्ट
+notes-memory-profile = प्रोफ़ाइल
+notes-memory-superseded = बदला गया
+notes-memory-archived = संग्रहीत
+notes-memory-last-capture = पिछला हैंडऑफ़ · { $provider } · { $time }
+notes-memory-no-capture = इस चेकआउट में अभी कोई हैंडऑफ़ नहीं
+notes-memory-last-note = फ़ीचर नोट अपडेट हुआ · { $time }
+notes-memory-older-note = नवीनतम हैंडऑफ़ फ़ीचर नोट से नया है
+notes-memory-no-note = कोई फ़ीचर नोट इंडेक्स नहीं हुआ
+notes-memory-empty = सहेजे गए नोट यहाँ दिखते हैं। सत्र के हैंडऑफ़ अलग से सहेजे जाते हैं।
+notes-memory-no-matches = मेमोरी में कोई मिलान नहीं।
+notes-memory-strip-packet = सत्र की शुरुआत में { $size } KB
+notes-memory-strip-packet-title = यहाँ नए सत्र को क्या बताया जाता है
+notes-memory-strip-copy = कॉपी करें
+notes-memory-strip-omitted = जगह की कमी से छोड़ा गया
+notes-memory-update = फ़ीचर मेमोरी अपडेट करें
+notes-memory-update-queued = वर्कट्री के निष्क्रिय होने पर Claude अपडेट जाँचेगा।
+notes-memory-promote = फ़ीचर मेमोरी को प्रोजेक्ट में ले जाएँ
+notes-memory-reviewed = समीक्षित चिह्नित करें
+notes-memory-review-open = पहले कोई प्रोजेक्ट या कार्यक्षेत्र नोट खोलें।
+notes-memory-review-error = इस नोट को समीक्षित चिह्नित नहीं किया जा सका।
+notes-memory-promote-queued = Claude फ़ीचर नोट में प्रोजेक्ट के लिए लंबे समय तक काम आने वाली जानकारी खोजेगा।
+notes-memory-actions = मेमोरी कार्रवाइयाँ
+notes-memory-sent = { $provider } के लिए शामिल · { $time }
+notes-memory-no-inclusion = अभी कोई सत्र दर्ज नहीं
+notes-memory-remember = इसे याद रखें…
+notes-memory-context = एजेंट संदर्भ दिखाएँ
+notes-memory-search = मेमोरी खोजें
+notes-memory-remember-detail = नोट लिखें और उसका दायरा चुनें
+notes-memory-open-detail = इस फ़ीचर का नोट देखें या संपादित करें
+notes-memory-update-detail = Claude से हाल के काम के आधार पर फ़ीचर नोट अपडेट करवाएँ
+notes-memory-promote-detail = Claude से इस फ़ीचर के स्थायी फ़ैसले और नियम सहेजवाएँ
+notes-memory-reviewed-detail = खुले प्रोजेक्ट या कार्यक्षेत्र नोट को समीक्षित चिह्नित करें
+notes-memory-context-detail = इस चैट को भेजी गई मेमोरी देखें
+notes-memory-search-detail = टेक्स्ट या फ़ाइल पाथ से नोट खोजें
+notes-memory-title = नोट का शीर्षक
+notes-memory-feature-scope = यह फ़ीचर
+notes-memory-project-scope = यह प्रोजेक्ट
+notes-memory-workspace-scope = यह कार्यक्षेत्र
+notes-memory-profile-scope = मेरी प्रोफ़ाइल
+notes-memory-feature-hint = लक्ष्य, मुख्य फ़ैसले, सीमाएँ या अगले कदम लिखें। नए सत्रों को इस नोट का शुरुआती हिस्सा दिखता है।
+notes-memory-workspace-hint = इस कार्यक्षेत्र के सभी प्रोजेक्ट और वर्कट्री के लिए निर्देश सहेजें।
+notes-memory-project-hint = इस प्रोजेक्ट में बार-बार काम आने वाले निर्देश अपने निजी वॉल्ट में सहेजें।
+notes-memory-profile-hint = अपने सभी प्रोजेक्ट में एजेंटों के लिए एक प्राथमिकता सहेजें।
+notes-memory-context-title = इस चैट को भेजी गई मेमोरी
+notes-memory-context-empty = इस चैट के लिए कोई जोड़ी गई मेमोरी उपलब्ध नहीं है।
+notes-memory-body = पेज की सामग्री (Markdown)
+notes-memory-save = पेज सहेजें
+notes-memory-write-ai = AI से लिखें
+notes-memory-edit-ai = AI से संपादित करें
+notes-memory-hide-ai = चैट छिपाएँ
+notes-memory-writer = Claude के साथ लिखें
+notes-memory-writer-intro = Claude को बताएँ कि एजेंटों को क्या याद रखना चाहिए, या उससे अपना ड्राफ़्ट सुधरवाएँ। सिर्फ़ ड्राफ़्ट, दायरा और यह बातचीत भेजी जाती है।
+notes-memory-writer-placeholder = संदर्भ जोड़ें या बदलाव के लिए कहें…
+notes-memory-writer-draft = यह ड्राफ़्ट सुधारें
+notes-memory-writer-prompt = इस ड्राफ़्ट को भविष्य के एजेंटों के लिए संक्षिप्त निर्देशों में बदलें। कुछ भी अस्पष्ट हो तो मुझसे पूछें।
+notes-memory-writer-send = भेजें
+notes-memory-writer-stop = रोकें
+notes-memory-writer-busy = Claude लिख रहा है…
+notes-memory-writer-review = सहेजने से पहले ड्राफ़्ट की समीक्षा करें। आपकी बातचीत नोट में नहीं जाती।
+notes-memory-writer-save = बदलाव सहेजें
+notes-memory-writer-unavailable = यह नोट अभी लोड हो रहा है या उपलब्ध नहीं है।
+notes-memory-close = बंद करें
+notes-memory-resume-draft = मेमोरी ड्राफ़्ट पर लौटें
+notes-memory-expired = समय-सीमा समाप्त
+notes-memory-unreviewed = समीक्षा बाकी
+notes-memory-show-archived = संग्रहीत नोट दिखाएँ
 notes-move-to-trash = ट्रैश में ले जाएँ
 notes-trash = ट्रैश
 notes-empty-trash = ट्रैश खाली करें
@@ -5736,3 +6030,19 @@ settings-repository-local-merge-inherit = विरासत में मिल
 settings-search-section-merging = मर्जिंग
 settings-section-merging = मर्जिंग
 toast-issue-ambiguous = #{ $number } कई ट्रैकर से मेल खाता है; इनमें से एक बताएँ: { $choices }
+settings-category-notes = नोट्स
+settings-category-notes-description = निजी Markdown वॉल्ट और सभी प्रदाताओं के लिए साझा मेमोरी।
+settings-search-section-memory = मेमोरी
+settings-notes-choose = चुनें…
+settings-account-connected = कनेक्टेड
+settings-account-sign-in-on = कहाँ साइन इन करें
+settings-account-local-mac = यह Mac
+settings-account-local-host = यह कंप्यूटर
+settings-account-sign-in-again = फिर से साइन इन करें
+settings-account-ssh-unavailable = होस्ट से संपर्क नहीं हो सका या उसके खाते की जानकारी पढ़ी नहीं जा सकी।
+settings-account-ssh-default-name = { $host } खाता
+settings-account-ssh-login-title = { $host } पर { $provider } में साइन इन करें
+settings-account-location-mac = आपका लॉगिन इस Mac पर नहीं, { $host } पर सहेजा गया है।
+settings-account-location = आपका लॉगिन इस कंप्यूटर पर नहीं, { $host } पर सहेजा गया है।
+chat-accounts-on-host = { $host } पर { $provider } खाते
+chat-add-account-on-host = { $host } पर खाता जोड़ें…
