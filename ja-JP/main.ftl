@@ -4373,7 +4373,15 @@ notification-codex-super-engineering-thread-archive-started = super.engineering 
 notification-codex-super-engineering-thread-archive-done = Codex スレッド { $count } 件をアーカイブしました
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }。super.engineering で作成したチャットを識別できるように、Codex をアップデートしてください
 notification-codex-thread-archive-failed = 一部の Codex スレッドをアーカイブできませんでした
-notification-installing-update = アップデートをインストール中です。完了後にアプリが再起動します。
+notification-pr-merged = { $reference } をマージしました
+notification-prs-merged = { $count ->
+   *[other] { $count } 件の PR をマージしました
+}
+notification-mrs-merged = { $count ->
+   *[other] { $count } 件の MR をマージしました
+}
+notification-prs-merged-more = ほか { $count } 件
+notification-installing-update = アップデートをインストール中…
 notification-update-installed = アップデートをインストールしました。再起動しています
 notification-update-installed-after-typing = アップデートをインストールしました。入力が終わると再起動します
 worktree-delete-agent-working = ここではまだエージェントが作業中です

@@ -4216,7 +4216,19 @@ notification-codex-super-engineering-thread-archive-done =
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Update Codex so it can identify chats created by super.engineering
 notification-codex-thread-archive-failed = Some Codex threads were not archived
 notification-pasting-image = Pasting image…
-notification-installing-update = Installing update. The app will restart once completed.
+# A pull or merge request just merged. $reference is "#42", or "!42" on GitLab.
+notification-pr-merged = Merged { $reference }
+notification-prs-merged = { $count ->
+    [one] Merged 1 PR
+   *[other] Merged { $count } PRs
+}
+notification-mrs-merged = { $count ->
+    [one] Merged 1 MR
+   *[other] Merged { $count } MRs
+}
+# The last line of the list of merged requests, for those that did not fit.
+notification-prs-merged-more = and { $count } more
+notification-installing-update = Installing update…
 notification-update-installed = Update installed. Restarting
 notification-update-installed-after-typing = Update installed. Restarting when you stop typing
 notification-status-running = Running

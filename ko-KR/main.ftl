@@ -3014,7 +3014,15 @@ notification-codex-super-engineering-thread-archive-done = Codex 스레드 { $co
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. super.engineering에서 만든 채팅을 식별할 수 있도록 Codex를 업데이트하세요
 notification-codex-thread-archive-failed = 일부 Codex 스레드를 보관하지 못했습니다
 notification-pasting-image = 이미지 붙여넣는 중…
-notification-installing-update = 업데이트를 설치하는 중입니다. 완료되면 앱이 다시 시작됩니다.
+notification-pr-merged = { $reference } 병합됨
+notification-prs-merged = { $count ->
+   *[other] PR { $count }개 병합됨
+}
+notification-mrs-merged = { $count ->
+   *[other] MR { $count }개 병합됨
+}
+notification-prs-merged-more = 외 { $count }개
+notification-installing-update = 업데이트 설치 중…
 notification-update-installed = 업데이트를 설치했습니다. 다시 시작하는 중입니다
 notification-update-installed-after-typing = 업데이트를 설치했습니다. 입력을 멈추면 다시 시작합니다
 notification-status-running = 실행 중

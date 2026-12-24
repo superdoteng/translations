@@ -4378,7 +4378,17 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. super.engineering’in oluşturduğu sohbetleri tanıyabilmesi için Codex’i güncelleyin
 notification-codex-thread-archive-failed = Bazı Codex konuşmaları arşivlenemedi
-notification-installing-update = Güncelleme yükleniyor. Tamamlandığında uygulama yeniden başlayacak.
+notification-pr-merged = { $reference } birleştirildi
+notification-prs-merged = { $count ->
+    [one] 1 PR birleştirildi
+   *[other] { $count } PR birleştirildi
+}
+notification-mrs-merged = { $count ->
+    [one] 1 MR birleştirildi
+   *[other] { $count } MR birleştirildi
+}
+notification-prs-merged-more = ve { $count } tane daha
+notification-installing-update = Güncelleme yükleniyor…
 notification-update-installed = Güncelleme yüklendi. Yeniden başlatılıyor
 notification-update-installed-after-typing = Güncelleme yüklendi. Yazmayı bitirince yeniden başlayacak
 worktree-delete-agent-working = Burada bir ajan hâlâ çalışıyor

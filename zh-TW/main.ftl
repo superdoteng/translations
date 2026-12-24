@@ -4345,7 +4345,15 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }。請更新 Codex，讓它能辨識由 super.engineering 建立的聊天
 notification-codex-thread-archive-failed = 部分 Codex 執行緒未能封存
-notification-installing-update = 正在安裝更新。完成後應用程式會重新啟動。
+notification-pr-merged = 已合併 { $reference }
+notification-prs-merged = { $count ->
+   *[other] 已合併 { $count } 個 PR
+}
+notification-mrs-merged = { $count ->
+   *[other] 已合併 { $count } 個 MR
+}
+notification-prs-merged-more = 以及另外 { $count } 個
+notification-installing-update = 正在安裝更新…
 notification-update-installed = 更新已安裝。正在重新啟動
 notification-update-installed-after-typing = 更新已安裝。停止輸入後將重新啟動
 worktree-delete-agent-working = 仍有代理程式在此工作
