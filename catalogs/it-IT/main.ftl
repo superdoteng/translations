@@ -4529,7 +4529,17 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Aggiorna Codex affinché riconosca le chat create da super.engineering
 notification-codex-thread-archive-failed = Alcuni thread Codex non sono stati archiviati
-notification-installing-update = Installazione dell’aggiornamento. L’app si riavvierà al termine.
+notification-pr-merged = { $reference } unita
+notification-prs-merged = { $count ->
+    [one] 1 PR unita
+   *[other] { $count } PR unite
+}
+notification-mrs-merged = { $count ->
+    [one] 1 MR unita
+   *[other] { $count } MR unite
+}
+notification-prs-merged-more = e altre { $count }
+notification-installing-update = Installazione dell’aggiornamento…
 notification-update-installed = Aggiornamento installato. Riavvio in corso
 notification-update-installed-after-typing = Aggiornamento installato. Riavvio al termine della digitazione
 worktree-delete-agent-working = Un agente sta ancora lavorando qui

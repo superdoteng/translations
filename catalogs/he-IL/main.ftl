@@ -4535,7 +4535,19 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. עדכן את Codex כדי שיוכל לזהות צ׳אטים שנוצרו על ידי super.engineering
 notification-codex-thread-archive-failed = חלק משרשורי Codex לא הועברו לארכיון
-notification-installing-update = מתקין עדכון. היישום יופעל מחדש בסיום.
+notification-pr-merged = { $reference } מוזגה
+notification-prs-merged = { $count ->
+    [one] בקשת משיכה אחת מוזגה
+    [two] שתי בקשות משיכה מוזגו
+   *[other] { $count } בקשות משיכה מוזגו
+}
+notification-mrs-merged = { $count ->
+    [one] בקשת מיזוג אחת מוזגה
+    [two] שתי בקשות מיזוג מוזגו
+   *[other] { $count } בקשות מיזוג מוזגו
+}
+notification-prs-merged-more = ועוד { $count }
+notification-installing-update = מתקין עדכון…
 notification-update-installed = העדכון הותקן. מופעל מחדש
 notification-update-installed-after-typing = העדכון הותקן. יופעל מחדש בסיום ההקלדה
 worktree-delete-agent-working = סוכן עדיין עובד כאן

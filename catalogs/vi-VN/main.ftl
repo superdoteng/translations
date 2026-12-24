@@ -4317,7 +4317,15 @@ notification-codex-super-engineering-thread-archive-started = Đang lưu trữ l
 notification-codex-super-engineering-thread-archive-done = Đã lưu trữ { $count } luồng Codex
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Hãy cập nhật Codex để nhận diện được các cuộc trò chuyện do super.engineering tạo
 notification-codex-thread-archive-failed = Một số luồng Codex chưa được lưu trữ
-notification-installing-update = Đang cài bản cập nhật. Ứng dụng sẽ khởi động lại khi hoàn tất.
+notification-pr-merged = Đã hợp nhất { $reference }
+notification-prs-merged = { $count ->
+   *[other] Đã hợp nhất { $count } PR
+}
+notification-mrs-merged = { $count ->
+   *[other] Đã hợp nhất { $count } MR
+}
+notification-prs-merged-more = và { $count } mục khác
+notification-installing-update = Đang cài bản cập nhật…
 notification-update-installed = Đã cài bản cập nhật. Đang khởi động lại
 notification-update-installed-after-typing = Đã cài bản cập nhật. Sẽ khởi động lại khi bạn ngừng gõ
 worktree-delete-agent-working = Một tác nhân vẫn đang làm việc tại đây

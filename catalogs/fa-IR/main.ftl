@@ -4383,7 +4383,17 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Codex را به‌روزرسانی کنید تا بتواند گفت‌وگوهای ساخته‌شده با super.engineering را تشخیص دهد
 notification-codex-thread-archive-failed = برخی رشته‌های Codex بایگانی نشدند
-notification-installing-update = در حال نصب به‌روزرسانی. برنامه پس از پایان دوباره راه‌اندازی می‌شود.
+notification-pr-merged = { $reference } ادغام شد
+notification-prs-merged = { $count ->
+    [one] { $count } PR ادغام شد
+   *[other] { $count } PR ادغام شد
+}
+notification-mrs-merged = { $count ->
+    [one] { $count } MR ادغام شد
+   *[other] { $count } MR ادغام شد
+}
+notification-prs-merged-more = و { $count } مورد دیگر
+notification-installing-update = در حال نصب به‌روزرسانی…
 notification-update-installed = به‌روزرسانی نصب شد. در حال راه‌اندازی دوباره
 notification-update-installed-after-typing = به‌روزرسانی نصب شد. پس از توقف تایپ دوباره راه‌اندازی می‌شود
 worktree-delete-agent-working = عاملی هنوز اینجا مشغول کار است

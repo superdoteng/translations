@@ -4322,7 +4322,15 @@ notification-codex-super-engineering-thread-archive-started = Mengarsipkan utas 
 notification-codex-super-engineering-thread-archive-done = { $count } utas Codex diarsipkan
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Perbarui Codex agar dapat mengenali chat yang dibuat oleh super.engineering
 notification-codex-thread-archive-failed = Beberapa utas Codex tidak diarsipkan
-notification-installing-update = Memasang pembaruan. Aplikasi akan dimulai ulang setelah selesai.
+notification-pr-merged = { $reference } digabungkan
+notification-prs-merged = { $count ->
+   *[other] { $count } PR digabungkan
+}
+notification-mrs-merged = { $count ->
+   *[other] { $count } MR digabungkan
+}
+notification-prs-merged-more = dan { $count } lainnya
+notification-installing-update = Memasang pembaruan…
 notification-update-installed = Pembaruan terpasang. Memulai ulang
 notification-update-installed-after-typing = Pembaruan terpasang. Dimulai ulang setelah berhenti mengetik
 worktree-delete-agent-working = Masih ada agen yang bekerja di sini

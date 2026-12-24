@@ -4377,7 +4377,17 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }। Codex আপডেট করুন, যাতে এটি super.engineering-এ তৈরি চ্যাট শনাক্ত করতে পারে
 notification-codex-thread-archive-failed = কিছু Codex থ্রেড আর্কাইভ হয়নি
-notification-installing-update = আপডেট ইনস্টল হচ্ছে। শেষ হলে অ্যাপ পুনরায় চালু হবে।
+notification-pr-merged = { $reference } মার্জ হয়েছে
+notification-prs-merged = { $count ->
+    [one] { $count }টি PR মার্জ হয়েছে
+   *[other] { $count }টি PR মার্জ হয়েছে
+}
+notification-mrs-merged = { $count ->
+    [one] { $count }টি MR মার্জ হয়েছে
+   *[other] { $count }টি MR মার্জ হয়েছে
+}
+notification-prs-merged-more = এবং আরও { $count }টি
+notification-installing-update = আপডেট ইনস্টল হচ্ছে…
 notification-update-installed = আপডেট ইনস্টল হয়েছে। পুনরায় চালু হচ্ছে
 notification-update-installed-after-typing = আপডেট ইনস্টল হয়েছে। লেখা থামালে পুনরায় চালু হবে
 worktree-delete-agent-working = একজন এজেন্ট এখনও এখানে কাজ করছে

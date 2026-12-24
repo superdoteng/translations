@@ -4611,7 +4611,21 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Обновите Codex, чтобы он мог распознавать чаты, созданные в super.engineering
 notification-codex-thread-archive-failed = Некоторые обсуждения Codex не заархивированы
-notification-installing-update = Установка обновления. После завершения приложение перезапустится.
+notification-pr-merged = Слито: { $reference }
+notification-prs-merged = { $count ->
+    [one] { $count } PR слит
+    [few] { $count } PR слито
+    [many] { $count } PR слито
+   *[other] { $count } PR слито
+}
+notification-mrs-merged = { $count ->
+    [one] { $count } MR слит
+    [few] { $count } MR слито
+    [many] { $count } MR слито
+   *[other] { $count } MR слито
+}
+notification-prs-merged-more = и ещё { $count }
+notification-installing-update = Установка обновления…
 notification-update-installed = Обновление установлено. Перезапуск
 notification-update-installed-after-typing = Обновление установлено. Перезапуск после окончания ввода
 worktree-delete-agent-working = Здесь ещё работает агент
