@@ -4794,7 +4794,25 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. حدّث Codex ليتمكن من تحديد المحادثات التي أنشأها super.engineering
 notification-codex-thread-archive-failed = لم تُؤرشف بعض سلاسل محادثات Codex
-notification-installing-update = جارٍ تثبيت التحديث. سيُعاد تشغيل التطبيق عند الانتهاء.
+notification-pr-merged = تم دمج { $reference }
+notification-prs-merged = { $count ->
+    [zero] لم يُدمج أي طلب سحب
+    [one] دُمج طلب سحب واحد
+    [two] دُمج طلبا سحب
+    [few] دُمجت { $count } طلبات سحب
+    [many] دُمج { $count } طلب سحب
+   *[other] دُمج { $count } طلب سحب
+}
+notification-mrs-merged = { $count ->
+    [zero] لم يُدمج أي طلب دمج
+    [one] دُمج طلب دمج واحد
+    [two] دُمج طلبا دمج
+    [few] دُمجت { $count } طلبات دمج
+    [many] دُمج { $count } طلب دمج
+   *[other] دُمج { $count } طلب دمج
+}
+notification-prs-merged-more = و{ $count } أخرى
+notification-installing-update = جارٍ تثبيت التحديث…
 notification-update-installed = تم تثبيت التحديث. جارٍ إعادة التشغيل
 notification-update-installed-after-typing = تم تثبيت التحديث. سيُعاد التشغيل عند التوقف عن الكتابة
 worktree-delete-agent-working = لا يزال وكيل يعمل هنا

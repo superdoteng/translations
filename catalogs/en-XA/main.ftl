@@ -4864,7 +4864,17 @@ notification-codex-super-engineering-thread-archive-upgrade-required = [!! { not
 
 notification-codex-thread-archive-failed = [!! Šôṁë Codex ţħŕëàđš ŵëŕë ñôţ àŕçħïṽëđ !!]
 
-notification-installing-update = [!! Ïñšţàľľïñĝ üþđàţë. Ţħë àþþ ŵïľľ ŕëšţàŕţ ôñçë çôṁþľëţëđ. !!]
+notification-pr-merged = [!! Ṁëŕĝëđ { $reference } !!]
+notification-prs-merged = { $count ->
+    [one] [!! Ṁëŕĝëđ 1 PR !!]
+   *[other] [!! Ṁëŕĝëđ { $count } PRš !!]
+}
+notification-mrs-merged = { $count ->
+    [one] [!! Ṁëŕĝëđ 1 MR !!]
+   *[other] [!! Ṁëŕĝëđ { $count } MRš !!]
+}
+notification-prs-merged-more = [!! àñđ { $count } ṁôŕë !!]
+notification-installing-update = [!! Ïñšţàľľïñĝ üþđàţë… !!]
 notification-update-installed = [!! Üþđàţë ïñšţàľľëđ. Ŕëšţàŕţïñĝ !!]
 notification-update-installed-after-typing = [!! Üþđàţë ïñšţàľľëđ. Ŕëšţàŕţïñĝ ŵħëñ ýôü šţôþ ţýþïñĝ !!]
 

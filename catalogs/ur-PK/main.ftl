@@ -4452,7 +4452,17 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }۔ Codex کو اپ ڈیٹ کریں تاکہ وہ super.engineering کی بنائی ہوئی چیٹس پہچان سکے
 notification-codex-thread-archive-failed = کچھ Codex تھریڈز آرکائیو نہیں ہوئے
-notification-installing-update = اپ ڈیٹ انسٹال ہو رہی ہے۔ مکمل ہونے پر ایپ دوبارہ شروع ہوگی۔
+notification-pr-merged = { $reference } مرج ہو گیا
+notification-prs-merged = { $count ->
+    [one] 1 PR مرج ہوا
+   *[other] { $count } PRs مرج ہوئے
+}
+notification-mrs-merged = { $count ->
+    [one] 1 MR مرج ہوا
+   *[other] { $count } MRs مرج ہوئے
+}
+notification-prs-merged-more = اور { $count } مزید
+notification-installing-update = اپ ڈیٹ انسٹال ہو رہی ہے…
 notification-update-installed = اپ ڈیٹ انسٹال ہو گئی۔ دوبارہ شروع ہو رہی ہے
 notification-update-installed-after-typing = اپ ڈیٹ انسٹال ہو گئی۔ ٹائپنگ رکنے پر دوبارہ شروع ہوگی
 worktree-delete-agent-working = ایک ایجنٹ ابھی یہاں کام کر رہا ہے

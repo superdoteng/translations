@@ -4347,7 +4347,15 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }。请更新 Codex，以便识别由 super.engineering 创建的聊天
 notification-codex-thread-archive-failed = 部分 Codex 线程未能归档
-notification-installing-update = 正在安装更新。完成后应用会重启。
+notification-pr-merged = 已合并 { $reference }
+notification-prs-merged = { $count ->
+   *[other] 已合并 { $count } 个 PR
+}
+notification-mrs-merged = { $count ->
+   *[other] 已合并 { $count } 个 MR
+}
+notification-prs-merged-more = 以及另外 { $count } 个
+notification-installing-update = 正在安装更新…
 notification-update-installed = 更新已安装。正在重启
 notification-update-installed-after-typing = 更新已安装。停止输入后将重启
 worktree-delete-agent-working = 仍有智能体在此工作

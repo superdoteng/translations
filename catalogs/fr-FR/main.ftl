@@ -4556,7 +4556,19 @@ notification-codex-super-engineering-thread-archive-done =
     }
 notification-codex-super-engineering-thread-archive-upgrade-required = { notification-codex-super-engineering-thread-archive-done }. Mettez Codex à jour pour qu’il reconnaisse les chats créés par super.engineering
 notification-codex-thread-archive-failed = Certains fils Codex n’ont pas été archivés
-notification-installing-update = Installation de la mise à jour. L’application redémarrera ensuite.
+notification-pr-merged = { $reference } fusionnée
+notification-prs-merged = { $count ->
+    [one] { $count } PR fusionnée
+    [many] { $count } de PR fusionnées
+   *[other] { $count } PR fusionnées
+}
+notification-mrs-merged = { $count ->
+    [one] { $count } MR fusionnée
+    [many] { $count } de MR fusionnées
+   *[other] { $count } MR fusionnées
+}
+notification-prs-merged-more = et { $count } de plus
+notification-installing-update = Installation de la mise à jour…
 notification-update-installed = Mise à jour installée. Redémarrage
 notification-update-installed-after-typing = Mise à jour installée. Redémarrage à la fin de la saisie
 worktree-delete-agent-working = Un agent travaille encore ici
