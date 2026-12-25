@@ -1,5 +1,4 @@
 settings-language-label = Язык интерфейса
-settings-language-description = Используйте предпочитаемый язык системы или выберите другой поддерживаемый язык.
 settings-language-system = Система
 
 menu-app-about = О приложении { $app_name }
@@ -114,7 +113,7 @@ diff-hunks-load-failed = Невозможно загрузить разные х
 file-saving = Сберегаю...
 file-save = Сохранить
 file-preview = Превью
-file-open-in = Открой...
+file-open-in = Открыть в…
 chat-empty-title = Общайтесь с { $provider }
 chat-start-work-before = Что вы хотите создать в
 chat-start-work-after = ?
@@ -126,15 +125,15 @@ chat-empty-action-hint = Выберите действие или начните
 chat-drop-files-to-attach = Дроп-файлы для прикрепления
 common-default = По умолчанию
 chat-change-model = Модель изменения
-action-retry = Повторная попытка
+action-retry = Повторить
 chat-compacting-conversation = Сжатие разговора...
-action-copy = Принято
+action-copy = Копировать
 chat-seeded-from-plan = Засеяны из плана
 chat-queue-editing = Монтаж
 chat-queue-send = Отправить
-action-edit = Редактирование
-action-steer = Руль
-action-dismiss = Отпустить
+action-edit = Изменить
+action-steer = Корректировать
+action-dismiss = Скрыть
 file-menu-copy-path = Путь копирования
 file-menu-move-to-trash = Переезд в мусор
 file-menu-remote-delete-title = Удалить с удалённого хоста навсегда?
@@ -365,14 +364,14 @@ palette-no-matching-worktrees = Нет совпадения рабочих де�
 palette-switch-tab = Переключить вкладку...
 palette-no-matching-tabs = Нет совпадающих вкладок
 palette-no-tabs-open = Открытых вкладок нет
-palette-search-conversations = Поиски, разговоры...
-palette-no-matching-conversations = Нет совпадения разговоров
+palette-search-conversations = Поиск чатов...
+palette-no-matching-conversations = Подходящих чатов нет
 palette-archived = В архиве
 chat-archived-readonly-notice = Archived conversation — worktree no longer exists
 chat-transcript-only-notice = Opened as transcript only — no resumable session
 palette-loading = Загрузка…
-palette-search-conversations-for = Искать разговоры по «{ $query }»
-palette-no-active-conversations = Никаких активных разговоров
+palette-search-conversations-for = Искать чаты по запросу «{ $query }»
+palette-no-active-conversations = Нет активных чатов
 palette-type-command = Введите команду...
 palette-no-matching-commands = Нет команд совпадения
 palette-open-name-in = Открыть { $name } в...
@@ -386,7 +385,7 @@ project-menu-new-worktree-from = Новое рабочее дерево из...
 project-menu-unhide-worktrees = Освободить рабочие деревья...
 project-menu-move-to-workspace = Переход в рабочее пространство
 project-menu-remove = Удалить проект
-action-rename = Переименование
+action-rename = Переименовать
 action-mark-unread = Отметить как непрочитанное
 action-mark-read = Отметить как прочитанное
 workspace-menu-change-icon = Иконка смены...
@@ -402,12 +401,12 @@ project-loading-merge-options = Загрузка опций слияния
 sidebar-add-project-to-start = Добавьте проект, чтобы начать
 
 sidebar-remote-refresh-paused = Обновление приостановлено
-action-update = Обновление
+action-update = Обновить
 workspace-no-ai-background-tasks = Без AI фоновых задач
 workspace-terminal-chat-switch-override-skipped-hooks = Не удалось переключить терминал { $provider } в чат: { $provider } так и не сообщил о своём сеансе. Возможно, ваше переопределение команды { $provider } запускает его по полному пути, из-за чего хуки super.engineering не срабатывают. Пусть переопределение запускает '{ $provider }' по имени.
 workspace-no-matching-branches = Нет соответствующих ветвей
 workspace-rename-current-branch = Переименование нынешнего ответвления
-common-recently-used = Недавно использовались
+common-recently-used = Недавние
 workspace-all-branches = Все ветви
 workspace-branch-picker-search-placeholder = Поиск веток
 workspace-loading-branches = Загрузка ветвей...
@@ -435,14 +434,14 @@ history-loading = История загрузки...
 history-loading-more = Загрузка ещё...
 history-search-older = Искать в более старых разговорах
 history-no-loaded-matches = В загруженных разговорах совпадений нет
-action-run = Беги
+action-run = Запустить
 composer-unknown-command = Неизвестная команда { $command }.
 composer-unknown-command-with-available = Неизвестная команда { $command }. Доступно: { $available }
 browser-annotation-comment-placeholder = Комментарий к AI (по желанию)
 browser-annotation-copy-selector = Копировать селектор
 browser-annotation-draft-prefix = Черновик:
 action-remove = Удалить
-common-show-less = Показывать меньше
+common-show-less = Показать меньше
 common-show-more = Показать больше
 add-project-existing = Добавить существующий проект
 add-project-quick-start = Быстрый старт нового проекта
@@ -451,35 +450,36 @@ clone-location-dialog-title = Местоположение клона
 clone-repository-action = Репозиторий клонов
 clone-description = Вставьте адрес репозитория.
 close-tab-action = Закрыть вкладку
-common-browse = Просмотр
-common-browse-ellipsis = Просмотр...
+common-browse = Обзор
+common-browse-ellipsis = Обзор…
 common-cancel = Отмена
-common-clear = Чисто
+common-clear = Очистить
 common-close = Закрыть
 common-completed = Завершено
 common-confirm-save = Подтвердить сохранение
-common-continue = Продолжайте
-common-copy = Принято
-common-create = Создайте
+common-continue = Продолжить
+common-copy = Копировать
+common-create = Создать
 common-delete = Удалить
-common-deleting-ellipsis = Удаляю...
-common-saving-ellipsis = Сохранение...
+common-deleting-ellipsis = Удаление…
+common-saving-ellipsis = Сохранение…
 common-details = Подробности
-common-dont-show-again = Не показывай это больше
+common-dont-show-again = Больше не показывать
 common-experimental = Экспериментальные
-common-fix = Исправление
+common-fix = Исправить
 common-less = Меньше
 common-name = Название
-common-ok = Хорошо
-common-okay = Ладно
-common-quit = Уйди
-common-recommended = Рекомендуем
-common-rename = Переименование
-common-repositories = Хранилища
-common-retry = Повторная попытка
+common-ok = ОК
+common-okay = ОК
+common-quit = Завершить
+common-recommended = Рекомендуется
+common-remove = Убрать
+common-rename = Переименовать
+common-repositories = Репозитории
+common-retry = Повторить
 common-save = Сохранить
 common-search = Поиск
-common-shortcuts = Короткие пути
+common-shortcuts = Сочетания клавиш
 common-skip = Пропустить
 common-welcome-to-app = Добро пожаловать в { $app_name }
 notification-close-chat-running = Остановите чат, прежде чем закрывать его вкладку
@@ -749,270 +749,360 @@ worktree-create-refresh-failed = Не удалось получить: { $error 
 
 worktree-no-matching-branches = Нет соответствующих ветвей
 worktree-not-installed = Не установлен
-settings-sidebar-group-general = Общие заведения
 settings-sidebar-group-ai = AI
-settings-sidebar-group-git-worktrees = Git и рабочие деревья
-settings-sidebar-group-advanced = Продвинутый
+settings-sidebar-group-tools = Инструменты
+settings-sidebar-group-system = Система
 settings-sidebar-group-workspaces = Рабочие пространства
 settings-sidebar-group-projects = Проекты
-settings-back-to-app = Вернуться к приложению
-settings-docs = Документы
-settings-search-placeholder = Введите поиск
+settings-sidebar-show-all = Показать все ({ $count })
+settings-sidebar-open-now = Сейчас открыто
+settings-back-to-app = В приложение
+settings-docs = Документация
+settings-search-placeholder = Поиск
 settings-font-family-placeholder = например, JetBrains Mono, Fira Code
 settings-terminal-font-placeholder = например, JetBrains Mono
-settings-worktree-root-placeholder = Используйте встроенный стандарт
-settings-category-general = Общие заведения
+settings-worktree-root-placeholder = ~/.super.engineering/worktrees
+settings-category-general = Общие
 settings-category-agents = Агенты
-settings-category-profiles = Профили
+settings-category-profiles = Аккаунты
 settings-category-commands = Запросы
 settings-category-experimental = Экспериментальные
-settings-category-keyboard-shortcuts = Клавишные ярлыки
+settings-category-keyboard-shortcuts = Сочетания клавиш
 settings-category-appearance = Внешний вид
 settings-category-notifications = Уведомления
+settings-category-workbench = Верстак
 settings-category-command-palette = Палитра команд
 settings-category-storage = Хранилище
 settings-category-privacy = Конфиденциальность
 settings-category-secrets = Секреты
 settings-category-worktrees = Рабочие деревья
-settings-category-general-description = Основное поведение приложения и ярлыки.
-settings-category-agents-description = Маршрутизация провайдера, шаблоны запросов и правила выполнения для каждого действия агента.
-settings-category-profiles-description = Локальные профили CLI и глобальные/рабочие пространства/проекты по умолчанию.
-settings-category-commands-description = Пользовательские команды и шаблоны запросов с глобальной областью, областью рабочего пространства или проекта.
-settings-category-experimental-description = Функции предварительного просмотра, включая рабочие пространства с общим контекстом, проекты без Git, оркестрацию агентов и раздачу обзоров без головы.
-settings-category-keyboard-shortcuts-description = Просматривайте, ищите и настраивайте горячие клавиши.
-settings-category-appearance-description = Визуальные предпочтения и презентация интерфейса.
-settings-category-notifications-description = Поведение предупреждения и настройка звука.
+settings-category-general-description = Как приложение открывается, закрывается и обновляется.
+settings-category-agents-description = Какими агентами вы пользуетесь и что им можно делать.
+settings-category-profiles-description = Аккаунты, с которыми работают ваши агенты.
+settings-category-commands-description = Свои команды, правила именования, текст каждой кнопки и то, что сообщается агентам.
+settings-category-experimental-description = Ранние функции. Они могут измениться или исчезнуть.
+settings-category-keyboard-shortcuts-description = Найдите и измените сочетания клавиш.
+settings-category-appearance-description = Тема, текст, боковая панель, вкладки и панели.
+settings-category-notifications-description = Уведомления, звуки, значок в Dock и телефон.
+settings-category-workbench-description = Отправка и переход дальше, карточки, Очередь уведомлений и напоминания.
 settings-category-command-palette-description = Выберите источники, которые появляются в палитре команд.
-settings-category-privacy-description = Анонимное управление телеметрией использования.
-settings-category-secrets-description = Секреты в системной связке ключей, которые могут использовать агенты.
-settings-category-worktrees-description = По умолчанию для действий жизненного цикла рабочего дерева.
+settings-storage-free-space-note = Очистка чатов не затрагивает репозитории и рабочие деревья.
+settings-category-storage-description = Чаты на этом компьютере. Их очистка не затрагивает репозитории и рабочие деревья.
+settings-category-privacy-description = Что super.engineering отправляет, а что никогда.
+settings-category-secrets-description = Ключи, токены и пароли, которые можно дать агентам.
+settings-category-worktrees-description = Создание, обновление, слияние и удаление рабочих деревьев.
 settings-category-devices = Устройства
-settings-mobile-push-desktop-idle-label = Уведомлять телефон после бездействия
-settings-mobile-push-desktop-idle-description = Сколько минут без ввода с клавиатуры или мыши на этом Mac должно пройти, прежде чем уведомления начнут отправляться на телефон. То, что вы обработаете здесь раньше, никогда не отправляется. 0 — отправлять сразу.
-settings-branch-inherits-global = Наследует глобальный
-settings-branch-use-default = Используйте стандартную ветвь
-settings-branch-clear-value = Чистая ценность
-settings-branch-section-label = Филиалы
-settings-open-in-apps-description = Выберите какие из ваших установленных приложений отображаются в выборе Open In и их порядок.
-settings-open-in-apps-add = Добавить приложение
-settings-open-in-apps-section = Открытые приложения
-settings-open-in-apps-loading = Ищу установленные приложения...
-settings-open-in-apps-empty = Приложений не нашли.
-settings-open-in-apps-remove = Удалить
-settings-open-in-apps-display-name-placeholder = Отобразное имя
-settings-open-in-apps-choose-app = Выберите приложение...
-settings-open-in-apps-picker-loading = Загрузка приложений...
-settings-open-in-apps-picker-empty = Приложений не обнаружено.
-settings-open-in-apps-picker-section = Применение
+settings-mobile-push-desktop-idle-label = Уведомления на телефоне
+settings-mobile-push-desktop-idle-description = Уведомления о завершённых ходах и ошибках приходят на телефон, если вас нет за этим компьютером указанное время. При значении 0 они приходят сразу. Запросы одобрения и вопросы всегда приходят сразу.
+settings-mobile-push-privacy = Уведомления проходят через push-сервис Expo и содержат название чата и короткий фрагмент. Если связано несколько компьютеров, в них также указаны проект и этот компьютер. Если скрыть фрагменты на телефоне, будет видно только само событие, например «Завершено».
+settings-open-in-apps-description = Что и в каком порядке показывать в меню «Открыть в».
+settings-open-in-apps-missing = Не установлено
+settings-open-in-apps-opens = Открывает { $app }
+settings-open-in-apps-loading = Поиск приложений…
+settings-open-in-apps-empty = Поддерживаемые приложения не найдены. Можно добавить своё.
+settings-open-in-apps-remove = Убрать из списка
+settings-open-in-apps-display-name-placeholder = Название в меню «Открыть в»
+settings-open-in-apps-choose-app = Выбрать другое приложение…
+settings-open-in-apps-picker-loading = Поиск приложений…
+settings-open-in-apps-picker-empty = Других приложений не найдено.
+settings-open-in-apps-picker-section = Приложения
 settings-reorder-move-up = Переместить вверх
 settings-reorder-move-down = Переместить вниз
-settings-project-icon-choose-file = Выберите иконку проекта
+settings-project-icon-choose-file = Выберите изображение
 settings-project-icon-images-filter = Изображения
-settings-project-icon-upload = Загрузить изображение...
-settings-project-icon-from-website = С сайта...
+settings-project-icon-upload = Загрузить изображение…
+settings-project-icon-from-website = Взять значок с сайта…
 settings-project-icon-none = Нет иконки
-settings-project-icon-automatic = Используйте автоматический режим
+settings-project-icon-automatic = Выбирать автоматически
 settings-project-icon-import = Импорт
-settings-project-icon-customize = Кастомизировать...
 settings-workspace-ssh-badge = SSH
 settings-workspace-name-placeholder = Название рабочего пространства
-settings-workspace-choose-icon = Выберите иконку
-settings-workspace-delete-button = Удалить рабочее пространство...
-settings-workspace-description = Идентичность рабочего пространства и детали.
+settings-workspace-delete-button = Удалить…
 settings-workspace-section = Рабочее пространство
-settings-workspace-name-label = Название
-settings-workspace-name-description = Указано в заголовке рабочего пространства и переключателье в боковой панели.
-settings-workspace-icon-label = Икона
-settings-workspace-icon-description = Эмодзи или иконка с тематическим тонированием отображается рядом с этим рабочим пространством.
-settings-workspace-details-section = Подробности
 settings-workspace-type-label = Тип
-settings-workspace-type-description = Модель хранения рабочего пространства.
-settings-workspace-type-remote = Дистанционный (SSH)
+settings-workspace-type-remote = SSH
 settings-workspace-type-shared = Общий контекст
 settings-workspace-type-individual = Индивидуальные
 settings-workspace-projects-label = Проекты
-settings-workspace-projects-description = Репозитории, прикреплённые к этому рабочему месту.
-settings-workspace-project-count = { $count } проекты
-settings-workspace-danger-section = Зона опасности
+settings-workspace-simulator-automation-label = Управление iOS Simulator
+settings-workspace-simulator-automation-description = Агенты могут без запроса нажимать, вводить текст и управлять устройствами.
+settings-workspace-danger-section = Удаление
 settings-workspace-delete-label = Удалить рабочее пространство
-settings-workspace-delete-description = Откройте подтверждение удаления рабочего пространства.
-settings-workspace-delete-last-description = Последнее рабочее пространство нельзя удалить.
-settings-keybindings-search-placeholder = Поиск клавишных комбинаций
-settings-keybindings-visible-count = { $visible } { $total } креплений
-settings-keybindings-no-key-match = Ни один ярлык, не совпадающий с этими клавишами
-settings-keybindings-no-match = Нет совпадения ярлыков
-settings-keybindings-unbound-hint = Пока ничего не связано с этим коротким путём.
-settings-keybindings-search-hint = Попробуйте другое название команды или ярлык.
-settings-keybindings-editing-hint = Нажмите клавиши, затем Enter для подтверждения
-settings-keybindings-recording-hint = Нажмите на ярлык, чтобы переназначить его
-settings-keybindings-rebind-hint = Нажмите на ярлык, чтобы переназначить
-settings-keybindings-reset-all = Сбросить все до стандартных настроек
-settings-keybindings-terminal-off = Терминал выключен
-settings-keybindings-terminal-on = Терминал включён
-settings-keybindings-terminal-disabled-tooltip = Этот ярлык отключается, пока терминал сфокусирован.
-settings-keybindings-terminal-active-tooltip = Этот короткий путь активен, пока терминал сфокусирован.
-settings-keybindings-escape-cancel = Esc cancel
-settings-keybindings-disabled = Отключение
-settings-keybindings-disabled-tooltip = Этот ярлык отключён.
-settings-keybindings-remove = Удалить
-settings-keybindings-reset = Сбросить
+settings-workspace-delete-description = Убирает его из приложения. Репозитории и рабочие деревья останутся на диске.
+settings-workspace-delete-last-description = Это единственное рабочее пространство, поэтому его нельзя удалить.
+settings-keybindings-search-placeholder = Поиск по команде или клавишам
+settings-keybindings-visible-count = Сочетаний: { $visible } из { $total }
+settings-keybindings-no-key-match = { $keys } не используется
+settings-keybindings-no-match = По запросу «{ $query }» сочетаний не найдено
+settings-keybindings-unbound-hint = Чтобы использовать это сочетание, найдите команду и измените её клавиши.
+settings-keybindings-search-hint = Ищите по команде, месту или клавишам.
+settings-keybindings-editing-hint = Нажмите Enter, чтобы сохранить, или Esc, чтобы отменить. Чтобы задать последовательность, сначала нажмите ещё клавиши.
+settings-keybindings-rebind-hint = Нажмите на клавиши, чтобы изменить их. Другие действия есть в меню … каждой строки.
+settings-keybindings-reset-all = Сбросить все сочетания…
+settings-keybindings-terminal-off = Не в терминалах
+settings-keybindings-terminal-on = Работает в терминалах
+settings-keybindings-disabled = Выкл.
+settings-keybindings-remove = Убрать клавиши
+settings-keybindings-reset = Вернуть { $keys }
 settings-keybindings-scope-chat = Чат
-settings-keybindings-scope-chat-tooltip = Работает во вкладке чата, включая поле ввода сообщения.
+settings-keybindings-scope-chat-tooltip = Во вкладке чата, включая поле ввода.
 settings-keybindings-scope-terminal = Терминал
-settings-keybindings-scope-terminal-tooltip = Работает, когда терминал в фокусе, включая панель поиска.
+settings-keybindings-scope-terminal-tooltip = Когда терминал в фокусе, включая его панель поиска.
 settings-keybindings-scope-file-editor = Редактор файлов
-settings-keybindings-scope-file-editor-tooltip = Работает в файле, открытом в редакторе, включая панель поиска.
+settings-keybindings-scope-file-editor-tooltip = В открытом файле, включая его панель поиска.
 settings-keybindings-scope-diff = Дифф
-settings-keybindings-scope-diff-tooltip = Работает в просмотре диффа, включая панель поиска.
+settings-keybindings-scope-diff-tooltip = В диффе, включая его панель поиска.
 settings-keybindings-scope-browser = Браузер
-settings-keybindings-scope-browser-tooltip = Работает во вкладке браузера, включая панель поиска на странице.
+settings-keybindings-scope-browser-tooltip = Во вкладке браузера, включая её панель поиска.
 settings-keybindings-scope-changes = Изменения
-settings-keybindings-scope-changes-tooltip = Работает в списке «Изменения» на правой панели.
+settings-keybindings-scope-changes-tooltip = В списке «Изменения».
 settings-keybindings-scope-files = Файлы
-settings-keybindings-scope-files-tooltip = Работает в дереве «Файлы» на правой панели.
+settings-keybindings-scope-files-tooltip = В дереве «Файлы».
 settings-keybindings-scope-command-palette = Палитра команд
-settings-keybindings-scope-command-palette-tooltip = Работает, пока открыта палитра команд или другой список выбора.
+settings-keybindings-scope-command-palette-tooltip = Когда открыта палитра команд или другое меню выбора.
 settings-keybindings-scope-queue = Очередь
-settings-keybindings-scope-queue-tooltip = Работает, когда список «Очередь» в фокусе.
+settings-keybindings-scope-queue-tooltip = Когда список Очереди в фокусе.
 settings-keybindings-scope-workbench = Верстак
-settings-keybindings-scope-workbench-tooltip = Работает, пока Верстак активен или в фокусе.
+settings-keybindings-scope-workbench-tooltip = Когда Верстак активен или в фокусе.
 settings-keybindings-scope-rich-text = Форматированный текст
-settings-keybindings-scope-rich-text-tooltip = Работает в полях с форматированием, например в поле сообщения чата и комментариях ревью.
+settings-keybindings-scope-rich-text-tooltip = В полях с форматированием, например в поле ввода и комментариях ревью.
 settings-keybindings-scope-attachment-viewer = Просмотр вложений
-settings-keybindings-scope-attachment-viewer-tooltip = Работает при просмотре вложения, например изображения.
+settings-keybindings-scope-attachment-viewer-tooltip = При просмотре вложения, например изображения.
 settings-keybindings-scope-notes = Заметки
-settings-keybindings-scope-notes-tooltip = Работает в Заметках, например в ленте дня и её страницах.
-settings-keybindings-enabled = Включено
-settings-keybindings-enabled-tooltip = Этот ярлык включён.
-settings-keybindings-edit-in-shortcuts = Редактировать в ярлыках
-settings-keybindings-palette-shortcut-label = Клавишные ярлыки
-settings-keybindings-palette-shortcut-description = Ярлык, чтобы открыть палитру команд.
-settings-keybindings-conflict-title = Короткий конфликт
-settings-keybindings-conflict-description = Этот короткий путь уже связан. Замена развязывает существующую команду.
-settings-keybindings-shortcut-label = Короткий путь
-settings-keybindings-current-binding-label = В настоящее время привязан к
-settings-keybindings-cancel = Отмена
-settings-keybindings-disable-original = Отключить оригинал
-settings-keybindings-replace = Замена
+settings-keybindings-scope-notes-tooltip = В Заметках, например в ленте дня и её страницах.
+settings-keybindings-conflict-title = { $keys } уже используется
+settings-keybindings-conflict-description =
+    { $count ->
+        [one] При замене эта команда потеряет { $keys }.
+        [few] При замене эти команды потеряют { $keys }.
+        [many] При замене эти команды потеряют { $keys }.
+       *[other] При замене эти команды потеряют { $keys }.
+    }
+settings-keybindings-disable-original =
+    { $count ->
+        [one] Заменить и выключить все её сочетания
+        [few] Заменить и выключить все их сочетания
+        [many] Заменить и выключить все их сочетания
+       *[other] Заменить и выключить все их сочетания
+    }
+settings-keybindings-replace = Заменить
 settings-keybindings-find-done = Готово
-settings-keybindings-find-by-shortcut = Найти с помощью ярлыка
-settings-keybindings-find-placeholder = Нажмите ярлык, чтобы найти его
-settings-repository-modified = Модифицированы
-settings-repository-modified-default = Изменено — по умолчанию: { $default }
-settings-repository-add-command = + Добавить команду
-settings-repository-variables = Переменные
+settings-keybindings-find-by-shortcut = Найти по клавишам
+settings-keybindings-find-placeholder = Нажмите искомые клавиши
+settings-repository-add-command = Добавить команду
+settings-repository-variables = Вставить переменную
 settings-repository-variables-description = Вставляйте пути проекта в команды настройки.
-settings-repository-symlink-env-label = Symlink .env
-settings-repository-symlink-env-description = Добавляет команду setup для связи .env из корня репозитория в каждое рабочее дерево.
+settings-repository-symlink-env-label = Добавить ссылку на .env
+settings-repository-symlink-env-description = Добавляет команду настройки, которая создаёт в каждом рабочем дереве ссылку на .env из корня репозитория.
 settings-repository-add = Добавить
-settings-repository-auto-run-label = Автоматический запуск на worktree create
-settings-repository-auto-run-description = Запускает команды Setup автоматически для новых рабочих деревьев.
-settings-repository-background-label = Запускайте настройки в фоновом режиме
-settings-repository-background-description = Позволяет открывать вкладки чата и терминала во время настройки.
-settings-repository-submodules-label = Init подмодули в worktree create
-settings-repository-submodules-description = Запускается git submodule update --init --recursive перед командами Setup.
-settings-repository-auto-clear-label = Автоочистка выхода при выходе
-settings-repository-auto-clear-description = После выхода команды { $script } вывод автоматически очищается.
-settings-repository-default-branch-placeholder = Например, главная
-settings-repository-target-branch-placeholder = Стандартная ветвь
-settings-repository-worktree-root-placeholder = Пользовательский каталог рабочего дерева
-settings-repository-command-placeholder = Командование
-settings-repository-open-ai = Открыть
-settings-repository-description = Настройки и скрипты по репозиториям.
+settings-repository-auto-run-label = Запускать настройку автоматически
+settings-repository-auto-run-description = Если выключено, вы запускаете её сами.
+settings-repository-background-label = Выполнять настройку в фоне
+settings-repository-background-description = Чаты и терминалы смогут начать работу до её завершения.
+settings-repository-submodules-label = Сначала загружать подмодули
+settings-repository-submodules-description = Включая вложенные, даже если настройка не автоматическая.
+settings-repository-default-branch-placeholder = например, main
+settings-repository-target-branch-placeholder = Ветка по умолчанию
+settings-repository-worktree-root-placeholder = Своя папка рабочих деревьев
+settings-repository-command-placeholder = команда
 settings-repository-section = Репозиторий
-settings-repository-root-path-label = Путь корня
-settings-repository-root-path-description = Расположение основного репозитория на диске.
-settings-repository-default-branch-label = Стандартная ветвь
-settings-repository-default-branch-description = Ветвь использовалась как основа для новых рабочих деревьев.
-settings-repository-target-branch-label = Стандартная целевая ветвь
-settings-repository-target-branch-description = Закреплен цель для diff/review request для рабочих деревьев, созданных на основе этого проекта. Применяется при содействии; Существующие рабочие деревья сохраняют свою нынешнюю базу.
-settings-repository-worktree-root-label = Корень рабочего дерева
-settings-repository-worktree-root-global-description = Пользовательская папка для хранения рабочего дерева. Пустое использует глобальное значение по умолчанию: { $path }.
-settings-repository-worktree-root-builtin-description = Пользовательская папка для хранения рабочего дерева. Empty использует встроенный стандарт: ~/.super.engineering/<project-name>worktrees/.
-settings-repository-inherits-global = Наследует глобальный
-settings-repository-project-icon-label = Иконка проекта
-settings-repository-project-icon-description = Выберите автоматический аватар, без иконки, инициалы, символ, эмодзи, изображение или фавикон на сайте.
-settings-repository-scripts-section = Сценарии
-settings-repository-scripts-description = Строки выполняются по порядку в одной оболочке и останавливаются при первой ошибке. Переопределите настройки скриптов для каждого репозитория через .super.engineering/config.json.
+settings-repository-root-path-label = Папка проекта
+settings-repository-default-branch-label = Ветка по умолчанию
+settings-repository-default-branch-description = Откуда начинаются новые рабочие деревья.
+settings-repository-target-branch-label = Целевая ветка для новых рабочих деревьев
+settings-repository-target-branch-description = С чем они сравниваются и куда сливаются. «Автоматически» использует базовую ветку pull request или ветку по умолчанию.
+settings-repository-worktree-root-label = Папка рабочих деревьев
+settings-project-section = Проект
+settings-entity-name-icon = Название и значок
+settings-entity-change-icon = Изменить значок
+settings-project-icon-importing = Получение значка…
+settings-repository-root-path-host = На { $host }.
+settings-repository-worktree-root-host = Всегда рядом с проектом на хосте.
+settings-repository-branches-section = Ветки
+settings-branch-automatic = Автоматически
+settings-branch-automatic-named = Автоматически ({ $branch })
+settings-branch-unavailable = Ветки ещё не загружены. Название всё равно можно ввести.
+settings-branch-unavailable-ssh = Ветки на хосте здесь не показываются. Введите название.
+settings-repository-scripts-description-ssh = Они выполняются на хосте. { $steps } При удалении рабочего дерева SSH команды не выполняются, а незакоммиченные изменения теряются.
+settings-repository-scripts-description-plain = Эта папка не использует Git, поэтому веток, рабочих деревьев и проблем здесь нет. { $steps }
+settings-script-setup-label = Команды настройки
+settings-script-setup-description = Команды для каждого нового рабочего дерева.
+settings-script-setup-description-manual = Автоматический запуск выключен. Вы запускаете команды сами.
+settings-worktrees-setup-description = Команды для каждого нового рабочего дерева. У каждого проекта свои.
+settings-quick-default-model-description = Для новых чатов и терминалов.
+settings-quick-project-label = Настройки проекта
+settings-quick-project-description = Скрипты, ветки, проблемы и отличия этого проекта.
+settings-script-setup-description-plain = Выполняется, когда вы запускаете настройку.
+settings-script-run-label = Скрипты запуска
+settings-script-run-description = Запускаются кнопкой воспроизведения. Если их несколько, запускается скрипт по умолчанию.
+settings-script-check-label = Проверка перед удалением рабочего дерева
+settings-script-check-description = Если команда завершится с ошибкой, рабочее дерево останется.
+settings-script-clean-up-label = Очистка перед удалением рабочего дерева
+settings-script-clean-up-description = Если команда завершится с ошибкой, рабочее дерево всё равно удалится, а вы не получите сообщения.
+settings-script-after-label = Выполнять после удаления рабочего дерева
+settings-script-after-description = В основном рабочем дереве. Если команда завершится с ошибкой, вы увидите сообщение.
+settings-script-clear-setup-output = Очищать вывод настройки после завершения
+settings-script-clear-run-output = Очищать вывод запуска после завершения
+settings-script-command-placeholder = Команда
+settings-script-run-count =
+    { $count ->
+        [one] { $count } скрипт
+        [few] { $count } скрипта
+        [many] { $count } скриптов
+       *[other] { $count } скрипта
+    }
+settings-script-from-repository = { $commands } из репозитория
+settings-script-turned-off = Выключено репозиторием
+settings-script-repository-commands = Из репозитория. Меняются в файле конфигурации.
+settings-script-repository-off = В файле конфигурации указан пустой список, поэтому ничего не выполняется.
+settings-script-personal-commands = Ваши команды ({ $count }), только если в файле это не задано
+settings-script-personal-scripts = Ваши скрипты ({ $count }), только если в файле это не задано
+settings-script-open-config = Открыть файл конфигурации
+settings-script-stop-commands = При остановке выполняются все эти команды, затем процесс завершается.
+settings-script-add-stop-command = Добавить команду остановки
+settings-script-add-run = Добавить скрипт запуска
+settings-script-make-default = Сделать основным
+settings-repository-config-missing-plain = Пока нет. Добавьте .super.engineering/config.json, чтобы делиться командами настройки и запуска.
+settings-repository-config-adds =
+    { $commands ->
+        [0]
+            { $servers ->
+                [one] Также добавляет { $servers } сервер MCP.
+                [few] Также добавляет { $servers } сервера MCP.
+                [many] Также добавляет { $servers } серверов MCP.
+               *[other] Также добавляет { $servers } сервера MCP.
+            }
+       *[other]
+            { $commands ->
+                [0] Также добавляет { $commands } пользовательских команд
+                [one] Также добавляет { $commands } пользовательскую команду
+                [few] Также добавляет { $commands } пользовательские команды
+                [many] Также добавляет { $commands } пользовательских команд
+               *[other] Также добавляет { $commands } пользовательской команды
+            }{ $servers ->
+                [0] { "" }
+                [one] { " " }и { $servers } сервер MCP
+                [few] { " " }и { $servers } сервера MCP
+                [many] { " " }и { $servers } серверов MCP
+               *[other] { " " }и { $servers } сервера MCP
+            }.
+    }
+settings-repository-issues-no-github-label = Этот проект не на GitHub
+settings-repository-issues-no-github-description = Всё равно можно показывать проблемы из другого репозитория GitHub или из Linear.
+settings-repository-issues-source-failed = Не удалось получить список проблем: { $error }
+settings-repository-issues-labels-tooltip = Разделяйте метки запятыми. Достаточно совпадения с любой из них.
+settings-repository-issues-add-label = Добавить другой репозиторий
+settings-repository-issues-linear-kept-mac = Он хранится в Связке ключей.
+settings-repository-issues-linear-kept-windows = Он хранится в Диспетчере учётных данных.
+settings-repository-issues-linear-kept-linux = Он хранится в системной связке ключей.
+settings-repository-issues-linear-kept-session = Эта сборка для разработки забудет его при завершении.
+settings-repository-issues-linear-connected-description = Все проекты используют этот аккаунт.
+settings-repository-issues-linear-connected-env-description = Задано вне приложения. Используют все проекты.
+settings-repository-issues-linear-refused = Linear не принял этот ключ.
+settings-repository-issues-linear-connect-failed = Не удалось подключиться: { $error }
+settings-repository-issues-linear-account-failed = Не удалось прочитать данные аккаунта: { $error }
+settings-repository-issues-linear-env-key-rejected = Linear не принимает этот ключ. Измените LINEAR_API_KEY и перезапустите приложение.
+settings-repository-issues-linear-key-not-removed = Не удалось удалить сохранённый ключ, поэтому он может снова использоваться при следующем открытии приложения.
+settings-repository-issues-linear-choose-team = Выбрать
+settings-repository-issues-linear-no-teams-label = Нет команд Linear для добавления
+settings-repository-issues-linear-no-teams-description = С этим ключом не видно ни одной команды Linear.
+settings-linear-disconnect-title = Отключить Linear?
+settings-linear-disconnect-action = Отключить
+settings-linear-disconnect-mac = Проблемы Linear исчезнут из всех проектов, а ключ будет удалён из Связки ключей.
+settings-linear-disconnect-windows = Проблемы Linear исчезнут из всех проектов, а ключ будет удалён из Диспетчера учётных данных.
+settings-linear-disconnect-linux = Проблемы Linear исчезнут из всех проектов, а ключ будет удалён из системной связки ключей.
+settings-linear-disconnect-session = Проблемы Linear исчезнут из всех проектов, а ключ будет забыт.
+settings-linear-disconnect-keeps = Ваши команды Linear останутся здесь до следующего раза. Если задан LINEAR_API_KEY, Linear останется подключён с этим ключом.
+settings-workspace-type-individual-description = У каждого проекта свои рабочие деревья.
+settings-workspace-type-shared-description = Один набор рабочих деревьев на все проекты.
+settings-workspace-type-remote-description = Его проекты находятся на другом компьютере.
+settings-repository-scripts-section = Скрипты
+settings-repository-scripts-description = На каждом шаге команды выполняются по порядку в одной оболочке до первой ошибки.
 settings-repository-issues-section = Проблемы
-settings-repository-issues-description = Начинайте работу с проблемы: выберите её в разделе «Проблемы» палитры команд, и для неё будет создано рабочее дерево.
-settings-repository-issues-github-label = GitHub
+settings-repository-issues-description = Выберите проблему в палитре команд, чтобы создать для неё рабочее дерево.
+settings-repository-issues-github-label = Проблемы GitHub
 settings-repository-issues-no-github = Этот проект размещён не на GitHub. Вы всё равно можете добавить проблемы из другого репозитория GitHub или из Linear.
-settings-repository-issues-gh-missing-title = GitHub CLI не установлен
-settings-repository-issues-gh-missing-description = super.engineering получает проблемы GitHub через GitHub CLI (gh).
-settings-repository-issues-gh-install = Установить GitHub CLI
-settings-repository-issues-gh-signed-out-title = Вход в { $host } не выполнен
-settings-repository-issues-gh-signed-out-description = Выполните это в терминале и проверьте снова:
+settings-repository-issues-gh-missing-title = Установите GitHub CLI, чтобы видеть проблемы
+settings-repository-issues-gh-missing-description = super.engineering получает проблемы GitHub через gh.
+settings-repository-issues-gh-install = Установить…
+settings-repository-issues-gh-signed-out-title = Войдите в { $host }, чтобы видеть проблемы
+settings-repository-issues-gh-signed-out-description = Выполните { $command } в терминале и проверьте снова.
 settings-repository-issues-gh-copy-command = Копировать команду
 settings-repository-issues-check-again = Проверить снова
-settings-repository-issues-own-label = Этот репозиторий
-settings-repository-issues-own-description = Проблемы из { $repository }.
-settings-repository-issues-own-description-generic = Проблемы из репозитория GitHub этого проекта.
-settings-repository-issues-labels-caption = Только метки
-settings-repository-issues-labels-placeholder = Любая метка
+settings-repository-issues-own-label = Проблемы этого репозитория
+settings-repository-issues-labels-caption = Метки
+settings-repository-issues-labels-placeholder = Любые
 settings-repository-issues-open-count = Открыто: { $count }
-settings-repository-issues-open-count-filtered = Открыто с этими метками: { $count }
-settings-repository-issues-linear-status = Подключите Linear, чтобы показать проблемы этой команды
-settings-repository-issues-add-placeholder = Добавить ещё репозиторий: owner/repo или ссылка GitHub
+settings-repository-issues-open-count-filtered = Подходит: { $count }
+settings-repository-issues-linear-status = Подключите Linear, чтобы видеть проблемы этой команды.
+settings-repository-issues-add-placeholder = owner/repo или ссылка
 settings-repository-issues-add = Добавить
-settings-repository-issues-add-invalid = Укажите репозиторий GitHub в виде owner/repo, host/owner/repo или ссылки.
+settings-repository-issues-add-invalid = Введите owner/repo, host/owner/repo или ссылку.
 settings-repository-issues-add-duplicate = Этот репозиторий уже в списке.
-settings-repository-issues-add-own = Собственный репозиторий проекта уже включён.
-settings-repository-issues-add-host = Можно добавить только github.com и хост этого репозитория.
-settings-repository-issues-add-linear-not-connected = Подключите Linear, чтобы добавить команду.
-settings-repository-issues-add-unknown-team = Команды Linear с таким ключом нет.
-settings-repository-issues-add-loading = Ещё загружается…
-settings-repository-issues-disabled = Проблемы отключены для этого репозитория на GitHub
-settings-repository-issues-untrusted-host = Не показано: разрешены только github.com и хост этого репозитория
-settings-repository-issues-linear-label = Linear
+settings-repository-issues-add-own = Это репозиторий самого проекта. Он уже в списке.
+settings-repository-issues-add-host = Можно добавить только github.com и собственный хост GitHub этого проекта.
+settings-repository-issues-add-linear-not-connected = Сначала подключите Linear, затем добавьте команду.
+settings-repository-issues-add-unknown-team = С вашим ключом Linear не видно команды с таким кодом.
+settings-repository-issues-add-loading = Ещё загружается. Повторите чуть позже.
+settings-repository-issues-disabled = В { $repository } проблемы выключены на GitHub.
+settings-repository-issues-untrusted-host = Не показывается. Разрешены только github.com и собственный хост GitHub этого проекта.
+settings-repository-issues-linear-label = Проблемы Linear
 settings-repository-issues-linear-connect-title = Подключить Linear
-settings-repository-issues-linear-description = Показывает проблемы команды Linear в этом проекте. Использует личный API-ключ, хранящийся в вашей связке ключей.
-settings-repository-issues-linear-key-rejected = Linear больше не принимает сохранённый ключ. Отключитесь и подключитесь снова с новым ключом.
-settings-repository-issues-linear-key-placeholder = 2 · Вставьте ключ
-settings-repository-issues-linear-create-key = 1 · Создайте ключ в Linear
+settings-repository-issues-linear-description = Все проекты используют один аккаунт Linear. Создайте API-ключ в Linear и вставьте его сюда. { $kept }
+settings-repository-issues-linear-key-rejected = Linear больше не принимает этот ключ. Отключите Linear и подключите с новым ключом.
+settings-repository-issues-linear-key-placeholder = Вставьте ключ
+settings-repository-issues-linear-create-key = Создать ключ…
 settings-repository-issues-linear-connect = Подключить
 settings-repository-issues-linear-connecting = Подключение…
-settings-repository-issues-linear-disconnect = Отключить
-settings-repository-issues-linear-add-team = Добавьте команду, чтобы показывать её проблемы в этом проекте:
+settings-repository-issues-linear-disconnect = Отключить…
+settings-repository-issues-linear-add-team = Добавить команду Linear
 settings-repository-issues-linear-no-teams = С этим ключом не видно ни одной команды Linear.
-settings-repository-issues-linear-connected = Подключено как { $viewer } · { $organization }
+settings-repository-issues-linear-connected = Подключено: { $viewer }, { $organization }
 settings-repository-issues-linear-connected-pending = Подключено
 settings-repository-issues-linear-connected-env = Подключено через LINEAR_API_KEY
-settings-repository-ai-section = AI
-settings-repository-ai-tier-label = Уровень
-settings-repository-ai-tier-description = Переопределяет глобальный уровень для этого проекта.
-settings-repository-ai-configure-label = Настройка в AI
-settings-repository-ai-configure-description = Открыть полный проект AI настройках маршрутизации, модели, строки и команд.
-settings-repository-inherit = Наследование
-settings-repository-override = Переопределение
+settings-repository-ai-section = Агенты, модели и запросы
+settings-repository-override = Изменить
 settings-repository-command-count-none = Нет
-settings-repository-command-count-one = 1 командование
-settings-repository-command-count-many = { $count } команды
-settings-repository-setup-label = Настройка
-settings-repository-setup-description = Запускается, когда создаётся новое рабочее дерево.
-settings-repository-run-label = Беги
-settings-repository-runs-label = Запуски
-settings-repository-run-description = Запускается, когда нажимаешь кнопку воспроизведения.
-settings-repository-pre-cleanup-label = Предуборка
-settings-repository-pre-cleanup-description = Запускается до того, как super.engineering удаляет рабочее дерево. Ненулевой выход останавливает удаление.
-settings-repository-teardown-label = Снос
-settings-repository-teardown-description = Запускается, когда рабочее дерево удаляется.
-settings-repository-post-cleanup-label = После очистки
-settings-repository-post-cleanup-description = Запускается после super.engineering удаляет рабочее дерево. Сбои фиксируются.
-settings-updates-release-notes = Примечания к релизу
-settings-updates-release-notes-version = Примечания к релизу — v{ $version }
-settings-updates-release-notes-nightly = Примечания к релизу — каждый вечер
-settings-updates-release-notes-count = Примечания к релизам — { $count } релизов
-settings-updates-current-version-released = super.engineering { $version } - Выпущен { $date }
-settings-updates-current-version = super.engineering { $version }
-settings-updates-check = Проверяйте обновления
-settings-updates-checking = Проверяю...
-settings-updates-downloading = Скачиваю...
-settings-updates-installing = Установка...
-settings-updates-restart = Перезапуск для обновления
-settings-updates-retry = Проверка повторных попыток
-settings-updates-ready = Обновление готово: { $version }
-settings-updates-check-failed = Проверка обновления не прошла: { $error }
+settings-repository-command-count-one = 1 команда
+settings-repository-command-count-many = Команд: { $count }
+settings-updates-release-notes = Последние заметки о выпуске
+settings-updates-release-notes-version = Что нового в этой версии
+settings-updates-release-notes-count = Выпусков: { $count }, сейчас { $version }
+settings-updates-nightly-version = Nightly { $version }
+settings-updates-up-to-date = Установлена последняя версия super.engineering
+settings-updates-up-to-date-description = Проверяет обновления каждый час и загружает их в фоне. Они установятся при перезапуске.
+settings-updates-checking-title = Проверка обновлений…
+settings-updates-downloading-title = Загрузка обновления…
+settings-updates-ready-title = Обновление готово к установке
+settings-updates-ready-retry = Прошлая попытка не удалась. { $reason }
+settings-updates-installing-title = Установка обновления…
+settings-updates-download-failed = Не удалось загрузить обновление
+settings-updates-update-failed = Не удалось установить обновление
+settings-updates-failed-polls = { $reason } Следующая проверка в течение часа.
+settings-updates-failed-downloads-again = { $reason } При повторной попытке оно сначала загрузится заново.
+settings-updates-dev-title = Сборка для разработки
+settings-updates-dev-description = Она не обновляется сама.
+settings-updates-package-managed-title = Эта копия не обновляется сама
+settings-updates-needs-install-title = Эта копия не установлена, поэтому не может обновляться
+settings-updates-show-details = Показать подробности
+settings-updates-hide-details = Скрыть подробности
+settings-updates-release-notes-since = Что нового с прошлого обновления
+settings-updates-reason-offline = Похоже, нет подключения к интернету.
+settings-updates-reason-server = На сервере обновлений произошла ошибка.
+settings-updates-reason-damaged = Загруженный файл не совпал с опубликованным, поэтому он не использован.
+settings-updates-reason-unverified = Загруженное приложение не удалось проверить, поэтому оно не использовано.
+settings-updates-reason-no-space = Недостаточно свободного места на диске.
+settings-updates-reason-permission = Приложение super.engineering не может записывать в папку, в которой установлено.
+settings-updates-reason-read-only = Приложение super.engineering запущено из места, доступного только для чтения.
+settings-updates-reason-unknown = Что-то пошло не так.
+settings-updates-current-version-released = { $version }, { $date }
+settings-updates-check = Проверить обновления
+settings-updates-downloading = Загрузка…
+settings-updates-installing = Установка…
+settings-updates-restart = Перезапустить и обновить
+settings-updates-retry = Повторить
+settings-updates-ready = { $version }. Если работают агенты или команды, вы сами выберете, когда перезапустить.
+settings-updates-check-failed = Не удалось проверить обновления
 toast-update-apply-failed-title = Не удалось применить обновление
 toast-update-apply-failed = Не удалось применить обновление: { $error }
 toast-update-apply-failed-no-space = Недостаточно свободного места на диске для установки обновления. Освободите место и попробуйте снова.
@@ -1022,141 +1112,571 @@ toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
 toast-update-rolled-back = The update to { $version } closed before it finished starting, so super.engineering went back to the previous version. The next nightly will be offered automatically.
-settings-updates-downloading-version = Скачиваю обновление { $version }...
-settings-updates-installing-version = Устанавливаю обновление { $version }...
-settings-updates-description = Проверьте и установите новые релизы super.engineering.
-settings-updates-channel-label = Канал обновлений
-settings-updates-channel-description = Nightly — единственный доступный релизный трек.
-settings-updates-current-version-label = Текущая версия
-settings-updates-installed = Установка
-settings-updates-status-label = Статус обновления
-settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-downloading-version = { $version }. Можно продолжать работу.
+settings-updates-installing-version = { $version }. После установки super.engineering перезапустится.
+settings-updates-description = Проверяет обновления каждый час и загружает их в фоне.
+settings-updates-current-version-label = Эта версия
+settings-updates-package-managed = Обновляйте super.engineering через менеджер пакетов или тем же способом, каким установили.
 settings-updates-install = Установить
-settings-updates-needs-install = Эта копия super.engineering не установлена, поэтому не обновляется. Установите её, чтобы продолжать получать обновления, с ярлыками в меню «Пуск» и на рабочем столе.
-settings-updates-install-failed = Не удалось установить super.engineering: { $error }
-settings-ai-inherited = Унаследованный
-settings-ai-search-models-placeholder = Модели поиска...
-settings-ai-action-column = Бой
+settings-updates-needs-install = После установки появятся обновления и ярлыки в меню «Пуск» и на рабочем столе.
+settings-updates-install-failed = Не удалось установить super.engineering
+settings-ai-search-models-placeholder = Поиск моделей
+settings-ai-action-column = Действие
 settings-ai-click-column = Клик
-settings-ai-command-click-column = ⌘Щелчок
+settings-ai-command-click-column = Нажатие с { $modifier }
 settings-ai-provider-column = Поставщик
 settings-ai-default = По умолчанию
-settings-ai-reset = Сброс
-settings-ai-launch-behavior = Поведение при запуске
-settings-ai-inherit-session-default = Наследование (сессия по умолчанию)
-settings-ai-branch-naming = Название ветки
-settings-ai-prompts-group-naming = Именование
-settings-ai-prompts-group-git = Git и коммиты
-settings-ai-prompts-group-pr-ci = Pull request и CI
-settings-ai-prompts-group-review = Ревью кода
-settings-ai-prompts-group-composer = Поле ввода
+settings-ai-reset = Сбросить
+settings-ai-launch-behavior = Где выполнять
+settings-ai-inherit-session-default = Как по умолчанию
+settings-ai-branch-naming = Имена
+settings-ai-session-all = Все агенты
+settings-ai-session-append = Встроенные, затем ваши
+settings-ai-session-append-placeholder = Всё, что должен знать каждый агент…
+settings-ai-session-warning-title = Заменить инструкции приложения?
+settings-ai-session-warning = Агенты могут перестать правильно работать с рабочими деревьями, секретами и другими агентами. Вы начнёте с копии текущего текста, и обновления приложения её не затронут. Проверки разрешений продолжат действовать.
+settings-ai-session-confirm = Заменить
+settings-ai-session-terminal-only = { $agent } получает их только в терминалах. В чате они были бы видны в переписке.
+settings-ai-session-updated = После вашей замены собственный текст приложения изменился.
+settings-ai-prompts-group-composer = Тексты и ревью
+settings-ai-prompts-injected-readonly-footnote = Только для чтения. Обновляется вместе с приложением.
 settings-ai-prompts-injected-state-on = Вкл.
 settings-ai-prompts-injected-state-off = Выкл.
 settings-ai-prompts-injected-copy = Копировать
 settings-ai-prompts-injected-copied = Скопировано
+settings-prompts-reset-scope-body = Для запросов и правил именования вернётся встроенный текст. Пользовательские команды и изменения для отдельных рабочих пространств и проектов останутся. Это можно отменить сразу после сброса.
+settings-prompts-reset-scope-body-session = Для запросов и правил именования вернётся встроенный текст, как и для начальных инструкций ({ $agents }). Пользовательские команды и изменения для отдельных рабочих пространств и проектов останутся. Это можно отменить сразу после сброса.
+settings-prompts-reset-scope-body-child = Запросы и правила именования снова будут браться отсюда: { $source }. Пользовательские команды останутся. Это можно отменить сразу после сброса.
+settings-prompts-reset-parent-project = рабочее пространство { $workspace }, затем «Все рабочие пространства»
+settings-prompts-reset-parent-many = рабочее пространство, в котором открыт проект, затем «Все рабочие пространства»
+settings-prompts-undo-removed = Удалено: «{ $name }».
+settings-prompts-undo-mode = { $agent }: выбрано «{ $mode }».
+settings-prompts-no-match = По запросу «{ $query }» ничего не найдено.
+settings-prompts-no-changes = Здесь пока ничего не изменено.
+settings-prompts-injected-section-note = Одинаково во всех рабочих пространствах и проектах.
+settings-prompts-using-built-in = Используется встроенный текст
+settings-prompts-instructions-help-button = Что нужно сделать агенту. В чатах этот текст не виден в вашем сообщении, в терминалах виден. Если оставить пустым, используется встроенный текст.
+settings-prompts-message-help-button = Что чат показывает как ваше сообщение. Если оставить пустым, используется встроенное сообщение.
+settings-prompts-message-help-inline = Подробности, которые отправляются вместе с инструкциями. Если оставить пустым, используются встроенные.
+settings-prompts-message-help-review = Необязательно. Добавляется после комментариев ревью.
+settings-prompts-instructions-help = Что нужно сделать агенту. Если оставить пустым, используется встроенный текст.
+settings-prompts-git-send-note = Отправлять запрос сразу или дать его отредактировать, выбирается в разделе «Модели», в группе «Кнопки Git».
+settings-prompts-create-pr-note = Каждая связанная проблема добавляет отдельную строку.
+settings-prompts-inline-note = После этого приложение добавляет правило: ответить только сообщением и не использовать инструменты.
+settings-prompts-saved-as-you-type = Сохраняется при вводе
+settings-prompts-diff-unchanged =
+    { $count ->
+        [one] { $count } строка без изменений
+        [few] { $count } строки без изменений
+        [many] { $count } строк без изменений
+       *[other] { $count } строки без изменений
+    }
+settings-prompts-editor-show-all = Показать всё
+settings-prompts-editor-show-less = Показать меньше
+settings-prompts-placeholders = Подставляется при использовании
+settings-prompts-placeholder-base = Целевая ветка pull request
+settings-prompts-placeholder-draft-phrase = « as a draft» или ничего
+settings-prompts-placeholder-draft-flag = « --draft» или ничего
+settings-prompts-placeholder-base-branch = Ветка, которая вливается в вашу
+settings-prompts-placeholder-branch-name = Текущая ветка
+settings-prompts-placeholder-staged-files = Подготовленные файлы и число строк
+settings-prompts-placeholder-user-draft-section = Ваше незаконченное сообщение коммита, если есть
+settings-prompts-naming-clear = Очистите текст, чтобы снова использовать { $source }.
+settings-prompts-example-label = Метка
+settings-prompts-example-branch = Ветка
+settings-prompts-commands-where = Они доступны в новых чатах, в меню «Команды» ({ $shortcut }) и в палитре команд.
+settings-prompts-commands-where-no-shortcut = Они доступны в новых чатах, в меню «Команды» и в палитре команд.
+settings-prompts-differs-note = Изменения отсюда там не действуют.
+settings-prompts-commands-inherited-only = { $count } из «{ $source }»
+settings-prompts-commands-inherited = Ещё { $count } из «{ $source }»
+settings-prompts-command-type = Тип
+settings-prompts-command-type-agent = Запрос агенту
+settings-prompts-command-text = Запрос
+settings-prompts-command-shell = Команда оболочки
+settings-prompts-command-shell-placeholder = Что выполнить в терминале?
+settings-prompts-when-you-run-it = При запуске
+settings-prompts-runs-in-shell = Новый терминал
+settings-prompts-auto-submit-shell = Выполнять сразу
+settings-prompts-auto-submit-shell-description = Если выключено, текст вставляется в терминал, а запускаете вы. Многострочный текст может запуститься сам.
+settings-prompts-in-a-new-tab = В новой вкладке
+settings-prompts-in-a-new-tab-note = Не используется в текущем чате: там отвечают его собственные агент и модель.
+settings-prompts-open-as-default = Как для новых вкладок
+settings-prompts-agent-default = Как агент и модель по умолчанию
+settings-prompts-model-needs-agent = Сначала выберите агента.
+settings-prompts-thinking-default = По умолчанию
+settings-prompts-thinking-kept = Недоступно для этой модели
+settings-prompts-thinking-none = У этой модели нет уровней на выбор.
+settings-prompts-model-default = Модель по умолчанию
+settings-prompts-thinking = Мышление
+settings-prompts-reorder-hint = Перетащите, чтобы изменить порядок, или нажмите { $up } либо { $down }
+settings-prompts-commit-description = Для кнопки «Коммит». Встроенный текст просит сделать коммит без push.
+settings-prompts-commit-push-description = Для кнопки «Коммит и push».
+settings-prompts-create-pr-description = Для кнопки «Создать PR», а в GitLab «Создать MR».
+settings-prompts-resolve-conflicts-description = Для кнопки «Разрешить». Встроенный текст просит агента влить целевую ветку, устранить конфликты и сделать push.
+settings-prompts-fix-ci-description = Для кнопки «Исправить», когда проверки не пройдены. Встроенный текст просит найти причину, внести небольшое исправление и сделать push.
+settings-prompts-fix-blocked-merge-description = Для кнопки «Разобраться», когда pull request нельзя слить. Встроенный текст просит выяснить, что мешает, и исправить, если это возможно.
+settings-prompts-fix-comments-description = Для кнопки «Исправить», когда есть нерешённые комментарии. Встроенный текст просит внести исправления, сделать push, публично ответить на каждый комментарий и закрыть обсуждения.
+settings-prompts-fix-changes-description = Для кнопки «Исправить», когда в ревью запрошены правки. Встроенный текст просит внести исправления, сделать push и публично ответить.
+settings-prompts-inline-commit-description = Готовит черновик сообщения в поле коммита. Коммит всё равно делаете вы.
+settings-prompts-prompt-improvement-description = Как переписывается ваш черновик, когда вы выбираете «Улучшить запрос».
+settings-prompts-review-replies-description = Для комментариев ревью, которыми агент занимается в терминале или в фоне. Для комментариев, добавленных в чат, не используется.
+settings-prompts-session-open-agents = Открыть «Агенты»
+settings-prompts-session-for = Инструкции для
+settings-prompts-session-unsupported = Hermes, Mistral Vibe и Gemini Legacy их не поддерживают.
+settings-prompts-session-same-as-all = Как все агенты
+settings-prompts-session-inherit-help = Сейчас: { $mode }.
+settings-prompts-session-builtin = Встроенные
+settings-prompts-session-builtin-help = Собственный текст приложения, который обновляется вместе с ним.
+settings-prompts-session-builtin-agent-help = Собственный текст приложения, даже если вы измените «Все агенты».
+settings-prompts-session-append-help = Ваш текст идёт после текста приложения.
+settings-prompts-session-append-agent = Как все агенты, затем ещё
+settings-prompts-session-append-agent-help = Ваш текст идёт после того, что получают все агенты.
+settings-prompts-session-override-help = Вначале это копия, которую можно править. Обновления приложения её не затронут.
+settings-prompts-session-value-agents = Отличается для { $names }
+settings-prompts-session-discard-title = Удалить написанное вами для { $agent }?
+settings-prompts-session-discard-body = При переходе на «{ $mode }» ваш текст удалится. Это можно отменить сразу после перехода.
+settings-prompts-session-discard-confirm = Удалить
+settings-prompts-session-keep = Оставить мой
+settings-prompts-session-append-agent-placeholder = Всё, что должен знать { $agent }…
+settings-prompts-session-also = Части из других настроек
+settings-prompts-session-also-note = Эти части останутся, даже если вы замените текст приложения. Часть о других агентах останется такой, как в вашей копии.
+settings-prompts-session-switch = Рассказывать агентам о super.engineering
+settings-prompts-session-switch-note = Включает или выключает всё это сразу.
+settings-prompts-session-art-note = Только в чатах.
+settings-prompts-session-simulator = Разрешить агентам использовать Simulator
+settings-prompts-session-paused = Приостановлено
+settings-prompts-session-paused-note = Чтобы возобновить, включите «Заметки» в разделе «Экспериментальные».
+settings-prompts-session-paused-hidden = «Заметки» выключены.
+settings-prompts-session-memory-off-note = Нужны «Заметки», но они выключены в разделе «Экспериментальные».
+settings-prompts-session-not-sent = Не отправляется
+settings-prompts-session-preview = Что получают агенты
+settings-prompts-session-preview-off = Что получали бы агенты
+settings-prompts-change-this-in = Где это изменить
+settings-prompts-injected-placeholders = Имена в <угловых скобках> приведены для примера. При использовании вместо них подставляются настоящие данные.
+settings-prompts-injected-scope = Показано с правилами именования для «{ $scope }».
+settings-prompts-injected-scope-many = Показано с правилами именования для «{ $scope }» в рабочем пространстве { $workspace }.
+settings-ai-prompts-injected-link-orchestration = Разрешить агентам запускать других агентов
 settings-ai-prompts-injected-link-chat-artifacts = Артефакты чата
+settings-ai-prompts-injected-link-inline-commit = Черновики сообщений коммита
 settings-ai-prompts-injected-link-prompt-improve = Улучшить запрос
-settings-ai-prompts-branch-name = Имя ветки
-settings-ai-prompts-feature-label = Метка функции
-settings-ai-prompts-feature-label-description = Называет рабочее дерево на боковой панели и в переключателе вкладок.
-settings-ai-prompts-branch-footnote = Применяется при создании рабочего дерева из запроса или связанной проблемы.
-settings-ai-prompts-feature-label-footnote = Применяется к автоматическому именованию и повторной генерации · не более 6 слов
-settings-ai-prompts-builtin-default = Встроенный по умолчанию
-settings-ai-prompts-builtin-short = Встроенный
-settings-ai-prompts-filter-placeholder = Фильтр запросов…
+settings-ai-prompts-injected-link-predictions = Предсказывать следующее сообщение
+settings-ai-prompts-injected-session-context = Начальные инструкции
+settings-ai-prompts-injected-session-context-desc = Что сообщается агентам при запуске чата или терминала, чтобы они могли пользоваться приложением.
+settings-ai-prompts-injected-session-context-trigger = Отправляются при запуске чата или терминала во всех рабочих пространствах и проектах. Изменения действуют для новых.
+settings-ai-prompts-injected-session-context-off-notice = Начальные инструкции выключены, поэтому ничего отсюда не отправляется. Ваши изменения сохранены.
+settings-ai-prompts-injected-block-session-chat = В чате
+settings-ai-prompts-injected-block-session-chat-when = Всё, что выше, вместе. Cursor и OpenCode не получают это в чатах. Дальше могут идти заметки из прошлой работы, если это включено в разделе «Заметки».
+settings-ai-prompts-injected-block-session-terminal = В терминале
+settings-ai-prompts-injected-block-session-terminal-when = Без артефактов чата, но с целевой веткой. Дальше могут идти заметки из прошлой работы.
+settings-ai-prompts-injected-block-session-pi-preamble = Pi, OMP и Prime Agent в терминале
+settings-ai-prompts-injected-block-session-pi-preamble-when = Идёт первым, когда один из них запускается в терминале.
+settings-ai-prompts-injected-plan-mode = Режим планирования
+settings-ai-prompts-injected-plan-mode-desc = Как агенты планируют, ничего не меняя, и как передаётся одобренный план.
+settings-ai-prompts-injected-plan-mode-trigger = Агенты без собственного режима планирования получают эти правила, пока он включён. Одобренные планы передаются для всех агентов.
+settings-ai-prompts-injected-block-plan-codex = Правила планирования для Codex
+settings-ai-prompts-injected-block-plan-codex-when = Отправляются с каждым сообщением в режиме планирования, чтобы приложение могло показать план для одобрения.
+settings-ai-prompts-injected-block-plan-grok = Правила планирования для Grok
+settings-ai-prompts-injected-block-plan-grok-when = Отправляются с каждым сообщением в режиме планирования.
+settings-ai-prompts-injected-block-plan-pi = Правила планирования для Pi, OMP и Prime Agent
+settings-ai-prompts-injected-block-plan-pi-when = Добавляются в режиме планирования. Агент также получает инструменты только для чтения.
+settings-ai-prompts-injected-block-plan-execute = Выполнение плана
+settings-ai-prompts-injected-block-plan-execute-when = Отправляется, когда вы запускаете одобренный план в том же чате.
+settings-ai-prompts-injected-block-plan-new-chat = Новый чат по плану
+settings-ai-prompts-injected-block-plan-new-chat-when = Отправляется с первым сообщением нового чата.
+settings-ai-prompts-injected-compaction = Сжатые чаты
+settings-ai-prompts-injected-compaction-desc = Просит агента читать сводку как историю, а не как инструкции.
+settings-ai-prompts-injected-compaction-trigger = Отправляется с первым сообщением после сжатия чата.
+settings-ai-prompts-injected-block-compaction-seed = Сводка разговора
+settings-ai-prompts-injected-block-compaction-seed-when = Окружает сводку предыдущего разговора.
+settings-ai-prompts-injected-worktree-setup = Новые рабочие деревья и общий контекст
+settings-ai-prompts-injected-worktree-setup-desc = Сообщает агенту, где работать и откуда взялась задача.
+settings-ai-prompts-injected-worktree-setup-trigger = Отправляется в первый чат или терминал рабочего дерева, созданного через командную строку приложения, в рабочем пространстве с общим контекстом, а также когда приложение пишет AGENTS.md для рабочего пространства.
+settings-ai-prompts-injected-block-worktree-child = Рабочее дерево, созданное из чата
+settings-ai-prompts-injected-block-worktree-child-when = Отправляется, когда агент в чате создаёт рабочее дерево и запускает там агента.
+settings-ai-prompts-injected-block-worktree-child-history = Разговор в собственной истории агента
+settings-ai-prompts-injected-block-worktree-child-history-when = Заменяет последние строки текста выше, если тот агент работал в терминале.
+settings-ai-prompts-injected-block-worktree-child-no-transcript = Прошлый разговор не сохранён
+settings-ai-prompts-injected-block-worktree-child-no-transcript-when = Заменяет те же строки, если агент известен, но его разговор не сохранён.
+settings-ai-prompts-injected-block-worktree-child-no-parent = Прошлого разговора нет
+settings-ai-prompts-injected-block-worktree-child-no-parent-when = Заменяет те же строки, если приложение не знает, какой агент создал рабочее дерево.
+settings-ai-prompts-injected-block-branch-group-setup-empty = Общий контекст, репозиториев пока нет
+settings-ai-prompts-injected-block-branch-group-setup-empty-when = Отправляется, когда работа начинается до checkout репозиториев.
+settings-ai-prompts-injected-block-branch-group-setup-checked-out = Общий контекст, репозитории готовы
+settings-ai-prompts-injected-block-branch-group-setup-checked-out-when = Отправляется, когда с самого начала сделан checkout хотя бы одного репозитория.
+settings-ai-prompts-injected-block-branch-group-kickoff = Общий контекст, начато с заметки
+settings-ai-prompts-injected-block-branch-group-kickoff-when = Отправляется, когда с самого начала сделан checkout всех репозиториев и вы добавили заметку.
+settings-ai-prompts-injected-block-shared-agent-files = Общие AGENTS.md и CLAUDE.md
+settings-ai-prompts-injected-block-shared-agent-files-when = Отправляется, когда приложение поручает написать эти файлы для рабочего пространства. Просит агента не трогать собственные копии в репозиториях.
+settings-ai-prompts-injected-review-dispatch = Комментарии ревью
+settings-ai-prompts-injected-review-dispatch-desc = Как проверять комментарии, отвечать на них и отмечать решёнными.
+settings-ai-prompts-injected-review-dispatch-trigger = Отправляется с комментариями, ответами и вопросами, которые вы передаёте агенту из диффа.
+settings-ai-prompts-injected-block-review-thread-reply = Ваши ответы
+settings-ai-prompts-injected-block-review-thread-reply-when = Просит агента сверить ваш ответ с кодом и ответить в обсуждении.
+settings-ai-prompts-injected-block-review-ask-ai = Спросить AI
+settings-ai-prompts-injected-block-review-ask-ai-when = Отправляется с вопросом о коде в диффе. Просит ответить, а правки вносить, только если вы этого хотите.
+settings-ai-prompts-injected-block-review-batch = Несколько комментариев сразу
+settings-ai-prompts-injected-block-review-batch-when = Просит агента проверить каждый комментарий, исправить или отклонить его и отметить решённым только то, что готово.
+settings-ai-prompts-injected-naming-wrappers = Имена и заголовки
+settings-ai-prompts-injected-naming-wrappers-desc = Полный запрос для названий веток, меток рабочих деревьев и заголовков.
+settings-ai-prompts-injected-naming-wrappers-trigger = Отдельные запросы приложения к модели, выбранной для имён. Ваши правила именования действуют только для веток и меток рабочих деревьев.
+settings-ai-prompts-injected-block-naming-setup = Новое рабочее дерево
+settings-ai-prompts-injected-block-naming-setup-when = Составляется по вашему первому сообщению. Один запрос даёт имя ветке, рабочему дереву и вкладке.
+settings-ai-prompts-injected-block-naming-feature-label = Метка рабочего дерева
+settings-ai-prompts-injected-block-naming-feature-label-when = Составляется, когда метка создаётся или обновляется отдельно.
+settings-ai-prompts-injected-block-naming-tab-title = Заголовок вкладки
+settings-ai-prompts-injected-block-naming-tab-title-when = Составляется по первому сообщению во вкладке чата или терминала.
+settings-ai-prompts-injected-block-naming-turn-title = Заголовок в списке «Изменения»
+settings-ai-prompts-injected-block-naming-turn-title-when = Составляется, когда агент завершает ход, в котором менял файлы.
+settings-ai-prompts-injected-commit-pr-rewrite = Черновики и предсказания
+settings-ai-prompts-injected-commit-pr-rewrite-desc = Правила для сообщений коммита, текста pull request, улучшения запроса и предсказанных сообщений.
+settings-ai-prompts-injected-commit-pr-rewrite-trigger = Отправляются с короткими запросами, которые приложение делает за вас вне чатов.
+settings-ai-prompts-injected-block-commit-no-tools = Сообщения коммита
+settings-ai-prompts-injected-block-commit-no-tools-when = Добавляется после вашего текста «Черновики сообщений коммита».
+settings-ai-prompts-injected-block-pr-draft = Заголовок и описание pull request
+settings-ai-prompts-injected-block-pr-draft-when = Отправляется, когда приложение само открывает pull request для рабочего пространства на другом компьютере.
+settings-ai-prompts-injected-block-prompt-rewrite = Улучшить запрос
+settings-ai-prompts-injected-block-prompt-rewrite-when = Отправляется с вашим текстом «Улучшить запрос», черновиком, недавними сообщениями и сведениями из репозитория.
+settings-ai-prompts-injected-block-next-message-sampling = Предсказание вашего следующего сообщения
+settings-ai-prompts-injected-block-next-message-sampling-when = Отправляется в Codex, когда предсказание пишет он.
+settings-ai-prompts-injected-block-one-shot-default = Краткие ответы
+settings-ai-prompts-injected-block-one-shot-default-when = Добавляется к собственным запросам приложения в Antigravity, fx, Pi и OMP.
+settings-ai-prompts-injected-block-one-shot-grok = Краткие ответы от Grok
+settings-ai-prompts-injected-block-one-shot-grok-when = То же для Grok, которому нужно ещё и запретить инструменты.
+settings-ai-prompts-injected-automations = Автоматизации
+settings-ai-prompts-injected-automations-desc = Что можно менять при запусках без присмотра и как о них отчитываться.
+settings-ai-prompts-injected-automations-trigger = Отправляется с каждым запуском. Набор частей зависит от того, что разрешено автоматизации.
+settings-ai-prompts-injected-block-automation-report = Отчёт о результате
+settings-ai-prompts-injected-block-automation-report-when = Добавляется, если во время запуска агенту доступно приложение.
+settings-ai-prompts-injected-block-automation-report-only = Только отчёт
+settings-ai-prompts-injected-block-automation-report-only-when = Идёт первым в запусках с режимом «Только отчёт».
+settings-ai-prompts-injected-block-automation-draft-changes = Черновик изменений
+settings-ai-prompts-injected-block-automation-draft-changes-when = Идёт первым в запусках с режимом «Черновик изменений».
+settings-ai-prompts-injected-block-automation-assigned = Работа только в назначенных рабочих деревьях
+settings-ai-prompts-injected-block-automation-assigned-when = Добавляется, если при запуске можно менять файлы, но нельзя создавать рабочие деревья.
+settings-ai-prompts-injected-block-automation-create = Работа в других репозиториях
+settings-ai-prompts-injected-block-automation-create-when = Добавляется для одного агента с полным доступом, который может выполнять команды без присмотра.
+settings-ai-prompts-injected-browser-mentions = Браузер и @упоминания
+settings-ai-prompts-injected-browser-mentions-desc = Что добавляется к заметкам на странице, ошибкам консоли, @history и @browser.
+settings-ai-prompts-injected-browser-mentions-trigger = Отправляется, только если это есть в вашем сообщении.
+settings-ai-prompts-injected-block-browser-console = Ошибки консоли
+settings-ai-prompts-injected-block-browser-console-when = Отправляется с ошибками, которые вы прикрепляете из вкладки браузера.
+settings-ai-prompts-injected-block-browser-annotations-standard = Заметки на веб-странице
+settings-ai-prompts-injected-block-browser-annotations-standard-when = Отправляется с заметками, которые вы оставляете на странице.
+settings-ai-prompts-injected-block-browser-annotations-artifact = Заметки к артефакту
+settings-ai-prompts-injected-block-browser-annotations-artifact-when = Отправляется с каждой заметкой. Просит агента обновить оригинал и опубликовать его снова.
+settings-ai-prompts-injected-block-mention-history = @history
+settings-ai-prompts-injected-block-mention-history-when = Просит агента поискать в сохранённых чатах и дать ссылки на найденное.
+settings-ai-prompts-injected-block-mention-browser = @browser
+settings-ai-prompts-injected-block-mention-browser-when = Объясняет агенту, как пользоваться браузером приложения.
+settings-ai-prompts-injected-block-mention-browser-tab = Вкладка браузера
+settings-ai-prompts-injected-block-mention-browser-tab-when = Сообщает агенту ID, адрес и заголовок вкладки.
+settings-ai-prompts-branch-name = Названия веток
+settings-ai-prompts-feature-label = Метки рабочих деревьев
+settings-ai-prompts-feature-label-description = Имя в боковой панели и переключателе вкладок. Не больше шести слов.
+settings-ai-prompts-branch-footnote = Для рабочих деревьев, созданных по запросу, связанной проблеме или первому сообщению.
+settings-ai-prompts-feature-label-footnote = Для автоматических имён и при повторном создании имени.
+settings-ai-prompts-builtin-default = встроенный текст
+settings-ai-prompts-filter-placeholder = Поиск запросов и их текста
 settings-ai-prompts-filter-modified = Изменённые
-settings-ai-prompts-filter-overridden = Переопределённые
-settings-ai-prompts-example-heading = Пример на боковой панели (с инструкциями по умолчанию)
+settings-ai-prompts-example-heading = Пример со встроенными правилами
 settings-ai-prompts-example-prompt = «Дай пользователям фильтровать ленту активности по проекту.»
 settings-ai-prompts-example-label = Фильтр активности по проекту
-settings-ai-prompts-word-count = { $count } / 6 слов
-settings-ai-prompts-token-estimate = Токенов: ~{ $count }
+settings-ai-prompts-token-estimate = Токенов: около { $count }
 settings-ai-prompts-mode-write = Правка
-settings-ai-prompts-mode-diff = Дифф
-settings-ai-prompts-edit-to-override = Измените, чтобы переопределить в этой области
-settings-ai-prompts-reset-to-source = Сбросить до { $source }
-settings-ai-prompts-reset-scope = Сбросить { $scope }…
-settings-ai-prompts-reset-scope-confirm = Сбросить { $count } в { $scope }?
-settings-ai-prompts-undo-reset = Отменить сброс
-settings-ai-prompts-undo-remove = Отменить удаление
-settings-ai-prompts-overridden-in-child = Переопределено в { $scopes } — изменения здесь применяются к другим областям.
-settings-ai-prompts-inspect-scope = Открыть { $scope } →
-settings-ai-prompts-comparing-against = Сравнение с { $source }
-settings-ai-prompts-diff-identical = Совпадает с { $source }. Измените инструкции, чтобы увидеть здесь изменения.
+settings-ai-prompts-mode-diff = Сравнение
+settings-prompts-follows-workspace = Используется { $source }. Измените его, чтобы у этого рабочего пространства был свой.
+settings-prompts-follows-project = Используется { $source }. Измените его, чтобы у этого проекта был свой.
+settings-ai-prompts-reset-scope = Сбросить все…
+settings-ai-prompts-reset-scope-confirm = Сбросить ваши изменения в «{ $scope }»?
+settings-ai-prompts-comparing-against = Для сравнения: { $source }
+settings-ai-prompts-diff-identical = Отличий нет. Для сравнения: { $source }.
 settings-ai-rule = Правило
-settings-ai-naming-model = Модель именования
-settings-ai-naming-model-description = Авто следует быстрому маршруту; Переопределять только тогда, когда названия должны отличаться.
+settings-ai-naming-model = Имена рабочих деревьев и вкладок
+settings-ai-naming-model-description = Если эта модель недоступна, используется другая быстрая.
 settings-ai-prompt-enhancement-model = Модель улучшения запросов
 settings-ai-prompt-enhancement-model-description = Авто использует быструю модель; переопределяйте только тогда, когда для улучшения запросов нужна другая модель.
-settings-ai-new-tabs-open-in = Открываются новые вкладки в
-settings-ai-profile-command-override-description = Профили могут переопределять это для каждого профиля.
-settings-ai-add-profile = Добавить профиль
-settings-ai-no-custom-profiles = Никаких кастомных профилей не настраивали. Запуски провайдера используют CLI по умолчанию.
-settings-ai-cli-default = CLI по умолчанию
-settings-ai-selected = Избранные
-settings-ai-use = Использование
-settings-ai-config-directory = Каталог конфигураций
+settings-ai-profile-command-override-description = У аккаунта может быть своя команда.
+settings-ai-follow-account = Как аккаунт { $agent }
+settings-list-separator = { ", " }
+settings-list-and = { $items } и { $last }
+settings-agents-more =
+    { $count ->
+        [one] Ещё { $count } агент
+        [few] Ещё { $count } агента
+        [many] Ещё { $count } агентов
+       *[other] Ещё { $count } агента
+    }
+settings-agents-show-fewer = Показать меньше
+settings-agents-off-everywhere = Выключены для всех рабочих пространств. Включите агента, чтобы использовать его только здесь.
+settings-agents-same-everywhere = Начальные разрешения, параметры запуска и списки моделей везде одинаковы. { $link }
+settings-agents-change-everywhere = Изменить их для всех рабочих пространств
+settings-agents-jcode-never-asks = Не умеет спрашивать. Запускает все инструменты, разрешённые в собственных настройках.
+settings-agents-terminal-only-mode = «{ $mode }» работает только в терминале. В чатах действует «{ $other }».
+settings-agents-mode-default = По умолчанию.
+settings-agents-mode-terminal-only = Только в терминале. В чатах действует «{ $other }».
+settings-agents-account-count =
+    { $count ->
+        [one] { $count } аккаунт
+        [few] { $count } аккаунта
+        [many] { $count } аккаунтов
+       *[other] { $count } аккаунта
+    }
+settings-agents-no-models-chosen = Ничего не выбрано
+settings-agents-no-models-chosen-description = Пока вы не выберете модели, в меню выбора будет только модель по умолчанию.
+settings-agents-command = Команда
+settings-agents-command-help = Указывайте имя ({ $command }), а не полный путь, иначе перестанут работать статус в реальном времени и переключение в режим чата.
+settings-agents-launch-flags-description = Добавляются при каждом запуске { $agent }.
+settings-agents-launch-flags-help = Берите значения с пробелами в кавычки. Из-за неизвестного флага { $agent } может не запуститься.
+settings-agents-off-title = Выключить { $agent }?
+settings-agents-off-confirm = Выключить
+settings-agents-off-new-sessions = Его используют новые чаты и терминалы. Теперь в них будет { $next }.
+settings-agents-off-tasks =
+    { $count ->
+        [one] { $tasks }: настройки снова будут как в «{ $parents }».
+        [few] { $tasks }: настройки снова будут как в «{ $parents }».
+        [many] { $tasks }: настройки снова будут как в «{ $parents }».
+       *[other] { $tasks }: настройки снова будут как в «{ $parents }».
+    }
+settings-agents-off-place = «{ $place }»
+settings-agents-off-places =
+    { $count ->
+        [one] Он также используется здесь: { $places }. Этот выбор сохранится, но пока вы не включите { $agent }, там будет работать { $next }.
+        [few] Он также используется здесь: { $places }. Этот выбор сохранится, но пока вы не включите { $agent }, там будет работать { $next }.
+        [many] Он также используется здесь: { $places }. Этот выбор сохранится, но пока вы не включите { $agent }, там будет работать { $next }.
+       *[other] Он также используется здесь: { $places }. Этот выбор сохранится, но пока вы не включите { $agent }, там будет работать { $next }.
+    }
+settings-agents-off-rest = Всё остальное в разделе «Модели» и ваши аккаунты не изменятся.
+settings-models-default-model = Модель по умолчанию
+settings-models-default-model-known = { $model }, задано в { $agent }
+settings-models-default-model-unknown = Задано в { $agent }
+settings-models-system-default-on = По умолчанию в системе на { $host }
+settings-models-system-default-explained-host = «По умолчанию в системе» означает аккаунт, в который выполнен вход в команде { $command } на { $host }.
+settings-models-add-account-on = Добавить аккаунт на { $host }…
+settings-models-own-sign-in = Собственный вход
+settings-models-account-here-mac = Аккаунт на этом Mac
+settings-models-account-here = Аккаунт на этом компьютере
+settings-models-naming-agents = Показаны только агенты, которые могут ответить на отдельный запрос.
+settings-models-thinking-default = По умолчанию
+settings-models-thinking-default-level = По умолчанию ({ $level })
+settings-models-choose-shown = Выбрать видимые
+settings-models-stops-following = Если изменить агента, модель или мышление, настройки больше не будут браться из «{ $task }».
+settings-models-agent-off = { $agent } выключен, вместо него работает { $next }.
+settings-models-agent-off-here = { $agent } здесь выключен, вместо него работает { $next }.
+settings-models-agent-off-nothing = { $agent } выключен, поэтому это не выполняется.
+settings-models-agent-off-nothing-here = { $agent } здесь выключен, поэтому это не выполняется.
+settings-models-choice-kept = Ваш выбор сохранён.
+settings-models-turn-it-on = Включить его
+settings-models-turn-agent-on = Включить { $agent }
+settings-models-account-description-here =
+    Для задач на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }, у которых нет своего.
+settings-models-account-description-host = Для задач на { $host }, у которых нет своего.
+settings-models-other-account = «{ $task }»: используется другой аккаунт.
+settings-models-other-accounts =
+    { $count ->
+        [one] { $count } задача использует другой аккаунт.
+        [few] { $count } задачи используют другой аккаунт.
+        [many] { $count } задач используют другой аккаунт.
+       *[other] { $count } задачи используют другой аккаунт.
+    }
+settings-models-use-for-it = Использовать этот и для неё…
+settings-models-use-for-them = Использовать этот и для них…
+settings-models-use-account-title = Использовать «{ $account }» для всех задач { $agent } в «{ $scope }»?
+settings-models-use-account-switch =
+    { $count ->
+        [one] На него перейдёт:
+        [few] На него перейдут:
+        [many] На него перейдут:
+       *[other] На него перейдут:
+    }
+settings-models-use-account-switch-followers =
+    { $count ->
+        [one] На него перейдёт, вместе с зависимыми задачами:
+        [few] На него перейдут, вместе с зависимыми задачами:
+        [many] На него перейдут, вместе с зависимыми задачами:
+       *[other] На него перейдут, вместе с зависимыми задачами:
+    }
+settings-models-use-account-task = { $task } (сейчас «{ $account }»)
+settings-models-use-account-after =
+    { $count ->
+        [one] Дальше эта задача будет использовать
+        [few] Дальше эти задачи будут использовать
+        [many] Дальше эти задачи будут использовать
+       *[other] Дальше эти задачи будут использовать
+    } аккаунт { $agent }, даже когда вы его смените. Агенты и модели останутся прежними. Рабочие пространства и проекты со своим выбором его сохранят.
+settings-models-use-account-after-workspace =
+    { $count ->
+        [one] Дальше эта задача будет использовать
+        [few] Дальше эти задачи будут использовать
+        [many] Дальше эти задачи будут использовать
+       *[other] Дальше эти задачи будут использовать
+    } аккаунт { $agent }, даже когда вы его смените. Агенты и модели останутся прежними. Проекты со своим выбором его сохранят.
+settings-models-use-account-after-project =
+    { $count ->
+        [one] Дальше эта задача будет использовать
+        [few] Дальше эти задачи будут использовать
+        [many] Дальше эти задачи будут использовать
+       *[other] Дальше эти задачи будут использовать
+    } аккаунт { $agent }, даже когда вы его смените. Агенты и модели останутся прежними.
+settings-models-use-account-confirm = Использовать для всех
+settings-models-manage-accounts = Управлять аккаунтами
+settings-models-manage-accounts-ssh = Для рабочего пространства SSH выберите его в меню «Область действия» или в чате там.
+settings-models-click-behavior = При нажатии кнопки Git
+settings-models-click-behavior-description = Обычное нажатие вставляет запрос в текущий чат, а нажатие с { $modifier } отправляет его в новой вкладке.
+settings-models-click-behavior-exceptions = Обычное нажатие вставляет запрос в текущий чат, а нажатие с { $modifier } отправляет его в новой вкладке, если для кнопки не выбрано другое.
+settings-models-click-value = { $click }: { $action }
+settings-models-fill-current-description = Отправляете вы сами. У чата остаются свои агент и модель. Если чат не открыт, появится новая вкладка.
+settings-models-send-current-description = У чата остаются свои агент и модель. Если чат не открыт, появится новая вкладка.
+settings-models-fill-new-description = Открывает вкладку с запросом, а отправляете вы сами.
+settings-models-send-new-description = Открывает вкладку и отправляет запрос.
+settings-models-background-description = Выполняется без открытия вкладки. Не может ничего спросить, поэтому обходится без запросов разрешений.
+settings-models-inline-commit-description = Черновик создаёт кнопка с искрами в «Изменениях». Коммит всё равно делаете вы.
+settings-models-review-replies-description = Ответы на комментарии ревью.
+settings-models-runs-here =
+    Всегда выполняется на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }, даже при работе по SSH.
+settings-models-runs-here-not-host =
+    Выполняется на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }, а не на { $host }.
+settings-models-runs-here-with-account-mac = Выполняется на этом Mac, а не на { $host }. Аккаунт: { $account } из «{ $scope }».
+settings-models-runs-here-with-account = Выполняется на этом компьютере, а не на { $host }. Аккаунт: { $account } из «{ $scope }».
+settings-models-shown-link = Чтобы выбрать, какие модели показывать в этих меню, откройте раздел «{ $agents }».
+settings-ai-add-profile = Добавить аккаунт…
+settings-ai-cli-default = По умолчанию в CLI
+settings-ai-selected = Выбрано
+settings-ai-use = Использовать
+settings-ai-config-directory = Папка конфигурации
 settings-ai-done = Готово
-settings-ai-edit = Редактирование
+settings-ai-edit = Изменить
 settings-ai-name = Название
-settings-ai-browse = Просмотр
-settings-ai-badge-color = Цвет эмблемы
-settings-ai-command = Командование
+settings-ai-browse = Обзор…
+settings-ai-badge-color = Цвет
+settings-ai-command = Команда
 settings-ai-command-icon = Значок
-settings-ai-command-icon-description = Отображается на карточке действия. Автоматический режим выбирает значок по имени команды или запросу.
+settings-ai-command-icon-description = Подбирается по названию или запросу.
 settings-ai-command-icon-automatic = Автоматически
-settings-ai-command-icon-custom = Пользовательский
 settings-ai-launch-flags = Флаги запуска
 settings-ai-add-override = Добавить переопределение
 settings-ai-instructions = Инструкции
-settings-ai-user-message = Пользовательское сообщение
+settings-ai-user-message = Сообщение
 settings-ai-prompt-templates-section = Шаблоны запросов
 settings-ai-prompt-actions-heading = Действия
-settings-ai-prompt-fix-group-description = Показывается для неразрешённых комментариев или запрошенных изменений.
 settings-ai-prompt-fix-group-routes = 2 маршрута
-settings-ai-none = Нет
 settings-ai-remove = Удалить
-settings-ai-auto-submit = Автоматическая отправка
-settings-ai-opens-in = Открывается в
-settings-ai-provider = Поставщик
-settings-ai-no-commands = В этом прицеле нет команд.
-settings-ai-custom-commands-section = Пользовательские команды
+settings-ai-auto-submit = Отправлять сразу
+settings-ai-opens-in = Открывать как
+settings-ai-provider = Агент
+settings-ai-no-commands = В этой области нет команд.
 settings-ai-add-command = Добавить команду
-settings-ai-global-commands-description = Глобальные команды появляются в каждом рабочем пространстве и проекте.
-settings-ai-workspace-commands-description = Команды Workspace добавляются поверх унаследованных глобальных команд.
-settings-ai-project-commands-description = Команды Project добавляются поверх унаследованных команд workspace/global.
-settings-ai-starting-mode-label = Начальный режим
-settings-ai-starting-mode-description = Режим разрешений, в котором открываются новые вкладки чата и терминала. Режим каждого чата можно сменить в поле ввода.
-settings-ai-checking-connection = Проверка соединения
-settings-ai-check-connection = Проверьте соединение
-settings-ai-creating-profile-directory = Создание каталога профиля.
-settings-ai-create-profile-directory = Создайте каталог профилей.
-settings-ai-clear = Чисто
-settings-ai-model-visibility-description = Отображается в выпадающих списках и в чате
-settings-ai-no-models = Моделей нет.
-settings-ai-no-matching-models = Нет совпадающих моделей.
+settings-ai-global-commands-description = Доступны во всех рабочих пространствах и проектах.
+settings-ai-workspace-commands-description = Доступны в этом рабочем пространстве вместе с командами из «Все рабочие пространства».
+settings-ai-project-commands-description = Доступны в этом проекте вместе с командами его рабочего пространства и «Все рабочие пространства».
+settings-ai-starting-mode-description = Меню у каждого агента задаёт его начальное разрешение для новых чатов и терминалов. Если агент это позволяет, его можно изменить в поле ввода чата.
+settings-ai-checking-connection = Проверка…
+settings-ai-check-connection = Проверить настройку
+settings-ai-create-profile-directory = Создать папку
+settings-ai-clear = Очистить
+settings-ai-model-visibility-description = Скрытие модели не влияет на работу, для которой она уже выбрана.
+settings-ai-no-models = Модели пока не найдены. Обновите модели, чтобы поискать снова.
+settings-ai-no-matching-models = Подходящих моделей нет.
 settings-ai-action-overrides-description = Отменяйте конкретные действия только тогда, когда bucket по умолчанию недостаточен.
 settings-ai-model-column = Модель
-settings-customize = Кастомизация
+settings-customize = Настроить…
 settings-all = Все
-settings-limited = Лимитированный
-settings-nightly = Каждый вечер
+settings-limited = Ограничить
+settings-worktrees-all-listed = Показаны все рабочие деревья.
 settings-open = Открыть
-settings-privacy-what-we-send = Что мы отправляем
-settings-privacy-what-we-never-send = То, что мы никогда не отправляем
-settings-privacy-ip-data-capture = Захват IP-данных
-settings-privacy-update-checks = Проверки обновлений
-settings-privacy-what-gets-sent = Что отправляется
-settings-privacy-details-description = Содержание и исключения телеметрии на простом языке.
-settings-once = Однажды
-settings-configure-in-agents = Конфигурация в агентах
+settings-privacy-what-we-send = Отправляется
+settings-privacy-what-we-never-send = Никогда не отправляется
+settings-privacy-sent-install-id = Случайный ID этой установки, чтобы видеть, возвращаются ли к приложению
+settings-privacy-sent-session-id = Случайный ID каждого сеанса
+settings-privacy-sent-activity = Когда вы открываете приложение и впервые пользуетесь им в новый день
+settings-privacy-sent-duration = Сколько длился каждый сеанс и нормально ли он завершился
+settings-privacy-sent-version = Версия приложения и канал обновлений
+settings-privacy-sent-system = Операционная система, её версия и тип процессора для приложения
+settings-privacy-never-identity = Ваше имя, почта и имя компьютера
+settings-privacy-never-content = Чаты, код и буфер обмена
+settings-privacy-never-commands = Команды, которые вы вводите
+settings-privacy-never-paths = Пути к файлам и папки
+settings-privacy-never-names = Названия проектов и веток
+settings-privacy-ip-address = PostHog получает ваш IP-адрес с каждым запросом. Мы просим не определять по нему местоположение.
+settings-privacy-posthog-link = Документация PostHog о конфиденциальности
+settings-privacy-install-id-kept = Хранится в { $path }. Чтобы получить новый, удалите файл и перезапустите приложение.
+settings-privacy-off-label = Когда вы это выключаете
+settings-privacy-off-detail = Ничего нового не отправляется, даже последнее событие. Данные о сеансах на этом компьютере удаляются. ID установки остаётся здесь на случай, если вы включите это снова. Уже отправленные данные не стираются.
+settings-privacy-code-label = Посмотреть код, который это делает
+settings-privacy-updates-heading = Проверка обновлений
+settings-privacy-checking-for-updates = Проверка обновлений
+settings-privacy-update-checks-on = Эта копия обновляется сама, поэтому проверяет обновления каждый час, даже если отправка данных об использовании выключена. Проверка учитывает число установок, не определяя вашу.
+settings-privacy-update-checks-none = Эта копия не обновляется сама, поэтому никогда не проверяет обновления.
+settings-privacy-update-details = Проверки идут на releases.super.engineering. В каждой передаётся тип процессора, для которого собрано приложение, а на Mac ещё и то, старый у него идентификатор или новый. Первая проверка за сутки по UTC также несёт отметку, которая учитывает одну установку, без ID. Приложение сохраняет этот день в { $path }, чтобы не посчитать её дважды.
+settings-privacy-update-notes = Каждая копия при запуске также загружает заметки о выпуске.
+settings-privacy-others = Это то, что собирает super.engineering. Агенты и сервисы, которые вы подключаете, например Claude, Codex и GitHub, получают то, что вы им отправляете, на своих условиях.
+settings-privacy-ip-data-capture = IP-адрес
+settings-privacy-what-gets-sent = Что входит в данные об использовании
+settings-configure-in-agents = Настроить в разделе «Агенты»
+settings-edit-in-prompts = Запросы
 workspace-configure = Настроить
-settings-search-docs = Ищите документы
-settings-copy-ssh-config = Скопировать SSH конфигурацию
+settings-search-docs = Поиск в документации
 settings-cancel = Отмена
-settings-refresh = Обновление
+settings-row-menu = Другие действия
+settings-undo = Отменить
+settings-font-search = Поиск шрифтов
+settings-font-search-enter = Нажмите Enter, чтобы использовать это название
+settings-font-bundled = В комплекте
+settings-font-installed = На этом компьютере
+settings-font-loading = Поиск шрифтов…
+settings-font-missing = Шрифт { $font } не установлен на этом компьютере, поэтому показан другой.
+settings-reset = Сбросить
+settings-reset-tooltip = Вернуть значение по умолчанию
+settings-reset-tooltip-default = Вернуть { $default }
+settings-undo-reset = Настройка сброшена.
+settings-undo-follows = Теперь значение берётся из «{ $source }».
+settings-back-search = Результаты поиска
+settings-link-gone = Эта ссылка ведёт к рабочему пространству или проекту, которого здесь больше нет.
+settings-link-page-off = Раздел «{ $page }» выключен.
+settings-link-page-off-switch = Раздел «{ $page }» выключен. Его можно включить в разделе «Экспериментальные».
+settings-scope-applies-to = Область действия
+settings-scope-all = Все рабочие пространства
+settings-scope-workspace = Рабочее пространство { $name }
+settings-scope-project = Проект { $name }
+settings-scope-changed-count = Изменено: { $count }
+settings-scope-no-workspace = Вне рабочих пространств
+settings-scope-rest = Остальное берётся из «Все рабочие пространства».
+settings-scope-rest-one = Остальное берётся из рабочего пространства { $workspace }, затем из «Все рабочие пространства».
+settings-scope-rest-many = Остальное берётся из рабочего пространства, где открыт проект, затем из «Все рабочие пространства».
+settings-scope-showing = Показано для
+settings-scope-showing-note = Заданное здесь действует во всех рабочих пространствах.
+settings-scope-nothing-changed = Здесь изменений нет
+settings-scope-set-workspace = Задано для этого рабочего пространства.
+settings-scope-set-project = Задано для этого проекта.
+settings-scope-use = Брать из «{ $source }»
+settings-scope-different-in = Отличается в «{ $place }»
+settings-scope-different-in-many =
+    { $count ->
+        [one] Отличается в { $count } месте
+        [few] Отличается в { $count } местах
+        [many] Отличается в { $count } местах
+       *[other] Отличается в { $count } местах
+    }
+settings-undo-agent-off = Агент { $agent } выключен.
+settings-undo-models = Выбор модели изменён.
+settings-undo-prompt-reset = Запрос сброшен.
+settings-undo-prompts-reset = Запросы сброшены.
+settings-browser-needs-app-links = Некоторые из этих страниц работают здесь плохо. Чтобы пользоваться этим, включите «Открывать ссылки в приложении».
+settings-refresh = Подсчитать снова
 settings-fun = Весело
-settings-category-heading = КАТЕГОРИЯ
+settings-loading-indicator-group-spinners = Спиннеры
+settings-loading-indicator-group-orbs = Сферы
+settings-loading-indicator-group-dots = Точки
+settings-loading-indicator-group-shapes = Фигуры
+settings-category-heading = Страницы
 dock-menu-more = Подробнее
 dock-menu-recent = Недавние
 dock-menu-unread = Непрочитанное
@@ -1169,7 +1689,7 @@ scripts-post-cleanup = После очистки
 scripts-post-cleanup-description = Запускается после super.engineering удаляет рабочее дерево. Сбои фиксируются.
 scripts-pre-cleanup = Предуборка
 scripts-pre-cleanup-description = Запускается до того super.engineering как удаляет рабочее дерево. Ненулевой выход останавливает удаление.
-scripts-run = Беги
+scripts-run = Запустить
 scripts-run-description = Запускается, когда нажимаешь кнопку воспроизведения.
 scripts-setup = Настройка
 scripts-setup-description = Запускается, когда создаётся новое рабочее дерево.
@@ -1181,64 +1701,135 @@ chat-markdown-nested-truncated = [… Вложенный Markdown усечен]
 settings-section-language = Язык
 settings-section-updates = Обновления
 settings-section-behavior = Поведение
-settings-section-open-in-apps = Открытые приложения
-settings-section-storage = Хранение
+settings-search-section-opening-and-closing = Открытие и закрытие
+settings-search-section-support = Поддержка
+settings-search-section-number-keys = Цифровые клавиши
+settings-search-section-results = Результаты
+settings-search-section-display = Отображение
+settings-section-open-in-apps = Приложения «Открыть в»
+settings-section-storage = Хранилище
 settings-section-diagnostics = Диагностика
 settings-section-theme = Тема
-settings-section-layout = Планировка
+settings-section-sidebar = Боковая панель
+settings-section-tabs-and-panels = Вкладки и панели
 settings-section-chat = Чат
 settings-section-files-diffs = Файлы и диффы
-settings-section-usage-cost = Использование и стоимость
-settings-section-delivery = Доставка
-settings-section-queue = Очередь
+settings-section-usage-cost = Расходы
+settings-section-replies = Ответы
+settings-section-delivery = Уведомления
+settings-section-queue = Очередь уведомлений
+settings-section-dock-and-phone = Dock и телефон
 settings-section-reminders = Напоминания
-settings-notifications-reminders-description = Настройте быстрые варианты в меню «Напомнить» на Верстаке и в очереди уведомлений.
-settings-notifications-reminders-add-preset = Добавить пресет
-settings-notifications-reminders-reset = Восстановить по умолчанию
+settings-notifications-reminders-description = Варианты на Верстаке и в Очереди уведомлений. В меню сначала идут ближайшие.
+settings-notifications-reminders-add-preset = Добавить время
 settings-notifications-reminders-kind-after = Через
 settings-notifications-reminders-kind-at = В
 settings-notifications-reminders-passed-today = Сегодня уже прошло
-settings-section-workbench = Верстак
-settings-section-per-type-overrides = Перенастройки по типам
-settings-section-defaults = Стандарты
-settings-section-routing = Маршрутизация
-settings-section-providers = Поставщики
-settings-section-profiles = Профили
-settings-section-defaults-by-scope = По умолчанию по сфере действия
+settings-notifications-reminders-label = Меню «Напомнить»
+settings-notifications-reminders-full = Уже добавлены все 8. Чтобы добавить другой вариант, уберите один.
+settings-notifications-reminders-remove = Убрать
+settings-notifications-reminders-hidden = Скрыто из меню до завтра.
+settings-notifications-reminders-duplicate = Уже есть в меню. Измените вариант, иначе при закрытии вернётся прежний.
+settings-notifications-reminders-keep-one = Оставьте хотя бы один вариант.
+settings-notifications-reminders-more = Больше
+settings-notifications-reminders-less = Меньше
+settings-reminder-day-today = Сегодня
+settings-reminder-day-tomorrow = Завтра
+settings-reminder-day-monday = Понедельник
+settings-reminder-day-tuesday = Вторник
+settings-reminder-day-wednesday = Среда
+settings-reminder-day-thursday = Четверг
+settings-reminder-day-friday = Пятница
+settings-reminder-day-saturday = Суббота
+settings-reminder-day-sunday = Воскресенье
+settings-reminder-unit-minutes =
+    { $count ->
+        [one] минуту
+        [few] минуты
+        [many] минут
+       *[other] минуты
+    }
+settings-reminder-unit-hours =
+    { $count ->
+        [one] час
+        [few] часа
+        [many] часов
+       *[other] часа
+    }
+settings-reminder-unit-days =
+    { $count ->
+        [one] день
+        [few] дня
+        [many] дней
+       *[other] дня
+    }
+settings-section-workbench = Отправка и карточки
+settings-section-defaults = По умолчанию
+settings-section-routing = Модели
+settings-section-quick-access = Быстрый доступ
+settings-quick-starting-permissions-label = Начальные разрешения
+settings-quick-starting-permissions-description = Что агент может делать без запроса. У каждого агента своё.
+settings-section-providers = Ваши агенты
+settings-section-claude = Claude Code
+settings-section-codex = Codex
+settings-section-new-tabs = Новые вкладки
+settings-section-profiles = Аккаунты
+settings-section-defaults-by-scope = По умолчанию для областей
 settings-section-custom-commands = Пользовательские команды
-settings-section-prompt-templates = Шаблоны запросов
-settings-section-location = Расположение
-settings-section-cleanup = Очистка
-settings-section-syncing = Синхронизация
-settings-section-automatic-naming = Автоматическое наименование
-settings-theme-system = Система
-settings-theme-light = Свет
+settings-section-prompt-templates = Кнопки Git
+settings-section-injected-instructions = Что приложение сообщает агентам
+settings-section-location = Новые рабочие деревья
+settings-section-cleanup = Удаление
+settings-section-syncing = Обновление веток
+settings-theme-system = Системная
+settings-theme-light = Светлая
 settings-theme-dark = Тёмная
 settings-contrast-system = Системная
 settings-contrast-standard = Стандартная
 settings-contrast-more = Повышенная
-settings-tab-placement-top = Верх
-settings-tab-placement-bottom = Дно
-settings-tab-placement-left = Налево
-settings-tab-placement-right = Верно
-settings-pinned-tab-compact = Компакт
-settings-pinned-tab-full-width = Полная ширина
-settings-pinned-tab-compact-description = Свернуть неактивные прикреплённые вкладки к их иконкам.
-settings-pinned-tab-full-width-description = Держите закреплённые метки вкладок видимыми на их обычной ширине.
+settings-tab-placement-top = Сверху
+settings-tab-placement-bottom = Снизу
+settings-tab-placement-left = Слева
+settings-tab-placement-right = Справа
+settings-pinned-tab-compact = Только значок
+settings-pinned-tab-full-width = Значок и имя
+settings-pinned-tab-needs-horizontal = Только если вкладки сверху или снизу.
 settings-sidebar-label-description = Описание
 settings-sidebar-label-branch-name = Название ветки
-settings-sidebar-label-description-description = Используйте сгенерированные или переименованные описания функций.
-settings-sidebar-label-branch-description = Показывать имя ветки Git в этой компоновке.
-settings-right-panel-stacked-panes = Сложенные панели
-settings-right-panel-scrollable = Прокрутка
+settings-right-panel-stacked-panes = Друг под другом
+settings-right-panel-scrollable = Рядом
+settings-right-panel-stacked-panes-description = На правой панели, под инструментами.
+settings-right-panel-scrollable-description = На правой панели, по очереди с инструментами.
+settings-right-panel-bottom = Внизу
+settings-right-panel-bottom-description = Вдоль нижнего края, под чатами.
 settings-notification-delivery-always = Всегда
-settings-notification-delivery-not-focused = Только когда не сосредоточен
+settings-notification-delivery-not-focused = Вне этого рабочего пространства
+settings-notification-delivery-outside-app = В другом приложении
+settings-notification-delivery-outside-app-detail = Пока вы в этом приложении, уведомлений нет ни для одного рабочего пространства.
 settings-notification-delivery-never = Никогда
+settings-notification-delivery-not-focused-detail = Вы в другом приложении или другом рабочем пространстве. Другой чат здесь не считается.
+settings-notifications-timing-differs = Для каждого уведомления своё
+settings-notifications-timing-shared = Теперь это действует для обоих уведомлений
+settings-notification-never-description = Здесь выбрано «Никогда». Без уведомления нет и звука.
+settings-notification-never-finish-description = Выключено также для ошибок и уведомлений «Напомнить». Без уведомления нет и звука.
+settings-notification-sound-default = Звук по умолчанию
+settings-notification-sound-play = Воспроизвести { $sound }
+settings-notifications-blocked = macOS блокирует уведомления super.engineering.
+settings-notifications-open-macos-settings = Открыть настройки macOS
+settings-notifications-unavailable = В Windows и Linux пока недоступно. Чаты, которые ждут вас, всё равно собираются в Очереди уведомлений, а связанный телефон может вас уведомить.
+settings-notifications-phone-alerts = Уведомления на телефоне
+settings-notifications-phone-alerts-value =
+    { $count ->
+        [0] Сразу
+       *[other] Через { $count } мин отсутствия
+    }
+settings-notifications-phone-alerts-none = Нет связанного телефона
+settings-notifications-phone-alerts-off = Мобильный доступ выключен
 settings-storage-not-analyzed-description = Анализируйте сохранённое хранилище переписки, когда нужны текущие данные по диску и очистке.
 settings-storage-analyzing-description = Анализ сохраненного хранилища переписки...
 settings-storage-used-description = Хранилище, используемое сохранёнными переписками.
-settings-storage-not-analyzed = Не проанализировано
-settings-storage-analyzing = Анализирую...
+settings-storage-not-analyzed = Ещё не подсчитано
+settings-storage-analyzing = Подсчёт…
 settings-storage-unavailable = Недоступно
 settings-ai-detecting-models = Обнаружение моделей...
 settings-ai-provider-cli-default = { $provider } (CLI по умолчанию)
@@ -1248,63 +1839,62 @@ settings-ai-auto-no-prompt-enhancement-provider = Авто (нет включё�
 settings-ai-auto-follows-fast = Авто (следует за Быстрым)
 settings-ai-recommended = Рекомендуем
 settings-ai-recommended-description = Использует ваш выбор быстрой модели.
-settings-ai-profile-checking = Проверяю...
-settings-ai-profile-creating = Создавая...
-settings-ai-profile-created = Профиль был успешно создан. Она будет завершена, когда вы откроете первую вкладку с этим профилем.
-settings-ai-profile-directory-missing = Мы не нашли существующий профиль. Новый профиль будет создан при открытии новой вкладки с этим профилем.
-settings-ai-claude-profile-not-initialized = Каталог найден. Профиль не инициализован. Откройте этот профиль в новой вкладке для инициализации.
-settings-ai-codex-profile-not-initialized = Каталог найден. Профиль не инициализован. Откройте этот профиль в новой вкладке для инициализации.
-settings-ai-profile-path-required = Требуется путь профиля
-settings-ai-profile-home-unavailable = Не удалось разобраться с вашим домашним каталогом
-settings-ai-profile-path-stay-inside-home = Путь профиля должен оставаться в вашем домашнем каталоге
-settings-ai-profile-path-inside-home = Путь профиля должен находиться в вашем домашнем каталоге
-settings-ai-profile-path-below-home = Путь профиля должен находиться ниже вашего домашнего каталога
-settings-ai-profile-existing-parent = Путь профиля должен иметь существующего родителя в вашем домашнем каталоге
-settings-ai-profile-path-not-directory = Путь профиля существует, но это не каталог
-settings-ai-profile-command-missing = Отсутствующая команда поставщика
-settings-ai-profile-directory-required = Отсутствующий каталог профилей
+settings-ai-profile-checking = Проверка…
+settings-ai-profile-creating = Создание папки…
+settings-ai-profile-created = Папка создана. Чтобы завершить настройку, откройте вкладку с этим аккаунтом.
+settings-ai-profile-directory-missing = Этой папки ещё нет. Она создастся, когда вы откроете вкладку с этим аккаунтом.
+settings-ai-claude-profile-not-initialized = Claude Code ещё не использовал эту папку. Чтобы настроить её, откройте вкладку с этим аккаунтом.
+settings-ai-codex-profile-not-initialized = Codex ещё не использовал эту папку. Чтобы настроить её, откройте вкладку с этим аккаунтом.
+settings-ai-profile-path-required = Сначала выберите папку.
+settings-ai-profile-home-unavailable = Не удалось найти вашу домашнюю папку.
+settings-ai-profile-path-stay-inside-home = Выберите папку внутри домашней папки.
+settings-ai-profile-path-inside-home = Выберите папку внутри домашней папки.
+settings-ai-profile-path-below-home = Выберите папку внутри домашней папки.
+settings-ai-profile-existing-parent = Папки уровнем выше не существует.
+settings-ai-profile-path-not-directory = Это файл. Выберите папку.
+settings-ai-profile-command-missing = Для { $agent } не задана команда.
+settings-ai-profile-directory-required = Сначала выберите папку.
 settings-ai-default-action-terminal = Терминал
-settings-ai-default-action-chat-ui = Чат-интерфейс
-settings-ai-chat-ui-unsupported = Этот провайдер не поддерживает встроенный чат — новые вкладки открываются в терминале.
-settings-ai-target-session-default = Сессия по умолчанию
-settings-ai-target-inline-commit = Встроенное сообщение коммита
-settings-ai-target-prompt-improvement = Улучшение запроса
-settings-ai-target-create-pr = Создать запрос на отзыв
-settings-ai-target-commit-push = Commit and push
+settings-ai-default-action-chat-ui = Чат
+settings-ai-chat-ui-unsupported = У { $agent } нет режима чата
+settings-ai-target-session-default = Агент и модель по умолчанию
+settings-ai-target-inline-commit = Черновики сообщений коммита
+settings-ai-target-prompt-improvement = Улучшить запрос
+settings-ai-target-create-pr = Создать PR
+settings-ai-target-commit-push = Коммит и push
 settings-ai-target-commit = Коммит
-settings-ai-target-resolve-conflicts = Разрешение конфликтов
-settings-ai-target-review-replies = Ответы на отзывы
-settings-ai-target-fix-ci = Исправьте CI
-settings-ai-target-fix-blocked-merge = Исправьте заблокированное слияние
-settings-ai-target-fix-comments = Исправьте комментарии
-settings-ai-target-fix-changes = Исправление изменений
-settings-ai-target-session-default-description = Общие сессии кода и новые вкладки по умолчанию.
-settings-ai-target-inline-commit-description = Сообщения коммита, генерируемые Sparkle, в боковой панели Changes.
+settings-ai-target-resolve-conflicts = Разрешить конфликты
+settings-ai-target-review-replies = Ответы на ревью
+settings-ai-target-fix-ci = Исправить CI
+settings-ai-target-fix-blocked-merge = Исправить заблокированное слияние
+settings-ai-target-fix-comments = Исправить по комментариям
+settings-ai-target-fix-changes = Внести запрошенные правки
+settings-ai-target-session-default-description = Быстрые и сложные задачи используют этот выбор, пока вы его для них не измените.
+settings-ai-target-inline-commit-description = Сообщения коммита, которые создаёт кнопка с искрами в «Изменениях».
 settings-ai-target-prompt-improvement-description = Улучшение запроса с сохранением исходного черновика.
-settings-ai-target-create-pr-description = Генерация запросов на просмотр.
-settings-ai-target-commit-push-description = Погружайся и продвигай потоки.
-settings-ai-target-commit-description = Локальные коммит-флоу (без push-а).
-settings-ai-target-resolve-conflicts-description = Объединяйте разрешение конфликтов.
-settings-ai-target-review-replies-description = Обзор комментариев и генерация исправлений-ответов.
-settings-ai-target-fix-ci-description = CI расследование и исправление отказов.
-settings-ai-target-fix-blocked-merge-description = Расследование и исправление блокировщиков слияния.
-settings-ai-target-fix-comments-description = Ответьте на неразрешённые комментарии в отзывах.
-settings-ai-target-fix-changes-description = Адрес запросов и изменений.
+settings-ai-target-create-pr-description = Создание pull request.
+settings-ai-target-commit-push-description = Коммит и push.
+settings-ai-target-commit-description = Локальный коммит без push.
+settings-ai-target-resolve-conflicts-description = Разрешение конфликтов слияния.
+settings-ai-target-review-replies-description = Проверка комментариев и ответы об исправлениях.
+settings-ai-target-fix-ci-description = Поиск и исправление ошибок CI.
+settings-ai-target-fix-blocked-merge-description = Поиск и устранение того, что мешает слиянию.
+settings-ai-target-fix-comments-description = Работа с нерешёнными комментариями ревью.
+settings-ai-target-fix-changes-description = Правки, запрошенные в ревью.
 settings-ai-fast-actions = Быстрые механизмы
 settings-ai-fast-actions-description = Встроенный коммит, Улучшить запрос, Создать запрос на рецензию, Коммит и push, Коммит
 settings-ai-thorough-actions = Тщательные действия
 settings-ai-thorough-actions-description = Исправить CI, исправить заблокированное слияние, исправить комментарии, исправить изменения, разрешить конфликты, проверить
-settings-ai-reset-to-default = Сброс по умолчанию
+settings-ai-reset-to-default = Вернуть встроенное
 settings-ai-reset-to-inherited = Сброс на унаследование
-settings-ai-system-instructions-placeholder = Системные инструкции...
-settings-ai-user-message-placeholder = Сообщение пользователя...
-settings-ai-launch-flags-description = Используется при каждом запуске этого провайдера. Сначала добавляют их.
-settings-ai-launch-flags-placeholders = Используйте { $placeholders }, чтобы подставлять имя рабочего дерева, ветви или проекта при каждом запуске.
+settings-ai-user-message-placeholder = Необязательно
+settings-ai-launch-flags-description = Добавляются при каждом запуске { $agent }, перед собственными флагами аккаунта.
+settings-ai-launch-flags-placeholders = { $placeholders } подставляются при запуске.
 settings-ai-profile-definitions = Определения профиля
-settings-ai-global-default = Глобальный дефолт
-settings-ai-workspace-override = Обойдение рабочего пространства
-settings-ai-workspace-default = Стандартное рабочее пространство
-settings-ai-project-override = Переопределение проекта
+settings-ai-workspace-override = Задано для этого рабочего пространства
+settings-ai-project-override = Задано для этого проекта
+settings-prompts-source-all = текст из «Все рабочие пространства»
+settings-prompts-source-workspace = текст рабочего пространства { $name }
 settings-ai-project-default = Проект по умолчанию
 settings-ai-workspace-override-name = Переопределение рабочего пространства: { $name }
 settings-ai-workspace-default-name = Стандартное рабочее пространство: { $name }
@@ -1314,12 +1904,19 @@ settings-ai-profile-definitions-description = Многоразовые лока�
 settings-ai-profiles-description = Профили выбирают, какие локальные CLI конфигурации super.engineering использовать. Флаги запуска — это опциональные arg, добавляемые при запуске провайдера.
 settings-ai-overrides-global-profile = Отменяет глобальный профиль: { $profile }
 settings-ai-all-models = Все модели
-settings-ai-select-models = Избранные модели
-settings-ai-select-models-count = Избранные модели ({ $count })
-settings-ai-model-visibility = Видимость модели
-settings-ai-claude-interactive-mode-tooltip = Если выключено (или в рабочем пространстве SSH), чат Claude использует режим печати (claude -p).
-settings-ai-claude-interactive-mode = Интерактивный режим
-settings-ai-claude-interactive-mode-description = Запускать локальные чаты Claude в интерактивном режиме Claude Code вместо режима печати (claude -p). Рабочие пространства SSH всегда используют режим печати.
+settings-ai-select-models-count =
+    { $count ->
+        [one] { $count } модель
+        [few] { $count } модели
+        [many] { $count } моделей
+       *[other] { $count } модели
+    }
+settings-ai-model-visibility = Модели в меню выбора
+settings-ai-claude-interactive-mode = Запускать чаты в интерактивном режиме
+settings-ai-claude-interactive-mode-description = Если выключено, используется режим печати (claude -p), как всегда в рабочих пространствах SSH. Только для новых чатов.
+settings-ai-codex-archive-threads = Архивировать чаты в приложении Codex
+settings-ai-codex-archive-threads-description = Убирает из его боковой панели все чаты super.engineering, которые сейчас не работают, и чаты удалённых рабочих деревьев.
+settings-ai-codex-archive-threads-button = Архивировать
 settings-ai-action-model-pins = Advanced — контакты для каждой модели действия
 settings-ai-action-model-pins-description = Моделирование заклинаний для конкретных действий только тогда, когда по умолчанию ведро недостаточно.
 settings-ai-session-model-description = Модель по умолчанию используется для новых сессий.
@@ -1329,15 +1926,15 @@ settings-ai-fast = Быстро
 settings-ai-thorough = Тщательно
 settings-ai-all-buckets-cli-default = Все бакеты используют модель CLI по умолчанию.
 settings-ai-inheriting-parent-scope = Наследование от родительского масштаба.
-settings-ai-customized = Персонализация
+settings-ai-customized = Изменено
 settings-ai-cli-default-models = CLI стандартные модели
 settings-ai-configuration = Конфигурация
 settings-ai-configuration-description = Модели, видимость, продвинутые значки и флаги запуска.
-settings-ai-on = На
-settings-ai-off = Выключение
+settings-ai-on = Вкл.
+settings-ai-off = Выкл.
 settings-ai-inherit = Наследование
-settings-ai-refreshing-models = Освежающе...
-settings-ai-refresh-model-caches = Обновление кэшей моделей
+settings-ai-refreshing-models = Обновление моделей…
+settings-ai-refresh-model-caches = Обновить модели
 plan-executing = Исполнение
 plan-executing-plan = План исполнения
 chat-fast-mode-with-rate = Быстрый режим: в 1,5 раза быстрее, расходуется { $rate } кредитов.
@@ -1358,13 +1955,13 @@ subagent-loading-transcript = Загружаю транскрипт субаге
 subagent-transcript-unavailable = Транскрипт недоступен
 action-back = Назад
 subagent-no-transcript = Расшифровка пока не записана.
-action-confirm = Подтвердите
+action-confirm = Подтвердить
 changes-no-changes = Без изменений
 changes-commits = Коммиты
 common-all = Все
 review-resolved-count = Решено ({ $count })
 right-panel-setup = Настройка
-action-stop = Стой
+action-stop = Остановить
 action-resume = Возобновить
 action-pause = Приостановить
 right-panel-terminal = Терминал
@@ -1390,7 +1987,7 @@ action-generate = Генерировать
 shared-context-add-repositories = Добавить репозитории...
 shared-context-repositories = Хранилища
 shared-context-add-missing-project = Добавить пропущенный проект
-common-running = Бег
+common-running = Выполняется
 shared-context-add-run-script = Добавить скрипт запуска...
 run-picker-running = Выполняется
 run-picker-running-for = Выполняется { $elapsed }
@@ -1407,11 +2004,11 @@ workspace-choose-what-to-launch = Выбирай, что запускать...
 icon-picker-tab-symbols = Символы
 icon-picker-tab-icons = Иконы
 palette-mode-global = Глобальный
-palette-mode-commands = Командование
+palette-mode-commands = Команды
 palette-mode-files = Файлы
 palette-mode-worktrees = Рабочие деревья
 palette-mode-tabs = Вкладки
-palette-mode-open-in = Открой...
+palette-mode-open-in = Открыть в…
 pdf-no-pages = Нет страниц для отображения
 review-suggested-change = Предлагаемые изменения
 review-add-to-fix-list = Добавить в список исправлений
@@ -1460,7 +2057,7 @@ permission-yolo = Йоло
 permission-built-ins-off = Встроенные устройства выключены
 permission-no-tools = Без инструментов
 permission-auto = Авто
-permission-bypass = Объезд
+permission-bypass = Без запросов
 permission-manual = Вручную
 permission-normal = Обычный
 permission-always-ask = Всегда спрашивать
@@ -1485,16 +2082,18 @@ permission-allow-all = Разрешить всё
 permission-never-ask = Никогда не спрашивать
 permission-full-access-terminal = Полный доступ (только терминал)
 permission-trust-all-tools = Доверять всем инструментам
-permission-provider-config-description = Использует собственные настройки разрешений провайдера.
+permission-provider-config-description = Использует собственные настройки разрешений { $agent }.
 permission-tools-description = Доступны все инструменты.
-permission-read-only-description = Читает файлы; спрашивает перед правками и командами.
+permission-read-only-description = Читает файлы. Спрашивает перед правками и командами.
 permission-read-only-tools-description = Доступны только инструменты для чтения.
-permission-dont-ask-description = Выполняет только заранее одобренные действия и отклоняет остальные.
-permission-ask-description = Спрашивает перед действиями, требующими одобрения.
-permission-accept-edits-description = Правит файлы без вопросов; спрашивает перед командами.
-permission-auto-review-description = Одобряет рутинные действия; спрашивает о рискованных или блокирует их.
-permission-allow-most-description = Выполняет почти всё; по-прежнему защищает самые рискованные действия.
+permission-dont-ask-description = Выполняет только то, что вы уже разрешили, а в остальном отказывает.
+permission-ask-description = Спрашивает перед всем, что требует одобрения.
+permission-sandboxed-description = Правит это рабочее дерево и выполняет команды в песочнице. Спрашивает, прежде чем выйти за её пределы.
+permission-accept-edits-description = Правит файлы без запроса. Спрашивает перед командами.
+permission-auto-review-description = Одобряет обычные действия. О рискованных спрашивает или блокирует их.
+permission-allow-most-description = Выполняет почти всё. Самые рискованные действия остаются под защитой.
 permission-bypass-description = Выполняет всё без вопросов.
+permission-full-access-description = Выполняет всё без запроса, вне песочницы.
 permission-built-ins-off-description = Встроенные инструменты отключены; инструменты расширений остаются включёнными.
 permission-no-tools-description = Нет доступных инструментов.
 agent-action-open-output = Открытый выход
@@ -1502,7 +2101,7 @@ agent-action-send-current-diff = Отправьте ток дифференци�
 agent-action-choose-files = Выбирайте файлы...
 agent-action-reply = Ответь...
 chat-changes = Изменения
-common-working = Работаю...
+common-working = Работает…
 chat-thinking = Думает
 chat-thinking-in-progress = Думает…
 chat-thinking-count = Думает ({ $count })
@@ -1672,7 +2271,7 @@ tool-result-lines = { $count ->
     [one] 1 строка
    *[other] { $count } строк
 }
-common-you = Ты
+common-you = Вы
 changes-unstaged = Не в индексе
 changes-stage-hunk = Добавить ханк в индекс
 changes-unstage-hunk = Убрать ханк из индекса
@@ -1736,7 +2335,7 @@ clone-status-canceling = Отмена { $repository }
 clone-status-cloned = Клонированные { $repository }
 clone-status-failed = Клон провалился: { $repository }
 clone-status-canceled = Клон отменён: { $repository }
-file-dialog-select-profile-folder = Выберите папку профиля
+file-dialog-select-profile-folder = Выберите папку конфигурации
 notification-app-up-to-date = { $app_name } обновлено
 notification-pasting-image = Вставляю изображение...
 notification-status-running = Бег
@@ -2124,7 +2723,7 @@ review-no-enabled-agents = Нет активных агентов
 
 review-file-count = Файлы: { $count }
 
-settings-ai-codex-profile-directory-missing = Codex каталог профилей не найден. Создайте его перед запуском этого профиля.
+settings-ai-codex-profile-directory-missing = Этой папки ещё нет. Без неё Codex не запустится.
 
 common-subagent = Субагент
 
@@ -2135,43 +2734,60 @@ workspace-remote-cli-install-enabled-title = { $app_name } CLI будет уст
 workspace-remote-cli-install-enabled-description = Живые обновления Git, уведомления агентов и автоматическое наименование филиалов.
 workspace-remote-cli-install-disabled-title = { $app_name } CLI не будет установлен
 workspace-remote-cli-install-disabled-description = Это рабочее пространство обновляется за счёт медленного опроса, а агенты будут работать без уведомлений, крючков или автоматического именования ветвей.
-settings-remote-error-label = Ошибка
-settings-remote-background-auth-label = Фоновая аутентификация
-settings-remote-background-auth-description = Для фонового обновления нужна аутентификация без пароля. Используйте свой собственный SSH конфигурацию или агент, либо установите выделенный ключ SSH аутентификация ниже.
-settings-remote-ssh-auth-label = SSH аутентификация
-settings-remote-ssh-auth-description = Используйте SSH ключи с вашим системным ssh-агентом или macOS Keychain. Фоновые удалённые обновления никогда не запрашивают пароли.
+settings-remote-background-auth-description = Пароля здесь недостаточно. super.engineering проверяет изменения в фоне, где не может его спросить. Настройте ключ ниже.
+settings-remote-ssh-auth-label = Аутентификация SSH
 settings-remote-cli-label = { $app_name } CLI
-settings-remote-cli-description = Установите или обновите `se` CLI на хосте. Полномочия живут Git обновления, уведомления агентов и автоматическое наименование ветвей.
-settings-remote-cli-auto-update-label = Держите CLI в актуальном состоянии автоматически
-settings-remote-cli-auto-update-description = Установите и обновите CLI на этом хосте, не спрашивая, когда он отсутствует или устарел. Если отключено, вам будет предложено, и вы сможете использовать кнопку выше.
-settings-remote-cli-installing = Установка...
-settings-remote-install-ssh-key = Установите SSH ключ
-settings-remote-cli-test-first = Сначала проведите тест соединения
-settings-remote-cli-install-update = Установка / обновление CLI
-settings-remote-cli-authenticated = Аутентифицировано
-settings-remote-cli-not-authenticated = Не аутентифицировано — запустите `{ $cli } auth login` на хосте
+settings-remote-cli-description = Добавляет статус Git в реальном времени, уведомления агентов и автоматические названия веток.
+settings-remote-cli-auto-update-label = Автоматически устанавливать и обновлять CLI
+settings-remote-cli-auto-update-description = Если выключено, приложение сначала спросит.
+settings-remote-cli-installing = Установка…
+settings-remote-install-ssh-key = Настроить…
+settings-remote-cli-test-first = Сначала проверьте подключение
+settings-remote-cli-install-update = Установить или обновить
+settings-remote-cli-authenticated = Вход выполнен
 settings-remote-cli-not-installed = Не установлен
-settings-remote-cli-unknown = Неизвестно — проверьте соединение
-settings-remote-github-cli-label = GitHub CLI на ведущем
-settings-remote-github-cli-description = Когда `gh` установлены и аутентифицированы на хосте, Create PR передаёт весь процесс агенту — он коммитирует вашу работу и работает `gh pr create` самого себя. Без него приложение возвращается к коммит-композитору и создаёт PR с этого Mac.
-settings-remote-gitlab-cli-label = GitLab CLI на ведущем
-settings-remote-gitlab-cli-description = Для запросов на слияние GitLab аутентифицированный `glab` на хосте позволяет управляемый агентом поток; в остальном используются композитор и `glab` этого Mac.
-settings-remote-bitbucket-cli-label = Bitbucket CLI на хосте
-settings-remote-bitbucket-cli-description = Для pull request в Bitbucket аутентифицированный `bkt` с рабочим контекстом Cloud на хосте включает сценарий под управлением агента; в противном случае используются редактор коммитов и `bkt` на этом Mac.
+settings-remote-cli-unknown = Ещё не проверено
+settings-remote-github-cli-label = GitHub CLI
+settings-remote-gitlab-cli-label = GitLab CLI
+settings-remote-bitbucket-cli-label = Bitbucket CLI
+settings-remote-bitbucket-cli-description = Только Bitbucket Cloud.
 settings-search-results-title = Результаты для «{ $query }»
-settings-search-no-results = Никакие настройки не совпадают с "{ $query }". Нажмите esc, чтобы очистить поиск.
-settings-search-results-summary = Результаты: { $result_count } · Категории: { $category_count }
-settings-search-hidden-results = Дополнительные совпадения: { $count } — продолжайте вводить, чтобы сузить поиск.
-settings-experimental-heading = Экспериментальные
+settings-search-no-results = По запросу «{ $query }» настроек не найдено. Нажмите esc, чтобы очистить поиск.
+settings-search-results-summary =
+    { $result_count ->
+        [one] { $result_count } результат
+        [few] { $result_count } результата
+        [many] { $result_count } результатов
+       *[other] { $result_count } результата
+    } { $category_count ->
+        [one] на { $category_count } странице
+        [few] на { $category_count } страницах
+        [many] на { $category_count } страницах
+       *[other] на { $category_count } страницах
+    }
+settings-search-hidden-results = Ещё { $count }. Продолжайте вводить, чтобы сузить поиск.
 settings-experimental-shared-context-label = Рабочие пространства с общим контекстом
-settings-experimental-shared-context-description = Создавайте рабочие пространства с общим контекстом для нескольких репозиториев. Существующие рабочие пространства с общим контекстом продолжат работать, если отключить эту функцию.
+settings-experimental-shared-context-description = Одно рабочее пространство на несколько репозиториев. Уже созданные продолжат работать, если это выключить.
 settings-experimental-remote-workspaces-label = Удалённые рабочие пространства
-settings-experimental-remote-workspaces-description = Создайте рабочие пространства, которые будут работать на удалённом компьютере SSH. Существующие удалённые рабочие пространства продолжают работать, когда они отключаются.
-settings-experimental-non-git-projects-label = Проекты вне Git
-settings-experimental-non-git-projects-description = Разрешить добавлять папки без Git метаданных. Существующие проекты с простой папкой остаются видимыми, если эта функция отключена.
-settings-experimental-review-label = Обзор
-settings-experimental-review-description = Запускайте диспетчеры проверки в терминалах безголового провайдера и ведите AI историю задач.
+settings-experimental-remote-workspaces-description = Работа на другом компьютере по SSH. Уже созданные продолжат работать, если это выключить.
+settings-experimental-non-git-projects-label = Проекты без Git
+settings-experimental-non-git-projects-description = Позволяет добавлять обычные папки. Уже добавленные останутся, если это выключить.
+settings-experimental-review-label = Ревью
+settings-experimental-review-description = Проводит ревью в фоне и хранит историю задач AI.
 settings-experimental-remote-access-label = Удалённый доступ
+settings-experimental-remote-access-description = Доступ к этому компьютеру с телефона из любой сети. Добавляет строку в раздел «Устройства».
+settings-experimental-section-chat = Функции чата
+settings-experimental-section-workspaces = Типы рабочих пространств
+settings-experimental-section-tools = Функции инструментов
+settings-experimental-section-in-development = В разработке
+settings-experimental-open-predictions = Настройки предсказаний
+settings-experimental-open-extensions = Настройки расширений
+settings-experimental-open-notes = Настройки заметок
+settings-experimental-extensions-description-no-browser = Представления, которые вы создаёте с агентом и открываете во вкладках, панелях или диалогах. Для созданных на HTML нужен Mac. Чтобы включить или выключить их, нужен перезапуск.
+settings-experimental-extensions-restart-on = Перезапустите super.engineering, чтобы включить.
+settings-experimental-extensions-restart-off = Перезапустите super.engineering, чтобы выключить.
+settings-experimental-notes-description-memory = Ежедневный журнал со связанными страницами в файлах Markdown. Если его выключить, приостановится и память проекта.
+settings-experimental-memory-paused = Память проекта приостановлена. Если снова включить «Заметки», она возобновится для новых ответов, в том числе в уже открытых чатах. Ответы, завершённые во время паузы, пропускаются.
 settings-storage-conversation-label = Хранение разговоров
 settings-storage-status-label = Статус
 settings-storage-analyze = Анализ
@@ -2196,541 +2812,565 @@ settings-storage-optimize-description = Ожидаемая экономия: { $
 settings-storage-optimize-not-needed = Данные инструментов и история уже оптимизированы.
 settings-storage-prune-description = Устаревшие пустые беседы, которые подлежат обрезке: { $count }. Поддерживает открытые разговоры и переписки с сохраненными сообщениями.
 settings-storage-prune-not-needed = Нет пустых разговоров по наследию, которые не требуют сокращения.
-settings-diagnostics-creating-bundle = Создание диагностического пакета...
-settings-diagnostics-cleanup-prompt-title = Очистить Codex вспомогательные процессы?
-settings-diagnostics-cleanup-prompt-description = Это запускает super.engineering. Управляемые Codex деревья сервера приложений прекращаются первыми; Подозреваемые помощники MCP репарентов останавливают только потому, что вы подтвердили более широкую очистку.
-settings-diagnostics-cleanup-confirm = Уборка и перезапуск
-settings-diagnostics-cleaning = Уборка...
-settings-diagnostics-cleanup = Убирайся...
-settings-diagnostics-no-suspected-helpers = Подозреваемых помощников нет.
-settings-diagnostics-generating = Генерирую...
-settings-diagnostics-generate = Генерировать
-settings-diagnostics-helper-description = Подозреваемые перевоспитанные MCP помощники: { $suspected_count }; Управляемые деревья серверов приложений: { $managed_count }. Неоднозначные помощники никогда не останавливаются без подтверждения.
-settings-diagnostics-helper-label = Codex уборка помощника
-settings-diagnostics-bundle-label = Диагностический набор
-settings-diagnostics-bundle-description = Создайте архив поддержки с ограниченными логами, временными дампами, выборками CPU спайков, недавними нативными отчётами о сбоях и сводками по размерам. Рабочие деревья, сессии, настройки и содержимое базы данных исключаются.
-settings-diagnostics-helper-status-label = Codex статус помощника
-settings-diagnostics-status-label = Статус диагностики
-settings-privacy-telemetry-heading = Телеметрия
+settings-diagnostics-creating-bundle = Сбор журналов. Это может занять минуту.
+settings-diagnostics-cleanup-prompt-title = Остановить вспомогательные процессы и Codex и перезапустить?
+settings-diagnostics-cleanup-prompt-description = Принудительно останавливаются вспомогательные процессы браузера, например Chrome DevTools и Playwright, которые похожи на оставшиеся. Они могут принадлежать другому приложению.
+settings-diagnostics-cleanup-confirm = Остановить и перезапустить
+settings-diagnostics-cleanup = Очистить…
+settings-diagnostics-generating = Создание…
+settings-diagnostics-generate = Создать
+settings-diagnostics-contents-macos = Собирает недавние журналы, отчёты о сбоях и замеры производительности в один файл для службы поддержки. В нём также указаны запущенные приложения, пути к папкам и сетевые адреса связанных телефонов. Рабочие деревья, чаты и настройки не копируются. Ничего не отправляется автоматически.
+settings-diagnostics-contents-linux = Собирает недавние журналы в один файл для службы поддержки. В нём также указаны запущенные приложения, пути к папкам и сетевые адреса связанных телефонов. Рабочие деревья, чаты и настройки не копируются. Ничего не отправляется автоматически.
+settings-diagnostics-contents-windows = Собирает недавние журналы в один файл для службы поддержки. В нём также указаны пути к папкам и сетевые адреса связанных телефонов. Рабочие деревья, чаты и настройки не копируются. Ничего не отправляется автоматически.
+settings-diagnostics-generate-again = Создать ещё один
+settings-diagnostics-show-macos = Показать в Finder
+settings-diagnostics-show-windows = Показать в Проводнике
+settings-diagnostics-show-linux = Показать в папке
+settings-diagnostics-failed = Не удалось создать файл. { $error }
+settings-diagnostics-helper-stopped =
+    { $count ->
+        [one] Остановлен { $count } процесс. Перезапуск super.engineering…
+        [few] Остановлено { $count } процесса. Перезапуск super.engineering…
+        [many] Остановлено { $count } процессов. Перезапуск super.engineering…
+       *[other] Остановлено { $count } процесса. Перезапуск super.engineering…
+    }
+settings-diagnostics-helper-failed = Очистка не удалась. Ничего не остановлено.
+settings-diagnostics-cleanup-prompt-codex = Также принудительно останавливается Codex и перезапускается super.engineering. Работающие агенты и команды прервутся. История чатов сохранится.
+toast-leftover-helpers-title = Возможно, остались лишние вспомогательные процессы
+toast-leftover-helpers = Очистите их в Настройках, раздел «Общие» › «Поддержка».
+toast-restarting-after-helper-cleanup = Перезапуск после остановки вспомогательных процессов и Codex
+settings-diagnostics-helper-description =
+    { $suspected_count ->
+        [one] При открытии приложения работал { $suspected_count } вспомогательный процесс браузера, похожий на оставшийся.
+        [few] При открытии приложения работали { $suspected_count } вспомогательных процесса браузера, похожих на оставшиеся.
+        [many] При открытии приложения работали { $suspected_count } вспомогательных процессов браузера, похожих на оставшиеся.
+       *[other] При открытии приложения работали { $suspected_count } вспомогательных процесса браузера, похожих на оставшиеся.
+    }
 settings-extensions-heading = Расширения
 settings-category-extensions = Расширения
 settings-category-extensions-description = Представления, созданные вами и агентами, и когда им нужно одобрение.
-settings-extensions-builtins-description = Встроенные расширения — это примеры, которые можно менять: отредактируйте расширение или сделайте форк и сбросьте его в любой момент.
 settings-extensions-build-label = Создать расширение
 settings-extensions-build-description = Опишите представление, и агент создаст его вместе с вами рядом с живым превью.
 settings-extensions-opens-tab = Открывается во вкладке
 settings-extensions-opens-pane = Открывается рядом с работой
 settings-extensions-opens-dialog = Открывается в диалоге
-settings-extensions-opens-sidebar = Открывается на боковой панели
-settings-extensions-opens-pip = Открывается в режиме «картинка в картинке»
-settings-extensions-empty = Создайте расширение кнопкой выше: опишите его в чате с агентом рядом с живым превью.
+settings-extensions-opens-sidebar = Открывается на правой панели
+settings-extensions-opens-pip = Открывается в плавающем окне
 settings-extensions-search = Поиск расширений
-settings-extensions-yours = Ваши
+settings-extensions-yours = Ваши расширения
 settings-extensions-repository = Из этого репозитория
+settings-extensions-from-project = Из репозитория { $project }
+settings-extensions-context = Показано то, что доступно в { $workspace }, { $project }.
 settings-extensions-builtins = Встроенные
-settings-extensions-no-match = Нет расширений, подходящих под запрос.
+settings-extensions-no-match = По запросу «{ $query }» расширений не найдено.
 settings-extensions-approval-heading = Одобрение
-settings-extensions-trust-label = Спрашивать перед запуском
-settings-extensions-trust-description = Расширения, созданные вами или агентами, запускаются сразу. Расширения из репозитория запускают чужой код, поэтому сначала спрашивают.
-settings-extensions-trust-ask-imported = Общие
+settings-extensions-trust-label = Спрашивать перед запуском расширений
+settings-extensions-trust-description = Вы видите, что оно может делать, и одобряете его один раз. Если позже ему понадобится больше доступа, запрос появится снова. Неизменённые встроенные расширения не спрашивают.
+settings-extensions-trust-ask-imported = Только из репозиториев
+settings-extensions-trust-ask-imported-description = В них чужой код. Ваши собственные запускаются сразу.
+settings-extensions-trust-ask-all-description = Включая ваши собственные и ваши копии встроенных.
+settings-extensions-trust-all-description = Каждое расширение запускается с любым доступом, который запросит, даже из только что клонированного репозитория.
 settings-extensions-trust-ask-all = Всегда
 settings-extensions-trust-all = Никогда
 settings-extensions-approvals-label = Одобренные расширения
-settings-extensions-approvals-count = { $count ->
-    [one] { $count } расширение может запускаться без вопроса
-    [few] { $count } расширения могут запускаться без вопроса
-    [many] { $count } расширений могут запускаться без вопроса
-   *[other] { $count } расширения могут запускаться без вопроса
-}
-settings-extensions-forget = Сбросить одобрения
+settings-extensions-approvals-count =
+    { $count ->
+        [one] Сохранено { $count }, во всех рабочих пространствах.
+        [few] Сохранено { $count }, во всех рабочих пространствах.
+        [many] Сохранено { $count }, во всех рабочих пространствах.
+       *[other] Сохранено { $count }, во всех рабочих пространствах.
+    }
+settings-extensions-forget = Отозвать все
 settings-secrets-heading = Сохранённые секреты
-settings-secrets-intro-label = Сохранённые секреты
-settings-secrets-intro-detail = Хранятся в системной связке ключей, пока вы их не удалите. Вставляйте поддерживаемые ключи и токены в любой чат или выбирайте любой сохранённый секрет, когда агент его запрашивает.
-settings-secrets-add = Добавить секрет
-settings-secrets-replace = Заменить значение
-settings-secrets-empty = Сохраните секрет кнопкой «Сохранить…» у вставленного секрета, по запросу агента или через «Добавить секрет».
-settings-secrets-empty-title = Сохранённых секретов пока нет
+settings-secrets-intro-label = Добавить секрет
+settings-secrets-intro-detail = Хранится в системной связке ключей, пока вы его не удалите. Вставляйте поддерживаемые ключи и токены в чат или выбирайте любой сохранённый секрет, когда его просит агент.
+settings-secrets-add = Добавить секрет…
+settings-secrets-replace = Заменить
+settings-secrets-removed-projects = Убранные проекты
+settings-secrets-removed-detail = Эти секреты больше не предлагает ни один проект.
 settings-secrets-safety-heading = Что защищено, а что нет
-settings-secrets-safety-use-label = Агенты могут использовать всё, что вы им даёте
-settings-secrets-safety-use-description = Даже секрет, который агент не может прочитать, можно использовать в течение 24 часов для всего, что разрешает ключ. Выдавайте ключи с ограниченным доступом, которые можно отозвать.
-settings-secrets-safety-held-label = Секреты, которые хранит super.engineering
-settings-secrets-safety-held-description = Для поддерживаемых SSH-ключей и токенов доступа к API приложение держит значение в памяти и использует его за агента — агент никогда не видит секрет.
-settings-secrets-safety-held-point-ssh = Закрытые SSH-ключи попадают в собственный SSH-агент приложения: агент запускает ssh или git, а подпись ставит приложение. Другие агенты и приложения, запущенные от вашего имени, тоже могут подписывать им, но не могут скопировать ключ. Ключи, защищённые парольной фразой, и ключи неподдерживаемых форматов можно передать только файлом.
-settings-secrets-safety-held-point-http = Поддерживаемые токены доступа GitHub, GitLab, OpenAI, Anthropic, Hugging Face, npm, DigitalOcean, SendGrid, Slack, Stripe и Linear работают через se secret http: запросы идут только по HTTPS на хосты этого сервиса (без перенаправлений), а токен скрывается в ответах. Для GitHub и GitLab вы подтверждаете публичный сервис перед первым использованием. Таким инструментам, как gh, SDK, учётным данным самостоятельно размещённых сервисов, URL вебхуков и токенам обновления нужен читаемый файл.
-settings-secrets-safety-held-point-dig = Это не даёт передать агенту само значение, но не остановит настойчивого агента, работающего от вашего имени. super.engineering очищает буфер обмена после того, как вы вставите или сохраните секрет, но агент или менеджер буфера обмена может прочитать его раньше или изменить настройки вашей оболочки, чтобы перехватить секрет, который вы введёте позже.
-settings-secrets-safety-held-point-restart = Хранимые секреты остаются в памяти — никогда не записываются на диск — и забываются при выходе из приложения. Релизные сборки для macOS и Linux не дают другим приложениям, запущенным от вашего имени, читать память приложения.
-settings-secrets-safety-held-point-ssh-hosts = На SSH-хостах хранимые ключи и токены никогда не покидают этот компьютер — запросы отправляются отсюда. Пока идёт сеанс, другие программы на хосте могут подписывать через перенаправленный агент, но не могут скопировать ключ.
+settings-secrets-safety-section = Что защищено
+settings-secrets-safety-use-label = Агент может делать всё, что позволяет секрет
+settings-secrets-safety-use-description = До 24 часов, даже если не может прочитать секрет. Давайте ключи с ограниченным доступом, которые можно отозвать.
+settings-secrets-safety-held-label = Секреты, которые приложение использует за агента
+settings-secrets-safety-held-description = Поддерживаемые SSH-ключи и токены доступа остаются в памяти приложения. Агент не получает значение.
+settings-secrets-safety-held-description-windows = Поддерживаемые токены доступа остаются в памяти приложения. Агент не получает значение. SSH-ключи передаются файлом.
+settings-secrets-safety-held-point-ssh = SSH-ключи: агент запускает ssh или git, а подписывает приложение. Другие агенты и приложения, запущенные от вашего имени, тоже могут подписывать этим ключом, но не могут его скопировать. Ключи с парольной фразой или в неподдерживаемом формате можно передать только файлом.
+settings-secrets-safety-held-point-http = Токены доступа: GitHub, GitLab, OpenAI, Anthropic, Hugging Face, npm, DigitalOcean, SendGrid, Slack, Stripe и Linear работают через se secret http. Запросы идут только к этому сервису, по HTTPS, без перенаправлений, а токен в ответах скрыт. Для GitHub и GitLab вы подтверждаете публичный сервис перед первым использованием.
+settings-secrets-safety-held-point-other = Не защищены: инструменты вроде gh, SDK, сервисы на своих серверах, URL вебхуков и refresh-токены. Им нужен файл, который агент может прочитать.
+settings-secrets-safety-held-point-dig = Так значение не попадает к агенту напрямую. Настойчивый агент, запущенный от вашего имени, всё же может его получить: приложение очищает буфер обмена после вставки или сохранения секрета, но агент или менеджер буфера может прочитать его раньше или изменить настройку вашей оболочки, чтобы перехватить секрет, который вы введёте позже.
+settings-secrets-safety-held-point-restart = Копия, которую использует приложение, хранится только в памяти и забывается при его завершении. В macOS и Linux релизные сборки не дают другим приложениям, запущенным от вашего имени, читать память приложения.
+settings-secrets-safety-held-point-ssh-hosts = На хостах SSH эти ключи и токены остаются на этом компьютере, и запросы идут отсюда. Пока идёт сеанс, другие программы на хосте могут подписывать ключом, но не могут его скопировать. Секреты, переданные файлом, хранятся на хосте.
+settings-secrets-safety-held-point-ssh-hosts-windows = На хостах SSH эти токены остаются на этом компьютере, и запросы идут отсюда. Секреты, переданные файлом, хранятся на хосте.
 settings-secrets-safety-readable-label = Секреты, которые агент может прочитать
-settings-secrets-safety-readable-description = Вставленные значения, которые super.engineering не может хранить (или вставленные в команду !), и секреты, которые вы явно разрешили агенту прочитать, на 24 часа помещаются в закрытый файл. Сохранённые секреты, вставленные в чат, никогда не передаются читаемым файлом.
-settings-secrets-safety-file-point-readable = Агент читает его из закрытого файла. Другие приложения, запущенные от вашего имени, тоже могут прочитать этот файл.
-settings-secrets-safety-file-point-expiry = Через 24 часа агент теряет доступ. Если он ещё нужен, выдайте секрет снова. Сохранённые секреты остаются сохранёнными.
+settings-secrets-safety-readable-description = Некоторые секреты на 24 часа попадают в закрытый файл: вставленные, которые приложение не может держать у себя, вставленные в команду с ! и те, что вы разрешили агенту читать. Сохранённые секреты, вставленные в чат, туда не попадают.
+settings-secrets-safety-readable-description-windows = Некоторые секреты на 24 часа попадают в файл: вставленные, которые приложение не может держать у себя, вставленные в команду с ! и те, что вы разрешили агенту читать.
+settings-secrets-safety-file-point-readable = Другие приложения, запущенные от вашего имени, тоже могут прочитать этот файл.
+settings-secrets-safety-file-point-expiry = Через 24 часа агент теряет доступ. Если секрет ещё нужен, дайте его снова. Сохранённые секреты остаются сохранёнными.
+settings-secrets-safety-file-point-expiry-windows = Приложение удаляет файл через 24 часа. Если секрет ещё нужен агенту, дайте его снова.
 settings-secrets-safety-file-point-cleanup = Если компьютер перезагрузится раньше, файл может остаться дольше.
-settings-secrets-safety-file-point-revoke = Отзыв доступа не отзывает сам ключ и не удаляет копии, сделанные агентом.
-settings-secrets-safety-file-point-unrecognized = Вставленные секреты перехватываются, только если они распознаны. Для всего остального нажмите правой кнопкой мыши и выберите «Вставить как секрет».
-settings-secrets-safety-keyring-label = Сохранённые секреты
-settings-secrets-safety-keyring-description = Хранятся в системной связке ключей, пока вы их не удалите, чтобы их можно было использовать снова без повторной вставки.
-settings-secrets-safety-keyring-point-already-given = Удаление или замена секрета не влияет на агентов, которым вы его уже выдали.
-settings-secrets-safety-keyring-point-mac-prompt = На Mac другие приложения могут прочитать сохранённый секрет, только если вы это разрешите. Если Keychain спрашивает, разрешить ли другой программе использовать секрет super.engineering, выберите «Запретить».
-settings-secrets-safety-keyring-point-linux = В Linux любое приложение, запущенное от вашего имени, включая агентов, может прочитать все сохранённые секреты.
-settings-secrets-safety-output-label = Скрытие секретов в выводе команд
-settings-secrets-safety-output-description = Для секретов, переданных читаемым файлом: по возможности, в последних версиях Claude Code и в выводе локальной оболочки, который вы добавляете в сообщение. Другие агенты видят выведенные секреты.
+settings-secrets-safety-file-point-cleanup-windows = Файл удаляется, только когда приложение работает. Если завершить его раньше чем через 24 часа, файл останется до следующего открытия приложения.
+settings-secrets-safety-file-point-revoke = Если забрать доступ, ключ не отзывается, а копии, сделанные агентом, не удаляются.
+settings-secrets-safety-file-point-unrecognized = Приложение перехватывает только те вставленные секреты, которые узнаёт. Для остального нажмите правой кнопкой и выберите «Вставить как секрет».
+settings-secrets-safety-keyring-label = Секреты в связке ключей
+settings-secrets-safety-keyring-description = Сохранённые секреты хранятся в системной связке ключей, пока вы их не удалите.
+settings-secrets-safety-keyring-point-already-given = Удаление или замена секрета не влияет на агентов, которым вы его уже дали.
+settings-secrets-safety-keyring-point-mac-prompt = Другие приложения могут прочитать сохранённый секрет, только если вы разрешите. Если Связка ключей спросит, можно ли другой программе использовать секрет super.engineering, выберите «Запретить».
+settings-secrets-safety-keyring-point-linux = В Linux любое приложение, запущенное от вашего имени, может прочитать все сохранённые секреты. Агенты тоже.
+settings-secrets-safety-output-label = Секреты в выводе команд
+settings-secrets-safety-output-description = Приложение старается скрывать секреты, переданные файлом, но только в новых версиях Claude Code и в локальном выводе оболочки, который вы добавляете в сообщение. Другие агенты их видят.
 settings-secrets-safety-output-point-window = Работает только в течение 24 часов, пока у агента есть секрет.
 settings-secrets-safety-output-point-misses = Не срабатывает для неудачных команд, закодированных или частичных копий и значений короче 8 символов.
-settings-secrets-safety-output-point-fails-open = Если проверка завершается ошибкой или по тайм-ауту, вывод проходит без изменений.
-settings-secrets-safety-output-point-leftovers = Значение всё ещё может оставаться в других хуках, телеметрии, истории оболочки, журналах и файлах.
-settings-privacy-share-label = Обмен анонимными данными об использовании
-settings-privacy-share-description = Это помогает нам понять, как используется super.engineering, и расставлять приоритеты для улучшений. Никакие личные данные, данные проекта или содержимое файлов никогда не покидают ваш компьютер.
-settings-privacy-what-we-send-description = Случайный идентификатор установки, случайный идентификатор сессии приложения, версия приложения, канал обновлений, название и версия операционной системы, архитектура CPU, временные метки начала и окончания сессии и её продолжительность, а также событие ежедневной активности при запуске или при первом последующем фокусе/вводе в приложении за каждые сутки по UTC. При отключении телеметрия прекращается без отправки последнего события отказа. Идентификатор установки сохраняется на устройстве и используется повторно при повторном включении телеметрии; состояние сессии удаляется.
-settings-privacy-what-we-never-send-description = Ваше имя, электронная почта, имя хоста, рабочие каталоги, имена проектов, пути к файлам, имена веток, командные вводы, содержимое буфера обмена или любой код. Обогащение GeoIP отключено на каждом событии.
-settings-privacy-ip-data-capture-description = Мы устанавливаем $geoip_disable: true на каждом событии, чтобы PostHog пропускал обогащение страны/города. Наш проект PostHog также настроен на удаление IP-адресов клиентов перед хранением — см. раздел Docs, как это работает на их стороне.
-settings-privacy-update-checks-description = Отдельно от телеметрии релизные сборки ежечасно проверяют наличие обновлений на releases.super.engineering. Первая успешная проверка за каждые сутки по UTC содержит анонимный маркер, который используется для подсчёта активных установок в совокупности. Он не содержит идентификатора, и на наших серверах ничего не хранится по отдельным установкам; приложение хранит только локальный маркер дня (~/.super.engineering/update_ping_day), чтобы отправлять маркер один раз в день. Каждая проверка также передаёт архитектуру CPU приложения (ARM или Intel), чтобы подсчёт можно было разделить по архитектуре. Переключатель выше на это не влияет.
-settings-privacy-install-id-location = Ваш установочный идентификатор находится на ~/.super.engineering/install_id — удаляйте его в любое время для сброса.
-settings-privacy-install-id-disclosure = Как генерируется ваш установочный ID
-settings-privacy-events-disclosure = Как отправляются события
-settings-privacy-opt-out-disclosure = Что происходит, когда вы отказываетесь
+settings-secrets-safety-output-point-fails-open = Если проверка не удалась или длится слишком долго, вывод проходит без изменений.
+settings-secrets-safety-output-point-leftovers = Секрет всё ещё может оставаться в других хуках, телеметрии, истории оболочки, журналах и файлах.
+settings-privacy-share-label = Делиться данными об использовании
+settings-privacy-share-description = Помогает нам решать, что улучшать. Данные привязаны к случайному ID и никогда не содержат ваше имя, код, файлы, чаты и названия проектов.
+settings-privacy-install-id-disclosure = ID установки
+settings-privacy-events-disclosure = Отправка
+settings-privacy-opt-out-disclosure = Выключение
 settings-color-gray = Серый
 settings-color-red = Красный
 settings-color-orange = Оранжевый
 settings-color-yellow = Жёлтый
 settings-color-green = Зелёный
-settings-color-cyan = Циан
+settings-color-cyan = Голубой
 settings-color-blue = Синий
-settings-color-violet = Вайолет
-settings-color-rose = Роуз
+settings-color-violet = Фиолетовый
+settings-color-rose = Розовый
 common-beta = Бета
 settings-search-section-language = Язык
 settings-search-section-updates = Обновления
 settings-search-section-behavior = Поведение
-settings-search-section-open-in-apps = Открытые приложения
-settings-search-section-storage = Хранение
+settings-search-section-open-in-apps = Приложения «Открыть в»
+settings-search-section-storage = Хранилище
 settings-search-section-keep-history = Хранение истории
 settings-search-section-free-up-space = Освобождение места
 settings-search-section-by-project = По проектам
-settings-search-section-diagnostics = Диагностика
 settings-search-section-theme = Тема
-settings-search-section-layout = Планировка
+settings-search-section-sidebar = Боковая панель
+settings-search-section-tabs-and-panels = Вкладки и панели
+settings-search-section-layout = Расположение
 settings-search-section-chat = Чат
 settings-search-section-files---diffs = Файлы и диффы
-settings-search-section-usage---cost = Использование и стоимость
-settings-search-section-delivery = Доставка
-settings-search-section-queue = Очередь
-settings-search-section-workbench = Верстак
-settings-search-section-per-type-overrides = Перенастройки по типам
-settings-search-section-shortcuts = Короткие пути
-settings-search-section-sources = Источники
-settings-search-section-telemetry = Телеметрия
+settings-search-section-usage---cost = Расходы
+settings-search-section-delivery = Уведомления
+settings-search-section-queue = Очередь уведомлений
+settings-search-section-replies = Ответы
+settings-search-section-dock-and-phone = Dock и телефон
+settings-search-section-workbench = Отправка и карточки
+settings-search-section-shortcuts = Сочетания клавиш
+settings-search-section-telemetry = Данные об использовании
 settings-search-section-saved-secrets = Сохранённые секреты
 settings-search-section-secrets-safety = Что защищено, а что нет
-settings-search-section-feature-flags = Флаги особенностей
-settings-search-section-location = Расположение
-settings-search-section-cleanup = Очистка
-settings-search-section-syncing = Синхронизация
-settings-search-section-automatic-naming = Автоматическое наименование
-settings-search-section-defaults = Стандарты
-settings-search-section-routing = Маршрутизация
-settings-search-section-providers = Поставщики
-settings-search-section-profiles = Профили
-settings-search-section-defaults-by-scope = По умолчанию по сфере действия
+settings-search-section-feature-flags = Флаги функций
+settings-search-section-location = Новые рабочие деревья
+settings-search-section-cleanup = Удаление
+settings-search-section-syncing = Обновление веток
+settings-search-section-defaults = По умолчанию
+settings-search-section-routing = Модели
+settings-search-section-providers = Ваши агенты
+settings-search-section-profiles = Аккаунты
+settings-search-section-defaults-by-scope = По умолчанию для областей
 settings-search-section-custom-commands = Пользовательские команды
-settings-search-section-prompt-templates = Шаблоны запросов
-settings-search-section-repository = Репозиторий
-settings-search-section-scripts = Сценарии
+settings-search-section-prompt-templates = Кнопки Git, тексты и ревью
+settings-search-section-injected-instructions = Что приложение сообщает агентам
+settings-search-section-repository = Проект
+settings-search-section-scripts = Скрипты
 settings-search-section-issues = Проблемы
-settings-search-section-ai = AI
-settings-search-section-remote-ssh = Удалённые SSH
-settings-dynamic-search-project-root-label = Путь корня
-settings-dynamic-search-project-root-description = Расположение { $project } на диске: { $path }
-settings-dynamic-search-project-branches-label = Филиалы
-settings-dynamic-search-project-branches-description = Стандартная ветка: { $default_branch }; Целевой ответ: { $target_branch }.
-settings-dynamic-search-project-worktree-root-label = Корень рабочего дерева
-settings-dynamic-search-project-worktree-root-description = Хранилище в Worktree для { $project }: { $path }
-settings-dynamic-search-project-icon-label = Иконка проекта
-settings-dynamic-search-project-icon-description = Иконка, отображаемая для { $project } в списках проектов.
-settings-dynamic-search-setup-scripts-label = Скрипты настройки
-settings-dynamic-search-setup-scripts-description = { $count } настроил скрипты для { $project }.
-settings-dynamic-search-run-scripts-label = Запуск скриптов
-settings-dynamic-search-run-scripts-description = { $count } запускаю скрипты, настроенные под { $project }.
-settings-dynamic-search-pre-cleanup-scripts-label = Скрипты до очистки
-settings-dynamic-search-pre-cleanup-scripts-description = { $count } скрипты предварительной очистки, настроенные для { $project }.
-settings-dynamic-search-teardown-scripts-label = Разборка сценариев
-settings-dynamic-search-teardown-scripts-description = { $count } скрипты для разбора, настроенные для { $project }.
-settings-dynamic-search-post-cleanup-scripts-label = Скрипты после очистки
-settings-dynamic-search-post-cleanup-scripts-description = { $count } скрипты после очистки, настроенные для { $project }.
+settings-search-section-ai = Переопределения
+settings-search-section-remote-ssh = SSH
+settings-dynamic-search-project-name-description = Как он называется и какой у него значок.
+settings-dynamic-search-project-root-description = { $path }
+settings-dynamic-search-project-worktree-root-description = Где хранятся его рабочие деревья.
 settings-dynamic-search-project-issues-label = Проблемы
-settings-dynamic-search-project-issues-description = Начинайте работу с проблемы GitHub или Linear в { $project }.
-settings-dynamic-search-project-ai-tier-label = AI уровень
-settings-dynamic-search-project-ai-tier-description = Стандартные настройки добавления и уровней для { $project }.
-settings-dynamic-search-ssh-target-label = SSH цель
-settings-dynamic-search-ssh-target-description = Удалённое SSH место для { $workspace }: { $target }
-settings-dynamic-search-ssh-auth-label = SSH аутентификация
-settings-dynamic-search-ssh-auth-description = SSH настройки клавиш и соединения для { $workspace }.
-settings-dynamic-search-remote-cli-label = Сверхпроводник CLI
-settings-dynamic-search-remote-cli-description = Установите или обновите удалённый CLI SC для { $workspace }.
-settings-dynamic-search-host-details-label = Информация о ведущих
-settings-dynamic-search-host-details-description = Изученные факты хозяев для { $workspace }: { $facts }.
-settings-dynamic-search-provider-profiles-label = { $provider } профили
-settings-dynamic-search-provider-profiles-description = Откройте вкладку определений профилей { $provider }.
-settings-dynamic-search-global-profile-default-label = Глобальный профиль по умолчанию
-settings-dynamic-search-global-profile-default-description = Выбор профилей { $provider } по умолчанию для глобальных релизов.
-settings-dynamic-search-workspace-profile-default-label = Профиль рабочего пространства по умолчанию
-settings-dynamic-search-workspace-profile-default-description = Выбор профиля { $provider } по умолчанию для запуска Workspace.
-settings-dynamic-search-project-profile-default-label = Профиль проекта по умолчанию
-settings-dynamic-search-project-profile-default-description = Выбор профиля { $provider } по умолчанию для запуска проектов.
-settings-dynamic-search-custom-profile-label = { $profile } профиль
-settings-dynamic-search-custom-profile-description = { $provider } путь конфигурации: { $path }
-settings-search-entry-general-language-display-language-label = Язык отображения
+settings-dynamic-search-project-issues-description = Начинайте работу с проблемы GitHub или Linear.
+settings-dynamic-search-linear-key-label = API-ключ Linear
+settings-dynamic-search-linear-key-description = Один ключ для всех проектов.
+settings-dynamic-search-project-ai-tier-description = Терминал или чат.
+settings-dynamic-search-ssh-target-description = { $workspace } подключается к { $target }.
+settings-dynamic-search-ssh-auth-description = Как этот компьютер входит в { $workspace }.
+settings-dynamic-search-remote-cli-label = CLI super.engineering
+settings-dynamic-search-remote-cli-description = Установить или обновить CLI se на хосте для { $workspace }.
+settings-dynamic-search-host-details-label = Сведения о хосте
+settings-dynamic-search-host-details-description = Что известно о хосте { $workspace }: { $facts }.
+settings-dynamic-search-provider-profiles-label = Аккаунты { $provider }
+settings-dynamic-search-provider-profiles-description = Добавить аккаунт, войти в него или убрать его.
+settings-dynamic-search-custom-profile-label = { $profile }
+settings-dynamic-search-custom-profile-description = Аккаунт { $provider }, хранится в { $path }
+settings-search-entry-general-language-display-language-label = Язык интерфейса
 settings-search-entry-general-language-display-language-description = Используйте системный язык или выберите другой поддерживаемый язык.
-settings-search-entry-general-updates-update-channel-label = Канал обновлений
-settings-search-entry-general-updates-update-channel-description = Nightly — единственный доступный релизный трек.
-settings-search-entry-general-updates-current-version-label = Текущая версия
-settings-search-entry-general-updates-current-version-description = Сейчас установлен super.engineering версии.
-settings-search-entry-general-updates-update-status-label = Статус обновления
-settings-search-entry-general-updates-update-status-description = Проверьте и установите новые релизы super.engineering.
-settings-search-entry-general-behavior-keyboard-shortcuts-label = Клавишные ярлыки
-settings-search-entry-general-behavior-keyboard-shortcuts-description = Откройте и настройте назначение клавиш.
-settings-search-entry-general-behavior-enhance-prompt-label = Улучшить запрос
-settings-search-entry-general-behavior-enhance-prompt-description = Показывать действие «Улучшить запрос» в редакторе чата и палитре команд.
-settings-search-entry-general-behavior-show-cmd-number-hints-on-cmd-hold-label = Показать подсказки Cmd+числа при удержании Cmd
-settings-search-entry-general-behavior-show-cmd-number-hints-on-cmd-hold-description = Удержите команду 0,5 секунды, чтобы показать пронумерованные ярлыки для рабочих деревьев или вкладок.
-settings-search-entry-general-behavior-use-cmd-number-to-switch-tabs-label = Используйте Cmd+number для переключения вкладок
-settings-search-entry-general-behavior-use-cmd-number-to-switch-tabs-description = Используйте Cmd+1 по Cmd+9 для выбора вкладок в активном рабочем дереве вместо переключения между рабочими деревами.
-settings-search-entry-general-behavior-project-header-click-label = Нажатие на имя проекта
-settings-search-entry-general-behavior-project-header-click-description = Выберите, что происходит при нажатии на имя проекта на боковой панели. Стрелка рядом с именем всегда разворачивает и сворачивает.
-settings-search-entry-general-behavior-confirm-before-quitting-label = Проверьте перед увольнением
-settings-search-entry-general-behavior-confirm-before-quitting-description = Покажите подсказку подтверждения при нажатии Cmd+Q или выберите Выйти из меню.
+settings-search-entry-general-updates-app-updates-label = Обновления приложения
+settings-search-entry-general-updates-release-notes-label = Заметки о выпуске
+settings-search-entry-general-open-in-apps-add-app-label = Добавить приложение…
+settings-search-entry-general-support-diagnostics-file-label = Файл диагностики
+settings-search-entry-general-support-leftover-helper-processes-label = Оставшиеся вспомогательные процессы
+settings-search-entry-general-behavior-keyboard-shortcuts-label = Сочетания клавиш
+settings-search-entry-general-behavior-keyboard-shortcuts-description = Откройте и настройте сочетания клавиш.
+settings-search-entry-general-behavior-enhance-prompt-label = Показывать «Улучшить запрос»
+settings-search-entry-general-behavior-enhance-prompt-description = Улучшает черновик перед отправкой. В поле ввода и палитре команд.
+settings-search-entry-general-behavior-project-header-click-label = При нажатии на название проекта
+settings-search-entry-general-behavior-project-header-click-description = Стрелка рядом с ним всегда разворачивает и сворачивает.
+settings-search-entry-general-behavior-confirm-before-quitting-label = Спрашивать перед завершением
+settings-search-entry-general-behavior-confirm-before-quitting-description = Закрытие окна тоже завершает приложение.
 settings-search-entry-general-behavior-keep-running-when-the-window-closes-label = Продолжать работу после закрытия окна
-settings-search-entry-general-behavior-keep-running-when-the-window-closes-description = Чаты, агенты и автоматизации продолжают работать в фоне. Нажмите на значок в Dock, чтобы вернуть окно.
-settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = Проверьте перед закрытием вкладки
-settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = Показывайте запрос подтверждения при закрытии вкладки, у которой всё ещё работает агент или терминал.
+settings-search-entry-general-behavior-keep-running-when-the-window-closes-description = Чаты, агенты и автоматизации продолжают работать. Чтобы вернуть окно, нажмите значок в Dock.
+settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = Спрашивать перед закрытием работающей вкладки
+settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = Если её агент или терминал ещё работает. Если работают запущенные им агенты, спрашивает всегда.
 settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = Открывать файлы и артефакты рядом с чатом
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = Открывает файлы и артефакты из чата или боковой панели в разделённом представлении рядом с чатом, которое используется повторно при следующих открытиях, вместо вкладки, заменяющей чат. Чтобы открыть вкладку, удерживайте Option при нажатии.
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = Открывает файлы и артефакты из чата или боковой панели в разделённом представлении рядом с чатом, которое используется повторно при следующих открытиях, вместо вкладки, заменяющей чат. Чтобы открыть вкладку, удерживайте Alt при нажатии.
-settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = Открывать ссылки во встроенном браузере
-settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = Открывает ссылки из чата, терминалов и предпросмотров Markdown в браузере приложения. Удерживайте Cmd (в терминалах Cmd+Shift) при нажатии, чтобы использовать браузер по умолчанию.
-settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = Открывать git-ссылки во встроенном браузере
-settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-description = Открывает ссылки PR, CI и форджа из кнопок git-действий, панели проверок, боковой панели, палитры команд и ссылок пул-реквестов в верхней панели в браузере приложения. По умолчанию выключено. Параметр «Открывать ссылки во встроенном браузере» также должен быть включён. Удерживайте Cmd при нажатии, чтобы инвертировать объединённую настройку.
-settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-label = Открывать ссылки браузера в новом разделённом представлении
-settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-description = Открывает ссылки встроенного браузера в отдельном разделённом представлении рядом с вкладками, которое используется повторно для каждой ссылки, вместо полной вкладки.
-settings-search-entry-general-open-in-apps-open-in-apps-label = Приложения Open In
-settings-search-entry-general-open-in-apps-open-in-apps-description = Выберите какие из ваших установленных приложений отображаются в выборе Open In и их порядок.
-settings-search-entry-general-open-in-apps-custom-app-label = Пользовательское приложение
-settings-search-entry-general-open-in-apps-custom-app-description = Добавьте установленное приложение в Open In picker.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = Из чата или терминала агента. Они открываются в одной общей части окна, а нажатие с ⌥ открывает вкладку.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = Из чата или терминала агента. Они открываются в одной общей части окна, а нажатие с Alt открывает вкладку.
+settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = Открывать ссылки в приложении
+settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = Из чатов, терминалов и предпросмотра Markdown. Нажатие с ⌘ делает наоборот. В терминалах нажатие с ⌘⇧.
+settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = Открывать ссылки на pull request и CI в приложении
+settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-description = Некоторые из этих страниц работают здесь плохо. Нажатие с ⌘ делает наоборот.
+settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-label = Открывать ссылки рядом с текущим видом
+settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-description = Другие ссылки из этого же вида откроются там же.
+settings-search-entry-general-open-in-apps-open-in-apps-label = Приложения «Открыть в»
+settings-search-entry-general-open-in-apps-open-in-apps-description = Какие приложения и в каком порядке показывать в меню «Открыть в».
+settings-search-entry-storage-keep-history-keep-chat-history-label = Хранить чаты
+settings-search-entry-storage-keep-history-keep-chat-history-description = Сколько хранить чаты до очистки.
 settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = При удалении рабочего дерева
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-description = Очищать его чаты раньше остальных.
+settings-search-entry-storage-free-up-space-clear-chats-by-age-label = Очистить чаты
+settings-search-entry-storage-free-up-space-clear-chats-by-age-description = По времени последнего использования или все сразу.
+settings-search-entry-storage-free-up-space-chats-from-deleted-worktrees-label = Очистить чаты удалённых рабочих деревьев
+settings-search-entry-storage-free-up-space-chats-from-deleted-worktrees-description = Во всех проектах.
 settings-search-entry-storage-free-up-space-tidy-up-storage-label = Навести порядок в хранилище
+settings-search-entry-storage-free-up-space-tidy-up-storage-description = Освобождает неиспользуемое место. Сообщения и файлы не теряются.
 settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = Очистить по проекту или рабочему дереву
-settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex уборка помощника
-settings-search-entry-general-diagnostics-codex-helper-cleanup-description = Проверьте подозреваемые наследие Codex MCP помощников и проведите подтверждённую очистку.
-settings-search-entry-general-diagnostics-diagnostics-bundle-label = Диагностический набор
-settings-search-entry-general-diagnostics-diagnostics-bundle-description = Создайте архив поддержки с ограниченными логами и диагностикой.
-settings-search-entry-general-diagnostics-diagnostics-status-label = Статус диагностики
-settings-search-entry-general-diagnostics-diagnostics-status-description = Текущий статус генерации диагностических пакетов.
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-description = Узнайте, сколько места занимает каждый.
 settings-search-entry-appearance-theme-theme-label = Тема
-settings-search-entry-appearance-theme-theme-description = Совпадение системы внешний вид или режим Force Light/Dark.
+settings-search-entry-appearance-theme-theme-description = Как в системе либо всегда светлая или тёмная.
 settings-search-entry-appearance-theme-contrast-label = Контрастность
-settings-search-entry-appearance-theme-contrast-description = Повышает контрастность текста и границ. «Системная» следует настройке «Увеличить контраст» вашей ОС.
+settings-contrast-description-no-system = Более чёткие текст и границы.
+settings-search-entry-appearance-theme-contrast-description = Более чёткие текст и границы. «Системная» следует настройке macOS.
 settings-search-entry-appearance-theme-syntax-colors-label = Цвета синтаксиса
-settings-search-entry-appearance-theme-syntax-colors-description = Цветовая палитра для кода в диффах, файлах, чате и редакторе. Автоматически следует светлой или тёмной теме.
-settings-search-entry-appearance-theme-customize-theme-label = Настройка темы
-settings-search-entry-appearance-theme-customize-theme-description = Откройте кастомизатор темы рабочего пространства.
-settings-search-entry-appearance-theme-app-icon-label = Иконка приложения
-settings-search-entry-appearance-theme-app-icon-description = Выберите стиль иконки Dock или следуйте внешнему виду системы.
+settings-search-entry-appearance-theme-syntax-colors-description = Код в чатах, файлах и диффах.
+settings-search-entry-appearance-theme-customize-theme-label = Тема открытого рабочего пространства
+settings-theme-for-workspace = Тема для { $workspace }
+settings-theme-for-workspace-description = Собственные цвета и фон этого рабочего пространства.
+settings-theme-for-workbench = Тема Верстака
+settings-theme-for-workbench-description = У Верстака свои цвета.
+settings-search-entry-appearance-theme-customize-theme-description = Собственные цвета и фоновое изображение.
+settings-search-entry-appearance-theme-app-icon-label = Значок в Dock
 settings-search-entry-appearance-theme-loading-indicator-label = Индикатор загрузки
-settings-search-entry-appearance-theme-loading-indicator-description = Выберите загрузчик для всего приложения, который отображается во время работы.
-settings-search-entry-appearance-fonts-monospace-font-label = Шрифт Monospace
-settings-search-entry-appearance-fonts-monospace-font-description = Шрифт используется для кода и дифференциальностей.
-settings-search-entry-appearance-fonts-chat-text-scale-label = Шкала чат-текста
-settings-search-entry-appearance-fonts-chat-text-scale-description = Эффективная шкала текста для чатов и вкладок терминала агентов.
-settings-search-entry-appearance-fonts-editor-font-size-label = Размер шрифта редактора
-settings-search-entry-appearance-fonts-editor-font-size-description = Размер текста для редактора файлов и дифференциаторы.
-settings-search-entry-appearance-fonts-terminal-font-label = Терминальный шрифт
-settings-search-entry-appearance-fonts-terminal-font-description = Шрифт, используемый для терминальных вкладок.
+settings-search-entry-appearance-fonts-monospace-font-label = Шрифт кода
+settings-search-entry-appearance-fonts-monospace-font-description = Файлы, диффы и код в чатах.
+settings-search-entry-appearance-fonts-chat-text-scale-label = Размер текста чата
+settings-search-entry-appearance-fonts-chat-text-scale-description = Чаты и вкладки терминала агента. Умножается на «Масштаб приложения».
+settings-search-entry-appearance-typography-app-zoom-label = Масштаб приложения
+settings-search-entry-appearance-typography-app-zoom-description = Всё в окне, включая Настройки.
+settings-search-entry-appearance-fonts-editor-font-size-label = Размер текста редактора
+settings-terminal-text-link = Шрифт, цвета и размер текста терминала
+settings-search-entry-appearance-fonts-editor-font-size-description = Файлы и диффы.
+settings-search-entry-appearance-fonts-terminal-font-label = Шрифт терминала
 settings-search-entry-appearance-fonts-terminal-colors-label = Цвета терминала
-settings-search-entry-appearance-fonts-terminal-colors-description = Цветовая палитра для терминальных вкладок. Автоматически следует за светом/тёмным.
-settings-search-entry-appearance-fonts-terminal-tab-font-size-label = Размер шрифта вкладки терминала
-settings-search-entry-appearance-fonts-terminal-tab-font-size-description = Размер текста для основных вкладок терминала.
-settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = Размер шрифта в правой боковой панели терминала
-settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = Размер текста для настройки, запуска и shell терминалов в правой боковой панели.
-settings-search-entry-appearance-layout-workspace-tabs-label = Вкладки рабочего пространства
-settings-search-entry-appearance-layout-workspace-tabs-description = Выберите место размещения вкладок чата и рабочего пространства.
-settings-search-entry-appearance-layout-worktree-label-label = Показывать метку рабочего дерева
-settings-search-entry-appearance-layout-worktree-label-description = Выберите, когда показывать метку функции текущего рабочего дерева. В режиме «Автоматически» она видна, когда боковая панель скрыта или вкладки расположены не сверху.
-settings-search-entry-appearance-layout-floating-worktree-label-label = Показывать метку поверх чатов
-settings-search-entry-appearance-layout-floating-worktree-label-description = Переместить метку рабочего дерева с панели вкладок в левый верхний угол каждого чата. Сообщения прокручиваются под ней. В режиме «Автоматически» она тогда видна, только когда боковая панель скрыта.
+settings-search-entry-appearance-fonts-terminal-colors-description = У каждого набора есть светлый и тёмный вариант.
+settings-search-entry-appearance-fonts-terminal-tab-font-size-label = Размер текста вкладки терминала
+settings-search-entry-appearance-fonts-terminal-tab-font-size-description = Терминалы агентов масштабируются и по «Размер текста чата».
+settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = Размер текста терминала правой панели
+settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = Терминалы настройки, запуска и оболочки.
+settings-search-entry-appearance-layout-workspace-tabs-label = Положение вкладок
+settings-search-entry-appearance-layout-worktree-label-label = Метка рабочего дерева
+settings-search-entry-appearance-layout-worktree-label-description = Когда показывать имя текущего рабочего дерева.
+settings-search-entry-appearance-layout-floating-worktree-label-label = Показывать метку рабочего дерева поверх чатов
+settings-search-entry-appearance-layout-floating-worktree-label-description = Слева вверху каждого чата. Сообщения прокручиваются под ней.
 settings-worktree-label-always = Всегда
 settings-worktree-label-automatic = Автоматически
 settings-worktree-label-never = Никогда
-settings-search-entry-appearance-layout-pinned-tab-style-label = Стиль закреплённых вкладок
-settings-search-entry-appearance-layout-pinned-tab-style-description = Выберите компактные иконки или всегда видимые метки.
-settings-search-entry-appearance-layout-left-sidebar-layout-label = Расположение левой боковой панели
-settings-search-entry-appearance-layout-left-sidebar-layout-description = Выберите лаконичные компактные строки с подробностями при наведении или подробные двухстрочные строки.
-settings-search-entry-appearance-layout-sidebar-label-label = Метка боковой панели
-settings-search-entry-appearance-layout-sidebar-label-description = Выберите, что выбранная компоновка боковой панели показывает в качестве основной метки.
-settings-search-entry-appearance-layout-visible-worktrees-per-project-label = Видимые рабочие деревья для каждого проекта
-settings-search-entry-appearance-layout-visible-worktrees-per-project-description = Ограничьте длинные списки проектов в левой боковой панели.
-settings-search-entry-appearance-layout-sidebar-commit-status-label = Статус коммита в боковой панели
-settings-search-entry-appearance-layout-sidebar-commit-status-description = Покажите статус локального коммита и push-запроса перед запросом на просмотр и обновите статус в строках боковой панели.
-settings-search-entry-appearance-layout-default-right-panel-layout-label = Стандартная раскладка правой панели
-settings-search-entry-appearance-layout-default-right-panel-layout-description = Выберите стандартную планировку для новых рабочих пространств: стекированные панели или прокручивающиеся.
-settings-search-entry-appearance-layout-auto-hide-sidebars-label = Автоматическое скрытие боковых панелей
-settings-search-entry-appearance-layout-auto-hide-sidebars-description = Откройте складывающиеся боковые панели, подняв на край окна.
-settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-label = Обёртка слова в diff и редакторе
-settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description = Обмотите длинные строки в дифференциальные просмотры и вкладки редактора файлов.
-settings-search-entry-appearance-layout-show-live-edits-in-chat-label = Показывайте прямые редакции в чате
-settings-search-entry-appearance-layout-show-live-edits-in-chat-description = Отображайте дифференции редактирования файлов в чате.
-settings-search-entry-appearance-layout-expand-thinking-by-default-label = Разворачивать рассуждения по умолчанию
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = Автоматически открывать блоки рассуждений, когда они видны.
+settings-worktree-label-automatic-description = Скрывается, когда боковая панель открыта, а вкладки сверху.
+settings-worktree-label-automatic-floating-description = Скрывается, когда открыта боковая панель.
+settings-worktree-label-floating-needs-label = Только когда показана метка рабочего дерева.
+settings-search-entry-appearance-layout-pinned-tab-style-label = Закреплённые вкладки
+settings-search-entry-appearance-layout-pinned-tab-style-description = Пока они не выбраны.
+settings-search-entry-appearance-layout-left-sidebar-layout-label = Строки боковой панели
+settings-undo-sidebar-rows = Выбрано «{ $layout }». Ваш собственный вид заменён.
+settings-search-entry-appearance-layout-sidebar-label-label = Заголовок строки боковой панели
+settings-search-entry-appearance-layout-sidebar-label-description = У «Компактно» и «Подробно» он свой.
+settings-search-entry-appearance-layout-hover-preview-label = Предпросмотр строк боковой панели при наведении
+settings-search-entry-appearance-layout-hover-preview-description = Статус Git, изменённые строки и pull request. Изначально включён для компактных строк и выключен для более высоких.
+settings-search-entry-appearance-layout-visible-worktrees-per-project-label = Сколько рабочих деревьев показывать в проекте
+settings-search-entry-appearance-layout-visible-worktrees-per-project-description = Остальные скрыты за «Показать больше».
+settings-search-entry-appearance-layout-sidebar-commit-status-label = Показывать статус коммита и push
+settings-search-entry-appearance-layout-sidebar-commit-status-description = Работа без коммита или push показывается раньше статуса pull request.
+settings-search-entry-appearance-layout-default-right-panel-layout-label = Терминал в новых рабочих пространствах
+settings-search-entry-appearance-layout-auto-hide-sidebars-label = Показывать скрытые панели у края окна
+settings-search-entry-appearance-layout-auto-hide-sidebars-description = Наведите указатель на край, чтобы заглянуть в боковую или правую панель.
+settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-label = Переносить длинные строки
+settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description = В файлах и диффах.
+settings-search-entry-appearance-layout-show-live-edits-in-chat-label = Показывать диффы во время правки файлов
+settings-search-entry-appearance-layout-show-live-edits-in-chat-description = Только пока агент работает, когда вы откроете его шаги.
+settings-chat-live-edits-everything-description = Только пока агент работает.
+settings-search-entry-appearance-layout-expand-thinking-by-default-label = Показывать рассуждения развёрнутыми
+settings-chat-live-activity-samples-description = Что вы видите, пока агент работает.
+settings-chat-sample-step = Чтение session.rs
+settings-chat-sample-first-note = Тест входа завершается по тайм-ауту.
+settings-chat-sample-latest-note = Проверю, где задан лимит.
+settings-chat-sample-command = Запустил тест входа
+settings-chat-sample-reply = Вот новые экраны.
 settings-chat-activity-summary = Кратко
 settings-chat-activity-updates = Обновления
 settings-chat-activity-all = Всё
 settings-search-entry-chat-appearance-live-activity-label = Активность в реальном времени
-settings-search-entry-chat-appearance-live-activity-description = Показывать только последнее обновление, весь ход работы с рассуждениями или ещё и вызовы инструментов.
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = Оставлять завершённую работу инструментов развёрнутой
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = Показывать все обновления о ходе работы и вызовы инструментов после завершения ответа.
-settings-search-entry-appearance-layout-media-in-replies-label = Медиа в ответах
-settings-search-entry-appearance-layout-media-in-replies-description = Показывать изображения и видео, упомянутые в ответе, одной компактной строкой или каждое во всю ширину чата.
+settings-search-entry-chat-appearance-live-activity-description = «Кратко» показывает последний шаг и заметку. «Обновления» сохраняют все заметки и рассуждения. «Всё» добавляет вызовы инструментов.
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = Показывать завершённые шаги развёрнутыми
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = Иначе ход работы и вызовы инструментов сворачиваются, когда ответ готов.
+settings-search-entry-appearance-layout-media-in-replies-label = Изображения и видео в ответах
+settings-search-entry-appearance-layout-media-in-replies-description = «Компактно» ставит их в один ряд. «Крупно» показывает каждое на ширину чата.
 settings-reply-media-size-compact = Компактно
 settings-reply-media-size-large = Крупно
-settings-search-entry-appearance-layout-show-files-changed-summary-label = Показывать сводку изменённых файлов
-settings-search-entry-appearance-layout-show-files-changed-summary-description = Показывать сводку «Изменённые файлы» после ходов, в которых редактировались файлы.
-settings-search-entry-appearance-layout-rich-markdown-composer-label = Редактор Markdown с форматированием
-settings-search-entry-appearance-layout-rich-markdown-composer-description = Форматировать Markdown во время ввода в редакторе чата. Отключите, чтобы использовать редактор простого текста.
+settings-search-entry-appearance-layout-show-files-changed-summary-label = Показывать список изменённых файлов после ответа
+settings-search-entry-appearance-layout-rich-markdown-composer-label = Форматировать Markdown при вводе
 settings-search-entry-notifications-delivery-system-notifications-label = Системные уведомления
-settings-search-entry-notifications-delivery-system-notifications-description = Поведение по умолчанию для macOS уведомлений при выполнении задачи и в подсказках одобрения/ввода.
-settings-search-entry-notifications-delivery-persistent-alerts-label = Постоянные оповещения
-settings-search-entry-notifications-delivery-persistent-alerts-description = Чтобы уведомления оставались на экране до завершения, установите стиль оповещений на «Оповещения» в macOS настройках.
-settings-search-entry-notifications-delivery-break-through-focus-label = Прорыв в фокусе
-settings-search-entry-notifications-delivery-break-through-focus-description = Доставляйте уведомления даже при активном режиме фокуса.
-settings-search-entry-notifications-delivery-dock-badge-label = Счётчик в Dock
-settings-search-entry-notifications-delivery-dock-badge-description = Показывать на значке в Dock, сколько чатов ждут вас: завершённые ходы, которые вы не открывали, одобрения и вопросы.
-settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = Очистить элементы в очереди при посещении вкладки
-settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = При включении выбор элемента в очереди отмечает его прочитанное, а посещение вкладки удаляет его.
-settings-search-entry-notifications-delivery-next-queue-item-label = Следующий элемент очереди
-settings-search-entry-notifications-delivery-next-queue-item-description = Выберите порядок, в котором очередь проходит готовые элементы: «Старше» — от новых к старым, «Новее» — от старых к новым. Посещение элемента, ответ из предпросмотра или его закрытие переводит к следующему элементу в этом направлении, и очередь снова откроется на нём.
-settings-search-entry-notifications-delivery-queue-on-open-label = Очередь при открытии
-settings-search-entry-notifications-delivery-queue-on-open-description = Очередь открывается на «Готово», если в «Готово» есть элементы. Иначе «Сохранять» открывает очередь на странице, где вы её оставили, и запоминает ваше место в «Готово» и «Бег»; «Открыто» всегда начинается с верхней строки. «Сбрасывать» каждый раз открывает «Готово» на первом элементе в порядке «Следующий элемент очереди» и возвращает карточки рабочих деревьев в состояние по умолчанию.
-settings-search-entry-notifications-workbench-advance-after-sending-label = Переход после отправки
-settings-search-entry-notifications-workbench-advance-after-sending-description = Выберите, какая клавиша — ⌘Enter (Ctrl+Enter в Linux и Windows) или Enter — переводит к следующему элементу после отправки сообщения, пока Верстак активен. Другая клавиша оставляет вас в текущем чате.
-settings-search-entry-notifications-workbench-when-advancing-label = При переходе
-settings-search-entry-notifications-workbench-when-advancing-description = Сразу открыть следующее активное рабочее дерево или чат либо оставить текущий чат на экране и перевести фокус на следующий элемент на боковой панели Верстака.
-settings-notification-queue-on-open-keep = Сохранять
-settings-notification-queue-on-open-reset = Сбрасывать
-settings-notification-queue-next-item-newer = Новее
-settings-notification-queue-next-item-older = Старше
-settings-workbench-after-send-trigger-description-macos = Выберите, какая клавиша — ⌘Enter или Enter — переводит к следующему элементу после отправки сообщения, пока Верстак активен. Другая клавиша оставляет вас в текущем чате.
-settings-workbench-after-send-trigger-description-other = Выберите, какая клавиша — Ctrl+Enter или Enter — переводит к следующему элементу после отправки сообщения, пока Верстак активен. Другая клавиша оставляет вас в текущем чате.
+settings-search-entry-notifications-delivery-system-notifications-description = Когда агент закончил или ждёт вас.
+settings-search-entry-notifications-delivery-persistent-alerts-label = Оставлять уведомления на экране
+settings-search-entry-notifications-delivery-persistent-alerts-description = Выберите постоянный стиль уведомлений. В старых версиях macOS он называется «Предупреждения».
+settings-search-entry-notifications-delivery-break-through-focus-label = Показывать поверх фокусирования
+settings-search-entry-notifications-delivery-break-through-focus-description = Если ваш режим фокусирования разрешает неотложные уведомления. Напоминания, заданные в чате, приходят так всегда.
+settings-search-entry-notifications-delivery-dock-badge-label = Показывать число ожидающих чатов на значке в Dock
+settings-search-entry-notifications-delivery-dock-badge-description = Завершённые ходы, которые вы не открывали, запросы одобрения и вопросы.
+settings-search-entry-notifications-delivery-next-queue-item-label = Порядок очереди
+settings-search-entry-notifications-delivery-next-queue-item-description = Когда вы откроете элемент, ответите на него или скроете его, очередь продолжится со следующего.
+settings-search-entry-notifications-delivery-queue-on-open-label = При открытии очереди
+settings-search-entry-notifications-delivery-queue-on-open-description = «Помнить место» сохраняет элемент и открытые карточки. «Начать сначала» открывает первый готовый элемент.
+settings-search-entry-notifications-workbench-advance-after-sending-label = Клавиша отправки и перехода дальше
+settings-search-entry-notifications-workbench-advance-after-sending-description = ⌘Enter или Enter (Ctrl+Enter в Windows и Linux).
+settings-search-entry-notifications-workbench-when-advancing-label = При переходе дальше
+settings-search-entry-notifications-workbench-when-advancing-description = При выборе в боковой панели на экране остаётся этот чат.
+settings-search-entry-notifications-workbench-cards-label = Карточки Верстака
+settings-search-entry-notifications-workbench-cards-description = Какие сведения показывать на карточках здесь и на телефоне.
+settings-notification-queue-on-open-keep = Помнить место
+settings-notification-queue-on-open-reset = Начать сначала
+settings-notification-queue-next-item-newer = Сначала старые
+settings-notification-queue-next-item-older = Сначала новые
 settings-workbench-after-send-trigger-cmd-enter-macos = ⌘Enter
 settings-workbench-after-send-trigger-cmd-enter-other = Ctrl+Enter
 settings-workbench-after-send-trigger-enter = Enter
-settings-workbench-after-send-action-open-next = Открыть следующий элемент
-settings-workbench-after-send-action-focus-sidebar = Выделить на боковой панели
-settings-search-entry-notifications-per-type-overrides-task-complete-delivery-label = Выполнение задачи
-settings-search-entry-notifications-per-type-overrides-task-complete-delivery-description = Контролирует появление macOS уведомлений о завершённых или ошибочных запусках.
-settings-search-entry-notifications-per-type-overrides-task-complete-sound-label = Звук выполнения задачи
-settings-search-entry-notifications-per-type-overrides-task-complete-sound-description = Играется, когда забег агента завершается или ошибается.
-settings-search-entry-notifications-per-type-overrides-approval---input-delivery-label = Одобрение / Доставка входных данных
-settings-search-entry-notifications-per-type-overrides-approval---input-delivery-description = Контролирует появление macOS уведомлений для запросов на разрешения и запросов на ввод пользователя.
-settings-search-entry-notifications-per-type-overrides-approval---input-sound-label = Звук одобрения / Входа
-settings-search-entry-notifications-per-type-overrides-approval---input-sound-description = Играется, когда агент запрашивает разрешение или дополнительный вклад.
-settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-label = Клавишные ярлыки
-settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-description = Искать, записывать, редактировать и сбрасывать клавишные комбинации.
-settings-search-entry-palette-sources-keyboard-shortcut-label = Клавишные ярлыки
-settings-search-entry-palette-sources-keyboard-shortcut-description = Откройте палитру команд с помощью настроенного ярлыка.
-settings-search-entry-palette-sources-show-files-label = Файлы шоу
-settings-search-entry-palette-sources-show-files-description = Включайте файлы рабочего пространства в палитру.
-settings-search-entry-palette-sources-show-files-in-all-label = Показывать файлы во «Всё»
-settings-search-entry-palette-sources-show-files-in-all-description = Показывать подходящие файлы рабочего пространства внизу списка «Всё». Режим «Файлы» не меняется.
-settings-search-entry-palette-sources-show-worktrees-label = Деревья показаний
-settings-search-entry-palette-sources-show-worktrees-description = Добавьте рабочие деревья git, чтобы можно было переключать или фокусировать их из палитры.
-settings-search-entry-palette-sources-show-tabs-label = Вкладки показа
-settings-search-entry-palette-sources-show-tabs-description = Включайте открытые вкладки в каждом загруженном рабочем пространстве.
-settings-search-entry-palette-sources-show-commands-label = Команды показа
-settings-search-entry-palette-sources-show-commands-description = Включайте команды приложения, действия палитры, настройки и переключатели темы.
-settings-search-entry-palette-sources-show-conversations-label = Show conversations
-settings-search-entry-palette-sources-show-conversations-description = Search conversation history from the command palette.
-settings-search-entry-palette-sources-show-breadcrumbs-label = Покажи хлебные крошки
-settings-search-entry-palette-sources-show-breadcrumbs-description = Отрендерить рабочее пространство/проект в строках вкладок и рабочих деревьев.
-settings-search-entry-privacy-telemetry-share-anonymous-usage-data-label = Обмен анонимными данными об использовании
-settings-search-entry-privacy-telemetry-share-anonymous-usage-data-description = Это помогает нам понять, как используется super.engineering, и расставлять приоритеты для улучшений.
+settings-workbench-trigger-stays = { $key } отправляет и оставляет вас в чате.
+settings-workbench-trigger-same-key = { $key } отправляет и переходит дальше. Чтобы остаться в чате, нажмите кнопку «Отправить».
+settings-workbench-trigger-newline = Enter начинает новую строку, поэтому для перехода дальше нажмите кнопку «Отправить». { $key } отправляет и оставляет вас в чате.
+settings-workbench-cards-customize = Настроить…
+settings-workbench-after-send-action-open-next = Открывать следующий элемент
+settings-workbench-after-send-action-focus-sidebar = Выбирать его в боковой панели
+settings-search-entry-notifications-per-type-overrides-task-complete-delivery-label = Уведомлять, когда агент закончил
+settings-search-entry-notifications-per-type-overrides-task-complete-delivery-description = Действует также для ошибок и уведомлений «Напомнить».
+settings-search-entry-notifications-per-type-overrides-task-complete-sound-label = Звук, когда агент закончил
+settings-search-entry-notifications-per-type-overrides-task-complete-sound-description = Действует также для уведомлений «Напомнить». Для ошибок всегда звучит Basso.
+settings-search-entry-notifications-per-type-overrides-approval---input-delivery-label = Уведомлять, когда вы нужны агенту
+settings-search-entry-notifications-per-type-overrides-approval---input-delivery-description = Запросы одобрения и вопросы.
+settings-search-entry-notifications-per-type-overrides-approval---input-sound-label = Звук, когда вы нужны агенту
+settings-search-entry-notifications-per-type-overrides-approval---input-sound-description = Запросы одобрения и вопросы.
+settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-label = Сочетания клавиш
+settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-description = Найдите, измените, выключите или сбросьте любое сочетание.
+settings-search-entry-palette-sources-keyboard-shortcut-label = Открыть палитру команд
+settings-search-entry-palette-sources-show-files-label = Файлы
+settings-search-entry-palette-sources-show-files-in-all-label = Файлы в списке «Все»
+settings-search-entry-palette-sources-show-files-in-all-description = После всего остального. В фильтре «Файлы» они есть всегда.
+settings-search-entry-palette-sources-show-worktrees-label = Рабочие деревья
+settings-search-entry-palette-sources-show-worktrees-description = Включая pull request и проблемы.
+settings-search-entry-palette-sources-show-tabs-label = Вкладки
+settings-search-entry-palette-sources-show-tabs-description = Из всех открытых рабочих пространств.
+settings-search-entry-palette-sources-show-commands-label = Команды
+settings-search-entry-palette-sources-show-commands-description = Действия приложения, настройки и темы.
+settings-search-entry-palette-sources-show-conversations-label = Чаты
+settings-search-entry-palette-sources-show-conversations-description = Поиск по истории чатов.
+settings-search-entry-palette-sources-show-breadcrumbs-label = Показывать имена рабочих пространств и проектов
+settings-search-entry-palette-sources-show-breadcrumbs-description = Под каждой вкладкой и рабочим деревом.
+settings-palette-needs-files = Чтобы пользоваться этим, включите «Файлы».
+settings-palette-filters-label = Фильтры
+settings-palette-filters-description = Когда палитра открыта, нажмите сочетание, чтобы показать только этот тип.
+settings-palette-filter-pull-requests = Pull requests
+settings-palette-next-filter = Следующий фильтр
+settings-search-entry-privacy-telemetry-share-anonymous-usage-data-label = Делиться данными об использовании
+settings-search-entry-privacy-telemetry-share-anonymous-usage-data-description = Помогает нам решать, что улучшать.
 settings-search-entry-secrets-saved-secrets-label = Сохранённые секреты
-settings-search-entry-secrets-saved-secrets-description = API-ключи, токены и пароли в системной связке ключей для всех проектов или одного.
+settings-search-entry-secrets-saved-secrets-description = Ключи, токены и пароли, которые можно дать агентам.
 settings-search-entry-secrets-safety-label = Что защищено, а что нет
 settings-search-entry-secrets-safety-description = Что получают агенты, где хранятся секреты и что может утечь.
 settings-search-entry-experimental-feature-flags-shared-context-workspaces-label = Рабочие пространства с общим контекстом
-settings-search-entry-experimental-feature-flags-shared-context-workspaces-description = Создавайте рабочие пространства с общим контекстом для нескольких репозиториев. Существующие рабочие пространства с общим контекстом продолжат работать, если отключить эту функцию.
+settings-search-entry-experimental-feature-flags-shared-context-workspaces-description = Одно рабочее пространство на несколько репозиториев. Уже созданные продолжат работать, если это выключить.
 settings-search-entry-experimental-feature-flags-remote-workspaces-label = Удалённые рабочие пространства
-settings-search-entry-experimental-feature-flags-remote-workspaces-description = Создавайте рабочие пространства, которые будут работать на удалённом компьютере SSH. Существующие удалённые рабочие пространства продолжают работать, когда они отключаются.
-settings-search-entry-experimental-feature-flags-non-git-projects-label = Проекты вне Git
-settings-search-entry-experimental-feature-flags-non-git-projects-description = Разрешить добавлять папки без Git метаданных.
-settings-search-entry-general-behavior-agent-orchestration-label = Оркестровка агентов
-settings-search-entry-general-behavior-agent-orchestration-description = Сделать команды оркестрации доступными агентам. Для каждого использования по-прежнему требуется ваш явный соответствующий запрос.
-settings-search-entry-experimental-feature-flags-review-label = Обзор
-settings-search-entry-experimental-feature-flags-review-description = Запускайте диспетчерские переписки в терминалах безголового провайдера и ведите AI историю задач.
+settings-search-entry-experimental-feature-flags-remote-workspaces-description = Работа на другом компьютере по SSH. Уже созданные продолжат работать, если это выключить.
+settings-search-entry-experimental-feature-flags-non-git-projects-label = Проекты без Git
+settings-search-entry-experimental-feature-flags-non-git-projects-description = Позволяет добавлять обычные папки. Уже добавленные останутся, если это выключить.
+settings-search-entry-general-behavior-agent-orchestration-label = Разрешить агентам запускать других агентов
+settings-search-entry-general-behavior-agent-orchestration-description = Только когда вы об этом просите.
+settings-search-entry-experimental-feature-flags-review-label = Ревью
+settings-search-entry-experimental-feature-flags-review-description = Проводит ревью в фоне и хранит историю задач AI.
 settings-search-entry-experimental-feature-flags-resource-monitor-label = Монитор ресурсов
-settings-search-entry-experimental-feature-flags-resource-monitor-description = Показывает кнопку «Ресурсы» в заголовке окна с памятью и CPU каждого рабочего дерева, вкладки и вспомогательного процесса.
-settings-search-entry-worktrees-location-default-worktree-root-label = Корень рабочего дерева по умолчанию
-settings-search-entry-worktrees-location-default-worktree-root-description = Каталог по умолчанию для новых рабочих деревьев проектов. Пустое использует ~/.super.engineering/worktree<project-name>/.
-settings-search-entry-worktrees-cleanup-delete-local-branch-label = Удалить локальную ветку
-settings-search-entry-worktrees-cleanup-delete-local-branch-description = При удалении рабочего дерева также удаляйте его локальную ветвь git.
-settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-label = Удалить ссылки на удаленное отслеживание
-settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-description = При удалении рабочего дерева также удалите локальные ссылки на удаленное отслеживание.
-settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--label = Автоперемотка вперёд ветвей (Рекомендую)
-settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--description = Автоматически перемотуйте ветви очистки рабочего дерева к их вверх по потоку после каждого извлечения.
-settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--label = Автоматическое перемотывание вперёд по умолчанию ветка (Рекомендую)
-settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--description = Автоматически перемотайте чистую ветку по умолчанию на её вверх после каждой загрузки.
-settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--label = Рекомендуется автоматическое именование рабочих деревьев
-settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--description = Назовите новые рабочие деревья с первого сообщения вместо подсказок.
-settings-search-entry-worktrees-automatic-naming-automatic-tab-titles-label = Автоматические заголовки вкладок
-settings-search-entry-worktrees-automatic-naming-automatic-tab-titles-description = Называет новые вкладки один раз после первого значимого запроса.
-settings-search-entry-worktrees-automatic-naming-branch-name-rules-label = Правила названия филиалов
-settings-search-entry-worktrees-automatic-naming-branch-name-rules-description = Настроено в Agents > Session по умолчанию > названия ветвей.
-settings-search-entry-agents-defaults-new-tabs-open-in-label = Открываются новые вкладки в
-settings-search-entry-agents-defaults-new-tabs-open-in-description = Откройте провайдера по умолчанию сессии во вкладке терминала или в интерфейсе чата.
-settings-search-entry-agents-defaults-naming-model-label = Модель именования
-settings-search-entry-agents-defaults-naming-model-description = Провайдер/модель, используемая для автоматической генерации имён рабочих деревьев.
-settings-search-entry-agents-defaults-prompt-enhancement-model-label = Модель улучшения запросов
-settings-search-entry-agents-defaults-prompt-enhancement-model-description = Провайдер/модель для улучшения запроса с сохранением исходного черновика.
-settings-search-entry-agents-defaults-branch-name-rules-label = Правила названия филиалов
-settings-search-entry-agents-defaults-branch-name-rules-description = Правила, используемые для автоматического именования ветвей.
-settings-search-entry-agents-routing-session-default-label = Сессия по умолчанию
-settings-search-entry-agents-routing-session-default-description = Провайдер по умолчанию используется для новых сессий агентов.
-settings-search-entry-agents-routing-fast-actions-label = Быстрые механизмы
-settings-search-entry-agents-routing-fast-actions-description = Встроенный коммит, Улучшить запрос, Создать запрос на рецензию, Коммит и push, Коммит.
-settings-search-entry-agents-routing-thorough-actions-label = Тщательные действия
-settings-search-entry-agents-routing-thorough-actions-description = Исправьте CI, заблокированные слияния, комментарии, изменения, конфликты и отзывы.
-settings-search-entry-agents-providers-claude-code-provider-label = Claude Code провайдер
-settings-search-entry-agents-providers-claude-code-provider-description = Включите Claude Code и настройте его модели, профили и флаги запуска.
+settings-search-entry-experimental-feature-flags-resource-monitor-description = Память и процессор для каждого рабочего дерева, вкладки и вспомогательного процесса в строке заголовка.
+settings-search-entry-worktrees-location-default-worktree-root-label = Папка рабочих деревьев
+settings-search-entry-worktrees-location-default-worktree-root-description = Внутри у каждого проекта своя папка.
+settings-search-entry-worktrees-cleanup-delete-local-branch-label = Также удалять локальную ветку
+settings-search-entry-worktrees-cleanup-delete-local-branch-description = Даже если для её коммитов не сделан push. Ветку можно оставить в диалоге удаления, но для слитых и неиспользованных рабочих деревьев он не показывается.
+settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-label = Также удалять ссылки на удалённые ветки
+settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-description = Только локальную запись Git. Ветка на удалённом сервере останется.
+settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--label = Перематывать ветки рабочих деревьев (fast-forward)
+settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--description = После каждого fetch, если нет локальных изменений. Без merge и rebase.
+settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--label = Перематывать ветку по умолчанию (fast-forward)
+settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--description = После каждого fetch, если в основном рабочем дереве открыта она и нет локальных изменений.
+settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--label = Называть рабочие деревья по первому сообщению
+settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--description = Если выключено, приложение спросит имя. Вкладки в любом случае называются по первому сообщению.
+settings-search-entry-worktrees-automatic-naming-branch-name-rules-label = Названия веток
+settings-search-entry-worktrees-automatic-naming-branch-name-rules-description = Как называются новые ветки.
+settings-search-entry-agents-defaults-new-tabs-open-in-label = Новые вкладки открывать в
+settings-search-entry-agents-defaults-new-tabs-open-in-description = Агенты без режима чата всегда открываются в терминале.
+settings-search-entry-agents-defaults-naming-model-label = Имена рабочих деревьев и вкладок
+settings-search-entry-agents-defaults-naming-model-description = Если эта модель недоступна, используется другая быстрая.
+settings-search-entry-agents-defaults-prompt-enhancement-model-label = Улучшить запрос
+settings-search-entry-agents-defaults-prompt-enhancement-model-description = Модель, которая улучшает запрос.
+settings-search-entry-agents-defaults-branch-name-rules-label = Названия веток
+settings-search-entry-agents-defaults-branch-name-rules-description = Как называются новые ветки.
+settings-search-entry-agents-routing-session-default-label = Агент и модель по умолчанию
+settings-search-entry-agents-routing-session-default-description = Быстрые и сложные задачи используют этот выбор, пока вы его для них не измените.
+settings-search-entry-agents-routing-fast-actions-label = Быстрые задачи
+settings-search-entry-agents-routing-fast-actions-description = Коммиты, pull request, имена и запросы.
+settings-search-entry-agents-routing-thorough-actions-label = Сложные задачи
+settings-search-entry-agents-routing-thorough-actions-description = Исправления, конфликты и ответы на ревью.
+settings-search-entry-routing-accounts-claude-code-account-label = Аккаунт Claude Code
+settings-search-entry-routing-accounts-codex-account-label = Аккаунт Codex
+settings-search-entry-routing-git-buttons-click-behavior-label = При нажатии кнопки Git
+settings-search-entry-routing-git-buttons-commit-label = Коммит
+settings-search-entry-routing-git-buttons-commit-and-push-label = Коммит и push
+settings-search-entry-routing-git-buttons-create-pr-label = Создать PR
+settings-search-entry-routing-git-buttons-resolve-conflicts-label = Разрешить конфликты
+settings-search-entry-routing-git-buttons-fix-ci-label = Исправить CI
+settings-search-entry-routing-git-buttons-fix-blocked-merge-label = Исправить заблокированное слияние
+settings-search-entry-routing-git-buttons-fix-comments-label = Исправить по комментариям
+settings-search-entry-routing-git-buttons-fix-requested-changes-label = Внести запрошенные правки
+settings-search-entry-routing-writing-and-review-generated-commit-messages-label = Черновики сообщений коммита
+settings-search-entry-routing-writing-and-review-review-replies-label = Ответы на ревью
+settings-search-entry-agents-providers-claude-code-provider-label = Claude Code
+settings-search-entry-agents-providers-claude-code-provider-description = Модели, аккаунты и флаги запуска.
 settings-search-entry-agents-providers-claude-interactive-mode-label = Интерактивный режим Claude
 settings-search-entry-agents-providers-claude-interactive-mode-description = Запускать локальные чаты Claude в интерактивном режиме Claude Code вместо режима печати (claude -p). Рабочие пространства SSH всегда используют режим печати. Применяется к новым чатам.
-settings-search-entry-agents-providers-codex-provider-label = Codex провайдер
-settings-search-entry-agents-providers-codex-provider-description = Включите Codex и настройте его модели, профили и флаги запуска.
-settings-search-entry-agents-providers-pi-provider-label = Провайдер Pi
-settings-search-entry-agents-providers-pi-provider-description = Включите Pi и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-oh-my-pi-provider-label = Oh My Pi провайдер
-settings-search-entry-agents-providers-oh-my-pi-provider-description = Включите Oh My Pi и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-prime-agent-provider-label = Prime Agent провайдер
-settings-search-entry-agents-providers-prime-agent-provider-description = Включите Prime Agent и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-grok-provider-label = Grok провайдер
-settings-search-entry-agents-providers-grok-provider-description = Включите Grok и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-factory-provider-label = Заводской поставщик
-settings-search-entry-agents-providers-factory-provider-description = Включите Factory и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-cursor-provider-label = Cursor провайдер
-settings-search-entry-agents-providers-cursor-provider-description = Включите Cursor и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-antigravity-provider-label = Поставщик антигравитации
-settings-search-entry-agents-providers-antigravity-provider-description = Включите Antigravity, настройте её модели и флаги запуска.
-settings-search-entry-agents-providers-hermes-provider-label = Hermes провайдер
-settings-search-entry-agents-providers-hermes-provider-description = Включите Hermes и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-mistral-vibe-provider-label = Провайдер Mistral Vibe
-settings-search-entry-agents-providers-mistral-vibe-provider-description = Включите Mistral Vibe и настройте его флаги запуска.
-settings-search-entry-agents-providers-qwen-code-provider-label = Qwen Code провайдер
-settings-search-entry-agents-providers-qwen-code-provider-description = Включите Qwen Code и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-kimi-code-provider-label = Kimi Code провайдер
-settings-search-entry-agents-providers-kimi-code-provider-description = Включите Kimi Code и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-gemini-provider-label = Gemini провайдер
-settings-search-entry-agents-providers-gemini-provider-description = Включите Gemini и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-kiro-provider-label = Поставщик Kiro
-settings-search-entry-agents-providers-kiro-provider-description = Включите Kiro, настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-traecli-provider-label = Провайдер TRAE CLI
-settings-search-entry-agents-providers-traecli-provider-description = Включите TRAE CLI и настройте флаги запуска.
-settings-search-entry-agents-providers-opencode-provider-label = OpenCode провайдер
-settings-search-entry-agents-providers-opencode-provider-description = Включите OpenCode и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-copilot-provider-label = Copilot провайдер
-settings-search-entry-agents-providers-copilot-provider-description = Включите Copilot и настройте его модели и флаги запуска.
-settings-search-entry-agents-providers-provider-model-defaults-label = Стандарты модели провайдера
-settings-search-entry-agents-providers-provider-model-defaults-description = Выбирайте стандартные модели для каждого провайдера для сессийных, быстрых, тщательных и закреплённых действий.
-settings-search-entry-agents-providers-shared-launch-flags-label = Общие флаги запуска
-settings-search-entry-agents-providers-shared-launch-flags-description = Флаги добавлялись к каждому запуску провайдера.
-settings-search-entry-agents-providers-starting-mode-label = Начальный режим
-settings-search-entry-agents-providers-starting-mode-description = Режим разрешений, в котором открываются новые вкладки чата и терминала, с названием, принятым у каждого провайдера.
-settings-search-entry-profiles-profiles-profile-definitions-label = Определения профиля
-settings-search-entry-profiles-profiles-profile-definitions-description = Многократно используемые локальные CLI конфигурации и профили для поддерживаемых провайдеров.
-settings-search-entry-profiles-defaults-by-scope-provider-profile-defaults-label = Стандартные ошибки профиля провайдера
-settings-search-entry-profiles-defaults-by-scope-provider-profile-defaults-description = Выберите профиль, используемый для провайдера в рамках Global, Workspace или Project.
+settings-search-entry-agents-providers-codex-provider-label = Codex
+settings-search-entry-agents-providers-codex-provider-description = Начальное разрешение, модели, аккаунты и флаги запуска.
+settings-search-entry-agents-providers-hide-threads-from-codex-app-label = Не показывать новые чаты в приложении Codex
+settings-search-entry-agents-providers-hide-threads-from-codex-app-description = Уже существующие чаты и их ответвления остаются там, где они есть.
+settings-search-entry-agents-providers-pi-provider-label = Pi
+settings-search-entry-agents-providers-pi-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-oh-my-pi-provider-label = OMP
+settings-search-entry-agents-providers-oh-my-pi-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-prime-agent-provider-label = Prime Agent
+settings-search-entry-agents-providers-prime-agent-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-grok-provider-label = Grok
+settings-search-entry-agents-providers-grok-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-factory-provider-label = Factory
+settings-search-entry-agents-providers-factory-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-cursor-provider-label = Cursor
+settings-search-entry-agents-providers-cursor-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-antigravity-provider-label = Antigravity
+settings-search-entry-agents-providers-antigravity-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-hermes-provider-label = Hermes
+settings-search-entry-agents-providers-hermes-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-mistral-vibe-provider-label = Mistral Vibe
+settings-search-entry-agents-providers-mistral-vibe-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-qwen-code-provider-label = Qwen Code
+settings-search-entry-agents-providers-qwen-code-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-kimi-code-provider-label = Kimi Code
+settings-search-entry-agents-providers-kimi-code-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-gemini-provider-label = Gemini
+settings-search-entry-agents-providers-gemini-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-kiro-provider-label = Kiro
+settings-search-entry-agents-providers-kiro-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-traecli-provider-label = TRAE CLI
+settings-search-entry-agents-providers-traecli-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-opencode-provider-label = OpenCode
+settings-search-entry-agents-providers-opencode-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-copilot-provider-label = Copilot
+settings-search-entry-agents-providers-copilot-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-provider-model-defaults-label = Модели в меню выбора
+settings-search-entry-agents-providers-provider-model-defaults-description = Скройте ненужные для каждого агента.
+settings-search-entry-agents-providers-shared-launch-flags-label = Флаги запуска
+settings-search-entry-agents-providers-shared-launch-flags-description = Добавляются при каждом запуске агента.
+settings-search-entry-agents-providers-starting-mode-label = Начальные разрешения
+settings-search-entry-agents-providers-starting-mode-description = Что агент делает без запроса в новых чатах и терминалах.
+settings-search-entry-profiles-profiles-profile-definitions-label = Аккаунты
+settings-search-entry-profiles-profiles-profile-definitions-description = Добавляйте и убирайте аккаунты ваших агентов и входите в них.
 settings-search-entry-commands-custom-commands-custom-commands-label = Пользовательские команды
-settings-search-entry-commands-custom-commands-custom-commands-description = Создавайте и редактируйте пользовательские шаблоны AI команд для активной области.
-settings-search-entry-commands-prompt-templates-inline-commit-prompt-label = Запрос на встроенный коммит
-settings-search-entry-commands-prompt-templates-inline-commit-prompt-description = Шаблон запросов для действий с встроенным коммитом.
-settings-search-entry-commands-prompt-templates-create-pr-prompt-label = Создайте PR запрос
-settings-search-entry-commands-prompt-templates-create-pr-prompt-description = Шаблон запроса для создания PR действий.
-settings-search-entry-commands-prompt-templates-commit---push-prompt-label = Коммит и push-запрос
-settings-search-entry-commands-prompt-templates-commit---push-prompt-description = Шаблон запросов для действий Commit и Push.
+settings-search-entry-commands-custom-commands-custom-commands-description = Ваши собственные запросы и команды оболочки в одно нажатие.
+settings-search-entry-commands-prompt-templates-enhance-prompt-instructions-label = Инструкции «Улучшить запрос»
+settings-search-entry-commands-prompt-templates-enhance-prompt-instructions-description = Как переписывается ваш черновик, когда вы выбираете «Улучшить запрос».
+settings-search-entry-commands-branch-naming-worktree-labels-label = Метки рабочих деревьев
+settings-search-entry-commands-branch-naming-worktree-labels-description = Правило для коротких имён рабочих деревьев в боковой панели.
+settings-search-entry-commands-prompt-templates-inline-commit-prompt-label = Запрос для черновиков сообщений коммита
+settings-search-entry-commands-prompt-templates-inline-commit-prompt-description = Инструкции, по которым создаются сообщения коммита.
+settings-search-entry-commands-prompt-templates-create-pr-prompt-label = Запрос на создание PR
+settings-search-entry-commands-prompt-templates-create-pr-prompt-description = Текст кнопки «Создать PR».
+settings-search-entry-commands-prompt-templates-commit---push-prompt-label = Запрос на коммит и push
+settings-search-entry-commands-prompt-templates-commit---push-prompt-description = Текст кнопки «Коммит и push».
 settings-search-entry-commands-prompt-templates-commit-prompt-label = Запрос на коммит
-settings-search-entry-commands-prompt-templates-commit-prompt-description = Шаблон запросов для локальных действий Commit.
-settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-label = Вопрос разрешения конфликтов
-settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-description = Шаблон запроса для действий по разрешению конфликтов.
-settings-search-entry-commands-prompt-templates-review-prompt-label = Запрос на повторение
-settings-search-entry-commands-prompt-templates-review-prompt-description = Шаблон запроса для действий Review.
-settings-search-entry-commands-prompt-templates-fix-ci-prompt-label = Исправьте CI запрос
-settings-search-entry-commands-prompt-templates-fix-ci-prompt-description = Шаблон запроса для действий Fix CI.
-settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-label = Исправление заблокированного запроса слияния
-settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-description = Шаблон запроса для исправления заблокированных действий слияния.
-settings-search-entry-commands-prompt-templates-fix-comments-prompt-label = Запрос исправить комментарии
-settings-search-entry-commands-prompt-templates-fix-comments-prompt-description = Шаблон запроса для действий «Исправить комментарии».
-settings-search-entry-commands-prompt-templates-fix-changes-prompt-label = Запрос исправления изменений
-settings-search-entry-commands-prompt-templates-fix-changes-prompt-description = Шаблон запроса для действий «Исправить изменения».
+settings-search-entry-commands-prompt-templates-commit-prompt-description = Текст кнопки «Коммит».
+settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-label = Запрос на разрешение конфликтов
+settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-description = Текст кнопки «Разрешить».
+settings-search-entry-commands-prompt-templates-review-prompt-label = Запрос для ответов на ревью
+settings-search-entry-commands-prompt-templates-review-prompt-description = Для комментариев ревью, обработанных в терминале или в фоне.
+settings-search-entry-commands-prompt-templates-fix-ci-prompt-label = Запрос на исправление CI
+settings-search-entry-commands-prompt-templates-fix-ci-prompt-description = Текст кнопки «Исправить», когда проверки не пройдены.
+settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-label = Запрос на исправление заблокированного слияния
+settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-description = Текст кнопки «Разобраться», когда pull request нельзя слить.
+settings-search-entry-commands-prompt-templates-fix-comments-prompt-label = Запрос на исправление по комментариям
+settings-search-entry-commands-prompt-templates-fix-comments-prompt-description = Текст кнопки «Исправить», когда есть нерешённые комментарии.
+settings-search-entry-commands-prompt-templates-fix-changes-prompt-label = Запрос на внесение запрошенных правок
+settings-search-entry-commands-prompt-templates-fix-changes-prompt-description = Текст кнопки «Исправить», когда в ревью запрошены правки.
+settings-search-entry-commands-injected-instructions-session-context-prompt-label = Начальные инструкции
+settings-search-entry-commands-injected-instructions-session-context-prompt-description = Прочитайте или измените то, что сообщается каждому агенту при запуске.
+settings-search-entry-commands-injected-instructions-plan-mode---handoff-label = Инструкции режима планирования
+settings-search-entry-commands-injected-instructions-plan-mode---handoff-description = Прочитайте, что сообщается агентам при планировании.
+settings-search-entry-commands-injected-instructions-compacted-conversation-seed-label = Инструкции для сжатых чатов
+settings-search-entry-commands-injected-instructions-compacted-conversation-seed-description = Прочитайте, что добавляется к сводке сжатого чата.
+settings-search-entry-commands-injected-instructions-worktree---branch-group-setup-label = Инструкции для новых рабочих деревьев и общего контекста
+settings-search-entry-commands-injected-instructions-worktree---branch-group-setup-description = Прочитайте, что сообщается первому чату или терминалу нового рабочего дерева.
+settings-search-entry-commands-injected-instructions-review-comment-dispatch-label = Инструкции для комментариев ревью
+settings-search-entry-commands-injected-instructions-review-comment-dispatch-description = Прочитайте, что добавляется к комментариям, которые вы передаёте агенту.
+settings-search-entry-commands-injected-instructions-naming---title-wrappers-label = Инструкции для имён и заголовков
+settings-search-entry-commands-injected-instructions-naming---title-wrappers-description = Прочитайте полный запрос для имён и заголовков.
+settings-search-entry-commands-injected-instructions-commit--pr---rewrite-wrappers-label = Инструкции для черновиков и предсказаний
+settings-search-entry-commands-injected-instructions-commit--pr---rewrite-wrappers-description = Прочитайте правила для сообщений коммита, текста pull request и предсказаний.
+settings-search-entry-commands-injected-instructions-automation-contracts-label = Инструкции для автоматизаций
+settings-search-entry-commands-injected-instructions-automation-contracts-description = Прочитайте, что сообщается при запусках без присмотра.
+settings-search-entry-commands-injected-instructions-browser-blocks----mentions-label = Инструкции для браузера и @упоминаний
+settings-search-entry-commands-injected-instructions-browser-blocks----mentions-description = Прочитайте, что добавляется к заметкам на странице, ошибкам консоли и упоминаниям.
 settings-search-entry-extensions-build-label = Создать расширение
-settings-search-entry-extensions-build-description = Опишите представление, и агент создаст его вместе с вами.
-settings-search-entry-extensions-approval-label = Спрашивать перед запуском
-settings-search-entry-extensions-approval-description = Когда расширениям нужно ваше одобрение перед запуском.
-settings-ai-untitled-command = Безымянное командование
-settings-ai-no-command-yet = Пока нет приказа
-settings-ai-command-name-placeholder = Название команды
-settings-ai-command-text-placeholder = Командный текст...
-settings-ai-command-injection-tooltip = В API чате это вводится в виде скрытых инструкций по установке. В терминальных чатах виден командный текст.
-settings-ai-command-auto-submit-description = В API чате Имя становится видимым сообщением только при включении автоотправки.
-settings-ai-command-launch-behavior-description = Это режим по умолчанию. Удерживайте команду при запуске, чтобы использовать альтернативный режим.
-settings-ai-command-open-location-description = Выберите место открытия новых вкладок для этой команды. По умолчанию режим соответствует глобальной настановке.
-settings-ai-command-provider-description = Опциональное переопределение для провайдера AI. По умолчанию маршрутизация Session по умолчанию. Выберите No, чтобы выполнить команду как обычную shell-команду (всегда открывается новая вкладка терминала).
-settings-ai-branch-naming-rule-description = Правило для AI переименованных временных ветвей рабочего дерева, например, `feat/oauth2-login`.
-settings-ai-new-tabs-open-description = Выберите место, где открываются новые вкладки сессий.
-settings-ai-new-tabs-chat-unsupported = { $provider } не поддерживает Chat UI — новые вкладки открываются в терминале.
-settings-ai-inherited-from-global = Унаследованный от Global
-settings-ai-inherited-from-workspace-global = Унаследовано от Workspace/Global
+settings-search-entry-extensions-build-description = Опишите представление, и агент создаст его вместе с вами рядом с живым превью.
+settings-search-entry-extensions-approval-label = Спрашивать перед запуском расширений
+settings-search-entry-extensions-approval-description = Вы видите, что оно может делать, и одобряете его один раз. Если позже ему понадобится больше доступа, запрос появится снова.
+settings-ai-untitled-command = Команда без названия
+settings-ai-no-command-yet = Команды пока нет
+settings-ai-command-name-placeholder = Название
+settings-ai-command-text-placeholder = Что должен сделать агент?
+settings-ai-command-auto-submit-description = В чате видно название команды, а запрос получает агент. В терминале виден сам запрос. Если выключено, запрос ждёт, пока вы его отредактируете и отправите.
+settings-ai-command-launch-behavior-description = Текущий чат: чат или терминал агента, который сейчас открыт. Чтобы выбрать другой вариант, удерживайте { $modifier } в меню «Команды». Карточки в новом чате всегда используют этот чат.
+settings-ai-command-provider-description = Если он недоступен, используется агент по умолчанию.
+settings-ai-branch-naming-rule-description = Как автоматически называются ветки, например feat/oauth2-login.
+settings-ai-new-tabs-open-description = Агенты без режима чата всегда открываются в терминале.
+settings-ai-new-tabs-chat-unsupported = У { $provider } нет режима чата, поэтому вкладки открываются в терминале. Выбор «{ $saved }» сохранён для агентов, у которых он есть.
 settings-ai-using-default = Использование по умолчанию
-settings-ai-override = Переопределение
-settings-ai-session-default-provider = Сессия по умолчанию ({ $provider })
-settings-ai-dispatch-reuse-prepare = Вкладка повторного использования (подготовить)
-settings-ai-dispatch-reuse-submit = Вкладка повторного использования (отправить)
-settings-ai-dispatch-new-prepare = Новая вкладка (подготовить)
-settings-ai-dispatch-new-submit = Новая вкладка (отправить)
-settings-ai-dispatch-background = В фоне
-settings-ai-dispatch-reuse = Вкладка повторного использования
+settings-ai-override = Заменить текст приложения
+settings-ai-session-default-provider = По умолчанию ({ $provider })
+settings-ai-dispatch-reuse-prepare = Вставить в текущий чат
+settings-ai-dispatch-reuse-submit = Отправить в текущий чат
+settings-ai-dispatch-new-prepare = Вставить в новой вкладке
+settings-ai-dispatch-new-submit = Отправить в новой вкладке
+settings-ai-dispatch-background = Выполнить в фоне
 settings-ai-dispatch-new = Новая вкладка
-settings-ai-mixed = Смешанные
-settings-ai-current-chat = Текущий разговор
-settings-ai-provider-toggle-description = Покажите этого провайдера в меню новой вкладки и интерфейсе чата.
-settings-ai-provider-last-enabled-description = { $description } Как минимум один провайдер должен оставаться включённым.
-settings-ai-provider-status-chat-terminal = Чат и терминал
-settings-ai-provider-status-terminal = Терминал
-settings-ai-provider-status-disabled = Отключён
-settings-ai-provider-disabled-detail = Включите { $provider }, чтобы настроить его модели и параметры запуска.
+settings-ai-current-chat = Текущий чат
+settings-ai-provider-toggle-description = Нужна команда { $command }.
+settings-ai-provider-last-enabled-description = Должен быть включён хотя бы один агент.
+settings-ai-provider-status-terminal = Только терминал
 settings-ai-provider-section-models = Модели
-settings-ai-provider-section-chat = Чат
-settings-ai-provider-section-runtime = Среда выполнения
-settings-ai-provider-profiles-description = Аккаунты и домашние каталоги конфигурации для этого поставщика.
-settings-ai-provider-manage-profiles = Управление профилями
-settings-ai-provider-antigravity-description = Включить чат и терминал Antigravity (требуется установленная Antigravity CLI `agy`).
-settings-ai-provider-hermes-description = Включите Hermes как поставщика терминала (требуется `hermes` установлен Hermes Agent).
-settings-ai-provider-vibe-description = Включите Mistral Vibe как провайдера терминала (требуется установленный CLI `vibe`).
-settings-ai-provider-qwen-description = Включите Qwen Code в качестве провайдера терминала (требуется CLI `qwen` установленный Qwen Code).
-settings-ai-provider-kimi-description = Включите Kimi код как провайдера чата и терминала (требуется текущий Kimi код CLI `kimi` установлен).
-settings-ai-provider-gemini-legacy-description = Включите устаревший Gemini CLI как поставщика терминала (требуется установка Gemini CLI).
-settings-ai-provider-kiro-description = Включите Kiro как провайдера терминала (требуется установка kiro-cli).
-settings-ai-provider-copilot-description = Включите Copilot как поставщика терминала (требуется установка GitHub Copilot CLI).
-settings-ai-provider-factory-description = Включите Factory Droid как провайдера терминала (требуется CLI `droid` установка Factory Droid).
-settings-ai-provider-traecli-description = Включить TRAE CLI как терминальный провайдер (нужны TRAE CLI 2.0 `traecli` и план TRAE Enterprise с доступом к CLI).
-settings-ai-profile = Профиль
+settings-ai-provider-gemini-legacy-description = Нужна команда gemini. Старая версия Gemini CLI.
+settings-ai-provider-traecli-description = Нужны traecli 2.0 и подписка TRAE Enterprise с доступом к CLI.
+settings-ai-profile = Аккаунт
 settings-ai-profile-description = Локальный CLI профиль, использованный при запуске этого провайдера.
-settings-ai-provider-command-override-description = Переопределяет исполняемый файл для запуска этого провайдера (например, обёртку вроде 'headroom wrap claude'). Команда должна запускать провайдера по имени, например 'claude', а не по полному пути, чтобы super.engineering мог добавить свои хуки. Без них «Переключиться в режим чата» и статус агентов в реальном времени перестают работать.
-settings-ai-provider-default = Дефолт провайдера
-settings-ai-untitled-profile = Безымянный профиль
-settings-ai-remove-profile = Удалить профиль
-settings-ai-profile-command-description = Переопределяет исполняемый файл, использованный для запуска этого провайдера. Заканчивается бинарным именем провайдера (например, claude), чтобы сохранить активную интеграцию сверхпроводников.
-settings-ai-profile-config-description = Каталог конфигурации: вставьте скрытый путь, например ~/.claude, или просмотрите из дома. Создаётся новый профиль, если его нет. Флаги запуска применяются только с этим профилем после общих флагов.
+settings-ai-provider-command-override-description = Запускать { $agent } иначе, например через обёртку.
+settings-ai-untitled-profile = Без названия
+settings-ai-remove-profile = Убрать…
+settings-ai-profile-command-description = Заменяет команду { $agent } для этого аккаунта. В конце укажите { $command }.
+settings-ai-profile-config-description = Добавляются после собственных флагов { $agent }. { $placeholders } подставляются при запуске.
+settings-ai-ssh-profile-config-description = На { $host }. Укажите абсолютный путь или начните с ~/. При входе папка создастся, если её нет.
 settings-ai-global = Глобальный
-settings-ai-workspace = Рабочее пространство
-settings-ai-project = Проект
-settings-ai-no-workspaces-configured = Рабочих пространств не настроено.
-settings-ai-no-projects-configured = Проектов не настраивали.
 settings-ai-no-workspace = Нет рабочего пространства
 settings-ai-no-project = Нет проекта
 settings-ai-no-workspace-selected = Рабочее пространство не выбрано
@@ -2740,68 +3380,68 @@ settings-ai-global-profile-default-description = Запасной вариант
 settings-ai-workspace-profile-default-description = Переопределяет глобальное значение для выбранного рабочего пространства.
 settings-ai-project-profile-default-description = Переопределяет workspace/global для выбранного проекта.
 settings-ai-model-defaults = Модели по умолчанию
-common-select = Выберите
+common-select = Выбрать
 settings-keybinding-action-new-tab = Новая вкладка
-settings-keybinding-action-new-tab-in = Новая вкладка
-settings-keybinding-action-choose-open-app = Выберите открытое приложение
+settings-keybinding-action-new-tab-in = Новая вкладка выбранного типа…
+settings-keybinding-action-choose-open-app = Открыть в другом приложении…
 settings-keybinding-action-custom-commands = Пользовательские команды
 settings-keybinding-action-notifications-show-queue = Перевести фокус на Очередь или Верстак
-settings-keybinding-action-notifications-jump-latest = Очередь / Верстак: перейти к последнему
-settings-keybinding-action-notifications-add-chat = Очередь: добавить текущий чат как непрочитанный
-settings-keybinding-action-notifications-toggle-unread = Очередь: переключить «непрочитано» у выбранного
+settings-keybinding-action-notifications-jump-latest = Очередь или Верстак: к первому непрочитанному или готовому
+settings-keybinding-action-notifications-add-chat = Очередь или Верстак: добавить текущий элемент
+settings-keybinding-action-notifications-toggle-unread = Очередь: отметить выбранное прочитанным или непрочитанным
 settings-keybinding-action-notifications-toggle-preview = Очередь: показать или скрыть предпросмотр
 settings-keybinding-action-notifications-toggle-grouping = Очередь: группировать по функциям или чатам
 settings-keybinding-action-notifications-close-chat = Очередь: закрыть вкладку выбранного чата
 settings-keybinding-action-notifications-toggle-all = Очередь: развернуть или свернуть все карточки
-settings-keybinding-action-notifications-mark-oldest = Очередь / Верстак: отложить или скрыть и перейти дальше
-settings-keybinding-action-notifications-select-older = Очередь / Верстак: к более старому / следующему
-settings-keybinding-action-notifications-select-newer = Очередь / Верстак: к более новому / предыдущему
+settings-keybinding-action-notifications-mark-oldest = Очередь или Верстак: отложить или скрыть и перейти к следующему
+settings-keybinding-action-notifications-select-older = Очередь или Верстак: к следующему элементу
+settings-keybinding-action-notifications-select-newer = Очередь или Верстак: к предыдущему элементу
 settings-keybinding-action-notifications-go-to-source = Очередь: открыть выбранный чат
 settings-keybinding-action-notifications-dismiss = Очередь: скрыть выбранное
 settings-keybinding-action-notifications-remind = Очередь: напомнить
-settings-keybinding-action-notifications-remove-current-chat = Очередь: удалить текущий чат
+settings-keybinding-action-notifications-remove-current-chat = Очередь или Верстак: убрать текущий элемент
 settings-keybinding-action-toggle-workbench = Показать или скрыть Верстак
 settings-keybinding-action-focus-workbench = Верстак: перевести фокус
 settings-keybinding-action-focus-workbench-next = Верстак: фокус на следующий активный элемент
-settings-keybinding-action-submit-and-focus-workbench = Верстак: отправить и перейти / остаться
+settings-keybinding-action-submit-and-focus-workbench = Верстак: отправить и перейти дальше или остаться
 settings-keybinding-action-workbench-next = Верстак: следующий элемент
 settings-keybinding-action-workbench-prev = Верстак: предыдущий элемент
 settings-keybinding-action-workbench-prev-section = Верстак: предыдущий раздел
 settings-keybinding-action-workbench-next-section = Верстак: следующий раздел
-settings-keybinding-action-workbench-open = Верстак: открыть выбранный элемент
-settings-keybinding-action-workbench-escape = Верстак: закрыть оверлей или выйти из фокуса
+settings-keybinding-action-workbench-open = Верстак: открыть элемент в фокусе
+settings-keybinding-action-workbench-escape = Верстак: закрыть наложение или выйти
 settings-keybinding-action-workbench-dismiss = Верстак: скрыть или вернуть
 settings-keybinding-action-workbench-dismiss-below = Верстак: скрыть всё ниже
 settings-keybinding-action-workbench-toggle-expand = Верстак: развернуть или свернуть карточку
 settings-keybinding-action-workbench-toggle-peek = Верстак: включить или выключить живой предпросмотр
 settings-keybinding-action-workbench-toggle-preview = Верстак: показать или скрыть карточку предпросмотра
-settings-keybinding-action-workbench-toggle-view-mode = Верстак: переключить вид «Рабочие деревья» / «Чаты»
+settings-keybinding-action-workbench-toggle-view-mode = Верстак: переключить вид рабочих деревьев и чатов
 settings-keybinding-action-workbench-toggle-grouping = Верстак: включить или выключить группировку по проектам
-settings-keybinding-action-workbench-open-filter = Верстак: открыть фильтр области
+settings-keybinding-action-workbench-open-filter = Верстак: фильтр по области
 settings-keybinding-action-workbench-toggle-pin = Верстак: закрепить или открепить элемент
 settings-keybinding-action-workbench-remind = Верстак: напомнить
 settings-keybinding-action-workbench-undo-dismiss = Верстак: отменить скрытие
-settings-keybinding-action-open-default-app = Открыть в приложении по умолчанию
-settings-keybinding-action-settings = Места действия
+settings-keybinding-action-open-default-app = Открыть в последнем приложении
+settings-keybinding-action-settings = Открыть Настройки
 settings-keybinding-action-open-issue-settings = Источники проблем (GitHub, Linear)…
-settings-keybinding-action-run = Бег в экшн
-settings-keybinding-action-run-new-tab = Запустить действие в новой вкладке
-settings-keybinding-action-increase-app-zoom = Увеличить масштаб приложения
-settings-keybinding-action-decrease-app-zoom = Уменьшение масштаба приложения
-settings-keybinding-action-reset-app-zoom = Сброс приложения Zoom
-settings-keybinding-action-increase-chat-text = Увеличьте размер текста в чате
-settings-keybinding-action-decrease-chat-text = Уменьшите размер текста в чате
-settings-keybinding-action-reset-chat-text = Сбросить размер чата
-settings-keybinding-action-increase-editor-text = Увеличение размера текста редактора
-settings-keybinding-action-decrease-editor-text = Уменьшение размера текста редактора
-settings-keybinding-action-reset-editor-text = Размер текста редактора сброса
-settings-keybinding-action-increase-terminal-tab-text = Увеличение размера текста вкладки терминала
-settings-keybinding-action-decrease-terminal-tab-text = Уменьшите размер текста вкладки терминала
+settings-keybinding-action-run = Выполнить текущее действие Git
+settings-keybinding-action-run-new-tab = Выполнить текущее действие Git в новой вкладке
+settings-keybinding-action-increase-app-zoom = Увеличить масштаб
+settings-keybinding-action-decrease-app-zoom = Уменьшить масштаб
+settings-keybinding-action-reset-app-zoom = Сбросить масштаб
+settings-keybinding-action-increase-chat-text = Увеличить текст чата
+settings-keybinding-action-decrease-chat-text = Уменьшить текст чата
+settings-keybinding-action-reset-chat-text = Сбросить размер текста чата
+settings-keybinding-action-increase-editor-text = Увеличить текст редактора
+settings-keybinding-action-decrease-editor-text = Уменьшить текст редактора
+settings-keybinding-action-reset-editor-text = Сбросить размер текста редактора
+settings-keybinding-action-increase-terminal-tab-text = Увеличить текст вкладки терминала
+settings-keybinding-action-decrease-terminal-tab-text = Уменьшить текст вкладки терминала
 settings-keybinding-action-reset-terminal-tab-text = Сбросить размер текста вкладки терминала
-settings-keybinding-action-increase-sidebar-terminal-text = Увеличение размера текста в правой боковой панели терминала
-settings-keybinding-action-decrease-sidebar-terminal-text = Уменьшение размера текста в правой боковой панели терминала
-settings-keybinding-action-reset-sidebar-terminal-text = Сброс размера текста в правой боковой панели терминала
-settings-keybinding-action-toggle-terminal = Переключательный терминал
+settings-keybinding-action-increase-sidebar-terminal-text = Увеличить текст терминала правой панели
+settings-keybinding-action-decrease-sidebar-terminal-text = Уменьшить текст терминала правой панели
+settings-keybinding-action-reset-sidebar-terminal-text = Сбросить размер текста терминала правой панели
+settings-keybinding-action-toggle-terminal = Показать или скрыть терминал правой панели
 action-forward = Вперёд
 custom-actions-show-more = + { $count } больше
 custom-actions-untitled = Без названия
@@ -2822,10 +3462,10 @@ workspace-remote-forge-cli-missing-hint = Совет: установите { $cl
 workspace-review-request-url-copied = Скопировано { $kind } URL
 workspace-review-request-none-yet = У этой ветки пока нет { $kind }
 
-common-no-matches = Совпадений не было
+common-no-matches = Нет совпадений
 
-remote-cli-install-succeeded = Установил { $app_name } CLI { $package } (api={ $api }, watch={ $watch }, крючки={ $hooks }) на пульт.
-remote-cli-install-failed = CLI установка не удалась: { $error }
+remote-cli-install-succeeded = Установлена версия { $package }.
+remote-cli-install-failed = Не удалось установить: { $error }
 chat-composer-placeholder-active = Напиши сообщение...
 chat-composer-placeholder-focus-fallback = Фокусируйся в чате для печати
 chat-composer-placeholder-focus-shortcut = { $shortcut } сосредоточиться в чате
@@ -2938,7 +3578,7 @@ file-menu-open-folder = Откройте папку...
 file-menu-open-file = Откройте файл...
 file-menu-copy-path-count = Путь копирования ({ $count })
 file-menu-move-items-to-trash = Перейти в мусор ({ $count })
-git-action-in-new-tab = { $action } в новой вкладке
+git-action-in-new-tab = { $action } (в новой вкладке)
 git-run-action-in-new-tab = Запустить действие в новой вкладке
 git-run-action = Бег в экшн
 right-panel-new-terminal = Новый терминал
@@ -3174,7 +3814,7 @@ time-weeks-compact = { $count } нед.
 time-months-compact = { $count } мес.
 time-years-compact = { $count } г.
 git-action-checks = Проверки
-git-action-commit-and-push = Обязательство и продвижение
+git-action-commit-and-push = Коммит и push
 git-action-commit = Коммит
 git-force-with-lease = Принудительный push (with lease)
 git-force-confirm = Заменить origin/{ $branch } вашей локальной веткой? Push не выполнится, если удалённая ветка сдвинулась с { $lease }.
@@ -3185,39 +3825,39 @@ git-rebase = Rebase
 git-rebase-onto = Rebase на…
 git-rebase-confirm = Применить коммиты { $branch } поверх { $target }? Локальная история будет переписана.
 git-operation-complete = { $action }: готово
-git-action-push = Толкай
-git-action-pull-and-push = Получить и отправить
-git-action-pull = Тяни
-git-action-resolve = Resolve
-git-action-fix = Исправление
-git-action-investigate = Расследуйте
-git-action-update = Обновление
-git-action-ready = Готовы
-git-action-merge = Слияние
-git-action-create = Создайте
-git-action-create-review-request = Создайте { $kind }
+git-action-push = Push
+git-action-pull-and-push = Pull и push
+git-action-pull = Pull
+git-action-resolve = Разрешить
+git-action-fix = Исправить
+git-action-investigate = Разобраться
+git-action-update = Обновить
+git-action-ready = Готово
+git-action-merge = Слить
+git-action-create = Создать
+git-action-create-review-request = Создать { $kind }
 git-action-create-draft-review-request = Создать черновик { $kind }
-git-action-create-review-request-manually = Создайте { $kind } вручную
-git-action-fix-ci = Исправьте CI
-git-action-investigate-merge-blocker = Investigate merge blocker
-git-action-fix-comments = Исправьте комментарии
-git-action-fix-changes = Исправление изменений
-git-action-failing-context = ({ $count } не работает)
+git-action-create-review-request-manually = Создать { $kind } вручную
+git-action-fix-ci = Исправить CI
+git-action-investigate-merge-blocker = Разобраться, что мешает слиянию
+git-action-fix-comments = Исправить по комментариям
+git-action-fix-changes = Внести правки
+git-action-failing-context = (не пройдено: { $count })
 git-action-checking = Проверка
 git-review-status-unavailable = Статус { $kind } недоступен
 git-review-next-retry = Следующая попытка в { $time }
 git-action-no-changes = Нет изменений
-git-action-prepared = Готово
+git-action-prepared = Подготовлено
 git-action-creating = Создание
-git-action-committing-and-pushing = Обязательство и давление
-git-action-committing = Обязательство
-git-action-pushing = Толкание
-git-action-pulling-and-pushing = Получение и отправка
-git-action-resolving = Разрешение
+git-action-committing-and-pushing = Коммит и push
+git-action-committing = Создание коммита
+git-action-pushing = Выполнение push
+git-action-pulling-and-pushing = Pull и push
+git-action-resolving = Разрешение конфликтов
 git-action-fixing = Исправление
-git-action-investigating = Расследование
+git-action-investigating = Поиск причины
 git-action-updating = Обновление
-git-action-marking-ready = Маркировка готова
+git-action-marking-ready = Отметка о готовности
 git-action-merging = Слияние
 git-action-deleting = Удаление
 git-action-preparing-review-request = Подготовка { $kind }
@@ -3298,7 +3938,7 @@ palette-no-editors-detected = Редакторов не обнаружено
 palette-no-matches = Совпадений не было
 palette-footer-execute = Выполнить
 palette-footer-open = Открыть
-palette-footer-open-in = Откройте
+palette-footer-open-in = Открыть в
 palette-footer-ignored = Игнорируется
 palette-footer-switch = Переключатель
 palette-footer-kill = Убить
@@ -3306,7 +3946,7 @@ palette-footer-filter = Фильтр
 palette-footer-close = Закрыть
 palette-footer-back = Назад
 palette-action-restore = Восстановление
-sidebar-rename-worktree-label = Переименуйте лейбл worktree...
+sidebar-rename-worktree-label = Переименовать метку рабочего дерева…
 group-branch-rename-title = Переименовать ветку
 secret-http-confirm-title = Этот токен выдан публичным сервисом { $issuer }?
 secret-http-confirm-hosts = Токен заканчивается на { $ending }. Разрешите агентам, которые его используют, отправлять его на { $hosts }, пока срок его действия не истечёт. Нажмите «Отмена», если токен принадлежит другой установке.
@@ -3334,7 +3974,33 @@ file-menu-open-in-terminal = Открыто в терминале
 shared-context-edit-projects = Редактировать проекты...
 history-load-backfill = Импортировать историю провайдера
 history-current-worktree = Текущее рабочее дерево
+settings-history-import-label = Импорт прошлых чатов
+settings-history-import-button = Импортировать…
+settings-history-import-description = Находит чаты { $agent }, которые вы начали вне super.engineering.
+settings-history-import-known = { $agent } может снова открывать свои чаты, но не может показать их список для импорта.
+settings-history-import-unavailable = { $agent } это не поддерживает.
+settings-history-import-no-target = Сначала откройте рабочее дерево, затем импортируйте.
+settings-history-import-title = Импорт прошлых чатов { $agent }
+settings-history-import-body = Выберите рабочее дерево, в котором вы запускали { $agent }. Чаты появятся в его «Истории».
 settings-history-import-confirm = Импортировать
+settings-history-import-running = Импорт в { $target }…
+settings-history-import-result =
+    { $count ->
+        [0] Для { $target } ничего нового.
+        [one] В { $target } импортирован { $count } чат.
+        [few] В { $target } импортировано { $count } чата.
+        [many] В { $target } импортировано { $count } чатов.
+       *[other] В { $target } импортировано { $count } чата.
+    }
+settings-history-import-result-partial =
+    { $count ->
+        [0] Для { $target } ничего нового. Некоторые чаты не удалось прочитать.
+        [one] В { $target } импортирован { $count } чат. Некоторые не удалось прочитать.
+        [few] В { $target } импортировано { $count } чата. Некоторые не удалось прочитать.
+        [many] В { $target } импортировано { $count } чатов. Некоторые не удалось прочитать.
+       *[other] В { $target } импортировано { $count } чата. Некоторые не удалось прочитать.
+    }
+settings-history-import-failed = Не удалось импортировать в { $target }. Проверьте, что рабочее дерево существует и { $agent } запускается, затем повторите.
 workspace-separate-tab-from-split = Отдельная вкладка от Split
 workspace-rename-tab = Переименование вкладки
 workspace-copy-full-transcript = Скопировать полную расшифровку
@@ -3346,19 +4012,22 @@ workspace-label-move-to-tabs = Переместить на панель вкла
 workspace-label-automatic = Показывать автоматически
 workspace-label-hide = Скрыть метку
 workspace-reset-layout-default = Сброс по умолчанию
-palette-command-new-worktree = Новое рабочее древо
+palette-command-new-worktree = Новое рабочее дерево
 palette-command-add-project = Добавить проект
 palette-command-new-worktree-from = Новое рабочее дерево из...
-palette-command-toggle-left-sidebar = Переключите левую боковую панель
-palette-command-toggle-right-panel = Переключение правой панели
-palette-command-rename-feature-label = Переименование ярлыка функции
-palette-command-rename-branch = Переименование ветки
-palette-command-rename-tab = Вкладка переименования
-palette-command-toggle-plan-mode = Режим переключения плана
-palette-command-toggle-model-picker = Переключатель моделей
+palette-command-toggle-left-sidebar = Показать или скрыть левую боковую панель
+palette-command-toggle-right-panel = Показать или скрыть правую панель
+palette-command-rename-feature-label = Переименовать метку рабочего дерева
+palette-command-rename-branch = Переименовать ветку
+palette-command-rename-tab = Переименовать вкладку
+palette-command-toggle-plan-mode = Включить или выключить режим планирования
+palette-command-toggle-model-picker = Показать или скрыть выбор модели
 palette-command-switch-branch = Ветка коммутатора
 palette-command-view-review-request = Просмотр запроса на рецензию
 palette-command-create-review-request = Создать запрос на отзыв
+palette-command-create-mr = Создать MR
+palette-command-view-mr = Посмотреть MR
+palette-command-copy-mr-url = Копировать URL MR
 palette-command-mark-ready-for-review = Марк готов к обзору
 palette-command-merge-review-request = Запрос на рассмотрение слияния (сквош)
 palette-command-address-review-comments = Комментарии к обзору адреса
@@ -3366,16 +4035,16 @@ palette-command-copy-review-request-url = Запрос на повторение
 palette-command-copy-worktree-path = Скопировать путь рабочего дерева
 palette-command-new-shell-tab = Новая вкладка оболочки
 palette-command-new-chat-tab = Новая вкладка чата
-palette-command-split-pane-right = Разделение панели справа
-palette-command-split-pane-down = Раздел панели вниз
-palette-command-split-view-right = Разделённый вид справа
-palette-command-split-view-down = Разделённый вид вниз
-palette-command-close-split-view = Закрытый разделённый вид
+palette-command-split-pane-right = Разделить панель вправо
+palette-command-split-pane-down = Разделить панель вниз
+palette-command-split-view-right = Разделить вид вправо
+palette-command-split-view-down = Разделить вид вниз
+palette-command-close-split-view = Закрыть разделённый вид
 palette-command-open-external-app = Открыть во внешнем приложении
 palette-command-open-default-app = Открыть в приложении по умолчанию
 palette-command-new-tab-in = Новая вкладка
-palette-command-go-back = Возвращайся
-palette-command-go-forward = Иди вперёд
+palette-command-go-back = Назад
+palette-command-go-forward = Вперёд
 palette-command-activate-light-theme = Активировать световую тему
 palette-command-activate-dark-theme = Активировать темную тему
 palette-command-activate-system-theme = Активировать тему системы
@@ -3389,18 +4058,70 @@ workspace-unpin-tab = Разблокировать вкладку
 workspace-copy-concise-transcript = Скопировать краткую расшифровку
 workspace-current-tab-split-disabled = Разделите эту вкладку перед тем, как переместить её в другую.
 
-settings-remote-testing-connection = Тестирование...
-settings-remote-test-connection = Тестовое соединение
+settings-remote-test-connection = Проверить
 
-settings-keybindings-add = Добавить
-settings-keybindings-clear-search = Чёткий записанный короткий путь
-settings-repository-script-variable-root-path = Абсолютный путь к основному корню репозитория.
-settings-repository-script-variable-workspace-name = Текущее имя рабочего пространства (имя директории worktree).
-settings-repository-script-variable-workspace-path = Абсолютный путь к текущей директории рабочего пространства.
-settings-remote-target-label = SSH цель
-settings-remote-target-description = Одиночный SSH токен, например, user@host.
+settings-keybindings-add = Добавить клавиши
+settings-keybindings-clear-search = Очистить клавиши
+settings-keybindings-anywhere = Работает везде.
+settings-keybindings-topic-app = Приложение и окно
+settings-keybindings-topic-tabs = Вкладки и разделение
+settings-keybindings-topic-worktrees = Рабочие деревья, проекты и пространства
+settings-keybindings-topic-chats = Чаты и комментарии
+settings-keybindings-topic-run-and-git = Запуск, Git и приложения
+settings-keybindings-topic-queue-and-workbench = Очередь и Верстак
+settings-keybindings-topic-zoom = Масштаб и размер текста
+settings-keybindings-topic-other = Другое
+settings-keybindings-series-navigation-slot = Рабочее дерево или вкладка 1–9
+settings-keybindings-series-workspace = Рабочее пространство 1–10
+settings-keybindings-series-to = до
+settings-keybindings-or = или
+settings-keybindings-filter-all = Все
+settings-keybindings-filter-changed = Изменённые
+settings-keybindings-filter-off = Выключенные
+settings-keybindings-filter-unset = Без клавиш
+settings-keybindings-none-changed = Вы не меняли сочетания клавиш
+settings-keybindings-none-off = Выключенных сочетаний нет
+settings-keybindings-none-unset = У каждой команды есть клавиши
+settings-keybindings-no-keys = Без клавиш
+settings-keybindings-press-keys = Нажмите новые клавиши
+settings-keybindings-change = Изменить { $keys }
+settings-keybindings-turn-off = Выключить
+settings-keybindings-turn-on = Включить
+settings-keybindings-terminal-info = Если выключено, { $keys } получает терминал. Это касается всех команд с этим сочетанием.
+settings-keybindings-reset-terminal = Сбросить выбор для терминала
+settings-keybindings-reset-blocked = Пока нельзя сбросить
+settings-keybindings-reset-blocked-info = { $keys } использует команда «{ $command }».
+settings-keybindings-keeps = Сохранит { $keys }
+settings-keybindings-loses-all = Останется без клавиш
+settings-keybindings-save-failed = Не удалось сохранить изменение, поэтому действуют прежние сочетания.
+settings-keybindings-reset-failed = Не удалось сбросить сочетания, поэтому они не изменились.
+settings-keybindings-reset-all-title = Сбросить все сочетания клавиш?
+settings-keybindings-reset-all-count =
+    { $count ->
+        [one] { $count } сочетание вернётся к исходным клавишам, включая те, что вы выключили или убрали из терминалов.
+        [few] { $count } сочетания вернутся к исходным клавишам, включая те, что вы выключили или убрали из терминалов.
+        [many] { $count } сочетаний вернутся к исходным клавишам, включая те, что вы выключили или убрали из терминалов.
+       *[other] { $count } сочетания вернутся к исходным клавишам, включая те, что вы выключили или убрали из терминалов.
+    }
+settings-keybindings-reset-all-file = Файл keymap.json будет удалён вместе со всем, что вы добавили в него вручную. Настройки цифровых клавиш останутся. Это нельзя отменить.
+settings-keybindings-reset-all-confirm = Сбросить все
+settings-keybindings-digits-label-macos = ⌘1–⌘9 переключают
+settings-keybindings-digits-label-other = Ctrl+1–Ctrl+9 переключают
+settings-keybindings-digits-description-macos = Когда открыт Верстак, вариант «Рабочие деревья» выбирает его элементы. ⌃1–⌃0 переключают рабочие пространства.
+settings-keybindings-digits-description-other = Когда открыт Верстак, вариант «Рабочие деревья» выбирает его элементы. Ctrl+Shift+1–0 переключают рабочие пространства.
+settings-keybindings-digits-worktrees = Рабочие деревья
+settings-keybindings-digits-tabs = Вкладки
+settings-keybindings-digit-hints-label-macos = Показывать цифры при удержании ⌘
+settings-keybindings-digit-hints-label-other = Показывать цифры при удержании Ctrl
+settings-repository-script-variable-root-path = Папка основного рабочего дерева.
+settings-repository-script-variable-workspace-name = Имя этого рабочего дерева.
+settings-repository-script-variable-workspace-path = Папка этого рабочего дерева.
+settings-remote-target-label = Адрес SSH
+settings-remote-target-description = Хост из вашей конфигурации SSH или user@host.
+chat-ssh-queued-attachment-unavailable = После смены адреса SSH вложение в очереди недоступно. Отредактируйте сообщение, чтобы убрать его или прикрепить заново.
+chat-ssh-turn-stopped = Ход остановлен, потому что адрес SSH изменился.
+chat-ssh-probe-required = Откройте это рабочее пространство SSH в Настройках и нажмите «Проверить». Когда подключение установится, можно будет отправлять.
 settings-remote-preconnect-label = Команды перед подключением
-settings-remote-preconnect-description = Выполняются локально на этом Mac перед подключением. Команды выполняются по очереди, и подключение ждёт их завершения.
 remote-preconnect-running-title = Выполняются команды перед подключением
 remote-preconnect-running-description = Подключение продолжится, когда эти локальные команды завершатся.
 remote-preconnect-failed-title = Команды перед подключением не выполнены
@@ -3412,25 +4133,19 @@ remote-preconnect-retry = Повторить
 remote-preconnect-skip = Пропустить и подключиться
 remote-preconnect-edit = Изменить команды
 remote-restore-invalid-target = Удалённая цель этого рабочего пространства недопустима. Проверьте её в настройках рабочего пространства.
-settings-remote-connection-test-label = Тест соединения
-settings-remote-invalid-target-description = Недействительная цель: { $error }
-settings-remote-test-not-run = Тест соединения пока не запускался.
-settings-remote-test-succeeded = Тест соединения прошёл успешно.
-settings-remote-test-failed = Тест соединения провалился.
-settings-remote-status-invalid = Недействительно
-settings-remote-status-unknown = Неизвестно
-settings-remote-status-testing = Тестирование
-settings-remote-status-failed = Неудача
-settings-remote-probe-os = ОС
-settings-remote-probe-architecture = Архитектура
-settings-remote-probe-home = Дом
+settings-remote-connection-test-label = Подключение SSH
+settings-remote-test-not-run = Проверьте его, чтобы узнать, что есть на хосте.
+settings-remote-status-unknown = Не проверено
+settings-remote-status-testing = Проверка…
+settings-remote-status-failed = Не удалось подключиться
+settings-remote-probe-os = Система
+settings-remote-probe-architecture = Процессор
+settings-remote-probe-home = Домашняя папка
 settings-remote-probe-shell = Shell
-settings-remote-probe-temp = Температура
+settings-remote-probe-temp = Временная папка
 settings-remote-probe-git = Git
-settings-remote-removing-ssh-key = Удаляю...
-settings-remote-remove-ssh-key = Удалите SSH ключ
-settings-remote-invalid-target-config-preview = Введите валидную цель SSH для предварительного просмотра её конфигурации.
-settings-remote-ssh-config-caption = «Install SSH key» пишет такую конфигурацию для хоста:
+settings-remote-remove-ssh-key = Удалить ключ…
+settings-remote-ssh-config-caption = При настройке ключа запись сохраняется в ~/.ssh/super.engineering_config, а в ~/.ssh/config добавляется одна строка Include для неё.
 settings-storage-status-compacting = Сжимающая базу данных...
 settings-storage-status-trimming-snapshots = Обрезание восстановления снимков...
 settings-storage-status-optimizing = Оптимизация данных инструментов и истории…
@@ -3440,19 +4155,309 @@ settings-storage-status-compacted-refreshing = Уплотнение законч
 settings-storage-status-trimmed-snapshots = Вырезали восстановительные снимки из { $count } разговора(ов), освобождая примерно { $size } до уплотнения.
 settings-storage-status-optimized = Оптимизация завершена: сжато ресурсов: { $assets }, удалено потерянных: { $orphans }, удалено устаревших команд: { $commands }; до уплотнения освобождено около { $size }. Нажмите «Компакт», чтобы освободить место на диске.
 settings-storage-status-pruned-empty = Обрезанные { $count } пустые разговоры.
+settings-storage-status-tidying = Наведение порядка…
+settings-storage-status-tidied-freed = Освобождено { $size }. Сообщения и файлы не потеряны.
+settings-storage-status-tidied-clean = Всё и так в порядке.
+settings-storage-status-clearing = Очистка чатов…
+settings-storage-status-reclaiming = Освобождение места…
+settings-storage-status-background-hint = Настройки можно закрыть, процесс продолжится.
+settings-storage-status-cleared-freed =
+    { $count ->
+        [one] Очищен { $shown } чат, освобождено { $size }.
+        [few] Очищено { $shown } чата, освобождено { $size }.
+        [many] Очищено { $shown } чатов, освобождено { $size }.
+       *[other] Очищено { $shown } чата, освобождено { $size }.
+    }
+settings-storage-status-cleared =
+    { $count ->
+        [one] Очищен { $shown } чат.
+        [few] Очищено { $shown } чата.
+        [many] Очищено { $shown } чатов.
+       *[other] Очищено { $shown } чата.
+    }
+settings-storage-keep-history-label = Хранить чаты
+settings-storage-keep-history-description = Считая с последнего использования. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-keep-history-active = Считая с последнего использования. Проверяется при запуске приложения и раз в день. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-age-forever = Бессрочно
+settings-storage-age-1y = 1 год
+settings-storage-age-6m = 6 месяцев
+settings-storage-age-days =
+    { $count ->
+        [one] { $count } день
+        [few] { $count } дня
+        [many] { $count } дней
+       *[other] { $count } дня
+    }
 settings-storage-deleted-worktrees-policy-label = При удалении рабочего дерева
+settings-storage-deleted-worktrees-policy-description = Что происходит с его чатами.
+settings-storage-deleted-policy-active = Действует более ранний срок. Отсчёт с момента, когда приложение впервые заметит, что рабочего дерева нет. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-deleted-policy-general = Как в «Хранить чаты»
+settings-storage-deleted-policy-days =
+    { $count ->
+        [one] Очищать через { $count } день
+        [few] Очищать через { $count } дня
+        [many] Очищать через { $count } дней
+       *[other] Очищать через { $count } дня
+    }
+settings-storage-clear-chats-label = Очистить чаты
+settings-storage-older-detail =
+    { $count ->
+        [one] { $shown } чат во всех проектах, около { $size }.
+        [few] { $shown } чата во всех проектах, около { $size }.
+        [many] { $shown } чатов во всех проектах, около { $size }.
+       *[other] { $shown } чата во всех проектах, около { $size }.
+    }
+settings-storage-older-none = Нет чатов для очистки.
+settings-storage-clear-usage-label = Очистить историю использования и расходов
+settings-storage-clear-usage-older = Около { $size }, записано более чем { $age } назад. Чаты останутся.
+settings-storage-clear-usage-before = Около { $size }, записано до { $date }. Чаты останутся.
+settings-storage-clear-usage-all = Около { $size }, вся история. Чаты останутся.
+settings-storage-clear-usage-none = За это время очищать нечего.
+settings-search-entry-storage-free-up-space-clear-usage-and-cost-history-label = Очистить историю использования и расходов
+settings-search-entry-storage-free-up-space-clear-usage-and-cost-history-description = Удаляет старые данные об использовании и расходах. Чаты останутся.
+settings-storage-usage-title-all = Очистить историю использования и расходов?
+settings-storage-usage-title-before = Очистить историю использования и расходов до { $date }?
+settings-storage-usage-title-older = Очистить историю использования и расходов, записанную более чем { $age } назад?
+settings-storage-body-usage-only = Около { $size }, включая данные чатов, которые вы оставляете. Чаты не удаляются. Это нельзя отменить.
+settings-storage-total-note = Чаты и данные приложения. Рабочие деревья не учитываются.
+settings-changed-dot = Отличается от значения по умолчанию
+settings-storage-date-invalid = Введите дату в формате ГГГГ-ММ-ДД.
+settings-storage-older-30 = Не использовались 30 дней
+settings-storage-older-90 = Не использовались 90 дней
+settings-storage-older-180 = Не использовались 6 месяцев
+settings-storage-older-365 = Не использовались 1 год
+settings-storage-older-date = Не использовались с даты…
+settings-storage-older-all = Все чаты
+settings-storage-count-failed = Не удалось подсчитать чаты.
+settings-storage-count-error = Не удалось подсчитать чаты. { $error }
 settings-storage-clear-action = Очистить…
 settings-storage-clear-menu-action = Очистить
+settings-storage-filter-placeholder = Поиск проектов и рабочих деревьев
 settings-storage-filter-all = Все рабочие деревья
+settings-storage-filter-deleted = Удалённые или отсутствующие
+settings-storage-projects-none = Сохранённых чатов пока нет.
+settings-storage-projects-nomatch = Подходящих проектов и рабочих деревьев нет.
+settings-storage-projects-loading = Подсчёт чатов…
+settings-storage-chats =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    }
+settings-storage-chats-sized =
+    { $count ->
+        [one] { $shown } чат, около { $size }
+        [few] { $shown } чата, около { $size }
+        [many] { $shown } чатов, около { $size }
+       *[other] { $shown } чата, около { $size }
+    }
+settings-storage-project-meta =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    } в { $worktrees ->
+        [one] { $worktrees } рабочем дереве
+        [few] { $worktrees } рабочих деревьях
+        [many] { $worktrees } рабочих деревьях
+       *[other] { $worktrees } рабочих деревьях
+    }
+settings-storage-project-meta-deleted = Удалённых: { $count }, { $size }
+settings-storage-project-meta-deleted-unsized = Удалённых: { $count }
+settings-storage-active-today = Последнее использование: сегодня
+settings-storage-active-yesterday = Последнее использование: вчера
+settings-storage-active-days =
+    { $count ->
+        [one] Последнее использование: { $count } день назад
+        [few] Последнее использование: { $count } дня назад
+        [many] Последнее использование: { $count } дней назад
+       *[other] Последнее использование: { $count } дня назад
+    }
+settings-storage-active-months =
+    { $count ->
+        [one] Последнее использование: { $count } месяц назад
+        [few] Последнее использование: { $count } месяца назад
+        [many] Последнее использование: { $count } месяцев назад
+       *[other] Последнее использование: { $count } месяца назад
+    }
+settings-storage-active-years =
+    { $count ->
+        [one] Последнее использование: { $count } год назад
+        [few] Последнее использование: { $count } года назад
+        [many] Последнее использование: { $count } лет назад
+       *[other] Последнее использование: { $count } года назад
+    }
+settings-storage-tag-main = Основное рабочее дерево
+settings-storage-tag-deleted = Удалено
+settings-storage-tag-missing = Отсутствует
+settings-storage-tag-open = Открыто: { $count }
+settings-storage-other-folders-detail =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    }, { $folders ->
+        [one] { $folders } папка вне ваших проектов
+        [few] { $folders } папки вне ваших проектов
+        [many] { $folders } папок вне ваших проектов
+       *[other] { $folders } папки вне ваших проектов
+    }
+settings-storage-missing-folders-detail =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    }, { $folders ->
+        [one] { $folders } папки больше нет на диске
+        [few] { $folders } папок больше нет на диске
+        [many] { $folders } папок больше нет на диске
+       *[other] { $folders } папки больше нет на диске
+    }
+settings-storage-unscoped = Чаты без рабочего дерева
+settings-storage-menu-deleted = Очистить чаты удалённых рабочих деревьев…
+settings-storage-menu-90 = Очистить чаты, которые не использовались 90 дней…
+settings-storage-menu-90-detail = Только в этом проекте
+settings-storage-menu-all = Очистить все чаты…
 settings-storage-clearing-action = Очистка…
+settings-storage-reclaiming-action = Освобождение места…
+settings-storage-deleted-worktrees-label = Очистить чаты удалённых рабочих деревьев
+settings-storage-deleted-worktrees-detail =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    } из { $worktrees ->
+        [one] { $worktrees } удалённого рабочего дерева
+        [few] { $worktrees } удалённых рабочих деревьев
+        [many] { $worktrees } удалённых рабочих деревьев
+       *[other] { $worktrees } удалённых рабочих деревьев
+    }, около { $size }.
+settings-storage-deleted-worktrees-unsized =
+    { $count ->
+        [one] { $shown } чат
+        [few] { $shown } чата
+        [many] { $shown } чатов
+       *[other] { $shown } чата
+    } из { $worktrees ->
+        [one] { $worktrees } удалённого рабочего дерева
+        [few] { $worktrees } удалённых рабочих деревьев
+        [many] { $worktrees } удалённых рабочих деревьев
+       *[other] { $worktrees } удалённых рабочих деревьев
+    }.
+settings-storage-deleted-worktrees-none = Чатов удалённых рабочих деревьев нет.
 settings-storage-tidy-label = Навести порядок в хранилище
+settings-storage-tidy-description = Сжимает вложения и убирает остатки. Сообщения и файлы не теряются.
+settings-storage-tidy-amount = Освобождает около { $size } неиспользуемого места и сжимает вложения. Сообщения и файлы не теряются.
+settings-storage-tidy-action = Навести порядок
+settings-storage-title-older = Очистить чаты, которые не использовались { $age }?
+settings-storage-title-before = Очистить чаты, которые не использовались с { $date }?
+settings-storage-title-all = Очистить все чаты?
+settings-storage-title-deleted = Очистить чаты удалённых рабочих деревьев?
+settings-storage-title-retention = Хранить чаты { $age }?
+settings-storage-title-project-deleted = Очистить чаты удалённых рабочих деревьев в { $project }?
+settings-storage-title-project-older = Очистить чаты в { $project }, которые не использовались { $age }?
+settings-storage-title-project-all = Очистить все чаты в { $project }?
+settings-storage-title-worktree = Очистить все чаты в { $worktree }?
+settings-storage-title-unscoped = Очистить все чаты без рабочего дерева?
+settings-storage-title-deleted-policy =
+    { $count ->
+        [one] Очищать чаты через { $count } день после удаления рабочего дерева?
+        [few] Очищать чаты через { $count } дня после удаления рабочего дерева?
+        [many] Очищать чаты через { $count } дней после удаления рабочего дерева?
+       *[other] Очищать чаты через { $count } дня после удаления рабочего дерева?
+    }
+settings-storage-where-all = Во всех проектах и папках.
+settings-storage-where-deleted =
+    { $count ->
+        [one] Из { $count } удалённого рабочего дерева.
+        [few] Из { $count } удалённых рабочих деревьев.
+        [many] Из { $count } удалённых рабочих деревьев.
+       *[other] Из { $count } удалённых рабочих деревьев.
+    }
+settings-storage-where-project =
+    { $count ->
+        [one] Из { $count } рабочего дерева в { $project }.
+        [few] Из { $count } рабочих деревьев в { $project }.
+        [many] Из { $count } рабочих деревьев в { $project }.
+       *[other] Из { $count } рабочих деревьев в { $project }.
+    }
+settings-storage-where-worktree = Только из этого рабочего дерева, само оно останется.
+settings-storage-where-gone = Только из этой папки, которой больше нет на диске.
+settings-storage-where-unscoped = Только чаты, не связанные с рабочим деревом или папкой.
+settings-storage-body = Это нельзя отменить.
+settings-storage-body-retention = Это нельзя отменить. Дальше чаты будут очищаться, если не использовались { $age }.
+settings-storage-body-retention-none = Сейчас нет чатов старше этого срока. Дальше чаты будут удаляться навсегда, если не использовались { $age }. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-body-none = Здесь нет чатов для очистки. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-body-loading = Подсчёт того, что будет очищено…
+settings-storage-body-error = Не удалось подсчитать, что будет очищено, поэтому ничего не очищено. { $error }
+settings-storage-body-deleted-policy = После этого его чаты удаляются навсегда. Чаты, у которых срок уже прошёл, могут быть удалены навсегда при следующей проверке. Открытые чаты, чаты в закладках и чаты с напоминанием останутся.
+settings-storage-goes = Будет очищено
+settings-storage-stays = Останется
+settings-storage-goes-chats =
+    { $count ->
+        [one] { $shown } чат, около { $size }, с вложениями, артефактами и заметками о передаче
+        [few] { $shown } чата, около { $size }, с вложениями, артефактами и заметками о передаче
+        [many] { $shown } чатов, около { $size }, с вложениями, артефактами и заметками о передаче
+       *[other] { $shown } чата, около { $size }, с вложениями, артефактами и заметками о передаче
+    }
+settings-storage-stays-chats = Чаты: { $kept }
+settings-storage-kept-open = открытых { $count }
+settings-storage-kept-bookmarked = в закладках { $count }
+settings-storage-kept-reminder = с напоминанием { $count }
+settings-storage-stays-runs = Запуски автоматизаций и команд агентов, история палитры команд
+settings-storage-stays-transcripts = Собственная копия каждого агента в его папке. Приложение не импортирует её снова.
+settings-storage-stays-files = Ваши репозитории, рабочие деревья и настройки
+settings-storage-usage-option = Также очистить историю использования и расходов, около { $size }
+settings-storage-usage-option-unsized = Также очистить историю использования и расходов
+settings-storage-usage-note = Включая данные чатов, которые останутся.
+settings-storage-usage-note-retention = Только в этот раз, включая данные чатов, которые останутся.
+settings-storage-type = Введите CLEAR для подтверждения
+settings-storage-primary =
+    { $count ->
+        [one] Очистить { $shown } чат
+        [few] Очистить { $shown } чата
+        [many] Очистить { $shown } чатов
+       *[other] Очистить { $shown } чата
+    }
+settings-storage-primary-retention-clear = Очистить { $shown } и хранить { $age }
+settings-storage-primary-retention = Хранить { $age }
+settings-storage-primary-usage = Очистить историю использования
+settings-storage-primary-retention-usage = Хранить { $age } и очистить историю использования
+settings-storage-primary-retry = Повторить
+settings-storage-primary-deleted-policy =
+    { $count ->
+        [one] Очищать через { $count } день
+        [few] Очищать через { $count } дня
+        [many] Очищать через { $count } дней
+       *[other] Очищать через { $count } дня
+    }
+settings-storage-measuring =
+    { $count ->
+        [one] { $shown } чат. Подсчёт размера…
+        [few] { $shown } чата. Подсчёт размера…
+        [many] { $shown } чатов. Подсчёт размера…
+       *[other] { $shown } чата. Подсчёт размера…
+    }
+settings-storage-no-chats = Нет сохранённых чатов
+settings-storage-bar-chats = Чаты
+settings-storage-bar-deleted = Удалённые рабочие деревья
+settings-storage-bar-unused = Неиспользуемое место
+settings-storage-bar-other = Данные приложения
+settings-storage-status-busy = Другая очистка ещё идёт. Повторите, когда она закончится.
+settings-storage-status-clear-failed = Очистка прервалась. Часть чатов могла уже очиститься. { $error }
+settings-storage-status-tidy-failed = Наведение порядка прервалось. Сообщения и файлы не потеряны. { $error }
 settings-storage-tidying-action = Наведение порядка…
 settings-storage-missing-folders-label = Отсутствующие папки
 settings-storage-other-folders-label = Другие папки
-settings-storage-database-initializing = База данных всё ещё инициализируется.
-settings-storage-database-unavailable = База данных недоступна.
-settings-diagnostics-helper-cleaning = Убирать Codex помощников...
-settings-diagnostics-created-bundle = Создан диагностический пакет: { $path }
+settings-storage-database-initializing = Ваши чаты ещё загружаются.
+settings-storage-database-unavailable = Не удалось открыть сохранённые чаты. Перезапустите super.engineering, чтобы повторить попытку.
+settings-diagnostics-helper-cleaning = Остановка вспомогательных процессов и Codex…
+settings-diagnostics-created-bundle = Сохранено в { $folder }. Просмотрите файл, прежде чем делиться им.
 settings-loading-indicator-spinner = Спиннер
 settings-loading-indicator-style-spinner = Спиннер
 settings-loading-indicator-style-arrow = Стрела
@@ -3523,53 +4528,139 @@ settings-loading-indicator-style-thinking-orb-shaping = Shaping
 settings-loading-indicator-style-thinking-orb-focusing = Focusing
 settings-loading-indicator-style-thinking-orb-reasoning = Reasoning
 settings-loading-indicator-style-thinking-orb-recalling = Recalling
-settings-left-sidebar-layout-compact = Компакт
+settings-left-sidebar-layout-compact = Компактно
 settings-left-sidebar-layout-detailed = Подробно
-settings-preview-sidebar-cards = Показывайте карты предпросмотра в настройках
-settings-preview-hover-position = Фиксация положения поповера для зависания
+settings-sidebar-rows-custom = Свой вид
+settings-preview-sidebar-cards = Показать карточки предпросмотра в настройках
+settings-preview-hover-position = Исправить положение всплывающей карточки
 settings-preview-flaky-login = Исправить нестабильный тест входа
+settings-rows-title = Настройка
+settings-rows-sidebar = Строки боковой панели
+settings-rows-cards = Карточки Верстака
+settings-rows-fields = Поля
+settings-rows-buttons = Кнопки при наведении
+settings-rows-cards-standard = Стандартный
+settings-rows-shown = Показано
+settings-rows-shown-hint = Перетащите, чтобы переместить, или нажмите, чтобы открыть параметры
+settings-rows-hidden = Скрыто
+settings-rows-hidden-hint = Перетащите в строку или нажмите, чтобы выбрать её
+settings-rows-title-always-shown = Заголовок показывается всегда
+settings-rows-nothing-hidden = Ничего не скрыто. Чтобы скрыть поле, перетащите его сюда.
+settings-rows-empty-line = Пусто, места не занимает
+settings-rows-left = Слева
+settings-rows-right = Справа
+settings-rows-line = Строка { $line }
+settings-rows-hide = Скрыть
+settings-rows-preview = Предпросмотр
+settings-rows-narrow = Узкий
+settings-rows-medium = Средний
+settings-rows-wide = Широкий
+settings-rows-hover-preview = Предпросмотр строк боковой панели при наведении
+settings-rows-hover-preview-description = Статус Git, изменённые строки и pull request.
+settings-rows-same-height = Одинаковая высота карточек
+settings-rows-same-height-description = Строки, где нечего показать, остаются пустым местом.
+settings-rows-key-next = Следующее поле
+settings-rows-key-options = Параметры
+settings-rows-key-move = Переместить
+settings-rows-key-line = Сменить строку
+settings-rows-key-hide = Скрыть
+settings-rows-on-phone = Действует и на телефоне
+settings-rows-field-with-form = { $field }, { $form }
+settings-rows-field-title = Заголовок
+settings-rows-field-title-note = Показывается всегда.
+settings-rows-field-project-icon = Значок проекта
+settings-rows-field-project-name = Название проекта
+settings-rows-field-project-note-sidebar = Только если строка находится вне своего проекта, например среди закреплённых.
+settings-rows-field-project-note-cards = Скрывается, если карточки уже сгруппированы по проектам.
+settings-rows-field-branch = Ветка
+settings-rows-field-branch-note-cards = Уступает место связанной проблеме, если обе в одной строке.
+settings-rows-field-chat-icon = Значок чата
+settings-rows-field-chat-icon-note = Только на карточках одного чата.
+settings-rows-field-git-status = Статус Git
+settings-rows-field-git-status-note = Статус коммита, push и pull request.
+settings-rows-field-running = Индикатор запуска
+settings-rows-field-running-note = Зелёный, пока работает команда запуска проекта.
+settings-rows-field-pull-request = Pull request
+settings-rows-field-lines-changed = Изменённые строки
+settings-rows-field-issue = Связанная проблема
+settings-rows-field-activity = Последняя активность
+settings-rows-field-activity-note = Показывает состояние агента, пока он работает или ждёт вас.
+settings-rows-field-star-pin = Звезда и булавка
+settings-rows-field-star-pin-note = Звезда у основного рабочего дерева, булавка у закреплённых.
+settings-rows-field-chats = Чаты
+settings-rows-field-chats-note-sidebar = Появляется при наведении на строку. Открывает её чаты.
+settings-rows-field-chats-note-cards = На общих карточках также открывает проекты.
+settings-rows-form-description = Описание
+settings-rows-form-branch-name = Название ветки
+settings-rows-form-one-line = Одна строка
+settings-rows-form-two-lines = До двух строк
+settings-rows-form-name = Название
+settings-rows-form-icon = Значок
+settings-rows-form-badge = Бейдж
+settings-rows-form-branch-badge = Значок ветки с бейджем
+settings-rows-form-number = Номер
+settings-rows-form-icon-number = Значок и номер
+settings-rows-form-short = Кратко, 4 мин
+settings-rows-form-long = Полностью, 4 мин назад
+settings-rows-form-arrow = Стрелка
+settings-rows-form-count = Число и стрелка
+settings-rows-buttons-intro-sidebar = В каждой строке видны только подходящие ей кнопки. Порядок слева направо.
+settings-rows-buttons-intro-cards = На каждой карточке видны только подходящие ей кнопки. Порядок слева направо.
+settings-rows-buttons-reset = Сбросить кнопки
+settings-rows-action-run = Запустить или остановить
+settings-rows-action-pull = Сделать pull или обновить ветку
+settings-rows-action-pull-note = Только в элементах из двух и более строк
+settings-rows-action-run-options = Параметры запуска
+settings-rows-action-add-project = Добавить недостающий проект
+settings-rows-action-shared-note = Для нескольких проектов, в элементах из двух и более строк
+settings-rows-action-copy = Копировать путь
+settings-rows-action-copy-card = Копировать путь или ссылку на чат
+settings-rows-action-pin = Закрепить или открепить
+settings-rows-action-delete = Удалить
+settings-rows-action-remind = Напомнить
+settings-rows-action-dismiss = Скрыть
+settings-rows-sample-card-layout = Синхронизировать вид карточек с телефоном
+settings-rows-sample-preview-bounds = Удерживать предпросмотр внутри окна
 settings-preview-billing-tables = Переименовать таблицы биллинга
 settings-preview-dark-mode = Добавить переключатель тёмной темы
 settings-preview-search-index = Ускорить индексацию поиска
-settings-notifications-system-customized-description = Поведение по умолчанию для macOS уведомлений. Ниже приведены пользовательские перенастройки по типу.
-settings-notifications-task-complete-overrides-label = Задача выполнена
-settings-notifications-task-complete-overrides-description = Контролирует подачу и звук для завершённых или ошибочных забегов.
-settings-notifications-approval-needed-overrides-label = Одобрение / Ввод
-settings-notifications-approval-needed-overrides-description = Контролирует доставку и звук для запросов разрешений и подсказок пользователя.
-settings-palette-filter-shortcuts-description = Внутри палитры переключайте фильтры с помощью ярлыков для глобальных, вкладок, рабочих деревьев, файлов и команд. Shift+Tab переключаются между ними.
+settings-notifications-task-complete-overrides-label = Когда агент закончил
+settings-notifications-task-complete-overrides-description = Действует также для ошибок и уведомлений «Напомнить». Для ошибок всегда звучит Basso.
+settings-notifications-approval-needed-overrides-label = Когда вы нужны агенту
+settings-notifications-approval-needed-overrides-description = Запросы одобрения и вопросы.
 settings-ai-model-search-placeholder = Поиск моделей или введите пользовательский идентификатор...
 settings-ai-model-search-enter-hint = Нажмите Enter, чтобы использовать его как пользовательский идентификатор модели
-settings-branch-search-placeholder = Поиск ветвей или введите имя...
-settings-branch-search-enter-hint = Нажмите Enter, чтобы использовать его как пользовательскую ветвь
-settings-app-search-placeholder = Поисковые приложения...
+settings-branch-search-placeholder = Найдите или введите ветку
+settings-branch-search-enter-hint = Нажмите Return, чтобы использовать это название
+settings-app-search-placeholder = Поиск приложений…
 settings-app-search-enter-hint = Нажмите Enter, чтобы использовать его как название пакета приложений
-settings-ai-profile-spawned = Появление успешно
-settings-ai-profile-provider-exited = Провайдер ушёл с ошибкой
-settings-ai-profile-home-error = Не удалось разобраться с домашним каталогом: { $error }
-settings-ai-profile-path-error = Не удалось разрешить путь профиля: { $error }
-settings-ai-profile-create-directory-error = Не удалось создать каталог профилей: { $error }
-settings-keybinding-action-quit = Уйди
-settings-keybinding-action-paste = Паста
-settings-keybinding-action-copy = Принято
-settings-keybinding-action-toggle-right-panel = Переключение правой панели
-settings-keybinding-action-toggle-left-sidebar = Переключить левую боковую панель
-settings-keybinding-action-toggle-focus-mode = Переключить Верстак
-settings-keybinding-action-toggle-both-sidebars = Переключите обе боковые панели
+settings-ai-profile-spawned = Команда { $command } запустилась. Вход не проверяется.
+settings-ai-profile-provider-exited = Агент { $agent } запустился, но остановился с ошибкой.
+settings-ai-profile-home-error = Не удалось найти вашу домашнюю папку: { $error }
+settings-ai-profile-path-error = Не удалось открыть эту папку: { $error }
+settings-ai-profile-create-directory-error = Не удалось создать папку: { $error }
+settings-keybinding-action-quit = Завершить
+settings-keybinding-action-paste = Вставить
+settings-keybinding-action-copy = Копировать
+settings-keybinding-action-toggle-right-panel = Показать или скрыть правую панель
+settings-keybinding-action-toggle-left-sidebar = Показать или скрыть левую боковую панель
+settings-keybinding-action-toggle-focus-mode = Показать или скрыть Верстак
+settings-keybinding-action-toggle-both-sidebars = Показать или скрыть обе боковые панели
 settings-keybinding-action-new-worktree = Новое рабочее дерево
-settings-keybinding-action-new-worktree-from = Новое рабочее дерево из
-settings-keybinding-action-new-shell-tab = Новая вкладка Shell
-settings-keybinding-action-command-palette = Палитра команд переключения
-settings-keybinding-action-toggle-pip = Toggle PiP
-settings-keybinding-action-create-pr = Создайте PR / MR
-settings-keybinding-action-view-pr = Посмотреть PR / MR
+settings-keybinding-action-new-worktree-from = Новое рабочее дерево из…
+settings-keybinding-action-new-shell-tab = Новая вкладка оболочки
+settings-keybinding-action-command-palette = Открыть палитру команд
+settings-keybinding-action-toggle-pip = Включить или выключить «Картинку в картинке»
+settings-keybinding-action-create-pr = Создать PR
+settings-keybinding-action-view-pr = Посмотреть PR
 settings-keybinding-action-add-project = Добавить проект
-settings-keybinding-action-copy-worktree-path = Скопировать путь Worktree
-settings-keybinding-action-copy-selected-paths = Скопировать выбранные пути
-settings-keybinding-action-copy-pr-url = Принял PR / MR URL
+settings-keybinding-action-copy-worktree-path = Копировать путь рабочего дерева
+settings-keybinding-action-copy-selected-paths = Копировать выбранные пути
+settings-keybinding-action-copy-pr-url = Копировать URL PR
 settings-keybinding-action-previous-tab = Предыдущая вкладка
 settings-keybinding-action-next-tab = Следующая вкладка
-settings-keybinding-action-close-tab = Закрыть активную вкладку
-settings-keybinding-action-toggle-terminal-chat = Просмотр чата с переключением терминала
+settings-keybinding-action-close-tab = Закрыть вкладку
+settings-keybinding-action-toggle-terminal-chat = Переключить терминал и чат
 settings-keybinding-action-run-workspace = Запустить рабочее пространство
 settings-keybinding-action-history-previous = Назад
 settings-keybinding-action-history-next = Вперёд
@@ -3579,12 +4670,12 @@ settings-keybinding-action-previous-project = Предыдущий проект
 settings-keybinding-action-next-project = Следующий проект
 settings-keybinding-action-previous-workspace = Предыдущее рабочее пространство
 settings-keybinding-action-next-workspace = Следующее рабочее пространство
-settings-keybinding-action-activate-workspace = Активировать Workspace { $number }
-settings-keybinding-action-activate-worktree = Активировать Worktree { $number }
-settings-keybinding-action-activate-navigation-slot = Активировать навигационный слот { $number }
+settings-keybinding-action-activate-workspace = Рабочее пространство { $number }
+settings-keybinding-action-activate-worktree = Рабочее дерево { $number }
+settings-keybinding-action-activate-navigation-slot = Рабочее дерево или вкладка { $number }
 settings-keybinding-action-next-comment = Следующий комментарий
 settings-keybinding-action-previous-comment = Предыдущий комментарий
-settings-keybinding-action-focus-chat-input = Фокусный чат Input
+settings-keybinding-action-focus-chat-input = Перейти в поле ввода чата
 settings-keybinding-action-find = Найти
 find-placeholder = Найти...
 find-results-none = 0 результатов
@@ -3595,49 +4686,49 @@ find-results-count = { $count ->
    *[other] { $count } результатов
 }
 find-results-current = { $current } из { $count }
-settings-keybinding-action-dismiss-search = Закрыть поиск
-settings-keybinding-action-search-next = Следующее совпадение
-settings-keybinding-action-search-previous = Предыдущее совпадение
-settings-keybinding-action-focus-address-bar = Адресная панель фокуса
-settings-keybinding-action-reload = Перезарядка
-settings-keybinding-action-chat-model-picker = Picker моделей Toggle Chat
-settings-keybinding-action-chat-fast-mode = Режим быстрого переключания чата
-settings-keybinding-action-chat-plan-mode = Режим переключения чата
+settings-keybinding-action-dismiss-search = Закрыть панель поиска
+settings-keybinding-action-search-next = Найти далее
+settings-keybinding-action-search-previous = Найти ранее
+settings-keybinding-action-focus-address-bar = Перейти в адресную строку
+settings-keybinding-action-reload = Перезагрузить
+settings-keybinding-action-chat-model-picker = Показать или скрыть выбор модели
+settings-keybinding-action-chat-fast-mode = Включить или выключить быстрый режим
+settings-keybinding-action-chat-plan-mode = Включить или выключить режим планирования
 settings-keybinding-action-chat-ultracode = Включить или выключить Ultracode в чате
-settings-keybinding-action-chat-effort = Cycle Chat Effort
+settings-keybinding-action-chat-effort = Следующий уровень мышления
 settings-keybinding-action-chat-permission-picker = Показать или скрыть выбор разрешений чата
-settings-keybinding-action-split-pane-right = Разделение панели вправо
-settings-keybinding-action-split-pane-down = Split Pane Down
-settings-keybinding-action-split-view-right = Разделённый вид справа
-settings-keybinding-action-split-view-down = Разделённый вид вниз
+settings-keybinding-action-split-pane-right = Разделить панель вправо
+settings-keybinding-action-split-pane-down = Разделить панель вниз
+settings-keybinding-action-split-view-right = Разделить вид вправо
+settings-keybinding-action-split-view-down = Разделить вид вниз
 settings-keybinding-action-close-split-view = Закрыть разделённый вид
-settings-keybinding-action-autofill-selected = Выбрано автозаполнение
-settings-keybinding-action-cycle-palette-mode = Режим палитры циклов
-settings-keybinding-action-toggle-ignored-files = Переключение игнорируемых файлов
+settings-keybinding-action-autofill-selected = Подставить выбранное
+settings-keybinding-action-cycle-palette-mode = Следующий фильтр
+settings-keybinding-action-toggle-ignored-files = Показать или скрыть игнорируемые файлы
 settings-keybinding-action-open-in-editor = Открыть в редакторе
-settings-keybinding-action-open-worktree-pr = Открытое рабочее дерево PR / MR
-settings-keybinding-action-editor-picker-back = Редактор Пикер Бэк
-settings-keybinding-action-palette-global = Палитра: Глобальный режим
-settings-keybinding-action-palette-worktrees = Палитра: Рабочие деревья
-settings-keybinding-action-palette-tabs = Палитра: Вкладки
-settings-keybinding-action-palette-files = Палитра: Файлы
-settings-keybinding-action-palette-commands = Палитра: Команды
-settings-keybinding-action-palette-conversations = Палитра: Беседы
-settings-keybinding-action-palette-issues = Палитра: Проблемы
-settings-keybinding-action-palette-pull-requests = Палитра: Pull request
+settings-keybinding-action-open-worktree-pr = Открыть PR рабочего дерева
+settings-keybinding-action-editor-picker-back = Назад из списка редакторов
+settings-keybinding-action-palette-global = Фильтр: все
+settings-keybinding-action-palette-worktrees = Фильтр: рабочие деревья
+settings-keybinding-action-palette-tabs = Фильтр: вкладки
+settings-keybinding-action-palette-files = Фильтр: файлы
+settings-keybinding-action-palette-commands = Фильтр: команды
+settings-keybinding-action-palette-conversations = Фильтр: чаты
+settings-keybinding-action-palette-issues = Фильтр: проблемы
+settings-keybinding-action-palette-pull-requests = Фильтр: pull requests
 settings-keybinding-action-enhance-prompt = Улучшить запрос
 settings-keybinding-action-close-selected-tab = Закрыть выбранную вкладку
-settings-keybinding-action-select-next = Выберите «Следующий»
-settings-keybinding-action-select-previous = Выберите Предыдущее
-settings-keybinding-action-copy-concise-transcript = Копировать краткую стенограмму
-settings-keybinding-action-copy-selection = Выбор копий
-settings-keybinding-action-select-all-text = Выбрать весь текст
-settings-keybinding-action-steer = Руль
+settings-keybinding-action-select-next = Выбрать следующий
+settings-keybinding-action-select-previous = Выбрать предыдущий
+settings-keybinding-action-copy-concise-transcript = Копировать краткую расшифровку
+settings-keybinding-action-copy-selection = Копировать выделенное
+settings-keybinding-action-select-all-text = Выделить весь текст
+settings-keybinding-action-steer = Корректировать
 settings-keybinding-action-queue-or-steer = В очередь или корректировать
 settings-keybinding-action-save = Сохранить
-settings-keybinding-action-rename-tab = Переименование вкладки
-settings-keybinding-action-rename-branch = Переименование филиала
-settings-keybinding-action-rename-feature-label = Переименование Feature Label
+settings-keybinding-action-rename-tab = Переименовать вкладку
+settings-keybinding-action-rename-branch = Переименовать ветку
+settings-keybinding-action-rename-feature-label = Переименовать метку рабочего дерева
 
 settings-ai-session = Сессия
 settings-font-size-example = например, { $size }
@@ -3755,13 +4846,14 @@ review-add-comment-extend-hint = Щёлкните строку с Shift, что�
 chat-queued-waiting-for-answer = ожидание вашего ответа выше
 chat-show-full-plan = Показать весь план
 
-settings-search-entry-appearance-layout-usage-meter-extended-label = Показывать проценты использования
-settings-search-entry-appearance-layout-usage-meter-extended-description = Показывать оставшийся процент вместо индикатора использования провайдера.
-settings-search-entry-appearance-layout-usage-meter-window-label = Окно индикатора использования
-settings-search-entry-appearance-layout-usage-meter-window-description = Выберите окно лимита запросов, которое индикатор показывает на панели приложения.
-settings-usage-meter-window-smart = Умный выбор
-settings-usage-meter-window-session = Предпочитать сессию
-settings-usage-meter-window-weekly = Предпочитать неделю
+settings-search-entry-appearance-layout-usage-meter-extended-label = Показывать оставшийся процент
+settings-search-entry-appearance-layout-usage-meter-extended-description = Число внутри кольца индикатора использования.
+settings-search-entry-appearance-layout-usage-meter-window-label = Индикатор использования показывает
+settings-usage-meter-window-smart = Лимит, который кончится раньше
+settings-usage-meter-window-session = Самый короткий лимит
+settings-usage-meter-window-weekly = Самый длинный лимит
+settings-usage-meter-window-session-description = Например, 5 часов.
+settings-usage-meter-window-weekly-description = Например, неделя.
 usage-meter-unavailable = Данные об использовании { $provider } недоступны
 usage-meter-signed-out = Вход не выполнен
 usage-meter-api-key = Ваш API-ключ работает как обычно. Могут действовать ограничения провайдера.
@@ -3853,22 +4945,18 @@ tool-verb-writing = Записывает
 settings-search-section-appearance = { settings-category-appearance }
 settings-section-appearance = { settings-category-appearance }
 
-settings-claude-key-title = API-ключ из настроек Claude
-settings-claude-key-enabled = API-ключ из настроек Claude включён
-settings-claude-key-checking = Проверка настроек Claude для этого профиля…
-settings-claude-key-missing = В этом файле настроек API-ключ не найден.
-settings-claude-key-unreadable = Не удалось прочитать файл. Проверьте права доступа и обновите.
-settings-claude-key-invalid = Файл не содержит допустимый объект настроек JSON.
-settings-claude-key-detected = API-ключ обнаружен — действительность не проверена.
-settings-claude-key-description = Разрешить новым сеансам этого профиля использовать настроенный API-ключ. Использование API оплачивается отдельно от подписки Claude. Claude может запросить подтверждение ключа; проверьте способ аутентификации командой /status в Claude. Явно заданные учётные данные пресета сохраняют приоритет.
-settings-claude-key-enable = Использовать API-ключ для этого профиля
-settings-claude-key-disable = Не использовать API-ключ из настроек
-settings-claude-key-refresh = Обновить
-settings-claude-key-open = Открыть настройки Claude
-settings-claude-key-token-conflict = Этот файл также содержит токен аутентификации. Устраните конфликт перед включением API-ключа.
-settings-claude-key-custom-endpoint = В этом файле задан пользовательский адрес сервиса. Ключ будет передан этому сервису. Унаследованный адрес должен совпадать с указанным в файле.
+settings-claude-key-title = Использовать API-ключ из настроек Claude
+settings-claude-key-checking = Поиск API-ключа…
+settings-claude-key-missing = API-ключа в { $path } больше нет.
+settings-claude-key-unreadable = Не удалось прочитать { $path }. Проверьте права доступа, затем проверьте снова.
+settings-claude-key-invalid = { $path } содержит недопустимый JSON.
+settings-claude-key-detected = Найден в { $path }, не проверен.
+settings-claude-key-description = Новые чаты и терминалы с этим аккаунтом используют его и оплачиваются отдельно. Claude может попросить вас одобрить ключ. Ключ, заданный в окружении Claude, всё равно важнее.
+settings-claude-key-refresh = Проверить снова
+settings-claude-key-open = Открыть файл настроек
+settings-claude-key-token-conflict = В этом файле есть и токен авторизации. Чтобы использовать API-ключ, удалите что-то одно.
+settings-claude-key-custom-endpoint = Этот файл направляет запросы на свой адрес, поэтому ключ уходит туда. Если адрес унаследован, он должен совпадать.
 
-chat-model-detected = Обнаруженная модель: { $model }
 chat-model-no-override = Модель не переопределена
 
 chat-model-next-turn = Следующий ход
@@ -3985,21 +5073,17 @@ launched-agent-activity-web-search = Поиск в интернете
 launched-agent-activity-writing = Запись файла
 launched-agent-answer = Ответить
 launched-agent-not-started = Не запущено
-settings-orchestrated-worktrees-auto = Авто
-settings-orchestrated-worktrees-auto-description = Открыто, пока агент в нём работает или нуждается в вас.
+settings-orchestrated-worktrees-auto = Автоматически
+settings-orchestrated-worktrees-auto-description = Разворачивается, когда агент там работает или ждёт вас. Остаётся развёрнутым, пока есть непрочитанное.
 settings-orchestrated-worktrees-collapsed = Свёрнуто
-settings-orchestrated-worktrees-collapsed-description = Всегда свёрнуто, пока вы не откроете.
-settings-project-header-click-toggle = Развернуть/свернуть
-settings-project-header-click-toggle-description = Показывает или скрывает worktree проекта.
-settings-project-header-click-open-primary = Открыть основной worktree
-settings-project-header-click-open-primary-description = Открывает основной checkout проекта.
-settings-project-header-click-auto = Авто
-settings-project-header-click-auto-description = Открывает основной worktree, если он единственный, иначе разворачивает или сворачивает.
+settings-project-header-click-toggle = Разворачивает или сворачивает его
+settings-project-header-click-open-primary = Открывает основное рабочее дерево
+settings-project-header-click-auto = Автоматически
+settings-project-header-click-auto-description = Открывает основное рабочее дерево, если других нет. Иначе разворачивает или сворачивает.
 settings-orchestrated-worktrees-expanded = Развёрнуто
-settings-orchestrated-worktrees-expanded-description = Всегда открыто.
-settings-search-entry-appearance-layout-orchestrated-worktrees-description = Выберите, как рабочие деревья, которым чат поручил работу, открываются под ним на боковой панели.
-settings-search-entry-appearance-layout-orchestrated-worktrees-label = Оркестрируемые рабочие деревья
-settings-search-entry-general-behavior-link-previews-description = Загружать заголовок, описание и изображение сайта при наведении на ссылку. Сайт увидит ваш IP-адрес.
+settings-search-entry-appearance-layout-orchestrated-worktrees-description = Развёрнуты или свёрнуты под этим чатом в боковой панели.
+settings-search-entry-appearance-layout-orchestrated-worktrees-label = Рабочие деревья, созданные из чата
+settings-search-entry-general-behavior-link-previews-description = При наведении на ссылку приложение обращается к сайту, и он видит ваш IP-адрес. Значки сайтов приходят от Google, который видит имя сайта. Локальные адреса никогда не отправляются в Google.
 settings-search-entry-general-behavior-link-previews-label = Показывать предпросмотр ссылок
 shared-parent-git-pill-label = { $action } в { $targets }
 shared-parent-git-menu-tooltip = Действия Git для каждого репозитория
@@ -4077,7 +5161,7 @@ simulator-consent-description = { $asked_by } запросил запуск se s
 browser-consent-title = Разрешить агентам управлять браузером в «{ $workspace_name }»?
 browser-consent-asked-by-agent = Агент
 browser-consent-asked-by-worktree = Агент, работающий в «{ $caller_label }»
-browser-consent-description = { $asked_by } запросил запуск se browser { $spelling } во вкладке браузера этого рабочего пространства. Разрешение даст всем агентам этого рабочего пространства постоянное право — для этой и всех будущих команд act, а не только для этой, — нажимать, вводить текст, переходить по страницам и выполнять скрипты на любой открытой странице, включая сеансы с выполненным входом. Большинству команд только для чтения одобрение не нужно, но для чтения значений cookie оно требуется. Разрешение сохраняется для рабочего пространства, и его можно отозвать в любое время в разделе Настройки › Браузер › Управление агентами.
+browser-consent-description = { $asked_by } хочет выполнить se browser { $spelling }. Если вы разрешите, агенты в этом рабочем пространстве смогут без запроса нажимать, вводить текст, открывать страницы, выполнять скрипты, читать cookie и ответы сети, в том числе на сайтах, где вы вошли в аккаунт. Это можно выключить в Настройках, в разделе «Браузер».
 launch-permission-caller-unknown = Агент
 launch-permission-title-single = Разрешить { $provider } запуститься в режиме { $mode }?
 launch-permission-title-unlimited = Разрешить { $provider } запуститься без ограничения разрешений?
@@ -4174,7 +5258,7 @@ close-tab-working-children = { $count ->
    *[other] Запущенные из неё агенты ещё работают: { $count }.
 }
 common-dont-ask-again = Больше не спрашивать
-project-modal-rename-feature-label = Переименовать метку функции
+project-modal-rename-feature-label = Переименовать метку рабочего дерева
 project-risk-creates-git = создаёт .git
 section-editor-behavior = Поведение
 section-editor-focus = Фокус
@@ -4185,229 +5269,267 @@ section-editor-organize-description = Группирует подходящие 
 section-editor-organize-priority-description = Если подходят несколько разделов «Организация», побеждает раздел с более высоким приоритетом. «Фокус» и ручное размещение по-прежнему имеют преимущество.
 workspace-update-agents-description = Проекты рабочего пространства изменились. Проанализируйте репозитории для обновления AGENTS.md или пропустите, чтобы сохранить текущий файл.
 workspace-update-agents-title = Обновить инструкции рабочего пространства?
-settings-sidebar-group-mobile = Мобильное приложение
-settings-category-routing = Маршрутизация
+settings-category-routing = Модели
 settings-category-terminal = Терминал
-settings-category-routing-description = Выберите поставщика, профиль, модель, усилие и поведение запуска для действий агента.
-settings-category-terminal-description = Внешний вид терминала, потоковый вывод и история прокрутки.
-settings-category-mobile-description = Свяжите этот Mac с мобильным приложением super.engineering.
+settings-category-routing-description = Выберите агента и модель для каждого вида работы.
+settings-category-terminal-description = Шрифт, цвета, размер текста и история прокрутки.
+settings-category-mobile-description = Работа с super.engineering с телефона.
 settings-mobile-access-label = Мобильный доступ
-settings-mobile-access-detail-off = Мобильный доступ выключен. Mac не принимает подключения телефонов.
-settings-mobile-access-detail-starting = Запуск мобильного доступа…
-settings-mobile-access-detail-ready = Мобильный доступ готов на порту { $port }.
+settings-mobile-access-detail-off = Включите, чтобы связать телефон. Уже связанные телефоны останутся связанными, но не смогут подключаться, пока доступ выключен.
+settings-mobile-access-detail-starting = Включение мобильного доступа…
 settings-mobile-access-detail-stopping = Выключение мобильного доступа…
-settings-mobile-setup-action = Настроить мобильный доступ
-settings-mobile-disable-action = Выключить мобильный доступ
 settings-mobile-retry-action = Повторить
 settings-mobile-host-name-label = Имя компьютера
-settings-mobile-host-name-description = Как этот Mac называется на связанных телефонах. Оставьте пустым для использования имени macOS.
-settings-mobile-host-name-placeholder = Имя этого Mac
+settings-mobile-host-name-description = Как этот компьютер называется на телефоне. Оставьте пустым, чтобы использовать системное имя.
+settings-mobile-host-name-placeholder = Имя этого компьютера
 settings-mobile-rename-action = Переименовать
 settings-mobile-save-name-action = Сохранить
 settings-mobile-device-name-placeholder = Использовать имя телефона
 settings-mobile-copy-install-link = Копировать ссылку для установки
+settings-mobile-countdown = Действует один раз. Истекает через { $time }.
 settings-mobile-pair-another = Связать ещё один телефон
+settings-mobile-idle-summary =
+    { $count ->
+        [0] Сразу
+       *[other] Через { $count } мин отсутствия
+    }
+settings-mobile-needs-access = Чтобы пользоваться этим, включите мобильный доступ.
 settings-mobile-status-unreachable = Недоступно
+settings-mobile-unreachable-title = Телефон не может связаться с этим компьютером
 settings-mobile-check-again = Проверить снова
 settings-mobile-new-code = Новый код
+settings-mobile-expired-title = Срок действия кода истёк
 settings-mobile-local-and-remote = Локально и удалённо
+settings-mobile-remote-only = Только удалённо
 settings-mobile-testflight-label = Получить мобильное приложение
-settings-mobile-testflight-description = Перед связыванием отсканируйте камерой iPhone, чтобы установить сборку TestFlight.
+settings-mobile-testflight-description = Отсканируйте камерой iPhone, чтобы установить приложение из TestFlight. Затем вернитесь сюда и свяжите телефон.
 settings-mobile-local-network-label = Локальная сеть
-settings-mobile-local-network-unavailable = Не найден подходящий локальный адрес. Подключите оба устройства к одной сети Wi-Fi и повторите попытку.
-settings-mobile-away-label = Вне дома
-settings-mobile-tailscale-ready-detail = { $address } · Используйте одну сеть Tailscale tailnet на Mac и телефоне.
-settings-mobile-tailscale-optional-detail = Tailscale необязателен и не обнаружен. Для доступа вне дома войдите в одну сеть tailnet на Mac и телефоне.
-settings-mobile-tailscale-help-action = Скачать Tailscale
-settings-mobile-failure-persist = Не удалось сохранить настройки мобильного доступа. Проверьте доступ к диску и повторите попытку.
-settings-mobile-failure-port-in-use = Порт { $port } уже занят. Закройте приложение, использующее порт { $port }, и повторите попытку.
-settings-mobile-failure-start = Не удалось запустить мобильный доступ. Проверьте сеть и повторите попытку.
-settings-mobile-failure-stop = Не удалось корректно выключить мобильный доступ. Он может оставаться доступным; повторите попытку.
-settings-mobile-failure-not-ready = Мобильный доступ ещё не готов. Дождитесь завершения настройки и повторите попытку.
-settings-mobile-failure-no-reachable-endpoint = Нет адреса, доступного телефону. Подключитесь к одной сети Wi-Fi или войдите в одну сеть Tailscale tailnet на обоих устройствах и повторите попытку.
-settings-mobile-failure-device-not-found = Этот телефон больше не связан. Список устройств обновится автоматически.
+settings-mobile-local-network-unavailable = Локальный адрес не найден. Подключите оба устройства к одной сети и проверьте снова.
+settings-mobile-tailscale-label = Tailscale
+settings-mobile-tailscale-ready-detail = { $address }. На телефоне нужно войти в ту же сеть tailnet.
+settings-mobile-tailscale-optional-detail = Необязательно, пригодится вне дома. Войдите в одну сеть tailnet на этом компьютере и на телефоне.
+settings-mobile-tailscale-help-action = Получить Tailscale
+settings-mobile-failure-persist = Не удалось сохранить изменение. Проверьте место на диске и права доступа, затем повторите.
+settings-mobile-failure-port-in-use = Порт { $port } занят другим приложением. Закройте его и повторите.
+settings-mobile-failure-start = Не удалось включить мобильный доступ. Проверьте сеть и повторите.
+settings-mobile-failure-stop = Мобильный доступ выключился не полностью, телефоны ещё могут подключаться. Повторите попытку.
+settings-mobile-failure-not-ready = Мобильный доступ ещё не готов. Подождите немного и повторите.
+settings-mobile-failure-no-reachable-endpoint = Подключите оба устройства к одной сети или войдите на обоих в одну сеть Tailscale tailnet.
+settings-mobile-failure-device-not-found = Этот телефон больше не связан. Список обновится сам.
 settings-mobile-status-off = Выключено
-settings-mobile-status-starting = Запуск…
+settings-mobile-status-starting = Включение…
 settings-mobile-status-ready = Готово
-settings-mobile-status-stopping = Остановка…
+settings-mobile-status-stopping = Выключение…
 settings-mobile-status-failed = Требует внимания
-settings-mobile-status-optional = Необязательно
 settings-mobile-status-unavailable = Недоступно
 settings-mobile-status-not-checked = Не проверено
-settings-mobile-connection-not-checked = Проверяется, когда мобильный доступ запущен.
+settings-mobile-connection-not-checked = Проверяется, когда мобильный доступ включён.
 settings-mobile-pair-label = Связать телефон
-settings-mobile-pair-description = Создайте безопасный одноразовый код связывания с текущими адресами локальной сети и Tailscale, если он доступен.
-settings-mobile-pair-action = Создать код связывания
-settings-mobile-pairing-action = Создание…
-settings-mobile-regenerate-action = Создать новый код
-settings-mobile-scan-instruction = Откройте super.engineering на телефоне и отсканируйте этот код
+settings-mobile-pair-description = По одноразовому коду, который действует 10 минут.
+settings-mobile-pairing-action = Создание кода…
+settings-mobile-regenerate-action = Новый код
+settings-mobile-scan-instruction = Откройте super.engineering на телефоне и отсканируйте этот код.
 settings-mobile-copy-link = Копировать ссылку связывания
-settings-mobile-expires = Код действует до { $time }.
-settings-mobile-pairing-expired = Срок действия кода истёк. Создайте новый код и повторите попытку.
-settings-mobile-pairing-qr-error = Не удалось подготовить код связывания: { $error }. Повторите попытку.
-settings-mobile-devices-label = Связанные телефоны
-settings-mobile-device-count = { $count ->
-    [one] Связан { $count } телефон.
-    [few] Связано { $count } телефона.
-    [many] Связано { $count } телефонов.
-   *[other] Связано { $count } телефона.
-}
-settings-mobile-no-devices = С этим Mac ещё не связан ни один телефон.
-settings-mobile-devices-observed = Новые связанные телефоны появляются здесь автоматически.
-settings-mobile-device-trust-paired = Связан
-settings-mobile-device-detail = { $status } · Связан { $paired } · Последний доступ { $last_seen }
-settings-mobile-revoke-action = Отозвать доступ
-settings-mobile-revoking-action = Отзыв доступа…
-settings-mobile-confirm-revoke-action = Подтвердить отзыв
+settings-mobile-pairing-expired = Код действует 10 минут. Создайте новый, чтобы связать телефон.
+settings-mobile-pairing-qr-error = Не удалось создать код связывания: { $error }
+settings-mobile-last-seen = Был на связи: { $time }
+settings-mobile-paired-on = Связан: { $time }
+settings-mobile-revoke-action = Убрать
+settings-mobile-revoking-action = Удаление…
+settings-mobile-confirm-revoke-action = Убрать телефон
+settings-mobile-revoke-detail = После этого он не сможет подключаться. Чтобы снова им пользоваться, свяжите его по новому коду.
 settings-mobile-status-connected = Подключено
 settings-mobile-status-connecting = Подключение…
 settings-mobile-remote-access-label = Удалённый доступ
+settings-mobile-remote-access-description = Доступ к этому компьютеру из любой сети, без VPN. Сквозное шифрование: ретранслятор видит адреса, время и объёмы, но не содержимое.
+settings-mobile-remote-access-url-label = Свой ретранслятор
+settings-mobile-remote-access-url-description = Адрес ws:// или wss:// вашего собственного сервера. Оставьте пустым, чтобы использовать ретранслятор super.engineering.
+settings-mobile-remote-access-url-invalid = Укажите адрес ws:// или wss:// без имени пользователя, пробелов, ? и # или оставьте поле пустым.
+settings-mobile-remote-access-url-placeholder = Ретранслятор super.engineering
+settings-mobile-remote-access-hosted-name = Ретранслятор super.engineering
 settings-mobile-remote-access-status-on = Включён
 settings-mobile-remote-access-status-waiting = Ожидание
+settings-mobile-remote-access-detail-waiting = Начнёт работать, когда мобильный доступ включён.
 settings-mobile-remote-access-detail-turning-on = Включение…
 settings-mobile-remote-access-detail-connecting = Подключение к ретранслятору…
+settings-mobile-remote-access-detail-data-limit =
+    Удалённый трафик на сегодня исчерпан. Новый появится примерно через { $hours ->
+        [one] { $hours } час
+        [few] { $hours } часа
+        [many] { $hours } часов
+       *[other] { $hours } часа
+    }. Локальная сеть и Tailscale продолжают работать.
+settings-mobile-remote-access-detail-in-use = Возможно, удалённый адрес этого компьютера занят другим, например настроенным из его резервной копии. Выполните сброс, чтобы этот компьютер получил свой адрес.
+settings-mobile-remote-access-detail-key-damaged = Ключ удалённого доступа этого компьютера повреждён. Выполните сброс, чтобы создать новый.
+settings-mobile-remote-access-detail-storage = Не удалось прочитать или сохранить ключ удалённого доступа. Проверьте место на диске и права доступа, затем выключите и снова включите эту настройку.
 settings-mobile-remote-access-detail-update = Эта версия слишком старая для удалённого доступа. Обновите super.engineering.
+settings-mobile-remote-access-detail-not-admitted = Сейчас недоступно для этого компьютера. Позже попытка повторится.
+settings-mobile-remote-access-detail-daily-limit = Каждый день мы подключаем ограниченное число компьютеров. Ваш добавится автоматически.
+settings-mobile-remote-access-detail-unreachable = Нет связи с ретранслятором. Проверьте подключение к интернету. Попытки продолжаются.
 settings-mobile-remote-access-detail-custom-connected = Подключено к вашему ретранслятору: { $address }.
 settings-mobile-remote-access-detail-custom-connecting = Подключение к вашему ретранслятору: { $address }…
+settings-mobile-remote-access-detail-custom-unreachable = Нет связи с вашим ретранслятором: { $address }. Попытки продолжаются.
 settings-mobile-remote-access-reset-action = Сбросить…
+settings-mobile-remote-access-reset-confirm = Сбросить
 settings-mobile-remote-access-resetting = Сброс…
-settings-project-icon-paste-clipboard = Вставить изображение из буфера обмена
+settings-mobile-remote-access-reset-warning = Сброс отключит телефоны, подключённые удалённо, и даст этому компьютеру новый удалённый адрес. Связанные телефоны узнают его при следующем подключении по локальной сети или Tailscale.
+settings-mobile-remote-access-reset-failed = Не удалось сбросить удалённый доступ. Проверьте место на диске и права доступа, затем повторите.
+settings-project-icon-paste-clipboard = Вставить изображение
 settings-project-icon-paste-empty = В буфере обмена нет изображения
-settings-workspace-automation-section = Автоматизация браузера
-settings-workspace-browser-automation-label = Разрешить агентам управлять браузером
-settings-workspace-browser-automation-description = Агенты могут нажимать, вводить текст и выполнять скрипты во вкладке браузера этого рабочего пространства.
-settings-repository-config-source-title = Конфигурация репозитория
-settings-repository-config-source-description = Автоматизация и серверы MCP, загруженные из репозитория, доступны только для чтения. Личные настройки ниже остаются редактируемыми.
-settings-repository-config-status-missing = Конфигурация репозитория не найдена
-settings-repository-config-status-loaded = Загружено
-settings-repository-config-status-invalid = Не удалось загрузить конфигурацию репозитория
-settings-repository-config-path = Путь
-settings-repository-config-open = Открыть конфигурацию
+settings-workspace-automation-section = Доступ агентов
+settings-workspace-browser-automation-label = Управление браузером
+settings-workspace-browser-automation-description = Агенты могут без запроса нажимать, вводить текст, открывать страницы и выполнять скрипты, в том числе на сайтах, где вы вошли в аккаунт. Если выключено, они всё равно могут читать открытые страницы и хранилище сайтов и делать снимки экрана. Если разрешить это агенту по его запросу, управление включится для всего рабочего пространства.
+settings-workspace-simulator-control-off = Чтобы пользоваться этим, включите «{ $setting }» в разделе «Экспериментальные».
+settings-workspace-delete-shared-description = Удаляет общие рабочие деревья с диска. Репозитории останутся.
+settings-workspace-delete-remote-description = Убирает его из приложения. На хосте всё останется.
+settings-remote-target-empty = Введите адрес SSH.
+settings-remote-target-hyphen = Адрес SSH не может начинаться с дефиса.
+settings-remote-target-spaces = Введите один адрес, без пробелов и параметров.
+settings-remote-target-strands-accounts = Аккаунты, сохранённые для { $address }, перестанут работать. Добавьте их заново для нового адреса.
+settings-remote-before-connecting-label = Выполнять перед подключением
+settings-remote-before-connecting-description = На этом компьютере. Подключение ждёт их завершения до 5 минут.
+settings-remote-status-connected = Подключено
+settings-remote-status-passed = Проверка пройдена
+settings-remote-key-label = SSH-ключ
+settings-remote-key-description = Позволяет super.engineering подключаться без пароля. Не нужен, если ваша настройка SSH уже это умеет.
+settings-remote-key-working = Выполняется…
+settings-remote-key-install-done = Ключ настроен.
+settings-remote-key-install-failed = Не удалось настроить ключ: { $error }
+settings-remote-key-remove-done = Ключ удалён.
+settings-remote-key-remove-failed = Не удалось удалить ключ: { $error }
+settings-remote-host-section = На хосте
+settings-remote-cli-needs-test = Сначала проверьте подключение
+settings-remote-cli-signed-out = Вход не выполнен
+settings-remote-cli-sign-in = Выполните { $cli } auth login на хосте и проверьте снова.
+settings-remote-pull-requests-label = Создание pull request
+settings-remote-pull-requests-description = Если здесь выполнен вход в нужный инструмент, агент на хосте сам делает коммит и открывает pull request. Иначе вы пишете коммит в приложении, а pull request открывает этот компьютер.
+settings-dynamic-search-project-merge-description = Как выполняется слияние без pull request.
+settings-dynamic-search-project-config-description = Скрипты, команды и серверы MCP, общие для всех через репозиторий.
+settings-dynamic-search-before-connecting-description = Команды, которые этот компьютер выполняет перед подключением к { $workspace }.
+settings-repository-config-source-title = Общий файл конфигурации
+settings-repository-config-source-description = { $file } в основном рабочем дереве. Если у рабочего дерева есть своя копия, используется она.
+settings-repository-config-status-missing = Пока нет. Закоммитьте .super.engineering/config.json, чтобы делиться командами настройки, запуска и очистки.
+settings-repository-config-status-invalid = { $file } нельзя использовать, пока это не исправлено. Вместо него выполняются ваши скрипты.
 settings-repository-config-refresh = Обновить
-settings-repository-config-setup = Настройка
-settings-repository-config-run = Запуск
-settings-repository-config-teardown = Завершение
-settings-repository-config-commands = Общие команды
+settings-repository-config-commands = Пользовательские команды
 settings-repository-config-mcp-servers = Серверы MCP
 settings-repository-config-id = ID
-settings-repository-config-start-command = Команда запуска
-settings-repository-config-stop-command = Команда остановки
-settings-repository-config-not-default = Не по умолчанию
-settings-repository-config-empty = В этом файле не заданы команды или серверы MCP.
-settings-repository-config-cleanup-ignored = Команды репозитория до и после очистки игнорируются; очистка остаётся в личных настройках приложения.
-settings-repository-config-precedence = Заданные в репозитории настройка, запуск и завершение заменяют личные значения. Общие команды добавляются к личным.
-settings-ai-search-providers-placeholder = Поиск поставщиков...
-settings-ai-search-profiles-placeholder = Поиск профилей...
+settings-repository-config-empty = В { $file } пока ничего не задано.
+settings-repository-config-cleanup-ignored = pre_cleanup и post_cleanup в этом файле не учитываются. Добавить их можете только вы.
+settings-ai-search-providers-placeholder = Поиск агентов
+settings-ai-search-profiles-placeholder = Поиск аккаунтов
 settings-ai-changes-apply-immediately = Изменения применяются сразу.
-settings-ai-back-to-models = Назад к моделям
-settings-ai-customized-here = Настроено здесь
 settings-ai-use-inherited-settings = Использовать унаследованные настройки
-settings-ai-use-global-settings = Использовать глобальные настройки
-settings-ai-use-workspace-settings = Использовать настройки пространства
-settings-ai-use-session-settings = Использовать настройки сеанса по умолчанию
-settings-ai-use-fast-settings = Использовать настройки «Быстро»
-settings-ai-use-thorough-settings = Использовать настройки «Тщательно»
-settings-ai-undo-routing = Отменить последнее изменение маршрутизации
-settings-ai-default-profiles = Профили по умолчанию
-settings-ai-apply-profile-to-routes = Применить ко всем маршрутам
-settings-ai-provider-default-profile = Профиль { $provider } по умолчанию
-settings-ai-provider-default-profile-description = Используется для новых чатов и терминалов. Действие «Применить ко всем маршрутам» заменяет переопределения профиля этого поставщика в выбранной области.
-settings-ai-routing-start-here = Начните с настроек сеанса по умолчанию. «Быстро» и «Тщательно» следуют им, пока вы не выберете другие настройки. Настраивайте отдельные действия ниже только при необходимости.
-settings-ai-default-impact = Следуют этому значению по умолчанию: { $following } · С переопределениями: { $customized }. Переопределения сохраняются.
+settings-ai-use-session-settings = Как агент и модель по умолчанию
+settings-ai-use-fast-settings = Как быстрые задачи
+settings-ai-use-thorough-settings = Как сложные задачи
+settings-ai-provider-default-profile = Аккаунт { $agent }
+settings-ai-provider-default-profile-description = Для задач, у которых нет своего.
 settings-ai-search-thinking-placeholder = Поиск уровней мышления...
-settings-ai-no-model-matches = Нет подходящих моделей. Попробуйте более короткое имя или смените поставщика.
-settings-ai-no-provider-matches = Нет подходящих поставщиков. Попробуйте другое имя или включите поставщика в разделе «Агенты».
-settings-ai-no-profile-matches = Нет подходящих профилей. Попробуйте другое имя или настройте профили в разделе «Профили».
-settings-ai-routing-no-models = Моделей пока нет. Можно использовать настройки поставщика по умолчанию или обновить модели в разделе «Агенты».
-settings-ai-hidden-models-hint = Некоторые модели могут быть скрыты настройками видимости моделей.
-settings-ai-provider-hidden-hint = Поставщик не включён в этой области. Сохранённый маршрут не изменён.
-settings-ai-cli-default-explanation = Настройки CLI по умолчанию используют учётную запись и конфигурацию поставщика без именованного профиля.
-settings-ai-open-provider-settings = Открыть настройки поставщика
-settings-ai-edit-followed-default = Изменить используемое значение по умолчанию
+settings-ai-no-model-matches = Подходящих моделей нет. Сократите название или выберите другого агента.
+settings-ai-no-provider-matches = Подходящих агентов нет. Включите других в разделе «Агенты».
+settings-ai-no-profile-matches = Подходящих аккаунтов нет.
+settings-ai-routing-no-models = Для { $agent } пока нет списка моделей.
+settings-ai-hidden-models-hint = Некоторые модели скрыты.
+settings-ai-cli-default-explanation = «По умолчанию в системе» означает аккаунт, в который выполнен вход в команде { $command }.
+settings-ai-edit-followed-default = Изменить «{ $task }»
 settings-ai-inherited-from-name = Унаследовано от { $name }
-settings-ai-follows-fast = Следует настройкам «Быстро»
-settings-ai-follows-thorough = Следует настройкам «Тщательно»
-settings-ai-automatic-naming-route = Следует настройкам «Быстро»
-settings-ai-use-automatic-naming = Использовать модель «Быстро»
+settings-ai-follows-fast = Как быстрые задачи
+settings-ai-follows-thorough = Как сложные задачи
 settings-ai-profile-used-by = Используется в
-settings-ai-profile-shared-changes = Изменения профиля применяются к маршрутам ниже и действиям, которые их наследуют.
-settings-ai-profile-no-route-uses = Нет прямых назначений в глобальных настройках, настройках пространства или проекта.
-settings-ai-profile-in-use = Профиль используется в маршрутизации. Перед удалением выберите ему замену в разделе «Маршрутизация».
+settings-ai-profile-no-route-uses = Пока нигде. Выберите его в разделе «Модели».
+settings-ai-profile-in-use = Аккаунт { $account } ещё используется
 settings-ai-run-with-column = Запускать с
 settings-ai-branch-naming-rule = Правило именования
 settings-ai-session-context-section = Контекст сеанса
-settings-ai-agent-session-context-label = Контекст сеанса для агентов
-settings-ai-agent-session-context-description = super.engineering может добавлять контекст в сеансы агентов, чтобы они могли найти и безопасно использовать CLI se приложения.
-settings-ai-agent-session-context-standard-label = Стандартный
-settings-ai-agent-session-context-standard-description = Агенты получают стандартные инструкции CLI super.engineering и маршрутизации оркестрации.
-settings-ai-agent-session-context-off-label = Выключено
-settings-ai-agent-session-context-off-description = При выключении фоновый контекст сеанса не добавляется. Явные действия, например проверки и передача задач рабочим деревьям, не затрагиваются; ограничения команд se остаются в силе.
-settings-remote-key-install-action = Установить ключ
-settings-remote-key-install-authorize = Авторизовать на { $host }
-settings-remote-key-install-body = { $app_name } создаст отдельный SSH-ключ для этого рабочего пространства.
+settings-ai-agent-session-context-label = Рассказывать агентам о super.engineering
+settings-ai-agent-session-context-description = Чтобы они могли находить и использовать его инструменты.
+settings-ai-agent-session-context-off-description = Ревью и задачи рабочих деревьев всё равно отправляют свои инструкции, а ограничения команды se продолжают действовать.
+settings-remote-key-install-action = Настроить ключ
+settings-remote-key-install-authorize = Разрешить его на хосте
+settings-remote-key-install-body = { $app_name } создаст ключ для { $address }. Возможно, один раз потребуется ввести пароль.
 settings-remote-key-install-create = Создать ключ без парольной фразы
-settings-remote-key-install-include = Добавить одну строку Include
-settings-remote-key-install-title = Установить ключ на { $host }?
-settings-remote-key-install-undo-note = Удаление SSH-ключа отменяет все три действия.
+settings-remote-key-install-include = Добавить строку Include
+settings-remote-key-install-title = Настроить SSH-ключ?
 settings-remote-key-remove-action = Удалить ключ
-settings-remote-key-remove-body = Затем пространство будет подключаться с другими вашими SSH-ключами.
-settings-remote-key-remove-delete = Удалить локальный ключ
-settings-remote-key-remove-include = Удалить строку Include
-settings-remote-key-remove-revoke = Отозвать доступ на { $host }
-settings-remote-key-remove-title = Удалить ключ с { $host }?
+settings-remote-key-remove-body = Всем рабочим пространствам, которые подключаются к { $address }, понадобится другой способ входа.
+settings-remote-key-remove-delete = Удалить его с этого компьютера
+settings-remote-key-remove-include = Удалить его запись о хосте
+settings-remote-key-remove-revoke = Отозвать его на хосте
+settings-remote-key-remove-title = Удалить SSH-ключ?
 settings-experimental-automations-label = Автоматизации
-settings-experimental-automations-description = Создавайте автоматизации по расписанию и событиям. Ранняя версия, ещё не полностью проверена.
+settings-experimental-automations-description = Запускайте агентов по расписанию или по событию. Если выключено, ничего не запускается.
 settings-experimental-extensions-label = Расширения
-settings-experimental-extensions-description = Создавайте представления вместе с агентом и открывайте их как вкладки, панели и диалоги. Ранняя версия, ещё не полностью протестирована. Применяется после перезапуска.
-settings-experimental-extensions-restart = Перезапустите super.engineering, чтобы применить изменение.
+settings-experimental-extensions-description = Представления, которые вы создаёте с агентом и открываете во вкладках, панелях или диалогах. Чтобы включить или выключить их, нужен перезапуск.
 settings-experimental-ios-simulator-label = iOS Simulator
+settings-experimental-ios-simulator-description = Показывает его в меню «Новая вкладка» и на панели запуска. Для взаимодействия нужны Apple silicon и Xcode 26 или новее. Открытые вкладки останутся, если это выключить.
+settings-experimental-simulator-automation-label = Разрешить агентам использовать Simulator
+settings-experimental-simulator-automation-description = Они могут без запроса смотреть на экран и делать снимки. Перед первым нажатием или изменением появится запрос, и разрешение действует на всё рабочее пространство. Работает, даже если iOS Simulator выключен.
 settings-experimental-notes-label = Заметки
-settings-experimental-notes-description = Ежедневный журнал со связанными страницами, хранящийся в файлах Markdown, которые можно открыть и в Obsidian.
+settings-experimental-notes-description = Ежедневный журнал со связанными страницами в файлах Markdown.
+settings-notes-bullet-after-heading-label = Начинать список после заголовка
+settings-notes-bullet-after-heading-description = Новая строка после заголовка начинается с маркера.
 settings-experimental-chat-artifacts-label = Артефакты чата
-settings-experimental-chat-artifacts-description = Позволяет агентам публиковать HTML-страницы, которые отображаются в чате в реальном времени. Страницы работают офлайн в песочнице.
-settings-search-section-typography = Типографика
+settings-experimental-chat-artifacts-description = Агенты могут показывать в чате живые страницы, графики и демо. Они работают офлайн в песочнице.
+settings-search-section-typography = Текст и код
 settings-search-section-terminal = Терминал
-settings-search-section-session-context = Контекст сеанса
-settings-search-entry-general-updates-automatic-network-update-checks-label = Автоматические проверки обновлений по сети
-settings-search-entry-general-updates-automatic-network-update-checks-description = Проверяет версии CLI поставщиков каждый час и каталог цен разговоров ежедневно. Выключите для использования встроенного автономного каталога.
-settings-search-entry-general-behavior-inactive-browser-timeout-label = Тайм-аут неактивного браузера
-settings-search-entry-general-behavior-inactive-browser-timeout-description = Выгружать неактивные удалённые вкладки браузера через указанное число минут. 0 отключает выгрузку. Вкладки локальной разработки и вкладки с аннотациями остаются активными.
-settings-search-entry-appearance-theme-default-theme-label = Тема по умолчанию
-settings-search-entry-appearance-theme-default-theme-description = Тема для новых рабочих пространств и после сброса темы пространства.
+settings-search-section-session-context = Что могут делать агенты
+settings-search-entry-general-updates-automatic-network-update-checks-label = Проверять обновления агентов и цены моделей
+settings-search-entry-general-updates-automatic-network-update-checks-description = Выпуски агентов каждый час, цены каждый день. Если выключено, расходы считаются по последним загруженным ценам или по тем, что были в приложении.
+settings-search-entry-general-behavior-inactive-browser-timeout-label = Выгружать неактивные вкладки браузера через
+settings-search-entry-general-behavior-inactive-browser-timeout-description = Освобождает память. Вкладка перезагрузится, когда вы к ней вернётесь. Локальные сайты и вкладки с аннотациями не выгружаются.
+settings-search-entry-appearance-theme-default-theme-label = Тема рабочих пространств по умолчанию
+settings-search-entry-appearance-theme-default-theme-description = Для рабочих пространств без своей темы. Задаётся в меню ⋯ при выборе темы.
 settings-search-entry-appearance-theme-background-image-label = Фоновое изображение
-settings-search-entry-appearance-theme-background-image-description = Задайте фоновое изображение с эффектом жидкого стекла для всего приложения. Его наследуют рабочие пространства без собственного изображения.
+settings-background-image-replace = Заменить…
+settings-background-image-opening = Открытие изображения…
+settings-background-image-invalid = Этот файл не подходит. Выберите PNG, JPEG, WebP, GIF, BMP или TIFF до 50 МБ.
+settings-background-image-blur = Размытие изображения
+settings-background-image-strength = Заметность изображения
+settings-background-image-strength-description = Насколько сильно изображение видно сквозь окно.
+settings-background-image-sidebar = Показывать изображение за боковой панелью
+settings-background-image-match = Подобрать цвета к изображению
+settings-background-image-match-description = Заменяет тему рабочих пространств по умолчанию, светлую и тёмную, и её акцентный цвет.
+settings-background-image-match-action = Подобрать
+settings-background-image-match-failed = Не удалось определить цвета изображения. Ничего не изменилось.
+settings-undo-background-removed = Фоновое изображение убрано.
+settings-undo-colors-matched = Тема рабочих пространств по умолчанию теперь подобрана к изображению.
+settings-search-entry-appearance-theme-background-image-description = Для рабочих пространств, где не задано своё.
 settings-search-entry-appearance-fonts-terminal-streaming-label = Потоковый вывод терминала
-settings-search-entry-appearance-fonts-terminal-streaming-description = Выберите адаптивное использование ресурсов или плавный вывод вблизи частоты обновления экрана. Плавный режим расходует больше CPU и заряда, но снижает нагрузку при дорогой отрисовке.
-settings-terminal-repaint-adaptive = Адаптивный (рекомендуется)
+settings-search-entry-appearance-fonts-terminal-streaming-description = «Плавный» ближе к частоте обновления экрана, но сильнее нагружает процессор и батарею.
+settings-terminal-repaint-adaptive = Адаптивный
 settings-terminal-repaint-smooth = Плавный
 settings-search-entry-terminal-behavior-scrollback-lines-label = Строки истории прокрутки
-settings-search-entry-terminal-behavior-scrollback-lines-description = Максимум строк вывода, сохраняемых новыми терминалами. 0 отключает историю прокрутки.
-settings-search-entry-appearance-layout-markdown-files-label = Файлы Markdown
-settings-search-entry-appearance-layout-markdown-files-description = Выберите, открывать ли файлы Markdown в редакторе с форматированием или в редакторе исходного текста.
-settings-markdown-file-open-mode-rich = Форматирование
+settings-search-entry-terminal-behavior-scrollback-lines-description = Сколько вывода хранит каждый новый терминал. При 0 не хранит ничего.
+settings-search-entry-appearance-layout-markdown-files-label = Открывать файлы Markdown в
+settings-markdown-file-open-mode-rich = Визуальный редактор
+settings-search-entry-appearance-layout-hide-current-chats-label = Скрывать чаты под текущим рабочим деревом
+settings-search-entry-appearance-layout-hide-current-chats-description = Скрывает список, когда у каждого чата есть своя вкладка.
 settings-markdown-file-open-mode-source = Исходный текст
-settings-search-entry-appearance-layout-full-width-markdown-editor-label = Редактор Markdown на всю ширину
-settings-search-entry-appearance-layout-full-width-markdown-editor-description = Использовать всю ширину панели для файлов Markdown с форматированием вместо узкой колонки для чтения по центру.
-settings-search-entry-appearance-layout-full-width-chat-text-label = Текст чата на всю ширину
-settings-search-entry-appearance-layout-full-width-chat-text-description = Использовать всю ширину панели чата для сообщений и поля ввода. На широких панелях небольшой боковой отступ оставляет место для полосы истории.
+settings-search-entry-appearance-layout-full-width-markdown-editor-label = Показывать Markdown на всю ширину
+settings-search-entry-appearance-layout-full-width-markdown-editor-description = В визуальном редакторе.
+settings-search-entry-appearance-layout-full-width-chat-text-label = Использовать всю ширину чата
+settings-search-entry-appearance-layout-full-width-chat-text-description = Для сообщений и поля ввода.
 settings-search-entry-chat-composer-send-messages-with-label = Клавиша отправки
-settings-search-entry-chat-composer-send-messages-with-description = Выберите, какая клавиша — Enter или ⌘Enter (Ctrl+Enter в Linux и Windows) — отправляет сообщение в чате. С ⌘Enter клавиша Enter начинает новую строку.
-settings-chat-send-key-description-macos = Выберите клавишу для отправки сообщения в чате. С ⌘Enter клавиша Enter начинает новую строку.
-settings-chat-send-key-description-other = Выберите клавишу для отправки сообщения в чате. С Ctrl+Enter клавиша Enter начинает новую строку.
+settings-search-entry-chat-composer-send-messages-with-description = Enter или ⌘Enter (Ctrl+Enter в Windows и Linux).
+settings-chat-send-key-description-macos = Enter начинает новую строку.
+settings-chat-send-key-description-other = Enter начинает новую строку.
+settings-chat-send-key-enter-description-macos = ⌘Enter отправляет и открывает следующий ожидающий чат.
+settings-chat-send-key-enter-description-other = Ctrl+Enter отправляет и открывает следующий ожидающий чат.
 settings-chat-send-key-enter = Enter
 settings-chat-send-key-cmd-enter-macos = ⌘Enter
 settings-chat-send-key-cmd-enter-other = Ctrl+Enter
-settings-search-entry-chat-composer-send-while-streaming-label = Отправка во время ответа
-settings-search-entry-chat-composer-send-while-streaming-description = «Корректировать» перенаправляет текущий ход, если это поддерживается, а Tab ставит в очередь. «В очередь» придерживает сообщения до конца хода, а Tab корректирует.
+settings-search-entry-chat-composer-send-while-streaming-label = Отправка, пока агент работает
+settings-search-entry-chat-composer-send-while-streaming-description = «Корректировать» меняет направление текущего хода, если агент это умеет. «В очередь» ждёт его завершения. Tab делает другое из двух.
 settings-chat-streaming-send-steer = Корректировать
 settings-chat-streaming-send-queue = В очередь
-settings-search-entry-appearance-layout-show-conversation-cost-label = Показывать стоимость разговора
-settings-search-entry-appearance-layout-show-conversation-cost-description = Показывать выбранную область стоимости разговора в заголовке рабочего пространства.
-settings-search-entry-appearance-layout-conversation-cost-scope-label = Область стоимости разговора
-settings-search-entry-appearance-layout-conversation-cost-scope-description = Выберите, какую общую стоимость выделять в заголовке рабочего пространства. Всплывающее окно всегда показывает все области и каждую вкладку.
-settings-conversation-cost-scope-active = Текущий разговор
-settings-conversation-cost-scope-workspace = Текущее рабочее пространство
-conversation-cost-current-worktree = Текущее рабочее дерево
+settings-search-entry-appearance-layout-show-conversation-cost-label = Показывать расходы в строке заголовка
+settings-search-entry-appearance-layout-conversation-cost-scope-label = Показывать расходы за
+settings-search-entry-appearance-layout-conversation-cost-scope-description = Нажмите на сумму, чтобы увидеть все итоги.
+settings-conversation-cost-scope-active = Этот чат
+settings-chat-cost-scope-off-description = Чтобы пользоваться этим, включите «Показывать расходы в строке заголовка».
+settings-conversation-cost-scope-workspace = Это рабочее пространство
+conversation-cost-current-worktree = Это рабочее дерево
 settings-conversation-cost-scope-all-open = Все открытые окна
 settings-conversation-cost-scope-lifetime = Вся история
 conversation-cost-title = Стоимость разговора
@@ -4418,7 +5540,7 @@ conversation-cost-unpriced-summary = Токены без цены: { $tokens } (
 conversation-cost-unknown-model = неизвестная модель
 conversation-cost-estimate-note = Оценка стоимости по тарифам API, не счёт. Используются данные агентов и оценки по стандартным тарифам; использование по подписке оценивается по тем же тарифам. Показанное выше использование без цены не включено в итог.
 conversation-cost-remote-note = Удалённые пространства показывают только текущий разговор. Стоимость терминальных сеансов недоступна до появления поддержки удалённой истории. Стоимости приблизительные, это не платёжные данные.
-cost-popover-this-conversation = Этот разговор
+cost-popover-this-conversation = Этот чат
 cost-popover-this-worktree = Это рабочее дерево
 cost-popover-this-workspace = Это рабочее пространство
 cost-popover-tab-count = { $count ->
@@ -4443,83 +5565,151 @@ cost-popover-other-owner = Прочее
 settings-search-entry-experimental-feature-flags-workspace-mentions-label = Упоминания в рабочем пространстве
 settings-search-entry-experimental-feature-flags-workspace-mentions-description = Упоминайте скрипты, терминалы, рабочие деревья, чаты и агентов через @ в чате.
 settings-search-entry-experimental-feature-flags-automations-label = Автоматизации
-settings-search-entry-experimental-feature-flags-automations-description = Создавайте автоматизации по расписанию и событиям. Ранняя версия, ещё не полностью проверена.
+settings-search-entry-experimental-feature-flags-automations-description = Запускайте агентов по расписанию или по событию. Если выключено, ничего не запускается.
 settings-search-entry-experimental-feature-flags-extensions-label = Расширения
-settings-search-entry-experimental-feature-flags-extensions-description = Создавайте представления вместе с агентом и открывайте их как вкладки, панели и диалоги. Применяется после перезапуска.
+settings-search-entry-experimental-feature-flags-extensions-description = Представления, которые вы создаёте с агентом и открываете во вкладках, панелях или диалогах. Чтобы включить или выключить их, нужен перезапуск.
 settings-search-entry-experimental-feature-flags-notes-label = Заметки
-settings-search-entry-experimental-feature-flags-notes-description = Ежедневный журнал со связанными страницами, хранящийся в файлах Markdown, которые можно открыть и в Obsidian.
-settings-search-entry-agents-session-context-session-context-for-agents-label = Контекст сеанса для агентов
-settings-search-entry-agents-session-context-session-context-for-agents-description = Добавляйте контекст super.engineering в новые сеансы агентов или отключите фоновое добавление.
-settings-section-typography = Типографика
+settings-search-entry-experimental-feature-flags-notes-description = Ежедневный журнал со связанными страницами в файлах Markdown.
+settings-search-entry-agents-session-context-session-context-for-agents-label = Рассказывать агентам о super.engineering
+settings-search-entry-agents-session-context-session-context-for-agents-description = Чтобы они могли находить и использовать его инструменты.
+settings-section-typography = Текст и код
 settings-section-terminal = Терминал
-settings-section-routes = Маршруты
 settings-section-git-buttons = Кнопки Git
-settings-section-other-actions = Другие действия
-settings-section-session-context = Контекст сеанса
+settings-section-other-actions = Тексты и ревью
+settings-section-session-context = Что могут делать агенты
 settings-account-add = Добавить аккаунт
-settings-account-more = Ещё…
-settings-account-subscription = Подписка
+settings-account-more = Ещё
 settings-account-saving-key = Сохранение API-ключа…
-settings-account-use-api-key = Добавить профиль с API-ключом…
-settings-account-existing-profile = Использовать существующий профиль…
-settings-account-refresh = Обновить
+settings-account-use-api-key = Добавить API-ключ…
+settings-account-existing-profile = Использовать готовую конфигурацию…
+settings-account-refresh = Обновить аккаунты
 settings-account-system-default = По умолчанию в системе
-settings-account-advanced = Дополнительно
-settings-account-reauthenticate = Повторная аутентификация
-settings-account-description = Используйте текущий вход в CLI или добавьте аккаунт для входа с подпиской. Также поддерживаются API-ключи и пользовательские профили.
-settings-account-routing = Где используются профили
-settings-account-routing-description = В разделе «Маршрутизация» выберите глобальные настройки, пространство или проект, затем профиль для настроек сеанса по умолчанию или отдельных действий. Выбранный там профиль заменяет глобальный профиль по умолчанию, заданный здесь.
-settings-account-email-unavailable = Электронная почта аккаунта недоступна
-settings-account-api-key-label = API-ключ · отдельная оплата
-settings-account-signing-in = Завершите вход в браузере…
+settings-account-routing = Выбрать, какой аккаунт использовать
+settings-account-routing-description = Выбирайте по рабочему пространству, проекту или задаче. При добавлении аккаунта ничего на него не переключается.
+settings-account-email-unavailable = Вход выполнен, но почту не удалось прочитать
+settings-account-api-key-label = API-ключ, оплачивается отдельно
+settings-account-signing-in = Завершите вход в { $agent } в браузере
 settings-account-api-key-placeholder = Вставьте API-ключ { $provider }
-settings-account-api-key-description = Создайте профиль со своим API-ключом { $provider }. Использование API оплачивается отдельно от подписки. Ключ хранится локально; сохранение не проверяет его работоспособность.
-settings-account-save-key = Добавить профиль
-settings-account-unsupported = Этот поставщик не поддерживает профили аккаунтов.
-settings-account-storage-error = Не удалось сохранить локальную конфигурацию аккаунта.
-settings-account-cli-unavailable = Не удалось запустить CLI поставщика. Убедитесь, что он установлен и доступен в PATH.
-settings-account-login-failed = Вход не завершён. Повторите попытку или используйте существующий профиль.
+settings-account-api-key-description =
+    Оплачивается отдельно от подписки. Он сохраняется на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    } без предварительной проверки.
+settings-account-api-key-description-checked =
+    Оплачивается отдельно от подписки. Он сохраняется на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }. Аккаунт добавится, когда Codex примет ключ.
+settings-account-api-key-label-for = API-ключ { $provider }
+settings-account-use-api-key-here =
+    Добавить API-ключ на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }…
+settings-account-existing-profile-here =
+    Использовать готовую конфигурацию на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }…
+settings-account-added-after = Аккаунт добавится после входа.
+settings-account-cli-login-email = { $email }, собственный вход CLI
+settings-account-host-address = { $host }, адрес { $address }
+settings-account-not-connected = Нет подключения к хосту
+settings-account-host-moved = Сохранено для { $host } по адресу { $address }, но теперь адрес другой. Добавьте там аккаунт заново или уберите этот.
+settings-account-host-gone = Сохранено для { $address }, но этого адреса больше нет в ваших рабочих пространствах. Уберите этот аккаунт или добавьте аккаунт заново, если вернёте хост.
+settings-account-older-rule = Старое правило
+settings-account-use-in = { $use } в «{ $place }»
+settings-account-unused-lost = Нигде. Его нельзя использовать, пока хост не совпадает.
+settings-account-unused-host = Пока нигде. Выберите его в разделе «Модели» для рабочего пространства { $host } или в чате там.
+settings-account-check-connection = Проверить подключение
+settings-account-check-started = Команда { $command } запустилась: { $version }. Вход не проверяется.
+settings-account-in-use-body = Сначала выберите для них другой аккаунт:
+settings-account-remove-title = Убрать { $account }?
+settings-account-remove-body =
+    Аккаунт исчезнет из списка super.engineering. Его папка и данные входа останутся на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }, поэтому его можно вернуть через «Ещё».
+settings-account-remove-body-host = Аккаунт исчезнет из списка super.engineering. Его папка и данные входа останутся на { $host }.
+settings-account-save-key = Добавить аккаунт
+settings-account-unsupported = Этот агент не поддерживает отдельные аккаунты.
+settings-account-storage-error =
+    Не удалось сохранить аккаунт на { $platform ->
+        [mac] этом Mac
+       *[other] этом компьютере
+    }. Проверьте, доступна ли домашняя папка для записи.
+settings-account-cli-unavailable = Не удалось запустить { $agent }. Проверьте, что команда { $command } установлена и есть в PATH.
+settings-account-login-failed = Вход не завершён, поэтому аккаунт не добавлен. Повторите попытку или используйте готовую конфигурацию через «Ещё».
 settings-account-timeout = Вход занял слишком много времени. Повторите попытку.
 settings-account-cancelled = Вход отменён.
-settings-account-identity-unavailable = Вход завершён, но сохранённый аккаунт не удалось прочитать. Повторите попытку или используйте существующий профиль.
-settings-account-invalid-key = Введите непустой API-ключ без переносов строк.
+settings-account-identity-unavailable = Вход выполнен, но данные аккаунта не удалось прочитать. Повторите попытку или используйте готовую конфигурацию через «Ещё».
+settings-account-invalid-key = Введите API-ключ в одну строку.
 settings-section-mobile-access = Мобильный доступ
 settings-section-connection-status = Подключения
+settings-section-mobile-details = Подключение и уведомления
 settings-section-pairing = Связывание
 settings-ai-default-routes = Маршруты по умолчанию
 settings-ai-default-routes-description = Действия наследуют этот выбор поставщика и модели, если маршрут не настроен отдельно ниже.
-settings-ai-fast-model-route = Модель «Быстро»
-settings-ai-fast-model-route-description = Для быстрых задач, например коммитов и улучшения запросов.
-settings-ai-thorough-model-route = Модель «Тщательно»
-settings-ai-thorough-model-route-description = Для исследования, исправлений и проверок.
+settings-ai-fast-model-route = Быстрые задачи
+settings-ai-fast-model-route-description = Коммиты, pull request, имена и запросы.
+settings-ai-thorough-model-route = Сложные задачи
+settings-ai-thorough-model-route-description = Исправления, конфликты и ответы на ревью.
 settings-ai-git-button-routes = Кнопки Git
 settings-ai-git-button-routes-description = Настройте все кнопки Git с ИИ. «Отправить», «Обновить ветку», «Готово к проверке», «Готово к слиянию» и «Удалить рабочее дерево» выполняются напрямую, без маршрута агента.
 settings-ai-other-routes = Другие маршруты
 settings-ai-other-routes-description = Настройте именование, встроенные сообщения коммитов, улучшение запросов и ответы на рецензии. Маршруты пользовательских команд остаются при каждой команде в разделе «Команды».
-settings-ai-follows-session-default = Следует настройкам сеанса по умолчанию
-settings-ai-model-routing = Маршрутизация моделей
-settings-ai-model-routing-description = Выберите модели, профили и уровни мышления по умолчанию или настройте их для отдельных действий.
-settings-ai-manage-routing = Открыть маршрутизацию
+settings-ai-follows-session-default = Как по умолчанию
 settings-ai-predictions-label = Предсказания
-settings-ai-predictions-description = Ваше следующее сообщение, написанное до того, как вы начнёте печатать: из ответа, из того, что нужно рабочему дереву, или от вашей модели. Нажмите Tab, чтобы принять, затем Enter, чтобы отправить.
-settings-ai-free-predictions-label = Предсказывать по рабочему дереву
-settings-ai-free-predictions-description = Дополняет изменённые файлы, чаты, скрипты, рабочие деревья, PR и терминалы при вводе. Предлагает следующий шаг из ответа, упавшую проверку или новые комментарии ревью. Без токенов.
-settings-ai-model-predictions-label = Предсказывать с помощью вашей модели
-settings-ai-model-predictions-description = Claude и Codex используют ваш план, чтобы предлагать следующие сообщения. У них общий дневной лимит: 100 запросов и примерно 2 миллиона токенов, включая кэшированный ввод. Лимит сбрасывается в полночь по UTC.
-settings-ai-prediction-spend-asked = Запрошено
+settings-ai-free-predictions-label = Предсказывать имена и следующие шаги
+settings-ai-free-predictions-description = Дополняет файлы, чаты, скрипты, рабочие деревья, терминалы и pull request. Предлагает следующие шаги по ответам, непройденным проверкам и комментариям ревью. Tab принимает. Не тратит токены.
+settings-ai-model-predictions-label = Предсказывать с Claude и Codex
+settings-ai-model-predictions-description = Они пишут ваше следующее сообщение за счёт вашей подписки. Tab принимает. На двоих 100 запросов и 2 миллиона токенов в день по оценке, включая кэшированный ввод. Сброс в полночь по UTC.
+settings-ai-prediction-spend-asked = Запросы
 settings-ai-prediction-spend-accepted = Принято
 settings-ai-prediction-spend-tokens = Токены
 settings-ai-prediction-spend-cost = Стоимость
-settings-ai-prediction-useful = Отправлено почти без правок: { $count } · В среднем { $cost } за отправку
-settings-ai-prediction-spend-note = Последние 7 дней по ценам API. ≈ Claude не сообщает количество токенов для предсказаний, поэтому его показатели оценочные.
-settings-ai-provider-fx-description = Включить поддержку чата и терминала fx (требуется установленный CLI fx `fx`).
+settings-ai-prediction-spend-title = Последние 7 дней
+settings-ai-prediction-spend-summary = Принято { $accepted } из { $asked }, около { $cost } по ценам API
+settings-ai-prediction-spend-summary-no-price = Принято { $accepted } из { $asked }
+settings-ai-prediction-no-price = Нет цены
+settings-ai-prediction-useful = Отправлено почти без правок: { $count }, около { $cost } каждое
+settings-ai-prediction-useful-no-price = Отправлено почти без правок: { $count }
+settings-ai-prediction-useful-none = Почти без правок пока ничего не отправлено
+settings-ai-prediction-spend-note = Сколько это стоило бы по ценам API. Claude не сообщает токены предсказаний, поэтому для него указаны оценки (≈).
 workspace-fx-remote-history-unsupported = Удалённые терминалы FX пока не поддерживают историю и возобновление сеансов.
 settings-keybinding-action-rename-selected-entry = Переименовать выбранный элемент
-settings-keybinding-action-chat-effort-backward = Переключить усилие чата назад
+settings-keybinding-action-chat-effort-backward = Предыдущий уровень мышления
 worktree-preparing = Подготовка рабочего дерева…
 chat-queued-until-worktree-ready = Отправится, когда будет готово
 chat-delivery-unconfirmed = Доставка не подтверждена
 chat-delivery-unconfirmed-retry = Перед повтором проверьте разговор: возможно, сообщение уже доставлено.
+chat-image-generation = Создание изображений
+chat-image-generated = Изображение создано
+chat-image-unavailable = Изображение недоступно
+chat-image-generation-failed = Не удалось создать изображение
+chat-images-generated =
+    { $count ->
+        [one] Создано { $count } изображение
+        [few] Создано { $count } изображения
+        [many] Создано { $count } изображений
+       *[other] Создано { $count } изображения
+    }
+chat-image-failed-tile = Не удалось создать изображение
+chat-image-retry-prompt = Повтори только изображение { $position } из { $total } из моего прошлого запроса по его исходным инструкциям. Остальные изображения не меняй.
+chat-image-retry-single = Попробуй ещё раз создать изображение из моего прошлого запроса.
+chat-image-try-again = Повторить
+chat-image-retry-number = Повторить изображение { $position }
+chat-images-failed =
+    { $ready ->
+        [0] Не удалось создать изображений: { $failed }
+        [one] Создано изображений: { $ready } · не удалось: { $failed }
+        [few] Создано изображений: { $ready } · не удалось: { $failed }
+        [many] Создано изображений: { $ready } · не удалось: { $failed }
+       *[other] Создано изображений: { $ready } · не удалось: { $failed }
+    }
+chat-images-available = Доступно изображений: { $ready } из { $total }
+chat-generating-images = Создание изображений · готово { $ready } из { $total }
+chat-generating-image = Создание изображения…
 chat-writing-equation = Рисую уравнение…
 chat-answer-pending-delivery = Ожидает доставки
 input-recommended-by = Рекомендовано агентом { $agent }
@@ -4676,7 +5866,7 @@ worktree-delete-unpushed = { $count ->
 }
 worktree-delete-unrecognized-entries = В папке также есть элементы, которые приложение не создавало: { $items }
 toast-retired-codex-models-title = Удалены выведенные из эксплуатации модели Codex
-toast-retired-codex-models-message = GPT-5.3 Codex, GPT-5.3 Codex Spark, GPT-5.4 и GPT-5.4 Mini больше недоступны. Сохранённый выбор этих моделей теперь использует унаследованную маршрутизацию или настройки поставщика по умолчанию. Выберите замену в настройках маршрутизации, автоматизаций и ИИ рабочего пространства.
+toast-retired-codex-models-message = GPT-5.3 Codex, GPT-5.3 Codex Spark, GPT-5.4 и GPT-5.4 Mini больше недоступны. Там, где были выбраны эти модели, теперь используются унаследованные настройки или модель агента по умолчанию. Чтобы выбрать замену, проверьте «Модели», «Автоматизации» и настройку AI в рабочих пространствах.
 toast-delete-shared-worktree-failed = Не удалось удалить рабочее дерево
 toast-shared-worktree-not-found = Общее рабочее дерево не найдено.
 toast-file-picker-failed = Не удалось открыть диалог выбора файла: { $error }
@@ -4693,20 +5883,78 @@ theme-restore-builtin-default = Восстановить встроенную
 theme-share-copied = Скопировано
 theme-share-pasted = Вставлено
 theme-share-invalid = В буфере обмена нет темы
-sidebar-rename-feature-label = Переименовать метку функции…
+sidebar-rename-feature-label = Переименовать метку рабочего дерева…
 sidebar-rename-branch = Переименовать ветку…
 palette-command-archive-codex-threads-for-deleted-worktrees = Архивировать обсуждения Codex для удалённых рабочих деревьев
 workspace-delete-confirm-title = Удалить «{ $name }»?
-workspace-delete-description = Его вкладки, терминальные сеансы и сохранённая компоновка будут удалены. Проекты и их файлы останутся.
-workspace-delete-description-with-contents = Его вкладки, терминальные сеансы, сохранённая компоновка и всё перечисленное ниже будут удалены.
-workspace-delete-project-leaves-app = будет удалён из приложения
-workspace-delete-shared-worktrees = { $count ->
-    [one] Будет удалено { $count } общее рабочее дерево
-    [few] Будут удалены { $count } общих рабочих дерева
-    [many] Будут удалены { $count } общих рабочих деревьев
-   *[other] Будет удалено { $count } общего рабочего дерева
-}
-workspace-delete-shared-worktrees-unknown = Его общие рабочие деревья тоже будут удалены
+workspace-delete-description = Его вкладки, терминалы и раскладка будут удалены. Это нельзя отменить.
+workspace-delete-description-with-automations = Его вкладки, терминалы, автоматизации и раскладка будут удалены. Это нельзя отменить.
+workspace-delete-from-disk = Удалится с диска
+workspace-delete-shared-worktrees =
+    { $count ->
+        [one] { $count } общее рабочее дерево со всеми незакоммиченными изменениями
+        [few] { $count } общих рабочих дерева со всеми незакоммиченными изменениями
+        [many] { $count } общих рабочих деревьев со всеми незакоммиченными изменениями
+       *[other] { $count } общего рабочего дерева со всеми незакоммиченными изменениями
+    }
+workspace-delete-shared-worktrees-unknown = Его общие рабочие деревья со всеми незакоммиченными изменениями
+workspace-delete-tracking-refs = Ссылки на удалённые ветки, только на этом компьютере
+workspace-delete-branches-too =
+    { $count ->
+        [one] Также удалить его локальные ветки
+        [few] Также удалить их локальные ветки
+        [many] Также удалить их локальные ветки
+       *[other] Также удалить их локальные ветки
+    }
+workspace-delete-branches-warning = Так можно удалить единственную копию коммитов, для которых не сделан push. Ветки на удалённом сервере останутся.
+workspace-delete-leaves-app = Исчезнет из приложения, останется на диске
+workspace-delete-leaves-app-host = Исчезнет из приложения, останется на хосте
+workspace-delete-project-stays = Проект { $project } есть и в { $workspace }, поэтому останется в приложении.
+workspace-delete-strands-accounts = Аккаунты, в которые выполнен вход на { $workspace }, останутся в разделе «Аккаунты», но их нельзя будет использовать, пока вы снова не добавите этот хост.
+workspace-delete-try-again = Повторить
+workspace-delete-failed = Рабочее пространство не удалено.
+workspace-delete-failed-check = В { $worktree } не пройдена проверка перед удалением для { $project }: { $error }
+workspace-delete-partly-gone = Из него уже удалено: { $projects }.
+workspace-delete-failed-removal = Не удалось удалить { $name }: { $error }
+workspace-delete-already-gone =
+    { $count ->
+        [one] Ещё { $count } общее рабочее дерево уже удалено.
+        [few] Ещё { $count } общих рабочих дерева уже удалены.
+        [many] Ещё { $count } общих рабочих деревьев уже удалены.
+       *[other] Ещё { $count } общего рабочего дерева уже удалены.
+    }
+shared-delete-list-missing = Не удалось определить, что будет удалено.
+shared-delete-list-changed = После открытия этого окна рабочие деревья или их команды изменились, поэтому ничего не удалено.
+delete-commands-title = Команды, которые выполнятся
+delete-commands-title-count =
+    { $count ->
+        [one] Выполнится { $count } команда
+        [few] Выполнятся { $count } команды
+        [many] Выполнятся { $count } команд
+       *[other] Выполнятся { $count } команды
+    }
+delete-commands-loading = Проверка каждого рабочего дерева…
+delete-commands-check = Сначала проверка. Если команда завершится с ошибкой, рабочее дерево останется.
+delete-commands-clean-up = Очистка перед удалением
+delete-commands-after = После удаления
+delete-commands-all-worktrees =
+    { $count ->
+        [one] { $project } во всех рабочих деревьях ({ $count })
+        [few] { $project } во всех { $count } рабочих деревьях
+        [many] { $project } во всех { $count } рабочих деревьях
+       *[other] { $project } во всех { $count } рабочих деревьях
+    }
+delete-commands-some-worktrees =
+    { $count ->
+        [one] { $project } в { $count } рабочем дереве
+        [few] { $project } в { $count } рабочих деревьях
+        [many] { $project } в { $count } рабочих деревьях
+       *[other] { $project } в { $count } рабочих деревьях
+    }
+delete-commands-one-worktree = { $project } в { $worktree }
+delete-commands-yours = Ваши
+delete-commands-repository = Из репозитория
+delete-commands-worktree = Из его собственного файла конфигурации
 chat-pill-card-open-worktree = Открыть рабочее дерево
 chat-pill-card-setup-script = Скрипт настройки
 chat-pill-card-run-script = Скрипт запуска
@@ -4922,7 +6170,7 @@ chat-files-changed-unattributed = Во время этого хода друго
 chat-files-changed-snapshot-failed = Не удалось создать снимок рабочего дерева этого хода, поэтому перечислены только файлы, о которых сообщили его инструменты.
 chat-files-changed-snapshot-partial = Не удалось создать снимок некоторых репозиториев этого хода, поэтому для них перечислены только файлы, о которых сообщили его инструменты.
 palette-mode-all = Все
-palette-mode-conversations = Беседы
+palette-mode-conversations = Чаты
 palette-search-all = Поиск агентов, рабочих деревьев, команд, файлов…
 palette-search-files-short = Поиск файлов…
 palette-section-needs-you = Требует вашего внимания
@@ -4939,7 +6187,7 @@ palette-section-top-hit = Лучший результат
 palette-section-matches = Совпадения
 palette-section-tabs = Вкладки
 palette-section-worktrees = Рабочие деревья
-palette-section-conversations = Беседы
+palette-section-conversations = Чаты
 palette-section-commands = Команды
 palette-section-files = Файлы
 palette-section-changed = Изменено в этой ветке
@@ -4947,7 +6195,7 @@ palette-files-show-all = Показать всё ({ $count })
 palette-footer-branches = Ветки
 palette-section-use-query-with = Использовать «{ $query }» с
 palette-ask-agent-new-chat = Новый чат { $provider }
-palette-search-conversation-history = Поиск по истории бесед
+palette-search-conversation-history = Поиск в истории чатов
 palette-file-search-jump = Поиск файлов
 palette-suggest-review-comments = { $count ->
     [one] { $count } комментарий к проверке
@@ -4988,8 +6236,8 @@ palette-action-group-ask-agent = Спросить агента в этом ра�
 palette-action-open-tab = Открыть вкладку
 palette-action-preview = Превью
 palette-action-close-tab = Закрыть вкладку
-palette-action-open-conversation = Открыть беседу
-palette-action-delete-conversation = Удалить разговор…
+palette-action-open-conversation = Открыть чат
+palette-action-delete-conversation = Удалить чат…
 palette-action-open-in = Открыть в…
 palette-action-show-ignored = Показать игнорируемые файлы
 palette-action-run-command = Выполнить команду
@@ -5243,12 +6491,14 @@ issue-report-action-email = Отправить приватно по почте
 browser-dialog-title = { $host } сообщает
 browser-dialog-title-page = Эта страница сообщает
 section-rule-path = Glob-шаблон пути
-settings-search-entry-agents-providers-jcode-provider-label = Провайдер jcode
-settings-search-entry-agents-providers-jcode-provider-description = Включите jcode и настройте его модели и параметры запуска.
-settings-search-entry-agents-providers-devin-provider-label = Провайдер Devin
-settings-search-entry-agents-providers-devin-provider-description = Включите Devin и настройте его модели и флаги запуска.
-settings-ai-provider-jcode-description = Включить jcode как провайдер чата и терминала (требуется установленный CLI jcode `jcode`). В чатах запускаются все инструменты, разрешённые собственной конфигурацией jcode; jcode не может предварительно запросить разрешение.
-settings-ai-provider-devin-description = Включить поддержку чата и терминала Devin (требуется установленный Devin CLI `devin`). Для статуса терминала в Devin регистрируется локальный плагин хуков super.engineering.
+settings-search-entry-agents-providers-jcode-provider-label = jcode
+settings-search-entry-agents-providers-jcode-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-devin-provider-label = Devin
+settings-search-entry-agents-providers-devin-provider-description = Модели, команда и флаги запуска.
+settings-search-entry-agents-providers-fx-provider-label = fx (Vercel)
+settings-search-entry-agents-providers-fx-provider-description = Модели, команда и флаги запуска.
+settings-ai-provider-jcode-description = Нужна команда jcode. Не умеет спрашивать. Запускает все инструменты, разрешённые в собственных настройках.
+settings-ai-provider-devin-description = Нужна команда devin. Добавляет в Devin небольшой плагин для статуса в реальном времени.
 workspace-devin-remote-lifecycle-unsupported = Удалённые терминалы Devin пока не сообщают текущий статус и не возобновляют сеансы.
 settings-keybinding-action-paste-as-secret = Вставить как секрет
 settings-keybinding-action-insert-saved-secret = Вставить сохранённый секрет…
@@ -5304,47 +6554,50 @@ secret-request-no-saved = Для этого проекта пока нет со�
 secret-request-use-suggested = Использовать сохранённый { $name }
 secret-request-suggested = Рекомендуется
 secret-request-remember = Запомнить как сохранённый секрет
-saved-secret-save-title = Сохранить секрет
+saved-secret-save-title = Добавить секрет
 saved-secret-rename-title = Переименовать секрет
 saved-secret-replace-title = Заменить значение
-saved-secret-delete-title = Удалить секрет
+saved-secret-delete-title = Удалить этот секрет?
 saved-secret-save = Сохранить
 saved-secret-replace = Заменить
 saved-secret-save-pill-detail = Хранится в системной связке ключей, пока вы его не удалите, поэтому его можно использовать в любом чате.
 saved-secret-save-typed-detail = Хранится в системной связке ключей, пока вы его не удалите. Агенты получают его, только когда вы его им даёте.
-saved-secret-delete-detail = Удалить { $name } из связки ключей? Агенты, которым вы его уже выдали, сохранят доступ до конца своих 24 часов.
-saved-secret-replace-detail = Агенты, которым вы его уже выдали, сохранят старое значение до конца своих 24 часов.
+saved-secret-save-detail-linux = Хранится в системной связке ключей, пока вы его не удалите. В Linux его может прочитать любое приложение, запущенное от вашего имени, включая агентов.
+saved-secret-delete-detail = Он удалится из связки ключей, и это нельзя отменить. Агенты, которым вы его уже дали, могут использовать его ещё до 24 часов. Сам ключ действует, пока вы не отзовёте его в сервисе.
+saved-secret-replace-detail = Старое значение нельзя восстановить. Агенты, которым вы его уже дали, могут использовать его ещё до 24 часов.
 saved-secret-name-label = Имя
 saved-secret-name-placeholder = OPENAI_API_KEY
-saved-secret-name-hint = Буквы, цифры и подчёркивания, как у переменной окружения
+saved-secret-name-hint = Буквы, цифры и знаки подчёркивания, первой должна быть буква.
 saved-secret-saved-as = Сохранено как
 saved-secret-value-label = Значение
 saved-secret-value-empty = Введите значение секрета.
 saved-secret-scope-label = Использовать в
-saved-secret-scope-project = Этот проект ({ $project })
+saved-secret-scope-project = Проект { $project }
 saved-secret-scope-global = Все проекты
 saved-secret-scope-removed-project = Удалённый проект
 saved-secret-name-empty = Задайте имя секрета.
 saved-secret-name-too-long = Имя может содержать до 64 символов.
 saved-secret-name-invalid = Используйте буквы, цифры и подчёркивания, начиная с буквы.
-saved-secret-name-looks-like-secret = Это похоже на секрет, а не на имя. Введите для него имя.
-saved-secret-name-taken = Сохранённый секрет с таким именем здесь уже есть. Сохраните снова, чтобы заменить его значение.
+saved-secret-name-looks-like-secret = Это похоже на секрет, а не на имя. Укажите имя, которое его описывает.
+saved-secret-name-taken = Секрет с таким именем здесь уже есть. Чтобы перезаписать значение, выберите «Заменить».
 saved-secret-name-in-use = Сохранённый секрет с таким именем здесь уже есть.
-saved-secret-name-is-value = Это имя содержит сам секрет. Введите имя, которое его описывает.
-saved-secret-ambiguous = В связке ключей несколько записей для этого секрета. Удалите его в Настройки → Секреты и сохраните снова.
-saved-secret-name-taken-in-request = Сохранённый секрет с таким именем здесь уже есть. Выберите другое имя или используйте сохранённый.
-saved-secret-not-found = Этого сохранённого секрета больше нет. Возможно, его удалили из связки ключей.
-saved-secret-keyring-unavailable = Системная связка ключей недоступна. Для сохранённых секретов нужна Связка ключей macOS или хранилище Secret Service, например GNOME Keyring или KWallet.
+saved-secret-name-is-value = Это имя совпадает с самим секретом. Укажите имя, которое его описывает.
+saved-secret-ambiguous = В связке ключей несколько копий этого секрета. Удалите его в Настройках, в разделе «Секреты», и сохраните снова.
+saved-secret-name-taken-in-request = Секрет с таким именем здесь уже есть. Укажите другое имя или используйте сохранённый секрет.
+saved-secret-not-found = Этого секрета больше нет в связке ключей.
+saved-secret-keyring-unavailable = Системная связка ключей не найдена. Для сохранённых секретов нужна Связка ключей macOS, а в Linux связка с Secret Service, например GNOME Keyring или KWallet.
+saved-secret-keyring-windows = Сохранённые секреты пока недоступны в Windows. Секрет всё равно можно вставить в чат.
+saved-secret-try-again = Повторить
 saved-secret-keyring-locked = Связка ключей заблокирована. Разблокируйте её и повторите попытку.
 saved-secret-keyring-canceled = Запрос связки ключей был закрыт или отклонён.
 saved-secret-keyring-failed = Не удалось использовать связку ключей: { $error }
-saved-secret-remember-failed = Агент получил секрет, но сохранить его не удалось
+saved-secret-remember-failed = Агент получил секрет, но сохранить его не удалось.
 saved-secret-loading = Чтение сохранённых секретов…
 saved-secret-picker-title = Вставить сохранённый секрет
-saved-secret-picker-detail = Агент может использовать поддерживаемые учётные данные в течение 24 часов, а приложение держит их значение в тайне.
+saved-secret-picker-detail = Агент может использовать поддерживаемые ключи и токены в течение 24 часов, не получая значение.
 saved-secret-picker-insert = Вставить
 saved-secret-picker-empty = Для этого проекта пока нет сохранённых секретов
-saved-secret-picker-empty-detail = Сохраните секрет кнопкой «Сохранить…» у вставленного секрета, по запросу агента или в Настройки → Секреты.
+saved-secret-picker-empty-detail = Сохраните секрет, когда вставляете его в чат, когда его просит агент, или в Настройках, в разделе «Секреты».
 saved-secret-picker-move = Выбрать другой секрет
 saved-secret-picker-add = Добавить сохранённый секрет…
 chat-secret-pill-token = Токен { $issuer }
@@ -5395,11 +6648,10 @@ exit-restart-without-saving = Перезапустить без сохранен
 exit-quit-without-saving = Выйти без сохранения
 
 settings-experimental-resource-monitor-label = Монитор ресурсов
-settings-experimental-resource-monitor-description = Показывать кнопку «Ресурсы» в заголовке окна с памятью и CPU для каждого рабочего дерева, вкладки и вспомогательного процесса.
-settings-search-section-resources = Ресурсы
-settings-search-entry-appearance-resources-show-freeable-memory-label = Показывать освобождаемую память
-settings-search-entry-appearance-resources-show-freeable-memory-description = Показывать на кнопке «Ресурсы», сколько памяти освободит усыпление бездействующих вкладок, и выделять её цветом, когда памяти Mac не хватает.
-settings-section-resources = Ресурсы
+settings-experimental-resource-monitor-description = Память и процессор для каждого рабочего дерева, вкладки и вспомогательного процесса в строке заголовка.
+settings-search-entry-appearance-resources-show-freeable-memory-label = Показывать, когда можно освободить память
+settings-resource-hint-description-macos = Точка на кнопке «Ресурсы», когда усыпление неактивных вкладок освободит память. Значок также меняет цвет, когда на Mac мало памяти.
+settings-search-entry-appearance-resources-show-freeable-memory-description = Точка на кнопке «Ресурсы», когда усыпление неактивных вкладок освободит память.
 chat-queued-waiting-to-steer = Ожидает корректировки
 chat-queued-action-no-longer-queued = Это сообщение больше не в очереди.
 chat-queued-steer-failed = Не удалось скорректировать работу этим сообщением.
@@ -5807,7 +7059,7 @@ chat-edit-failed-draft-conflict = Сохраните или очистите т�
 
 chat-notice-mcp-disable = Отключить
 chat-notice-mcp-disable-confirm = Отключить сервер MCP { $name }?
-chat-notice-mcp-disable-confirm-detail = Его инструменты будут недоступны, пока вы не включите его снова. В разделе Настройки > Агенты > Серверы MCP Codex выберите Обновить, затем Включить или Изменить конфигурацию. Чтобы скрыть только это сообщение, выберите Скрывать уведомления.
+chat-notice-mcp-disable-confirm-detail = Его инструменты будут недоступны, пока вы не включите его снова. Для этого откройте Настройки, «Агенты», «Серверы MCP» и нажмите «Проверить». Чтобы только убрать это сообщение, нажмите «Заглушить».
 chat-notice-mcp-disable-tooltip = Отключить этот сервер в конфигурации провайдера. Его инструменты станут недоступны.
 chat-notice-mcp-edit-config = Изменить конфигурацию
 chat-notice-mcp-edit-config-tooltip = Открыть файл конфигурации, в котором определён этот сервер
@@ -5817,13 +7069,19 @@ chat-notice-mcp-offline-count = { $count ->
     [many] { $count } серверов MCP не запущены
    *[other] { $count } сервера MCP не запущены
     }
-chat-notice-mcp-quiet = Скрывать уведомления
+chat-notice-mcp-quiet = Заглушить
 chat-notice-mcp-quiet-tooltip = Не упоминать этот сервер, когда он не запущен. Он по-прежнему будет запускаться, а его инструменты останутся доступны. Настоящие ошибки по-прежнему вызывают предупреждения.
 chat-notice-mcp-retry = Перезагрузить серверы MCP
 chat-notice-mcp-retry-tooltip = Перезагрузить все настроенные серверы MCP
-chat-notice-mcp-unquiet = Показывать уведомления
+chat-notice-mcp-unquiet = Не заглушать
 chat-notice-mcp-unquiet-tooltip = Снова упоминать этот сервер, когда он не запущен
-settings-mcp-config-caption = Серверы MCP Codex — выбранные профиль и рабочее дерево. Обновите список, чтобы найти отключённые серверы. Включение действует в новых чатах.
+settings-mcp-config-caption = Прочитано из { $worktree }. Включение сервера действует для новых чатов.
+settings-mcp-config-caption-own = Прочитано из собственной конфигурации Codex. Включение сервера действует для новых чатов.
+settings-mcp-codex-off = Серверы MCP, выключенные в Codex
+settings-mcp-turn-on-note = Включение сервера действует для новых чатов.
+settings-mcp-none-off = Выключенных серверов нет.
+settings-mcp-config-error = Не удалось прочитать конфигурацию Codex. Проверьте, что Codex запускается, и повторите.
+settings-mcp-config-check-again = Проверить снова
 settings-mcp-config-enable = Включить
 extension-approval-title = Разрешить { $name }?
 extension-approval-source-shared = Оно поставляется с репозиторием в { $path }, поэтому запускает чужой код.
@@ -5845,6 +7103,7 @@ extension-fix-with-ai = Исправить с AI
 extension-html-unsupported = HTML-расширения доступны в macOS.
 extension-open-failed = Не удалось открыть расширение
 extension-delete-failed = Не удалось удалить расширение
+extension-delete-data-left = Удалено, но сохранённые данные не удалось очистить
 extension-command-failed = Команда расширения не выполнилась
 extension-palette-open = Расширения › { $name }
 extension-palette-open-split = Расширения › { $name } в разделённом виде
@@ -5852,6 +7111,7 @@ extension-palette-open-sidebar = Расширения › { $name } на бок�
 extension-palette-command = Расширения › { $name } › { $command }
 extension-chrome-tooltip = Расширения
 extension-new = Новое расширение
+settings-extensions-add = Добавить расширение…
 extension-manage = Управление расширениями…
 extension-popover-empty-title = Расширений пока нет
 extension-popover-empty = Опишите представление в чате, и агент создаст его прямо рядом с вами.
@@ -5884,15 +7144,12 @@ extension-persistent-tab-move-sidebar = Переместить на бокову
 extension-persistent-tab-pop-out = Открепить (плавающее окно)
 extension-persistent-tab-more = Другие постоянные вкладки
 extension-persistent-tab-section = Постоянные
-extension-placement-default = По умолчанию
-extension-placement-persistent-tab = Постоянная вкладка
-extension-placement-sidebar = Боковая панель
 extension-persistent-scope-workspaces = Рабочие пространства
 extension-persistent-scope-projects = Проекты
 extension-edit-with-ai = Изменить
 extension-window-move-to-tab = Переместить во вкладку
 extension-change-icon = Сменить значок…
-extension-icon-automatic = Автоматически
+extension-icon-automatic = Использовать значок расширения
 extension-annotate = Аннотировать
 extension-annotate-hint = Нажмите на то, что нужно изменить
 extension-annotate-count = { $count ->
@@ -5906,36 +7163,71 @@ extension-annotate-add = Добавить комментарий
 extension-annotate-remove = Удалить
 extension-show-folder = Показать папку
 extension-revoke = Отозвать одобрение
-extension-delete = Удалить
-extension-delete-confirm = Подтвердить удаление
+extension-delete = Удалить…
+extension-delete-confirm = Удалить
+extension-delete-detail = Удалить { $name }? Его папка, сохранённые данные и закрепления удалятся, а открытые представления закроются. Это нельзя отменить.
+extension-delete-shared-detail = Удалить { $name }? Его папка удалится из этого рабочего дерева вместе с сохранёнными данными и закреплениями, а открытые представления закроются. Закоммиченное можно вернуть через Git. Остальное восстановить нельзя.
 extension-scope-global = Везде
-extension-scope-workspace = Это рабочее пространство
-extension-scope-project = Этот проект
-extension-scope-shared = Общее с репозиторием
+extension-scope-workspace = Только в одном рабочем пространстве
+extension-scope-project = Только в одном проекте
 extension-scope-workspace-short = Пространство
 extension-scope-project-short = Проект
 extension-scope-shared-short = Репо
-extension-scope-builtin = Встроенное
 extension-scope-builtin-short = Встроенное
-extension-fork = Сделать форк
-extension-fork-tooltip = Создайте свою копию, чтобы изменить её
+extension-fork = Заменить своей копией
+extension-fork-tooltip = Закрепления и данные сохранятся. Позже можно сбросить
 extension-fork-failed = Не удалось сделать форк расширения
 extension-scope-builtin-modified = Встроенное, изменено
 extension-hide = Скрыть
+extension-hide-ask = Скрыть…
+extension-hide-info = Закрывает его представления. Показать снова можно здесь
+extension-hide-detail = Скрыть { $name }? Его представления закроются, а закрепления исчезнут. Данные останутся. Если показать его снова, закрепления не вернутся.
+settings-extension-edit = Редактировать с агентом
+settings-extension-edit-builtin = Сначала заменяет его вашей копией
+settings-extension-delete = Удалить…
+extension-home-builtin = Встроено в приложение
+extension-home-modified = Ваша версия встроенного
+extension-home-everywhere = Доступно везде
+extension-home-repository = Поставляется с этим репозиторием
+extension-home-place = Только в «{ $place }»
+extension-facts = { $home }. { $opens }.
+extension-manage-pins = Закрепления { $name }
+extension-pin-tab-label = Закрепить как вкладку
+extension-pin-tab-description = Остаётся на панели вкладок в выбранных местах.
+extension-pin-panel-label = Закрепить на правой панели
+extension-pin-panel-description = Остаётся одной из её страниц в выбранных местах.
+extension-pin-none = Не закреплено
+extension-pin-everywhere = Везде
+extension-pin-included = Входит в «{ $place }»
+extension-pin-replaces =
+    { $count ->
+        [one] Заменяет закрепление в «{ $place }»
+        [few] Заменяет { $count } закрепления
+        [many] Заменяет { $count } закреплений
+       *[other] Заменяет { $count } закрепления
+    }
+extension-pin-gone = Здесь больше нет
+extension-pin-two = { $first } и { $second }
+extension-pin-many = { $first } и ещё { $count }
+extension-pin-summary-tab = Вкладка: { $place }
+extension-pin-summary-tab-everywhere = Вкладка везде
+extension-pin-summary-panel = Правая панель: { $place }
+extension-pin-summary-panel-everywhere = Правая панель везде
+extension-pin-summary-both = Вкладка и правая панель
 extension-show = Показать
 extension-hidden-heading = Скрытые
-extension-reset = Вернуть оригинал
-extension-reset-confirm = Подтвердить сброс
+extension-reset = Вернуть исходное…
+extension-reset-confirm = Сбросить
+extension-reset-detail = Сбросить { $name }? Папка вашей копии удалится со всеми изменениями, и вернётся встроенное расширение. Сохранённые данные, закрепления и открытые представления останутся. Это нельзя отменить.
 extension-reset-failed = Не удалось сбросить расширение
-extension-more = Ещё
 extension-modified = Изменено
 extension-rename = Переименовать…
-extension-rename-builtin = Сделайте форк, чтобы переименовать
+extension-rename-builtin = Сначала замените его своей копией
 extension-rename-placeholder = Название
 extension-rename-save = Переименовать
-extension-rename-empty = Введите название
-extension-rename-moves-folder = Папка станет { $to }; открытые представления, закрепления и сохранённые данные перейдут вместе с ней
-extension-rename-keeps-folder = Меняется только название; папка остаётся { $from }
+extension-rename-empty = Введите название.
+extension-rename-moves-folder = Его папка станет { $to }. Закрепления, сохранённые данные и открытые представления переместятся вместе с ней.
+extension-rename-keeps-folder = Меняется только название. Папка остаётся { $from }.
 extension-rename-failed = Не удалось переименовать расширение
 extension-intro-title = Что должно делать ваше расширение?
 extension-intro-body = Опишите представление, и агент создаст его рядом с этим чатом, где видно, как оно обретает форму. Расширения могут показывать агентов, рабочие деревья и состояние git, выполнять команды, загружать данные из сети и хранить свои заметки.
@@ -5962,32 +7254,53 @@ extension-example-scratchpad-prompt = Блокнот для заметок на 
 extension-example-script-runner = Запуск скриптов
 extension-example-script-runner-prompt = Кнопки для скриптов запуска этого проекта, которые показывают, выполняется ли каждый, и транслируют его последний вывод.
 settings-category-chat = Чат
-settings-category-chat-description = Поле ввода, предсказания и отображение бесед для всех провайдеров.
+settings-category-chat-description = Ввод, ответы, вид, расходы и предсказания.
 settings-search-section-predictions = Предсказания
-settings-section-composer = Поле ввода
-settings-search-section-composer = Поле ввода
+settings-section-composer = Ввод
+settings-search-section-composer = Ввод
 settings-search-entry-experimental-feature-flags-ghost-composer-label = Предсказание следующего сообщения
-settings-search-entry-experimental-feature-flags-ghost-composer-description = Предлагает следующее сообщение призрачным текстом и дополняет имена при вводе. Tab принимает. Тонкая настройка — в Чат › Предсказания.
+settings-search-entry-experimental-feature-flags-ghost-composer-description = Дополняет имена при вводе, это не тратит токены. Предлагает следующее сообщение за счёт вашей подписки Claude или Codex.
 settings-search-entry-experimental-feature-flags-prediction-inspector-label = Инспектор предсказаний
-settings-search-entry-experimental-feature-flags-prediction-inspector-description = Показывает закреплённое окно с живыми источниками предсказаний, ранжированием и доступностью для активного чата. Не отправляет запросов к модели.
+settings-search-entry-experimental-feature-flags-prediction-inspector-description = Окно, где видно, почему появилось каждое предсказание. Не тратит токены.
 prediction-inspector-title = Инспектор предсказаний
 prediction-inspector-copy = Копировать снимок
-settings-sidebar-group-app = Приложение
 settings-category-browser = Браузер
-settings-category-browser-description = Маршрутизация ссылок, память вкладок и доступ агентов к браузеру.
+settings-category-browser-description = Где открываются ссылки, вкладки браузера и что там могут делать агенты.
 settings-section-links = Ссылки
 settings-search-section-links = Ссылки
 settings-section-tabs = Вкладки
 settings-search-section-tabs = Вкладки
-settings-section-agent-control = Управление агентами
+settings-section-agent-control = Управление браузером
 settings-section-imported-sign-ins = Импортированные сеансы
-settings-search-section-agent-control = Управление агентами
-settings-section-usage-meter = Индикатор использования
-settings-search-section-usage-meter = Индикатор использования
-settings-browser-agent-control-intro = Большинство команд se browser только для чтения работают без одобрения, кроме чтения cookie и тел сетевых ответов. Включение для рабочего пространства даёт агентам постоянное право нажимать, вводить текст, переходить по страницам, выполнять скрипты и читать cookie во вкладках браузера этого рабочего пространства, пока разрешение не отозвано.
+settings-search-section-agent-control = Управление браузером
+settings-section-usage-meter = Использование
+settings-search-section-usage-meter = Использование
+settings-browser-agent-control-intro = Если включено, агенты могут без запроса нажимать, вводить текст, открывать страницы и выполнять скрипты, в том числе на сайтах, где вы вошли в аккаунт. Если выключено, они всё равно могут читать открытые страницы и хранилище сайтов и делать снимки экрана. Если разрешить это агенту по его запросу, управление включится для всего рабочего пространства.
 settings-browser-agent-control-empty = Пока нет рабочих пространств.
-settings-browser-agent-control-workspace-description = Разрешить агентам управлять вкладками браузера в { $workspace }.
-settings-browser-profiles-description = Отдельные профили браузера хранят cookie, входы и недавние страницы изолированно. Выбирайте профиль для каждой вкладки или задайте профиль по умолчанию для каждого рабочего пространства.
+settings-browser-agent-control-named = Разрешить агентам управлять браузером в { $workspace }
+settings-browser-unsupported = Встроенный браузер пока есть только на Mac. Ссылки открываются в вашем браузере по умолчанию.
+settings-browser-idle-minutes = { $minutes } мин
+settings-browser-idle-never = Никогда
+settings-browser-profiles-heading = Профили браузера
+settings-browser-profiles-add = Добавить профиль…
+settings-browser-profiles-create = Добавить
+settings-browser-profiles-edit = Изменить
+settings-browser-profiles-name-placeholder = Название, например Работа или Клиент А
+settings-browser-profiles-delete-detail =
+    Удалить «{ $name }»? Его cookie, сеансы, данные сайтов и недавние страницы удалятся{ $tabs ->
+        [0] { "" }
+        [one] , а { $tabs } открытая вкладка закроется
+        [few] , а { $tabs } открытые вкладки закроются
+        [many] , а { $tabs } открытых вкладок закроются
+       *[other] , а { $tabs } открытой вкладки закроются
+    }.{ $workspaces ->
+        [0] { "" }
+        [one] { " " }{ $workspaces } рабочее пространство, где он используется, вернётся к профилю «По умолчанию».
+        [few] { " " }{ $workspaces } рабочих пространства, где он используется, вернутся к профилю «По умолчанию».
+        [many] { " " }{ $workspaces } рабочих пространств, где он используется, вернутся к профилю «По умолчанию».
+       *[other] { " " }{ $workspaces } рабочего пространства, где он используется, вернутся к профилю «По умолчанию».
+    } Это нельзя отменить.
+settings-browser-profiles-description = У каждого профиля свои cookie, сеансы и недавние страницы. Выберите профиль кнопкой во вкладке браузера: для этой вкладки или для новых вкладок рабочего пространства.
 settings-browser-profiles-builtin = Встроенный
 settings-browser-profiles-workspace-count = { $count ->
     [one] По умолчанию для { $count } рабочего пространства
@@ -5995,40 +7308,64 @@ settings-browser-profiles-workspace-count = { $count ->
     [many] По умолчанию для { $count } рабочих пространств
    *[other] По умолчанию для { $count } рабочих пространств
 }
-settings-browser-profiles-delete-confirm = Удалить «{ $name }»? Его cookie и данные сайтов будут удалены.
-settings-browser-profiles-delete-confirm-tabs = { $count ->
-    [one] Удалить «{ $name }»? Будет закрыта { $count } открытая вкладка, а cookie и данные сайтов профиля будут удалены.
-    [few] Удалить «{ $name }»? Будут закрыты { $count } открытые вкладки, а cookie и данные сайтов профиля будут удалены.
-    [many] Удалить «{ $name }»? Будут закрыты { $count } открытых вкладок, а cookie и данные сайтов профиля будут удалены.
-   *[other] Удалить «{ $name }»? Будут закрыты { $count } открытые вкладки, а cookie и данные сайтов профиля будут удалены.
-}
-settings-browser-imported-description = Сайты, cookie которых вы скопировали из другого браузера. «Удалить» выполняет выход из такого сайта здесь. Чтобы импортировать, выберите «Импортировать сеансы…» в меню ⋯ вкладки браузера.
+settings-browser-imported-description = Сайты, cookie которых вы скопировали из другого браузера. Чтобы добавить ещё, откройте вкладку браузера и выберите «Импортировать сеансы…» в её меню ⋯.
 settings-browser-imported-empty = Пока ничего не импортировано.
-settings-browser-imported-record = { $count ->
-    [one] { $browser } { $profile }, { $count } сайт, { $date }
-    [few] { $browser } { $profile }, { $count } сайта, { $date }
-    [many] { $browser } { $profile }, { $count } сайтов, { $date }
-   *[other] { $browser } { $profile }, { $count } сайта, { $date }
-}
+settings-browser-imported-loading = Загрузка…
+settings-browser-imported-unreadable = Не удалось прочитать импортированные сеансы.
+settings-browser-imported-detail =
+    { $count ->
+        [one] { $count } сайт, импорт { $date }, профиль { $profile }
+        [few] { $count } сайта, импорт { $date }, профиль { $profile }
+        [many] { $count } сайтов, импорт { $date }, профиль { $profile }
+       *[other] { $count } сайта, импорт { $date }, профиль { $profile }
+    }
+settings-browser-imported-confirm-site = Удалить { $site }? Все его cookie в профиле { $profile } удалятся, включая более новые, поэтому обычно придётся войти снова. Это нельзя отменить. Можно ещё раз импортировать из { $browser }.
+settings-browser-imported-confirm-all =
+    { $count ->
+        [one] Удалить { $count } сайт? Все его cookie в профиле { $profile } удалятся, включая более новые, поэтому обычно придётся войти снова. Это нельзя отменить. Можно ещё раз импортировать из { $browser }.
+        [few] Удалить { $count } сайта? Все их cookie в профиле { $profile } удалятся, включая более новые, поэтому обычно придётся войти снова. Это нельзя отменить. Можно ещё раз импортировать из { $browser }.
+        [many] Удалить { $count } сайтов? Все их cookie в профиле { $profile } удалятся, включая более новые, поэтому обычно придётся войти снова. Это нельзя отменить. Можно ещё раз импортировать из { $browser }.
+       *[other] Удалить { $count } сайта? Все их cookie в профиле { $profile } удалятся, включая более новые, поэтому обычно придётся войти снова. Это нельзя отменить. Можно ещё раз импортировать из { $browser }.
+    }
+settings-browser-imported-remove-failed = Не удалось удалить эти cookie. Вход здесь по-прежнему выполнен. Повторите попытку.
+settings-browser-imported-record-failed = Cookie удалены, но обновить этот список не удалось. Повторите попытку.
 settings-browser-imported-remove = Удалить
 settings-browser-imported-remove-all = Удалить все
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = Разрешить агентам управлять браузером
-settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Выберите, в каких рабочих пространствах агенты получают постоянное право нажимать, вводить текст, переходить по страницам и выполнять скрипты во вкладках браузера.
-settings-search-entry-mobile-mobile-access-mobile-access-description = Включите мобильный доступ, чтобы сопряжённые телефоны могли подключаться к этому Mac.
+settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = Агенты могут пользоваться браузером без запроса, в том числе на сайтах, где вы вошли в аккаунт.
+settings-search-entry-mobile-mobile-access-mobile-access-description = Позволяет связанным телефонам подключаться к этому компьютеру.
+settings-search-entry-mobile-remote-access-description = Доступ к этому компьютеру из любой сети, без VPN.
 settings-mcp-config-loading = Чтение конфигурации Codex…
-settings-mcp-config-refresh = Обновить серверы MCP Codex
-settings-mcp-quieted-servers = Серверы MCP Codex
-settings-mcp-quieted-servers-caption = Эти серверы не упоминаются в чате, когда не запущены. Они по-прежнему запускаются, а их инструменты остаются доступны.
+settings-mcp-config-refresh = Проверить
+settings-mcp-quieted-servers = Серверы MCP
+settings-mcp-quieted-servers-caption = Заглушены для { $agent }. В чатах не сообщается, если такой сервер не работает.
 
 review-delete-thread-confirm = Удалить это обсуждение и все ответы, включая ответы других пользователей?
 notes-toggle = Заметки
 automations-page-title = Автоматизации
 automations-run-now = Запустить сейчас
 settings-keybinding-action-toggle-notes = Показать или скрыть Заметки
-settings-keybinding-action-open-worktree-note = Открыть заметку рабочего дерева
-settings-keybinding-action-reveal-notes-vault = Показать хранилище заметок в Finder
+settings-keybinding-action-open-worktree-note = Открыть заметку о функции
+settings-keybinding-action-reveal-notes-vault = Показать папку заметок в Finder
+settings-keybinding-action-notes-new-page = Заметки: новая заметка
+settings-keybinding-action-notes-navigate-back = Заметки: назад
+settings-keybinding-action-notes-navigate-forward = Заметки: вперёд
+settings-keybinding-action-notes-jump-to-today = Заметки: перейти к сегодняшнему дню
+settings-keybinding-action-notes-toggle-calendar = Заметки: показать или скрыть календарь
 settings-keybinding-action-notes-focus-search = Заметки: поиск заметок
+settings-keybinding-action-notes-show-timeline = Заметки: показать ленту
+settings-keybinding-action-notes-show-pages = Заметки: показать страницы
 settings-keybinding-action-notes-show-todos = Заметки: показать задачи
+settings-keybinding-action-notes-toggle-outline = Заметки: показать или скрыть структуру
+settings-keybinding-action-notes-rename-page = Заметки: переименовать заметку
+settings-keybinding-action-notes-toggle-pin-page = Заметки: закрепить или открепить заметку
+settings-keybinding-action-notes-copy-page-link = Заметки: копировать вики-ссылку
+settings-keybinding-action-notes-reveal-page = Заметки: показать заметку в Finder
+settings-keybinding-action-notes-delete-page = Заметки: переместить заметку в Корзину
+settings-keybinding-action-toggle-fold = Свернуть или развернуть блок
+settings-keybinding-action-toggle-task = Поставить или снять флажок задачи
+settings-keybinding-action-move-block-up = Переместить блок вверх
+settings-keybinding-action-move-block-down = Переместить блок вниз
 notes-today = Сегодня
 notes-calendar = Календарь
 notes-timeline = Хронология
@@ -6320,27 +7657,113 @@ local-merge-undone = Слияние отменено.
 local-merge-clean-up = Очистить рабочее дерево
 palette-command-merge-into-target = Слить в целевую ветку (локально)
 palette-command-undo-local-merge = Отменить локальное слияние
-settings-search-entry-worktrees-merging-local-merge-strategy-label = Стратегия локального слияния
-settings-search-entry-worktrees-merging-local-merge-strategy-description = Как «Слить в целевую ветку» объединяет рабочее дерево с целевой веткой без pull request.
-settings-repository-local-merge-label = Стратегия локального слияния
-settings-repository-local-merge-description = Переопределяет глобальное значение по умолчанию для этого репозитория.
-settings-repository-local-merge-inherit = Наследовать ({ $strategy })
+settings-search-entry-worktrees-merging-local-merge-strategy-label = Способ локального слияния
+settings-search-entry-worktrees-merging-local-merge-strategy-description = Для слияния без pull request. Squash создаёт один коммит. Способ можно сменить в диалоге слияния.
+settings-repository-local-merge-label = Способ локального слияния
+settings-repository-local-merge-inherit = Как в «Все рабочие пространства» ({ $strategy })
 settings-search-section-merging = Слияние
 settings-section-merging = Слияние
 toast-issue-ambiguous = #{ $number } найден в нескольких трекерах; укажите один из: { $choices }
 settings-category-notes = Заметки
-settings-category-notes-description = Личное хранилище Markdown и общая память для разных провайдеров.
+settings-category-notes-description = Папка заметок и память для агентов.
+settings-search-section-vault = Файлы
 settings-search-section-memory = Память
 settings-notes-choose = Выбрать…
+settings-notes-vault-default = ~/Documents/super.engineering Notes
+settings-notes-vault-choose-prompt = Выберите папку для заметок
+settings-search-entry-notes-vault-personal-vault-folder-label = Папка заметок
+settings-search-entry-notes-vault-personal-vault-folder-description = Обычные файлы Markdown, поэтому их открывают и другие приложения. Память тоже хранится здесь. При выборе другой папки заметки не переносятся.
+settings-search-entry-notes-memory-cross-provider-memory-label = Вести память проекта
+settings-search-entry-notes-memory-cross-provider-memory-description = Отправляет ваши чаты со всеми агентами в Claude в фоне, начиная с момента включения. Claude ведёт заметку для каждой функции, а после слияния сохраняет то, что важно для проекта.
+settings-search-entry-notes-memory-session-handoff-injection-label = Добавлять память в новые чаты и терминалы
+settings-search-entry-notes-memory-session-handoff-injection-description = Они начинаются с заметки о функции, новых ответов, заметок проекта и ваших предпочтений. Чаты Cursor и OpenCode её не получают.
+settings-memory-include-needs-memory = Они начинаются с заметки о функции, новых ответов, заметок проекта и ваших предпочтений. Нужно включить «Вести память проекта».
+settings-memory-unavailable = Claude недоступен, поэтому заметки не обновляются.
+settings-memory-sends-label = Что память отправляет в Claude
+settings-memory-sends-description = Что отправляется, когда и какой аккаунт Claude используется.
+settings-memory-sends-reply-when = После ответа агента, когда рабочее дерево простаивает
+settings-memory-sends-reply-what = Все ваши сообщения и итоговые ответы с момента включения памяти, которых ещё нет в заметке о функции, имена изменённых файлов, завершился ли каждый ход, и сама заметка. Для некоторых терминальных агентов только сводка.
+settings-memory-sends-merge-when = При слиянии работы
+settings-memory-sends-merge-what = Всё, что ещё не учтено, заметка о функции, заголовок и ссылка pull request, целевая ветка, связанные заметки проекта или рабочего пространства и заголовки остальных.
+settings-memory-sends-draft-when = Когда вы просите Claude помочь записать что-то в память
+settings-memory-sends-draft-what = Черновик, его заголовок и область, а также этот разговор.
+settings-memory-sends-footer = Сначала удаляются секреты известных видов, но другие могут пройти. Длинный текст сокращается. Чаты, запущенные автоматизациями, не учитываются. Фоновые обновления используют Claude { $model } без инструментов. Берётся аккаунт Claude, выбранный для имён рабочих деревьев, или ваш аккаунт по умолчанию. Для работы по SSH берётся аккаунт из «Все рабочие пространства» на этом компьютере.
 settings-account-connected = Подключено
 settings-account-sign-in-on = Где войти
 settings-account-local-mac = Этот Mac
 settings-account-local-host = Этот компьютер
+settings-account-cli-login = Использует собственный вход CLI
 settings-account-sign-in-again = Войти снова
+settings-account-unreadable = Не удалось прочитать данные аккаунта. Проверьте папку конфигурации.
 settings-account-ssh-unavailable = Не удалось связаться с хостом или прочитать данные его аккаунта.
 settings-account-ssh-default-name = Аккаунт { $host }
 settings-account-ssh-login-title = Войти в { $provider } на { $host }
 settings-account-location-mac = Данные для входа сохранены на { $host }, а не на этом Mac.
 settings-account-location = Данные для входа сохранены на { $host }, а не на этом компьютере.
+settings-account-ssh-host-missing = Этого хоста больше нет в ваших рабочих пространствах.
 chat-accounts-on-host = Аккаунты { $provider } на { $host }
 chat-add-account-on-host = Добавить аккаунт на { $host }…
+settings-account-ssh-path-invalid = Укажите абсолютный путь или путь, который начинается с ~/.
+settings-keybinding-action-copy-active-location = Копировать ссылку на чат или путь рабочего дерева
+settings-keybinding-action-choose-run-script = Выбрать скрипт запуска
+settings-keybinding-action-focus-terminal = Перейти в терминал правой панели
+settings-keybinding-action-reveal-active-file = Показать текущий файл в «Файлах»
+settings-keybinding-action-hide-app = Скрыть приложение
+settings-keybinding-action-hide-other-apps = Скрыть остальные приложения
+settings-keybinding-action-next-change = Изменения: следующий файл
+settings-keybinding-action-previous-change = Изменения: предыдущий файл
+settings-keybinding-action-extend-changes-down = Изменения: расширить выделение вниз
+settings-keybinding-action-extend-changes-up = Изменения: расширить выделение вверх
+settings-keybinding-action-open-change = Изменения: открыть выбранный файл
+settings-keybinding-action-toggle-change-viewed = Изменения: отметить или снять «просмотрено»
+settings-keybinding-action-next-unviewed-change = Изменения: следующий непросмотренный файл
+settings-keybinding-action-toggle-change-grouping = Изменения: сменить группировку
+settings-keybinding-action-palette-actions = Показать или скрыть действия
+settings-keybinding-action-palette-copy-worktree-path = Копировать путь выбранного рабочего дерева
+settings-keybinding-action-palette-open-branch-from = Выбрать исходную ветку
+settings-keybinding-action-inspect-prompt-improvement = Просмотреть улучшение запроса
+settings-keybinding-action-scroll-to-top = Прокрутить в начало
+settings-keybinding-action-scroll-to-bottom = Прокрутить в конец
+settings-keybinding-action-toggle-bold = Полужирный
+settings-keybinding-action-toggle-italic = Курсив
+settings-keybinding-action-toggle-code = Код
+settings-keybinding-action-toggle-strikethrough = Зачёркнутый
+settings-keybinding-action-attachment-zoom-in = Вложение: увеличить
+settings-keybinding-action-attachment-zoom-out = Вложение: уменьшить
+settings-keybinding-action-attachment-zoom-to-fit = Вложение: по размеру окна
+settings-keybinding-action-browser-open-start-page = Открыть начальную страницу
+settings-keybinding-action-browser-copy-page-url = Копировать URL страницы
+settings-keybinding-action-browser-open-web-inspector = Открыть веб-инспектор
+chat-usage-reset = Лимит использования исчерпан. Обновится: { $time }.
+chat-usage-available = Лимит использования обновился.
+chat-usage-arm = Продолжить тогда
+chat-usage-armed = Продолжение: { $time }, когда лимит обновится.
+chat-usage-unknown = Лимит использования исчерпан. Время обновления не сообщается.
+chat-usage-waiting = Ожидание обновления лимита.
+chat-usage-checking = Время обновления не сообщается. Проверка каждые 30 минут, не дольше 24 часов.
+chat-usage-resumed = Продолжено после обновления лимита
+settings-dynamic-search-claude-key-label = API-ключ для { $account }
+settings-dynamic-search-claude-key-description = В меню редактирования аккаунта. Оплачивается отдельно от подписки.
+settings-agents-power-browser = Управление браузером
+settings-agents-power-simulator = Использование iOS Simulator
+settings-agents-power-off = Выкл.
+settings-agents-power-on = Вкл.
+settings-agents-power-workspaces =
+    { $count ->
+        [one] Вкл. в { $count } рабочем пространстве
+        [few] Вкл. в { $count } рабочих пространствах
+        [many] Вкл. в { $count } рабочих пространствах
+       *[other] Вкл. в { $count } рабочих пространствах
+    }
+settings-agents-switch-tooltip = Предлагать { $agent } в меню и новых вкладках
+settings-agents-permission-tooltip = Начальное разрешение
+settings-claude-key-none = В { $path } нет API-ключа.
+settings-search-agent-permission = Начальное разрешение { $agent }
+settings-search-agent-permission-reach = Для новых чатов и терминалов во всех рабочих пространствах.
+settings-search-more-projects =
+    { $count ->
+        [one] Показать ещё { $count } проект
+        [few] Показать ещё { $count } проекта
+        [many] Показать ещё { $count } проектов
+       *[other] Показать ещё { $count } проекта
+    }
