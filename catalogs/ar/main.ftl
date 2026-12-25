@@ -1,5 +1,4 @@
 settings-language-label = لغة العرض
-settings-language-description = استخدم اللغة المفضلة في النظام أو اختر لغة أخرى مدعومة.
 settings-language-system = النظام
 
 menu-app-about = حول { $app_name }
@@ -147,9 +146,9 @@ file-menu-preview-in-browser = المعاينة في المتصفح
 right-panel-tab-files = ملفات
 right-panel-tab-changes = التغييرات
 right-panel-tab-review = مراجعة
-right-panel-tab-checks = عمليات التحقق
+right-panel-tab-checks = الفحوصات
 checks-git-status = حالة Git
-checks-none-found = لم يتم العثور على عمليات تحقق
+checks-none-found = لم يُعثر على فحوصات
 checks-auto-poll-description = البحث تلقائيًا عن عمليات تحقق جديدة
 file-tree-no-files = لا توجد ملفات
 browser-send-annotations-to = إرسال التعليقات التوضيحية إلى { $destination }
@@ -366,14 +365,14 @@ palette-no-matching-worktrees = لا توجد أشجار عمل متطابقة
 palette-switch-tab = تبديل علامة التبويب...
 palette-no-matching-tabs = لا توجد علامات تبويب مطابقة
 palette-no-tabs-open = لا توجد علامات تبويب مفتوحة
-palette-search-conversations = بحث في المحادثات...
-palette-no-matching-conversations = لا توجد محادثات مطابقة
+palette-search-conversations = البحث في المحادثات...
+palette-no-matching-conversations = لا محادثات مطابقة
 palette-archived = مؤرشف
 chat-archived-readonly-notice = Archived conversation — worktree no longer exists
 chat-transcript-only-notice = Opened as transcript only — no resumable session
 palette-loading = جارٍ التحميل…
-palette-search-conversations-for = ابحث في المحادثات عن "{ $query }"
-palette-no-active-conversations = لا توجد محادثات نشطة
+palette-search-conversations-for = البحث في المحادثات عن «{ $query }»
+palette-no-active-conversations = لا محادثات نشطة
 palette-type-command = اكتب أمراً...
 palette-no-matching-commands = لا توجد أوامر مطابقة
 palette-open-name-in = افتح { $name } في...
@@ -408,7 +407,7 @@ workspace-no-ai-background-tasks = لا توجد مهام خلفية AI
 workspace-terminal-chat-switch-override-skipped-hooks = تعذّر تبديل طرفية { $provider } إلى المحادثة: لم يُبلغ { $provider } عن جلسته قط. ربما يشغّله تجاوز أمر { $provider } بمسار كامل، مما يتخطى خطافات super.engineering. اجعل التجاوز يشغّل '{ $provider }' باسمه بدلًا من ذلك.
 workspace-no-matching-branches = لا توجد فروع مطابقة
 workspace-rename-current-branch = إعادة تسمية الفرع الحالي
-common-recently-used = استخدمت مؤخرا
+common-recently-used = المستخدمة مؤخرًا
 workspace-all-branches = جميع الفروع
 workspace-branch-picker-search-placeholder = البحث في الفروع
 workspace-loading-branches = جارٍ تحميل الفروع…
@@ -424,7 +423,7 @@ command-picker-always-new-tab = يفتح دائمًا تبويبًا جديدً�
 command-picker-alt-new-tab = ⌘ تبويب جديد
 command-picker-alt-this-chat = ⌘ هذه المحادثة
 command-picker-edit = تعديل في الإعدادات
-workspace-new-tab = تبويب جديد
+workspace-new-tab = علامة تبويب جديدة
 workspace-empty-view-heading = اختر أداة للبدء
 workspace-your-default = إعدادك الافتراضي
 workspace-all-tools = كل الأدوات
@@ -452,10 +451,10 @@ clone-location-dialog-title = موقع الاستنساخ
 clone-repository-action = مستودع النسخ
 clone-description = الصق عنوان المستودع.
 close-tab-action = إغلاق علامة التبويب
-common-browse = تصفح
-common-browse-ellipsis = تصفح…
+common-browse = استعراض
+common-browse-ellipsis = استعراض…
 common-cancel = إلغاء
-common-clear = واضح
+common-clear = مسح
 common-close = إغلاق
 common-completed = مكتمل
 common-confirm-save = تأكيد الحفظ
@@ -463,21 +462,22 @@ common-continue = متابعة
 common-copy = نسخ
 common-create = إنشاء
 common-delete = حذف
-common-deleting-ellipsis = جارٍ الحذف...
-common-saving-ellipsis = جارٍ الحفظ...
+common-deleting-ellipsis = جارٍ الحذف…
+common-saving-ellipsis = جارٍ الحفظ…
 common-details = التفاصيل
-common-dont-show-again = لا تظهر هذا مرة أخرى
+common-dont-show-again = عدم الإظهار مجددًا
 common-experimental = تجريبي
 common-fix = إصلاح
 common-less = أقل
 common-name = الاسم
 common-ok = حسنًا
-common-okay = حسنا
-common-quit = استقال
+common-okay = حسنًا
+common-quit = إنهاء
 common-recommended = موصى به
+common-remove = إزالة
 common-rename = إعادة تسمية
 common-repositories = المستودعات
-common-retry = أعد المحاولة
+common-retry = إعادة المحاولة
 common-save = حفظ
 common-search = بحث
 common-shortcuts = الاختصارات
@@ -529,7 +529,7 @@ notification-remind-canceled = أُلغي التذكير
 notification-remind-undone = تم التراجع عن التذكير
 notification-remind-time-passed = هذا الوقت قد مضى بالفعل
 notification-status-reminder = تذكير
-notification-queue-title = قائمة انتظار الإخطار
+notification-queue-title = قائمة انتظار الإشعارات
 notification-select-one-or-more = حدد خيارًا واحدًا أو أكثر.
 notification-shortcut-close-chat = إغلاق علامة تبويب الدردشة المحددة وإزالتها من قائمة الانتظار
 notification-shortcut-dismiss = تجاهل الإشعار المحدد
@@ -752,270 +752,372 @@ worktree-create-refresh-failed = فشل الجلب: { $error }
 
 worktree-no-matching-branches = لا توجد فروع مطابقة
 worktree-not-installed = غير مثبت
-settings-sidebar-group-general = عام
 settings-sidebar-group-ai = AI
-settings-sidebar-group-git-worktrees = Git & ووركتريز
-settings-sidebar-group-advanced = متقدم
+settings-sidebar-group-tools = الأدوات
+settings-sidebar-group-system = النظام
 settings-sidebar-group-workspaces = مساحات العمل
 settings-sidebar-group-projects = المشاريع
+settings-sidebar-show-all = عرض الكل ({ $count })
+settings-sidebar-open-now = المفتوحة الآن
 settings-back-to-app = العودة إلى التطبيق
 settings-docs = المستندات
-settings-search-placeholder = اكتب للبحث
+settings-search-placeholder = البحث في الإعدادات
 settings-font-family-placeholder = على سبيل المثال JetBrains مونو، كود فيرا
 settings-terminal-font-placeholder = على سبيل المثال جيت براينز مونو
-settings-worktree-root-placeholder = استخدم الافتراضي المدمج
+settings-worktree-root-placeholder = ~/.super.engineering/worktrees
 settings-category-general = عام
 settings-category-agents = الوكلاء
-settings-category-profiles = الملفات الشخصية
+settings-category-profiles = الحسابات
 settings-category-commands = المطالبات
 settings-category-experimental = تجريبي
 settings-category-keyboard-shortcuts = اختصارات لوحة المفاتيح
 settings-category-appearance = المظهر
-settings-category-notifications = الإخطارات
+settings-category-notifications = الإشعارات
+settings-category-workbench = منضدة العمل
 settings-category-command-palette = لوحة الأوامر
 settings-category-storage = التخزين
 settings-category-privacy = الخصوصية
 settings-category-secrets = الأسرار
 settings-category-worktrees = أشجار العمل
-settings-category-general-description = سلوك التطبيق الأساسي واختصاراته.
-settings-category-agents-description = توجيه الموفر، والقوالب السريعة، وقواعد التنفيذ لكل إجراء وكيل.
-settings-category-profiles-description = ملفات تعريف CLI المحلية وإعدادات افتراضية عالمية/مساحة عمل/مشاريع.
-settings-category-commands-description = أوامر مخصصة وقوالب مطالبات بنطاق عالمي/مساحة عمل/مشروع.
-settings-category-experimental-description = ميزات المعاينة، بما في ذلك مساحات العمل المشتركة في السياق، والمشاريع غير Git، وتنسيق الوكلاء، وإرسال المراجعة بدون رؤوس.
-settings-category-keyboard-shortcuts-description = تصفح، ابحث، وخصص اختصارات لوحة المفاتيح.
-settings-category-appearance-description = التفضيلات المرئية وعرض واجهة المستخدم.
-settings-category-notifications-description = سلوك التنبيه وتخصيص الصوت.
+settings-category-general-description = كيف يُفتح التطبيق ويُغلق ويبقى محدّثًا.
+settings-category-agents-description = الوكلاء الذين تستخدمهم، وما يمكنهم فعله.
+settings-category-profiles-description = الحسابات التي يسجّل بها وكلاؤك الدخول.
+settings-category-commands-description = الأوامر المخصصة وقواعد التسمية والنص وراء كل زر وما يُقال للوكلاء.
+settings-category-experimental-description = ميزات في بدايتها، قد تتغير أو تُزال.
+settings-category-keyboard-shortcuts-description = ابحث عن الاختصارات وغيّرها.
+settings-category-appearance-description = السمة والنص والشريط الجانبي وعلامات التبويب واللوحات.
+settings-category-notifications-description = التنبيهات والأصوات وأيقونة Dock وهاتفك.
+settings-category-workbench-description = الإرسال والانتقال إلى التالي، والبطاقات، وقائمة انتظار الإشعارات، والتذكيرات.
 settings-category-command-palette-description = اختر المصادر التي تظهر في لوحة الأوامر.
-settings-category-privacy-description = ضوابط القياس عن بعد للاستخدام المجهول.
-settings-category-secrets-description = أسرار محفوظة في سلسلة مفاتيح النظام ليستخدمها الوكلاء.
-settings-category-worktrees-description = الإعدادات الافتراضية لإجراءات دورة حياة شجرة العمل.
+settings-storage-free-space-note = مسح المحادثات لا يمس مستودعاتك أو أشجار عملك أبدًا.
+settings-category-storage-description = المحادثات المحفوظة على هذا الكمبيوتر. مسحها لا يمس مستودعاتك أو أشجار عملك أبدًا.
+settings-category-privacy-description = ما يرسله super.engineering، وما لا يرسله أبدًا.
+settings-category-secrets-description = مفاتيح ورموز مميزة وكلمات مرور يمكنك إعطاؤها للوكلاء.
+settings-category-worktrees-description = إنشاء أشجار العمل وتحديثها ودمجها وحذفها.
 settings-category-devices = الأجهزة
-settings-mobile-push-desktop-idle-label = إشعار الهاتف بعد عدم النشاط
-settings-mobile-push-desktop-idle-description = عدد الدقائق دون إدخال من لوحة المفاتيح أو الماوس على جهاز Mac هذا قبل إرسال الإشعارات إلى هاتفك. لا تُرسل أبدًا العناصر التي تعالجها هنا أولًا. القيمة 0 ترسل فورًا.
-settings-branch-inherits-global = يرث العالمية
-settings-branch-use-default = استخدم الفرع الافتراضي
-settings-branch-clear-value = مسح القيمة
-settings-branch-section-label = الفروع
-settings-open-in-apps-description = اختر التطبيقات المثبتة التي تظهر في منتقي Open In وترتيبها.
-settings-open-in-apps-add = إضافة التطبيق
-settings-open-in-apps-section = افتح في التطبيقات
-settings-open-in-apps-loading = جارٍ البحث عن التطبيقات المثبتة…
-settings-open-in-apps-empty = لم يتم العثور على أي تطبيقات.
-settings-open-in-apps-remove = إزالة
-settings-open-in-apps-display-name-placeholder = اسم العرض
-settings-open-in-apps-choose-app = اختر التطبيق…
-settings-open-in-apps-picker-loading = جارٍ تحميل التطبيقات…
-settings-open-in-apps-picker-empty = لم يتم العثور على أي تطبيقات.
+settings-mobile-push-desktop-idle-label = تنبيهات الهاتف
+settings-mobile-push-desktop-idle-description = تصل الأدوار المكتملة والفاشلة إلى هاتفك بعد غيابك عن هذا الكمبيوتر هذه المدة. عند 0 تصل فورًا. أما طلبات الموافقة والأسئلة فتصل فورًا دائمًا.
+settings-mobile-push-privacy = تمر التنبيهات عبر خدمة Expo للإشعارات مع عنوان المحادثة ومعاينة قصيرة. وإذا كان لديك أكثر من كمبيوتر مقترن، فإنها تذكر أيضًا اسم المشروع واسم هذا الكمبيوتر. إذا أخفيت المعاينات على الهاتف، فلن تذكر سوى ما حدث، مثل «اكتمل».
+settings-open-in-apps-description = تعرض قائمة Open In هذه التطبيقات بهذا الترتيب.
+settings-open-in-apps-missing = غير مثبّت
+settings-open-in-apps-opens = يفتح { $app }
+settings-open-in-apps-loading = جارٍ البحث عن التطبيقات…
+settings-open-in-apps-empty = لم يُعثر على تطبيقات مدعومة. يمكنك إضافة تطبيق بنفسك.
+settings-open-in-apps-remove = إزالة من القائمة
+settings-open-in-apps-display-name-placeholder = الاسم في قائمة Open In
+settings-open-in-apps-choose-app = استخدام تطبيق آخر…
+settings-open-in-apps-picker-loading = جارٍ البحث عن التطبيقات…
+settings-open-in-apps-picker-empty = لم يُعثر على تطبيقات أخرى.
 settings-open-in-apps-picker-section = التطبيقات
 settings-reorder-move-up = نقل لأعلى
 settings-reorder-move-down = نقل لأسفل
-settings-project-icon-choose-file = اختر أيقونة المشروع
+settings-project-icon-choose-file = اختيار صورة
 settings-project-icon-images-filter = الصور
-settings-project-icon-upload = تحميل الصورة…
-settings-project-icon-from-website = من الموقع…
-settings-project-icon-none = لا يوجد رمز
-settings-project-icon-automatic = استخدم تلقائي
+settings-project-icon-upload = تحميل صورة…
+settings-project-icon-from-website = استخدام أيقونة موقع ويب…
+settings-project-icon-none = دون أيقونة
+settings-project-icon-automatic = اختيار تلقائي
 settings-project-icon-import = استيراد
-settings-project-icon-customize = تخصيص…
 settings-workspace-ssh-badge = SSH
 settings-workspace-name-placeholder = اسم مساحة العمل
-settings-workspace-choose-icon = اختر أيقونة
-settings-workspace-delete-button = حذف مساحة العمل...
-settings-workspace-description = هوية مساحة العمل وتفاصيلها.
+settings-workspace-delete-button = حذف…
 settings-workspace-section = مساحة العمل
-settings-workspace-name-label = الاسم
-settings-workspace-name-description = يظهر في عنوان مساحة عمل الشريط الجانبي والمُبدل.
-settings-workspace-icon-label = أيقونة
-settings-workspace-icon-description = رمز تعبيري أو رمز ملون يظهر بجوار مساحة العمل هذه.
-settings-workspace-details-section = التفاصيل
-settings-workspace-type-label = اكتب
-settings-workspace-type-description = نموذج تخزين مساحة العمل.
-settings-workspace-type-remote = البث عن بعد (SSH)
+settings-workspace-type-label = النوع
+settings-workspace-type-remote = SSH
 settings-workspace-type-shared = السياق المشترك
 settings-workspace-type-individual = فردي
 settings-workspace-projects-label = المشاريع
-settings-workspace-projects-description = المستودعات المرفقة بمساحة العمل هذه.
-settings-workspace-project-count = مشاريع { $count }
-settings-workspace-danger-section = منطقة الخطر
+settings-workspace-simulator-automation-label = التحكم في iOS Simulator
+settings-workspace-simulator-automation-description = يمكن للوكلاء النقر والكتابة وإدارة الأجهزة دون سؤال.
+settings-workspace-danger-section = الحذف
 settings-workspace-delete-label = حذف مساحة العمل
-settings-workspace-delete-description = افتح تأكيد حذف مساحة العمل.
-settings-workspace-delete-last-description = لا يمكن حذف مساحة العمل الأخيرة.
-settings-keybindings-search-placeholder = البحث في اختصارات لوحة المفاتيح
-settings-keybindings-visible-count = عرض { $visible } من أصل { $total } ارتباطًا
-settings-keybindings-no-key-match = لا يوجد اختصار يطابق تلك المفاتيح
-settings-keybindings-no-match = لا توجد اختصارات مطابقة
-settings-keybindings-unbound-hint = لا يوجد شيء مرتبط بهذا الاختصار حتى الآن.
-settings-keybindings-search-hint = حاول استخدام اسم أمر أو اختصار مختلف.
-settings-keybindings-editing-hint = اضغط على المفاتيح، ثم أدخل للتأكيد
-settings-keybindings-recording-hint = انقر فوق اختصار لإعادة ربطه
-settings-keybindings-rebind-hint = انقر فوق اختصار لإعادة الربط
-settings-keybindings-reset-all = إعادة تعيين الكل إلى الإعدادات الافتراضية
-settings-keybindings-terminal-off = معطّل في الطرفية
-settings-keybindings-terminal-on = مفعّل في الطرفية
-settings-keybindings-terminal-disabled-tooltip = هذا الاختصار معطّل عند التركيز على الطرفية.
-settings-keybindings-terminal-active-tooltip = هذا الاختصار مفعّل عند التركيز على الطرفية.
-settings-keybindings-escape-cancel = Esc للإلغاء
+settings-workspace-delete-description = تُزال من التطبيق. تبقى مستودعاتك وأشجار عملك على القرص.
+settings-workspace-delete-last-description = هذه مساحة عملك الوحيدة، لذا لا يمكن حذفها.
+settings-keybindings-search-placeholder = البحث بالأمر أو المفاتيح
+settings-keybindings-visible-count = عرض { $visible } من { $total } من الاختصارات
+settings-keybindings-no-key-match = لا شيء يستخدم ⁨{ $keys }⁩
+settings-keybindings-no-match = لا اختصارات تطابق «{ $query }»
+settings-keybindings-unbound-hint = لاستخدامها، ابحث عن أمر وغيّر مفاتيحه.
+settings-keybindings-search-hint = ابحث بالأمر أو المكان أو المفاتيح.
+settings-keybindings-editing-hint = اضغط ⁨Enter⁩ للحفظ أو ⁨Esc⁩ للإلغاء. اضغط مفاتيح أخرى قبل ذلك لإنشاء تسلسل.
+settings-keybindings-rebind-hint = انقر على المفاتيح لتغييرها. يعرض الزر … في كل صف خيارات أخرى.
+settings-keybindings-reset-all = إعادة تعيين كل الاختصارات…
+settings-keybindings-terminal-off = لا يعمل في الطرفيات
+settings-keybindings-terminal-on = يعمل في الطرفيات
 settings-keybindings-disabled = معطّل
-settings-keybindings-disabled-tooltip = تم تعطيل هذا الاختصار.
-settings-keybindings-remove = إزالة
-settings-keybindings-reset = إعادة تعيين
+settings-keybindings-remove = إزالة المفاتيح
+settings-keybindings-reset = إعادة التعيين إلى ⁨{ $keys }⁩
 settings-keybindings-scope-chat = المحادثة
-settings-keybindings-scope-chat-tooltip = يعمل في علامة تبويب المحادثة، بما في ذلك مربع الرسالة.
+settings-keybindings-scope-chat-tooltip = في علامة تبويب محادثة، بما في ذلك مربع الرسالة.
 settings-keybindings-scope-terminal = الطرفية
-settings-keybindings-scope-terminal-tooltip = يعمل عند التركيز على طرفية، بما في ذلك شريط البحث فيها.
+settings-keybindings-scope-terminal-tooltip = عند التركيز على طرفية، بما في ذلك شريط البحث فيها.
 settings-keybindings-scope-file-editor = محرر الملفات
-settings-keybindings-scope-file-editor-tooltip = يعمل في ملف مفتوح في المحرر، بما في ذلك شريط البحث فيه.
+settings-keybindings-scope-file-editor-tooltip = في ملف مفتوح، بما في ذلك شريط البحث فيه.
 settings-keybindings-scope-diff = الفروقات
-settings-keybindings-scope-diff-tooltip = يعمل في عرض الفروقات، بما في ذلك شريط البحث فيه.
+settings-keybindings-scope-diff-tooltip = في عرض الفروقات، بما في ذلك شريط البحث فيه.
 settings-keybindings-scope-browser = المتصفح
-settings-keybindings-scope-browser-tooltip = يعمل في علامة تبويب المتصفح، بما في ذلك شريط البحث في الصفحة.
+settings-keybindings-scope-browser-tooltip = في علامة تبويب متصفح، بما في ذلك شريط البحث فيها.
 settings-keybindings-scope-changes = التغييرات
-settings-keybindings-scope-changes-tooltip = يعمل في قائمة التغييرات في اللوحة اليمنى.
+settings-keybindings-scope-changes-tooltip = في قائمة التغييرات.
 settings-keybindings-scope-files = الملفات
-settings-keybindings-scope-files-tooltip = يعمل في شجرة الملفات في اللوحة اليمنى.
+settings-keybindings-scope-files-tooltip = في شجرة الملفات.
 settings-keybindings-scope-command-palette = لوحة الأوامر
-settings-keybindings-scope-command-palette-tooltip = يعمل أثناء فتح لوحة الأوامر أو أداة اختيار أخرى.
+settings-keybindings-scope-command-palette-tooltip = أثناء فتح لوحة الأوامر أو أداة اختيار أخرى.
 settings-keybindings-scope-queue = قائمة الانتظار
-settings-keybindings-scope-queue-tooltip = يعمل عند التركيز على قائمة الانتظار.
+settings-keybindings-scope-queue-tooltip = عند التركيز على قائمة الانتظار.
 settings-keybindings-scope-workbench = منضدة العمل
-settings-keybindings-scope-workbench-tooltip = يعمل عندما تكون منضدة العمل نشطة أو في موضع التركيز.
-settings-keybindings-scope-rich-text = النص المنسق
-settings-keybindings-scope-rich-text-tooltip = يعمل في حقول النص المنسق، مثل مربع رسالة المحادثة وتعليقات المراجعة.
+settings-keybindings-scope-workbench-tooltip = عندما تكون منضدة العمل نشطة أو في موضع التركيز.
+settings-keybindings-scope-rich-text = النص المنسّق
+settings-keybindings-scope-rich-text-tooltip = في الحقول التي تدعم التنسيق، مثل مربع الرسالة وتعليقات المراجعة.
 settings-keybindings-scope-attachment-viewer = عارض المرفقات
-settings-keybindings-scope-attachment-viewer-tooltip = يعمل أثناء عرض مرفق، مثل صورة.
+settings-keybindings-scope-attachment-viewer-tooltip = أثناء عرض مرفق، مثل صورة.
 settings-keybindings-scope-notes = الملاحظات
-settings-keybindings-scope-notes-tooltip = يعمل في الملاحظات، مثل الموجز اليومي وصفحاته.
-settings-keybindings-enabled = ممكّن
-settings-keybindings-enabled-tooltip = تم تمكين هذا الاختصار.
-settings-keybindings-edit-in-shortcuts = تحرير في الاختصارات
-settings-keybindings-palette-shortcut-label = اختصار لوحة المفاتيح
-settings-keybindings-palette-shortcut-description = اختصار لفتح لوحة الأوامر.
-settings-keybindings-conflict-title = تعارض الاختصار
-settings-keybindings-conflict-description = هذا الاختصار مرتبط بالفعل. سيؤدي استبداله إلى إلغاء ربط الأمر الموجود.
-settings-keybindings-shortcut-label = الاختصار
-settings-keybindings-current-binding-label = مرتبط حاليًا بـ
-settings-keybindings-cancel = إلغاء
-settings-keybindings-disable-original = تعطيل الأصل
+settings-keybindings-scope-notes-tooltip = في الملاحظات، مثل الموجز اليومي وصفحاته.
+settings-keybindings-conflict-title = المفاتيح ⁨{ $keys }⁩ مستخدمة بالفعل
+settings-keybindings-conflict-description =
+    { $count ->
+        [zero] إذا استبدلتها، فلن يفقد أي أمر ⁨{ $keys }⁩.
+        [one] إذا استبدلتها، فسيفقد هذا الأمر ⁨{ $keys }⁩.
+        [two] إذا استبدلتها، فسيفقد هذان الأمران ⁨{ $keys }⁩.
+        [few] إذا استبدلتها، فستفقد هذه الأوامر ⁨{ $keys }⁩.
+        [many] إذا استبدلتها، فستفقد هذه الأوامر ⁨{ $keys }⁩.
+       *[other] إذا استبدلتها، فستفقد هذه الأوامر ⁨{ $keys }⁩.
+    }
+settings-keybindings-disable-original =
+    { $count ->
+        [zero] استبدال وتعطيل كل اختصاراتها
+        [one] استبدال وتعطيل كل اختصاراته
+        [two] استبدال وتعطيل كل اختصاراتهما
+        [few] استبدال وتعطيل كل اختصاراتها
+        [many] استبدال وتعطيل كل اختصاراتها
+       *[other] استبدال وتعطيل كل اختصاراتها
+    }
 settings-keybindings-replace = استبدال
 settings-keybindings-find-done = تم
-settings-keybindings-find-by-shortcut = البحث باستخدام اختصار
-settings-keybindings-find-placeholder = اضغط على اختصار للعثور عليه
-settings-repository-modified = مُعدّل
-settings-repository-modified-default = مُعدّل — الافتراضي: { $default }
-settings-repository-add-command = + إضافة أمر
-settings-repository-variables = المتغيرات
+settings-keybindings-find-by-shortcut = البحث بالمفاتيح
+settings-keybindings-find-placeholder = اضغط المفاتيح التي تبحث عنها
+settings-repository-add-command = إضافة أمر
+settings-repository-variables = إدراج متغير
 settings-repository-variables-description = أدخل مسارات المشروع في أوامر الإعداد.
-settings-repository-symlink-env-label = الارتباط الرمزي .env
+settings-repository-symlink-env-label = إضافة رابط ⁨.env⁩
 settings-repository-symlink-env-description = يضيف أمر إعداد لربط .env من جذر المستودع في كل شجرة عمل.
 settings-repository-add = أضف
-settings-repository-auto-run-label = التشغيل التلقائي على إنشاء شجرة العمل
-settings-repository-auto-run-description = تشغيل أوامر الإعداد تلقائيًا لأشجار العمل الجديدة.
+settings-repository-auto-run-label = تشغيل الإعداد تلقائيًا
+settings-repository-auto-run-description = عند التعطيل، تبدأه بنفسك.
 settings-repository-background-label = تشغيل الإعداد في الخلفية
-settings-repository-background-description = يسمح بفتح علامات التبويب الخاصة بالدردشة والمحطة أثناء استمرار الإعداد.
-settings-repository-submodules-label = إنشاء الوحدات الفرعية في شجرة العمل
-settings-repository-submodules-description = يقوم بتشغيل git submodule update --init --recursive قبل أوامر الإعداد.
-settings-repository-auto-clear-label = إخراج تلقائي واضح عند الخروج
-settings-repository-auto-clear-description = يقوم بمسح إخراج { $script } تلقائيًا بعد خروج الأمر.
-settings-repository-default-branch-placeholder = على سبيل المثال، الرئيسي
+settings-repository-background-description = يمكن للمحادثات والطرفيات أن تبدأ قبل انتهائه.
+settings-repository-submodules-label = جلب الوحدات الفرعية أولًا
+settings-repository-submodules-description = بما فيها المتداخلة، حتى عندما لا يكون الإعداد تلقائيًا.
+settings-repository-default-branch-placeholder = مثل ⁨main⁩
 settings-repository-target-branch-placeholder = الفرع الافتراضي
-settings-repository-worktree-root-placeholder = دليل شجرة العمل المخصصة
-settings-repository-command-placeholder = الأمر
-settings-repository-open-ai = مفتوح
-settings-repository-description = الإعدادات والبرامج النصية لكل مستودع.
-settings-repository-section = مستودع
-settings-repository-root-path-label = مسار الجذر
-settings-repository-root-path-description = موقع المستودع الرئيسي على القرص.
+settings-repository-worktree-root-placeholder = مجلد مخصص لأشجار العمل
+settings-repository-command-placeholder = أمر
+settings-repository-section = المستودع
+settings-repository-root-path-label = مجلد المشروع
 settings-repository-default-branch-label = الفرع الافتراضي
-settings-repository-default-branch-description = فرع يستخدم كقاعدة لأشجار العمل الجديدة.
-settings-repository-target-branch-label = الفرع المستهدف الافتراضي
-settings-repository-target-branch-description = تم تثبيت هدف طلب الاختلاف/مراجعة لأشجار العمل التي تم إنشاؤها من هذا المشروع. تم تقديمه عند الإنشاء؛ تحافظ أشجار العمل القائمة على قاعدتها الحالية.
-settings-repository-worktree-root-label = جذر شجرة العمل
-settings-repository-worktree-root-global-description = دليل مخصص لتخزين شجرة العمل. يستخدم الفارغ الإعداد الافتراضي العالمي: { $path }.
-settings-repository-worktree-root-builtin-description = دليل مخصص لتخزين شجرة العمل. يستخدم الفراغ الافتراضي المدمج: ~/.super.engineering/worktrees/<project-name>.
-settings-repository-inherits-global = يرث العالمية
-settings-repository-project-icon-label = أيقونة المشروع
-settings-repository-project-icon-description = اختر صورة رمزية تلقائية، بدون أيقونة، أو الأحرف الأولى، أو رمز، أو رمز تعبيري، أو صورة، أو أيقونة موقع الويب المفضلة.
-settings-repository-scripts-section = البرامج النصية
-settings-repository-scripts-description = تُنفَّذ الصفوف بالترتيب ضمن بيئة شل واحدة، ويتوقف التنفيذ عند أول خطأ. يمكن تجاوز إعدادات البرامج النصية لكل مستودع عبر .super.engineering/config.json.
+settings-repository-default-branch-description = الفرع الذي تبدأ منه أشجار العمل الجديدة.
+settings-repository-target-branch-label = الفرع الهدف لأشجار العمل الجديدة
+settings-repository-target-branch-description = الفرع الذي تُقارَن به وتُدمج فيه. يستخدم «تلقائي» الفرع الأساسي لطلب السحب أو الفرع الافتراضي.
+settings-repository-worktree-root-label = مجلد أشجار العمل
+settings-project-section = المشروع
+settings-entity-name-icon = الاسم والأيقونة
+settings-entity-change-icon = تغيير الأيقونة
+settings-project-icon-importing = جارٍ جلب الأيقونة…
+settings-repository-root-path-host = على ⁨{ $host }⁩.
+settings-repository-worktree-root-host = دائمًا بجانب المشروع على المضيف.
+settings-repository-branches-section = الفروع
+settings-branch-automatic = تلقائي
+settings-branch-automatic-named = تلقائي (⁨{ $branch }⁩)
+settings-branch-unavailable = لم تُحمَّل الفروع بعد. لا يزال بإمكانك إدخال اسم.
+settings-branch-unavailable-ssh = لا تُدرج هنا الفروع الموجودة على المضيف. أدخل اسمًا.
+settings-repository-scripts-description-ssh = تعمل هذه على المضيف. { $steps } حذف شجرة عمل SSH لا يشغّل أي أوامر، ويتخلص من التغييرات غير الملتزم بها.
+settings-repository-scripts-description-plain = لا يستخدم هذا المجلد Git، لذا لا فروع له هنا ولا أشجار عمل ولا مشكلات. { $steps }
+settings-script-setup-label = أوامر الإعداد
+settings-script-setup-description = أوامر لكل شجرة عمل جديدة.
+settings-script-setup-description-manual = التشغيل التلقائي معطّل. تبدأه بنفسك.
+settings-worktrees-setup-description = أوامر لكل شجرة عمل جديدة. لكل مشروع أوامره الخاصة.
+settings-quick-default-model-description = للمحادثات والطرفيات الجديدة.
+settings-quick-project-label = إعدادات المشروع
+settings-quick-project-description = النصوص البرمجية والفروع والمشكلات، وما يختلف في هذا المشروع.
+settings-script-setup-description-plain = تعمل عندما تبدأ الإعداد.
+settings-script-run-label = نصوص التشغيل
+settings-script-run-description = يبدؤها زر التشغيل. إذا كانت عدة نصوص، يبدأ النص الافتراضي.
+settings-script-check-label = التحقق قبل حذف شجرة عمل
+settings-script-check-description = إذا فشل أمر، تبقى شجرة العمل.
+settings-script-clean-up-label = التنظيف قبل حذف شجرة عمل
+settings-script-clean-up-description = إذا فشل أمر، تُحذف شجرة العمل مع ذلك دون إخبارك.
+settings-script-after-label = التشغيل بعد حذف شجرة عمل
+settings-script-after-description = في شجرة العمل الرئيسية. إذا فشل أمر، تظهر لك رسالة.
+settings-script-clear-setup-output = مسح مخرجات الإعداد عند انتهائه
+settings-script-clear-run-output = مسح مخرجات التشغيل عند انتهائه
+settings-script-command-placeholder = أمر
+settings-script-run-count =
+    { $count ->
+        [zero] لا نصوص برمجية
+        [one] نص برمجي واحد
+        [two] نصان برمجيان
+        [few] { $count } نصوص برمجية
+        [many] { $count } نصًا برمجيًا
+       *[other] { $count } نص برمجي
+    }
+settings-script-from-repository = { $commands } من المستودع
+settings-script-turned-off = عطّلها المستودع
+settings-script-repository-commands = من المستودع. غيّرها في ملف التكوين.
+settings-script-repository-off = يحدد ملف التكوين قائمة فارغة هنا، لذا لا يعمل شيء.
+settings-script-personal-commands = أوامرك ({ $count })، تُستخدم فقط عندما لا يحددها الملف
+settings-script-personal-scripts = نصوصك البرمجية ({ $count })، تُستخدم فقط عندما لا يحددها الملف
+settings-script-open-config = فتح ملف التكوين
+settings-script-stop-commands = عندما توقفه، تعمل كل هذه الأوامر، ثم تُنهى العملية.
+settings-script-add-stop-command = إضافة أمر إيقاف
+settings-script-add-run = إضافة نص تشغيل
+settings-script-make-default = جعله الافتراضي
+settings-repository-config-missing-plain = لا يوجد بعد. أضف ⁨.super.engineering/config.json⁩ لمشاركة أوامر الإعداد والتشغيل.
+settings-repository-config-adds =
+    { $commands ->
+        [0]
+            { $servers ->
+                [zero] لا يضيف خوادم MCP.
+                [one] يضيف أيضًا خادم MCP واحدًا.
+                [two] يضيف أيضًا خادمَي MCP.
+                [few] يضيف أيضًا { $servers } خوادم MCP.
+                [many] يضيف أيضًا { $servers } خادم MCP.
+               *[other] يضيف أيضًا { $servers } خادم MCP.
+            }
+       *[other]
+            يضيف أيضًا { $commands ->
+                [0] أوامر مخصصة
+                [zero] أوامر مخصصة
+                [one] أمرًا مخصصًا واحدًا
+                [two] أمرين مخصصين
+                [few] { $commands } أوامر مخصصة
+                [many] { $commands } أمرًا مخصصًا
+               *[other] { $commands } أمر مخصص
+            }{ $servers ->
+                [0] .
+                [zero] .
+                [one] { " " }وخادم MCP واحدًا.
+                [two] { " " }وخادمَي MCP.
+                [few] { " " }و{ $servers } خوادم MCP.
+                [many] { " " }و{ $servers } خادم MCP.
+               *[other] { " " }و{ $servers } خادم MCP.
+            }
+    }
+settings-repository-issues-no-github-label = هذا المشروع ليس على GitHub
+settings-repository-issues-no-github-description = لا يزال بإمكانك عرض مشكلات من مستودع GitHub آخر أو من Linear.
+settings-repository-issues-source-failed = تعذّر عرض المشكلات: { $error }
+settings-repository-issues-labels-tooltip = افصل بين الوسوم المتعددة بفواصل. يكفي أن تحمل المشكلة وسمًا واحدًا منها.
+settings-repository-issues-add-label = إضافة مستودع آخر
+settings-repository-issues-linear-kept-mac = يُحفظ في سلسلة المفاتيح.
+settings-repository-issues-linear-kept-windows = يُحفظ في Credential Manager.
+settings-repository-issues-linear-kept-linux = يُحفظ في سلسلة مفاتيح نظامك.
+settings-repository-issues-linear-kept-session = إصدار التطوير هذا ينساه عند الإنهاء.
+settings-repository-issues-linear-connected-description = تستخدم كل المشاريع هذا الحساب.
+settings-repository-issues-linear-connected-env-description = محدد خارج التطبيق. تستخدمه كل المشاريع.
+settings-repository-issues-linear-refused = لم يقبل Linear هذا المفتاح.
+settings-repository-issues-linear-connect-failed = تعذّر الربط: { $error }
+settings-repository-issues-linear-account-failed = تعذّرت قراءة الحساب: { $error }
+settings-repository-issues-linear-env-key-rejected = لا يقبل Linear هذا المفتاح. غيّر ⁨LINEAR_API_KEY⁩، ثم أعد تشغيل التطبيق.
+settings-repository-issues-linear-key-not-removed = تعذّرت إزالة المفتاح المحفوظ، لذا قد يُستخدم مجددًا عند إعادة فتح التطبيق.
+settings-repository-issues-linear-choose-team = اختيار
+settings-repository-issues-linear-no-teams-label = لا فرق لإضافتها
+settings-repository-issues-linear-no-teams-description = لا يستطيع هذا المفتاح رؤية أي فرق في Linear.
+settings-linear-disconnect-title = إلغاء ربط Linear؟
+settings-linear-disconnect-action = إلغاء الربط
+settings-linear-disconnect-mac = تتوقف كل المشاريع عن عرض مشكلات Linear، ويُزال المفتاح من سلسلة المفاتيح.
+settings-linear-disconnect-windows = تتوقف كل المشاريع عن عرض مشكلات Linear، ويُزال المفتاح من Credential Manager.
+settings-linear-disconnect-linux = تتوقف كل المشاريع عن عرض مشكلات Linear، ويُزال المفتاح من سلسلة مفاتيح نظامك.
+settings-linear-disconnect-session = تتوقف كل المشاريع عن عرض مشكلات Linear، ويُنسى المفتاح.
+settings-linear-disconnect-keeps = تبقى فرقك هنا للمرة القادمة. إذا كان ⁨LINEAR_API_KEY⁩ محددًا، يبقى Linear مربوطًا بذلك المفتاح.
+settings-workspace-type-individual-description = لكل مشروع أشجار عمله الخاصة.
+settings-workspace-type-shared-description = مجموعة واحدة من أشجار العمل لكل مشاريعها.
+settings-workspace-type-remote-description = توجد مشاريعها على كمبيوتر آخر.
+settings-repository-scripts-section = النصوص البرمجية
+settings-repository-scripts-description = تشغّل كل خطوة أوامرها بالترتيب في Shell واحد، وتتوقف عند أول أمر يفشل.
 settings-repository-issues-section = المشكلات
-settings-repository-issues-description = ابدأ العمل من مشكلة: اختر واحدة من «المشكلات» في لوحة الأوامر وستُنشأ لها شجرة عمل.
-settings-repository-issues-github-label = GitHub
+settings-repository-issues-description = اختر مشكلة في لوحة الأوامر لبدء شجرة عمل لها.
+settings-repository-issues-github-label = مشكلات GitHub
 settings-repository-issues-no-github = هذا المشروع غير مستضاف على GitHub. لا يزال بإمكانك إضافة مشكلات من مستودع GitHub آخر أو من Linear.
-settings-repository-issues-gh-missing-title = واجهة GitHub CLI غير مثبتة
-settings-repository-issues-gh-missing-description = يعرض super.engineering مشكلات GitHub عبر واجهة GitHub CLI (⁨gh⁩).
-settings-repository-issues-gh-install = تثبيت GitHub CLI
-settings-repository-issues-gh-signed-out-title = لم يتم تسجيل الدخول إلى { $host }
-settings-repository-issues-gh-signed-out-description = شغّل هذا في طرفية، ثم تحقق مرة أخرى:
+settings-repository-issues-gh-missing-title = ثبّت GitHub CLI لعرض المشكلات
+settings-repository-issues-gh-missing-description = يقرأ super.engineering مشكلات GitHub باستخدام ⁨gh⁩.
+settings-repository-issues-gh-install = تثبيت…
+settings-repository-issues-gh-signed-out-title = سجّل الدخول إلى ⁨{ $host }⁩ لعرض المشكلات
+settings-repository-issues-gh-signed-out-description = شغّل ⁨{ $command }⁩ في طرفية، ثم تحقق مجددًا.
 settings-repository-issues-gh-copy-command = نسخ الأمر
-settings-repository-issues-check-again = التحقق مرة أخرى
-settings-repository-issues-own-label = هذا المستودع
-settings-repository-issues-own-description = مشكلات من { $repository }.
-settings-repository-issues-own-description-generic = مشكلات من مستودع GitHub الخاص بهذا المشروع.
-settings-repository-issues-labels-caption = التسميات فقط
-settings-repository-issues-labels-placeholder = أي تسمية
+settings-repository-issues-check-again = التحقق مجددًا
+settings-repository-issues-own-label = مشكلات هذا المستودع
+settings-repository-issues-labels-caption = الوسوم
+settings-repository-issues-labels-placeholder = أي وسم
 settings-repository-issues-open-count = { $count } مفتوحة
-settings-repository-issues-open-count-filtered = { $count } مفتوحة بهذه التسميات
-settings-repository-issues-linear-status = اربط Linear لعرض هذا الفريق
-settings-repository-issues-add-placeholder = أضف مستودعًا آخر: ⁨owner/repo⁩ أو رابط GitHub
+settings-repository-issues-open-count-filtered = { $count } مطابقة
+settings-repository-issues-linear-status = اربط Linear لعرض مشكلات هذا الفريق.
+settings-repository-issues-add-placeholder = ⁨owner/repo⁩ أو رابط
 settings-repository-issues-add = إضافة
-settings-repository-issues-add-invalid = أدخل مستودع GitHub بصيغة ⁨owner/repo⁩ أو ⁨host/owner/repo⁩ أو رابطًا.
+settings-repository-issues-add-invalid = أدخله بصيغة ⁨owner/repo⁩ أو ⁨host/owner/repo⁩ أو كرابط.
 settings-repository-issues-add-duplicate = هذا المستودع مدرج بالفعل.
-settings-repository-issues-add-own = مستودع هذا المشروع مُضمَّن بالفعل.
-settings-repository-issues-add-host = يمكن إضافة ⁨github.com⁩ ومضيف هذا المستودع فقط.
-settings-repository-issues-add-linear-not-connected = اربط Linear لإضافة فريق.
-settings-repository-issues-add-unknown-team = لا يوجد فريق في Linear بهذا المفتاح.
-settings-repository-issues-add-loading = لا يزال التحميل جاريًا…
-settings-repository-issues-disabled = المشكلات معطّلة لهذا المستودع على GitHub
-settings-repository-issues-untrusted-host = غير مدرج: يُسمح فقط بـ ⁨github.com⁩ ومضيف هذا المستودع
-settings-repository-issues-linear-label = Linear
+settings-repository-issues-add-own = هذا مستودع المشروع نفسه، وهو مدرج بالفعل.
+settings-repository-issues-add-host = يمكن إضافة ⁨github.com⁩ ومضيف GitHub الخاص بهذا المشروع فقط.
+settings-repository-issues-add-linear-not-connected = اربط Linear قبل إضافة فريق.
+settings-repository-issues-add-unknown-team = لا يستطيع مفتاح Linear الخاص بك رؤية فريق بهذا الرمز.
+settings-repository-issues-add-loading = لا يزال التحميل جاريًا. أعد المحاولة بعد لحظة.
+settings-repository-issues-disabled = المشكلات معطّلة في ⁨{ $repository }⁩ على GitHub.
+settings-repository-issues-untrusted-host = غير مدرج. يُسمح فقط بـ ⁨github.com⁩ ومضيف GitHub الخاص بهذا المشروع.
+settings-repository-issues-linear-label = مشكلات Linear
 settings-repository-issues-linear-connect-title = ربط Linear
-settings-repository-issues-linear-description = يعرض مشكلات فريق Linear في هذا المشروع. يستخدم مفتاح API شخصيًا محفوظًا في سلسلة المفاتيح.
-settings-repository-issues-linear-key-rejected = لم يعد Linear يقبل المفتاح المحفوظ. افصل الاتصال ثم اربط مجددًا بمفتاح جديد.
-settings-repository-issues-linear-key-placeholder = 2 · الصق المفتاح
-settings-repository-issues-linear-create-key = 1 · أنشئ مفتاحًا في Linear
+settings-repository-issues-linear-description = تستخدم كل المشاريع حساب Linear نفسه. أنشئ مفتاح API في Linear وألصقه هنا. { $kept }
+settings-repository-issues-linear-key-rejected = لم يعد Linear يقبل هذا المفتاح. ألغِ الربط، ثم اربط بمفتاح جديد.
+settings-repository-issues-linear-key-placeholder = ألصق مفتاحك
+settings-repository-issues-linear-create-key = إنشاء مفتاح…
 settings-repository-issues-linear-connect = ربط
 settings-repository-issues-linear-connecting = جارٍ الربط…
-settings-repository-issues-linear-disconnect = قطع الاتصال
-settings-repository-issues-linear-add-team = أضف فريقًا لعرض مشكلاته في هذا المشروع:
+settings-repository-issues-linear-disconnect = إلغاء الربط…
+settings-repository-issues-linear-add-team = إضافة فريق Linear
 settings-repository-issues-linear-no-teams = لا يستطيع هذا المفتاح رؤية أي فرق في Linear.
-settings-repository-issues-linear-connected = متصل باسم { $viewer } · { $organization }
+settings-repository-issues-linear-connected = مرتبط باسم { $viewer }، { $organization }
 settings-repository-issues-linear-connected-pending = متصل
-settings-repository-issues-linear-connected-env = متصل عبر ⁨LINEAR_API_KEY⁩
-settings-repository-ai-section = AI
-settings-repository-ai-tier-label = الطبقة
-settings-repository-ai-tier-description = يتجاوز المستوى العالمي لهذا المشروع.
-settings-repository-ai-configure-label = التكوين في AI
-settings-repository-ai-configure-description = افتح AI التوجيه الكامل للمشروع ونماذج وتعليمات وإعدادات الأوامر.
-settings-repository-inherit = يرث
-settings-repository-override = تجاوز
+settings-repository-issues-linear-connected-env = مرتبط باستخدام ⁨LINEAR_API_KEY⁩
+settings-repository-ai-section = الوكلاء والنماذج والمطالبات
+settings-repository-override = تغيير
 settings-repository-command-count-none = لا شيء
-settings-repository-command-count-one = 1 أمر
-settings-repository-command-count-many = أوامر { $count }
-settings-repository-setup-label = الإعداد
-settings-repository-setup-description = يتم تشغيله عند إنشاء شجرة عمل جديدة.
-settings-repository-run-label = تشغيل
-settings-repository-runs-label = عمليات التشغيل
-settings-repository-run-description = يتم تشغيله عند النقر فوق زر التشغيل.
-settings-repository-pre-cleanup-label = تنظيف مسبق
-settings-repository-pre-cleanup-description = يعمل قبل super.engineering يزيل شجرة العمل. المخرج غير الصفري يوقف الحذف.
-settings-repository-teardown-label = هدم
-settings-repository-teardown-description = يتم تشغيله عند حذف شجرة العمل.
-settings-repository-post-cleanup-label = بعد التنظيف
-settings-repository-post-cleanup-description = يركض بعد super.engineering يزيل شجرة العمل. يتم تسجيل الأعطال.
-settings-updates-release-notes = ملاحظات الإصدار
-settings-updates-release-notes-version = ملاحظات الإصدار - v{ $version }
-settings-updates-release-notes-nightly = ملاحظات الإصدار - ليلا
-settings-updates-release-notes-count = ملاحظات الإصدار - إصدارات { $count }
-settings-updates-current-version-released = super.engineering { $version } - تم إصدار { $date }
-settings-updates-current-version = super.engineering { $version }
+settings-repository-command-count-one = أمر واحد
+settings-repository-command-count-many = { $count } من الأوامر
+settings-updates-release-notes = أحدث ملاحظات الإصدار
+settings-updates-release-notes-version = الجديد في هذا الإصدار
+settings-updates-release-notes-count = عدد الإصدارات: { $count }، والحالي ⁨{ $version }⁩
+settings-updates-nightly-version = الإصدار الليلي ⁨{ $version }⁩
+settings-updates-up-to-date = تطبيق super.engineering محدّث
+settings-updates-up-to-date-description = يتحقق كل ساعة وينزّل التحديثات في الخلفية. تُثبَّت عند إعادة التشغيل.
+settings-updates-checking-title = جارٍ التحقق من وجود تحديثات…
+settings-updates-downloading-title = جارٍ تنزيل تحديث…
+settings-updates-ready-title = التحديث جاهز للتثبيت
+settings-updates-ready-retry = لم تنجح المحاولة الأخيرة. { $reason }
+settings-updates-installing-title = جارٍ تثبيت التحديث…
+settings-updates-download-failed = تعذّر تنزيل التحديث
+settings-updates-update-failed = تعذّر تثبيت التحديث
+settings-updates-failed-polls = { $reason } سيُعاد التحقق خلال ساعة.
+settings-updates-failed-downloads-again = { $reason } ستنزّله إعادة المحاولة من جديد أولًا.
+settings-updates-dev-title = إصدار تطوير
+settings-updates-dev-description = لا يحدّث نفسه.
+settings-updates-package-managed-title = هذا التثبيت لا يحدّث نفسه
+settings-updates-needs-install-title = هذه النسخة غير مثبّتة، لذا لا يمكن تحديثها
+settings-updates-show-details = إظهار التفاصيل
+settings-updates-hide-details = إخفاء التفاصيل
+settings-updates-release-notes-since = الجديد منذ آخر تحديث لك
+settings-updates-reason-offline = يبدو أنك غير متصل بالإنترنت.
+settings-updates-reason-server = واجه خادم التحديث مشكلة.
+settings-updates-reason-damaged = لم يطابق التنزيل ما نشرناه، لذا لم يُستخدم.
+settings-updates-reason-unverified = تعذّر التحقق من التطبيق الذي نُزّل، لذا لم يُستخدم.
+settings-updates-reason-no-space = لا توجد مساحة خالية كافية على القرص.
+settings-updates-reason-permission = لا يستطيع super.engineering الكتابة في المجلد المثبّت فيه.
+settings-updates-reason-read-only = يعمل super.engineering من موقع للقراءة فقط.
+settings-updates-reason-unknown = حدث خطأ ما.
+settings-updates-current-version-released = ⁨{ $version }⁩، { $date }
 settings-updates-check = التحقق من وجود تحديثات
-settings-updates-checking = جارٍ التحقق...
-settings-updates-downloading = جارٍ التنزيل...
-settings-updates-installing = جارٍ التثبيت...
-settings-updates-restart = أعد التشغيل للتحديث
-settings-updates-retry = أعد محاولة التحقق
-settings-updates-ready = التحديث جاهز: { $version }
-settings-updates-check-failed = فشل التحقق من التحديث: { $error }
+settings-updates-downloading = جارٍ التنزيل…
+settings-updates-installing = جارٍ التثبيت…
+settings-updates-restart = إعادة التشغيل للتحديث
+settings-updates-retry = إعادة المحاولة
+settings-updates-ready = ⁨{ $version }⁩. إذا كان وكلاء أو أوامر قيد التشغيل، فأنت تختار وقت إعادة التشغيل.
+settings-updates-check-failed = تعذّر التحقق من وجود تحديثات
 toast-update-apply-failed-title = تعذر تطبيق التحديث
 toast-update-apply-failed = تعذر تطبيق التحديث: { $error }
 toast-update-apply-failed-no-space = لا توجد مساحة كافية على القرص لتثبيت التحديث. حرّر بعض المساحة، ثم حاول التحديث مرة أخرى.
@@ -1025,141 +1127,587 @@ toast-update-previous-launch-failed-title = Update did not finish starting
 toast-update-previous-launch-failed = The last launch of this update closed before its window appeared. If problems continue, see { $url }
 toast-update-rolled-back-title = Update rolled back
 toast-update-rolled-back = The update to { $version } closed before it finished starting, so super.engineering went back to the previous version. The next nightly will be offered automatically.
-settings-updates-downloading-version = جارٍ تنزيل التحديث { $version }...
-settings-updates-installing-version = جارٍ تثبيت التحديث { $version }...
-settings-updates-description = تحقق من وجود إصدارات super.engineering جديدة وقم بتثبيت النتائج.
-settings-updates-channel-label = تحديث القناة
-settings-updates-channel-description = Nightly هو حاليًا مسار الإصدار الوحيد المتاح.
-settings-updates-current-version-label = الإصدار الحالي
-settings-updates-installed = تم التثبيت
-settings-updates-status-label = تحديث الحالة
-settings-updates-package-managed = Updates are managed by your package manager
+settings-updates-downloading-version = ⁨{ $version }⁩. يمكنك مواصلة العمل.
+settings-updates-installing-version = ⁨{ $version }⁩. يُعاد تشغيل super.engineering عند الانتهاء.
+settings-updates-description = يتحقق كل ساعة وينزّل التحديثات في الخلفية.
+settings-updates-current-version-label = هذا الإصدار
+settings-updates-package-managed = حدّث super.engineering باستخدام مدير الحزم، أو بالطريقة التي ثبّتّه بها.
 settings-updates-install = تثبيت
-settings-updates-needs-install = هذه النسخة من super.engineering غير مثبتة، لذا لا يتم تحديثها. ثبّتها لمواصلة تلقي التحديثات، مع اختصارات في قائمة ابدأ وعلى سطح المكتب.
-settings-updates-install-failed = تعذّر تثبيت super.engineering: { $error }
-settings-ai-inherited = موروثة
-settings-ai-search-models-placeholder = نماذج البحث...
+settings-updates-needs-install = يضيف التثبيت التحديثات واختصارات في قائمة ابدأ وعلى سطح المكتب.
+settings-updates-install-failed = تعذّر تثبيت super.engineering
+settings-ai-search-models-placeholder = البحث في النماذج
 settings-ai-action-column = العمل
-settings-ai-click-column = انقر
-settings-ai-command-click-column = ⌘انقر
+settings-ai-click-column = النقر
+settings-ai-command-click-column = نقر مع ⁨{ $modifier }⁩
 settings-ai-provider-column = مزود
 settings-ai-default = الافتراضي
 settings-ai-reset = إعادة تعيين
-settings-ai-launch-behavior = إطلاق السلوك
-settings-ai-inherit-session-default = وراثة (الجلسة الافتراضية)
-settings-ai-branch-naming = تسمية الفرع
-settings-ai-prompts-group-naming = التسمية
-settings-ai-prompts-group-git = Git والالتزامات
-settings-ai-prompts-group-pr-ci = طلبات السحب وCI
-settings-ai-prompts-group-review = مراجعة الشيفرة
-settings-ai-prompts-group-composer = مربع الرسالة
+settings-ai-launch-behavior = التشغيل في
+settings-ai-inherit-session-default = اتباع الافتراضي
+settings-ai-branch-naming = الأسماء
+settings-ai-session-all = كل الوكلاء
+settings-ai-session-append = المدمجة ثم تعليماتك
+settings-ai-session-append-placeholder = أي شيء ينبغي أن يعرفه كل وكيل…
+settings-ai-session-warning-title = استبدال تعليمات التطبيق؟
+settings-ai-session-warning = قد يتوقف الوكلاء عن التعامل مع أشجار العمل والأسرار والوكلاء الآخرين كما ينبغي. تبدأ من نسخة من النص الحالي، ولن تصل إليها تحديثات التطبيق. تظل فحوص الأذونات سارية.
+settings-ai-session-confirm = استبدال
+settings-ai-session-terminal-only = لا يتلقى { $agent } هذه التعليمات إلا في الطرفيات. في المحادثة كانت ستظهر ضمن الرسائل.
+settings-ai-session-updated = تغيّر نص التطبيق نفسه منذ أن استبدلته.
+settings-ai-prompts-group-composer = الكتابة والمراجعة
+settings-ai-prompts-injected-readonly-footnote = للقراءة فقط. يُحدَّث مع التطبيق.
 settings-ai-prompts-injected-state-on = مفعّل
 settings-ai-prompts-injected-state-off = معطّل
 settings-ai-prompts-injected-copy = نسخ
 settings-ai-prompts-injected-copied = تم النسخ
+settings-prompts-reset-scope-body = تعود المطالبات وقواعد التسمية إلى النص المدمج. تبقى الأوامر المخصصة، وكذلك التغييرات الخاصة بمساحة عمل أو مشروع واحد. يمكنك التراجع عن ذلك بعده مباشرة.
+settings-prompts-reset-scope-body-session = تعود المطالبات وقواعد التسمية إلى النص المدمج، وكذلك تعليمات البدء لـ { $agents }. تبقى الأوامر المخصصة، وكذلك التغييرات الخاصة بمساحة عمل أو مشروع واحد. يمكنك التراجع عن ذلك بعده مباشرة.
+settings-prompts-reset-scope-body-child = تعود المطالبات وقواعد التسمية إلى اتباع { $source }. تبقى الأوامر المخصصة. يمكنك التراجع عن ذلك بعده مباشرة.
+settings-prompts-reset-parent-project = مساحة العمل { $workspace } ثم كل مساحات العمل
+settings-prompts-reset-parent-many = مساحة العمل المفتوح فيها المشروع ثم كل مساحات العمل
+settings-prompts-undo-removed = أُزيل «{ $name }».
+settings-prompts-undo-mode = تغيّر { $agent } إلى «{ $mode }».
+settings-prompts-no-match = لا مطالبات تطابق «{ $query }».
+settings-prompts-no-changes = لم يتغيّر شيء هنا بعد.
+settings-prompts-injected-section-note = نفسها في كل مساحات العمل والمشاريع.
+settings-prompts-using-built-in = يُستخدم النص المدمج
+settings-prompts-instructions-help-button = ما يُطلب من الوكيل فعله. لا يظهر في رسالتك في المحادثات، ويظهر في الطرفيات. إذا تُرك فارغًا، يُستخدم النص المدمج.
+settings-prompts-message-help-button = ما تعرضه المحادثة كرسالتك. إذا تُرك فارغًا، تُستخدم الرسالة المدمجة.
+settings-prompts-message-help-inline = التفاصيل المرسلة مع التعليمات. إذا تُركت فارغة، تُستخدم التفاصيل المدمجة.
+settings-prompts-message-help-review = اختياري. يُضاف بعد تعليقات المراجعة.
+settings-prompts-instructions-help = ما يُطلب من الوكيل فعله. إذا تُرك فارغًا، يُستخدم النص المدمج.
+settings-prompts-git-send-note = هل ترسل النقرة هذا النص أم تتيح لك تحريره أولًا؟ حدد ذلك في «النماذج»، ضمن «أزرار Git».
+settings-prompts-create-pr-note = تضيف كل مشكلة مرتبطة سطرًا خاصًا بها.
+settings-prompts-inline-note = يضيف التطبيق قاعدة بعد هذا: الرد بالرسالة فقط وعدم استخدام الأدوات.
+settings-prompts-saved-as-you-type = يُحفظ أثناء الكتابة
+settings-prompts-diff-unchanged = أسطر دون تغيير: { $count }
+settings-prompts-editor-show-all = عرض الكل
+settings-prompts-editor-show-less = عرض أقل
+settings-prompts-placeholders = تُملأ عند الاستخدام
+settings-prompts-placeholder-base = الفرع الذي يستهدفه طلب السحب
+settings-prompts-placeholder-draft-phrase = «⁨ as a draft⁩» أو لا شيء
+settings-prompts-placeholder-draft-flag = «⁨ --draft⁩» أو لا شيء
+settings-prompts-placeholder-base-branch = الفرع الذي يُدمج في فرعك
+settings-prompts-placeholder-branch-name = الفرع الحالي
+settings-prompts-placeholder-staged-files = الملفات المُجهّزة وعدد أسطرها
+settings-prompts-placeholder-user-draft-section = رسالة الالتزام غير المكتملة، إن وُجدت
+settings-prompts-naming-clear = امسح النص للعودة إلى استخدام { $source }.
+settings-prompts-example-label = التسمية
+settings-prompts-example-branch = الفرع
+settings-prompts-commands-where = تظهر في المحادثات الجديدة وقائمة «الأوامر» (⁨{ $shortcut }⁩) ولوحة الأوامر.
+settings-prompts-commands-where-no-shortcut = تظهر في المحادثات الجديدة وقائمة «الأوامر» ولوحة الأوامر.
+settings-prompts-differs-note = لا تنطبق التغييرات هنا على تلك المواضع.
+settings-prompts-commands-inherited-only = { $count } من { $source }
+settings-prompts-commands-inherited = { $count } أخرى من { $source }
+settings-prompts-command-type = النوع
+settings-prompts-command-type-agent = مطالبة وكيل
+settings-prompts-command-text = المطالبة
+settings-prompts-command-shell = أمر Shell
+settings-prompts-command-shell-placeholder = ما الذي ينبغي أن تشغّله الطرفية؟
+settings-prompts-when-you-run-it = عند تشغيله
+settings-prompts-runs-in-shell = طرفية جديدة
+settings-prompts-auto-submit-shell = تشغيل فورًا
+settings-prompts-auto-submit-shell-description = عند التعطيل، يُلصق في الطرفية لتشغّله بنفسك. قد يبدأ النص المكوّن من عدة أسطر من تلقاء نفسه.
+settings-prompts-in-a-new-tab = في علامة تبويب جديدة
+settings-prompts-in-a-new-tab-note = لا يُستخدم في المحادثة الحالية، حيث يجيب وكيل تلك المحادثة ونموذجها.
+settings-prompts-open-as-default = اتباع «فتح علامات التبويب الجديدة في»
+settings-prompts-agent-default = اتباع الوكيل والنموذج الافتراضيين
+settings-prompts-model-needs-agent = اختر وكيلًا أولًا.
+settings-prompts-thinking-default = الافتراضي
+settings-prompts-thinking-kept = غير متاح لهذا النموذج
+settings-prompts-thinking-none = لا مستويات للاختيار لهذا النموذج.
+settings-prompts-model-default = النموذج الافتراضي
+settings-prompts-thinking = التفكير
+settings-prompts-reorder-hint = اسحب لإعادة الترتيب، أو اضغط ⁨{ $up }⁩ أو ⁨{ $down }⁩
+settings-prompts-commit-description = يستخدمه زر «التزام». يطلب النص المدمج التزامًا دون دفع.
+settings-prompts-commit-push-description = يستخدمه زر «التزام ودفع».
+settings-prompts-create-pr-description = يستخدمه زر «إنشاء PR»، أو «إنشاء MR» على GitLab.
+settings-prompts-resolve-conflicts-description = يستخدمه زر «حل». يطلب النص المدمج من الوكيل دمج الفرع الهدف وحل النزاعات والدفع.
+settings-prompts-fix-ci-description = يستخدمه زر «إصلاح» عند فشل الفحوصات. يطلب النص المدمج السبب وإصلاحًا صغيرًا والدفع.
+settings-prompts-fix-blocked-merge-description = يستخدمه زر «تحقيق» عندما لا يمكن دمج طلب سحب. يسأل النص المدمج عما يمنعه، ويطلب إصلاحه إن أمكن.
+settings-prompts-fix-comments-description = يستخدمه زر «إصلاح» عند وجود تعليقات لم تُحل. يطلب النص المدمج إصلاحات والدفع وردًا علنيًا على كل تعليق وحل سلاسل النقاش.
+settings-prompts-fix-changes-description = يستخدمه زر «إصلاح» عندما تطلب مراجعة تغييرات. يطلب النص المدمج إصلاحات والدفع وردًا علنيًا.
+settings-prompts-inline-commit-description = يكتب مسودة الرسالة في مربع الالتزام. يبقى تنفيذ الالتزام بيدك.
+settings-prompts-prompt-improvement-description = كيف تُعاد كتابة مسودتك عند استخدام «تحسين المطالبة».
+settings-prompts-review-replies-description = لتعليقات المراجعة التي يعالجها وكيل في طرفية أو في الخلفية. التعليقات التي تضيفها إلى محادثة لا تستخدمه.
+settings-prompts-session-open-agents = فتح «الوكلاء»
+settings-prompts-session-for = تعليمات لـ
+settings-prompts-session-unsupported = لا يدعم Hermes وMistral Vibe وGemini Legacy هذه التعليمات.
+settings-prompts-session-same-as-all = اتباع كل الوكلاء
+settings-prompts-session-inherit-help = الحالي: { $mode }.
+settings-prompts-session-builtin = المدمجة
+settings-prompts-session-builtin-help = نص التطبيق نفسه، وتبقيه التحديثات محدّثًا.
+settings-prompts-session-builtin-agent-help = نص التطبيق نفسه، حتى لو غيّرت «كل الوكلاء».
+settings-prompts-session-append-help = يأتي نصك بعد نص التطبيق.
+settings-prompts-session-append-agent = كل الوكلاء ثم المزيد
+settings-prompts-session-append-agent-help = يأتي نصك بعد ما يتلقاه «كل الوكلاء».
+settings-prompts-session-override-help = يبدأ النص كنسخة يمكنك تحريرها. لن تصل إليها تحديثات التطبيق.
+settings-prompts-session-value-agents = مختلفة لـ { $names }
+settings-prompts-session-discard-title = التخلص مما كتبته لـ { $agent }؟
+settings-prompts-session-discard-body = التبديل إلى «{ $mode }» يزيل نصك. يمكنك التراجع عن ذلك بعده مباشرة.
+settings-prompts-session-discard-confirm = تخلّص
+settings-prompts-session-keep = الاحتفاظ بنصي
+settings-prompts-session-append-agent-placeholder = أي شيء ينبغي أن يعرفه { $agent }…
+settings-prompts-session-also = أجزاء من إعدادات أخرى
+settings-prompts-session-also-note = تبقى هذه الأجزاء إذا استبدلت نص التطبيق. أما الجزء الخاص بالوكلاء الآخرين فيبقى كما كان في نسختك.
+settings-prompts-session-switch = تعريف الوكلاء بتطبيق super.engineering
+settings-prompts-session-switch-note = يفعّل كل هذا أو يعطّله.
+settings-prompts-session-art-note = المحادثات فقط.
+settings-prompts-session-simulator = السماح للوكلاء باستخدام Simulator
+settings-prompts-session-paused = متوقف مؤقتًا
+settings-prompts-session-paused-note = فعّل «الملاحظات» في صفحة «تجريبي» لاستئنافه.
+settings-prompts-session-paused-hidden = الملاحظات معطّلة.
+settings-prompts-session-memory-off-note = يتطلب «الملاحظات»، وهي معطّلة في صفحة «تجريبي».
+settings-prompts-session-not-sent = لا يُرسل
+settings-prompts-session-preview = ما يتلقاه الوكلاء
+settings-prompts-session-preview-off = ما كان سيتلقاه الوكلاء
+settings-prompts-change-this-in = تغيير هذا في
+settings-prompts-injected-placeholders = الأسماء داخل ⁨<angle brackets>⁩ أمثلة. تُملأ التفاصيل الفعلية عند الاستخدام.
+settings-prompts-injected-scope = معروض مع قواعد التسمية لـ { $scope }.
+settings-prompts-injected-scope-many = معروض مع قواعد التسمية لـ { $scope } في مساحة العمل { $workspace }.
+settings-ai-prompts-injected-link-orchestration = السماح للوكلاء بتشغيل وكلاء آخرين
 settings-ai-prompts-injected-link-chat-artifacts = عناصر المحادثة
+settings-ai-prompts-injected-link-inline-commit = مسودات رسائل الالتزام
 settings-ai-prompts-injected-link-prompt-improve = تحسين المطالبة
-settings-ai-prompts-branch-name = اسم الفرع
-settings-ai-prompts-feature-label = وسم الميزة
-settings-ai-prompts-feature-label-description = يسمّي شجرة العمل في الشريط الجانبي ومبدّل علامات التبويب.
-settings-ai-prompts-branch-footnote = يُطبَّق عند إنشاء شجرة عمل من مطالبة أو مشكلة مرتبطة.
-settings-ai-prompts-feature-label-footnote = يُطبَّق على التسمية التلقائية وإعادة الإنشاء · 6 كلمات كحد أقصى
-settings-ai-prompts-builtin-default = الافتراضي المدمج
-settings-ai-prompts-builtin-short = مدمج
-settings-ai-prompts-filter-placeholder = تصفية المطالبات…
-settings-ai-prompts-filter-modified = مُعدّلة
-settings-ai-prompts-filter-overridden = متجاوَزة
-settings-ai-prompts-example-heading = مثال في الشريط الجانبي (بالتعليمات الافتراضية)
+settings-ai-prompts-injected-link-predictions = التنبؤ بالرسالة التالية
+settings-ai-prompts-injected-session-context = تعليمات البدء
+settings-ai-prompts-injected-session-context-desc = ما يُقال للوكلاء عند بدء محادثة أو طرفية، ليتمكنوا من استخدام التطبيق.
+settings-ai-prompts-injected-session-context-trigger = تُرسل عند بدء محادثة أو طرفية، في كل مساحات العمل والمشاريع. تسري التغييرات على الجديدة منها.
+settings-ai-prompts-injected-session-context-off-notice = تعليمات البدء معطّلة، لذا لا يُرسل شيء مما هنا. تغييراتك محفوظة.
+settings-ai-prompts-injected-block-session-chat = في محادثة
+settings-ai-prompts-injected-block-session-chat-when = كل ما سبق مجمّعًا. لا يتلقاه Cursor وOpenCode في المحادثات. قد تتبعه ملاحظات من عمل سابق، إذا كان ذلك مفعّلًا في «الملاحظات».
+settings-ai-prompts-injected-block-session-terminal = في طرفية
+settings-ai-prompts-injected-block-session-terminal-when = يستثني عناصر المحادثة ويضيف الفرع الذي تستهدفه. قد تتبعه ملاحظات من عمل سابق.
+settings-ai-prompts-injected-block-session-pi-preamble = ⁨Pi⁩ و⁨OMP⁩ و⁨Prime Agent⁩ في طرفية
+settings-ai-prompts-injected-block-session-pi-preamble-when = يأتي أولًا عندما يبدأ أحد هؤلاء في طرفية.
+settings-ai-prompts-injected-plan-mode = وضع الخطة
+settings-ai-prompts-injected-plan-mode-desc = كيف يخطط الوكلاء دون تغيير أي شيء، وكيف تُمرَّر الخطة الموافق عليها.
+settings-ai-prompts-injected-plan-mode-trigger = الوكلاء الذين ليس لديهم وضع خطة خاص يتلقون هذه القواعد أثناء تفعيل وضع الخطة. تُمرَّر الخطط الموافق عليها لكل الوكلاء.
+settings-ai-prompts-injected-block-plan-codex = قواعد التخطيط لـ Codex
+settings-ai-prompts-injected-block-plan-codex-when = تُرسل مع كل رسالة أثناء تفعيل وضع الخطة، ليعرض التطبيق الخطة للموافقة.
+settings-ai-prompts-injected-block-plan-grok = قواعد التخطيط لـ Grok
+settings-ai-prompts-injected-block-plan-grok-when = تُرسل مع كل رسالة أثناء تفعيل وضع الخطة.
+settings-ai-prompts-injected-block-plan-pi = قواعد التخطيط لـ ⁨Pi⁩ و⁨OMP⁩ و⁨Prime Agent⁩
+settings-ai-prompts-injected-block-plan-pi-when = تُضاف أثناء تفعيل وضع الخطة. يحصل الوكيل أيضًا على أدوات للقراءة فقط.
+settings-ai-prompts-injected-block-plan-execute = تنفيذ خطة
+settings-ai-prompts-injected-block-plan-execute-when = يُرسل عندما تشغّل خطة موافقًا عليها في المحادثة نفسها.
+settings-ai-prompts-injected-block-plan-new-chat = بدء محادثة جديدة من خطة
+settings-ai-prompts-injected-block-plan-new-chat-when = يُرسل مع الرسالة الأولى في المحادثة الجديدة.
+settings-ai-prompts-injected-compaction = المحادثات المضغوطة
+settings-ai-prompts-injected-compaction-desc = يطلب من الوكيل قراءة الملخص كسجل سابق، لا كتعليمات.
+settings-ai-prompts-injected-compaction-trigger = يُرسل مع الرسالة الأولى بعد ضغط المحادثة.
+settings-ai-prompts-injected-block-compaction-seed = ملخص المحادثة
+settings-ai-prompts-injected-block-compaction-seed-when = يحيط بملخص المحادثة السابقة.
+settings-ai-prompts-injected-worktree-setup = أشجار العمل الجديدة والسياق المشترك
+settings-ai-prompts-injected-worktree-setup-desc = يخبر الوكيل أين يعمل ومن أين جاءت مهمته.
+settings-ai-prompts-injected-worktree-setup-trigger = يُرسل إلى أول محادثة أو طرفية في شجرة عمل أُنشئت بسطر أوامر التطبيق، وفي مساحة عمل ذات سياق مشترك، وعندما يكتب التطبيق ملف ⁨AGENTS.md⁩ لمساحة عمل.
+settings-ai-prompts-injected-block-worktree-child = شجرة عمل أُنشئت من محادثة
+settings-ai-prompts-injected-block-worktree-child-when = يُرسل عندما ينشئ وكيل في محادثة شجرة عمل ويشغّل وكيلًا فيها.
+settings-ai-prompts-injected-block-worktree-child-history = المحادثة في سجل الوكيل نفسه
+settings-ai-prompts-injected-block-worktree-child-history-when = يحل محل الأسطر الأخيرة من النص أعلاه إذا كان ذلك الوكيل يعمل في طرفية.
+settings-ai-prompts-injected-block-worktree-child-no-transcript = المحادثة السابقة غير محفوظة
+settings-ai-prompts-injected-block-worktree-child-no-transcript-when = يحل محل الأسطر نفسها عندما يكون الوكيل معروفًا لكن محادثته لم تُحفظ.
+settings-ai-prompts-injected-block-worktree-child-no-parent = لا محادثة سابقة
+settings-ai-prompts-injected-block-worktree-child-no-parent-when = يحل محل الأسطر نفسها عندما لا يعرف التطبيق أي وكيل بدأ شجرة العمل.
+settings-ai-prompts-injected-block-branch-group-setup-empty = سياق مشترك دون مستودعات بعد
+settings-ai-prompts-injected-block-branch-group-setup-empty-when = يُرسل عندما يبدأ العمل قبل سحب أي مستودع.
+settings-ai-prompts-injected-block-branch-group-setup-checked-out = سياق مشترك ومستودعات جاهزة
+settings-ai-prompts-injected-block-branch-group-setup-checked-out-when = يُرسل عندما يكون مستودع واحد على الأقل مسحوبًا منذ البداية.
+settings-ai-prompts-injected-block-branch-group-kickoff = سياق مشترك يبدأ بملاحظة
+settings-ai-prompts-injected-block-branch-group-kickoff-when = يُرسل عندما تكون كل المستودعات مسحوبة منذ البداية وتضيف ملاحظة.
+settings-ai-prompts-injected-block-shared-agent-files = ⁨AGENTS.md⁩ و⁨CLAUDE.md⁩ المشتركان
+settings-ai-prompts-injected-block-shared-agent-files-when = يُرسل عندما يطلب التطبيق كتابة هذين الملفين لمساحة عمل. يطلب من الوكيل عدم المساس بنسخ كل مستودع الخاصة.
+settings-ai-prompts-injected-review-dispatch = تعليقات المراجعة
+settings-ai-prompts-injected-review-dispatch-desc = كيفية التحقق من التعليقات والرد عليها ووضع علامة عليها كمحلولة.
+settings-ai-prompts-injected-review-dispatch-trigger = يُرسل مع التعليقات والردود والأسئلة التي تسلّمها إلى وكيل من عرض الفروقات.
+settings-ai-prompts-injected-block-review-thread-reply = ردودك
+settings-ai-prompts-injected-block-review-thread-reply-when = يطلب من الوكيل مقارنة ردك بالشيفرة والإجابة في سلسلة النقاش.
+settings-ai-prompts-injected-block-review-ask-ai = اسأل AI
+settings-ai-prompts-injected-block-review-ask-ai-when = يُرسل مع سؤال عن شيفرة في عرض الفروقات. يطلب إجابة دون تعديلات ما لم ترغب فيها.
+settings-ai-prompts-injected-block-review-batch = عدة تعليقات معًا
+settings-ai-prompts-injected-block-review-batch-when = يطلب من الوكيل التحقق من كل تعليق وإصلاحه أو رفضه، وألا يحل إلا ما اكتمل.
+settings-ai-prompts-injected-naming-wrappers = الأسماء والعناوين
+settings-ai-prompts-injected-naming-wrappers-desc = الطلب الكامل وراء أسماء الفروع وتسميات أشجار العمل والعناوين.
+settings-ai-prompts-injected-naming-wrappers-trigger = طلبات منفصلة يرسلها التطبيق إلى النموذج الذي اخترته للأسماء. الفروع وتسميات أشجار العمل وحدها تستخدم قواعد التسمية التي وضعتها.
+settings-ai-prompts-injected-block-naming-setup = شجرة عمل جديدة
+settings-ai-prompts-injected-block-naming-setup-when = يُنشأ من رسالتك الأولى. طلب واحد يسمّي الفرع وشجرة العمل وعلامة التبويب.
+settings-ai-prompts-injected-block-naming-feature-label = تسمية شجرة العمل
+settings-ai-prompts-injected-block-naming-feature-label-when = يُنشأ عند إنشاء تسمية وحدها أو إعادة إنشائها.
+settings-ai-prompts-injected-block-naming-tab-title = عنوان علامة التبويب
+settings-ai-prompts-injected-block-naming-tab-title-when = يُنشأ من الرسالة الأولى في علامة تبويب محادثة أو طرفية.
+settings-ai-prompts-injected-block-naming-turn-title = العنوان في قائمة التغييرات
+settings-ai-prompts-injected-block-naming-turn-title-when = يُنشأ عندما ينهي وكيل دورًا غيّر ملفات.
+settings-ai-prompts-injected-commit-pr-rewrite = المسودات والتنبؤات
+settings-ai-prompts-injected-commit-pr-rewrite-desc = قواعد رسائل الالتزام ونص طلبات السحب وتحسين المطالبة والرسائل المتوقعة.
+settings-ai-prompts-injected-commit-pr-rewrite-trigger = تُرسل مع الطلبات القصيرة التي يجريها التطبيق نيابة عنك خارج محادثاتك.
+settings-ai-prompts-injected-block-commit-no-tools = رسائل الالتزام
+settings-ai-prompts-injected-block-commit-no-tools-when = يُضاف بعد نص «مسودات رسائل الالتزام» الخاص بك.
+settings-ai-prompts-injected-block-pr-draft = عنوان طلب السحب ووصفه
+settings-ai-prompts-injected-block-pr-draft-when = يُرسل عندما يفتح التطبيق طلب سحب بنفسه، لمساحة عمل على جهاز آخر.
+settings-ai-prompts-injected-block-prompt-rewrite = تحسين المطالبة
+settings-ai-prompts-injected-block-prompt-rewrite-when = يُرسل مع نص «تحسين المطالبة» الخاص بك ومسودتك والرسائل الأخيرة ومعلومات من المستودع.
+settings-ai-prompts-injected-block-next-message-sampling = التنبؤ برسالتك التالية
+settings-ai-prompts-injected-block-next-message-sampling-when = يُرسل إلى Codex عندما يكتب التنبؤ.
+settings-ai-prompts-injected-block-one-shot-default = إجابات موجزة
+settings-ai-prompts-injected-block-one-shot-default-when = يرافق طلبات التطبيق نفسه إلى ⁨Antigravity⁩ و⁨fx⁩ و⁨Pi⁩ و⁨OMP⁩.
+settings-ai-prompts-injected-block-one-shot-grok = إجابات موجزة من Grok
+settings-ai-prompts-injected-block-one-shot-grok-when = الشيء نفسه لـ Grok، ويجب إخباره أيضًا بعدم استخدام الأدوات.
+settings-ai-prompts-injected-automations = الأتمتة
+settings-ai-prompts-injected-automations-desc = ما يمكن لعمليات التشغيل غير المراقبة تغييره، وكيف تبلغ بالنتائج.
+settings-ai-prompts-injected-automations-trigger = تُرسل مع كل تشغيل. تعتمد الأجزاء المستخدمة على ما يُسمح للأتمتة بفعله.
+settings-ai-prompts-injected-block-automation-report = الإبلاغ بالنتيجة
+settings-ai-prompts-injected-block-automation-report-when = يُضاف عندما يستطيع الوكيل الوصول إلى التطبيق أثناء التشغيل.
+settings-ai-prompts-injected-block-automation-report-only = تقرير فقط
+settings-ai-prompts-injected-block-automation-report-only-when = يأتي أولًا في عمليات التشغيل المضبوطة على «تقرير فقط».
+settings-ai-prompts-injected-block-automation-draft-changes = مسودة تغييرات
+settings-ai-prompts-injected-block-automation-draft-changes-when = يأتي أولًا في عمليات التشغيل المضبوطة على «مسودة تغييرات».
+settings-ai-prompts-injected-block-automation-assigned = البقاء في أشجار العمل المعيّنة
+settings-ai-prompts-injected-block-automation-assigned-when = يُضاف عندما يُسمح للتشغيل بتعديل الملفات دون إنشاء أشجار عمل.
+settings-ai-prompts-injected-block-automation-create = العمل في مستودعات أخرى
+settings-ai-prompts-injected-block-automation-create-when = يُضاف لوكيل واحد ذي وصول كامل يمكنه تشغيل الأوامر دون مراقبة.
+settings-ai-prompts-injected-browser-mentions = المتصفح و⁨@mentions⁩
+settings-ai-prompts-injected-browser-mentions-desc = ما يرافق ملاحظات الصفحات وأخطاء وحدة التحكم و⁨@history⁩ و⁨@browser⁩.
+settings-ai-prompts-injected-browser-mentions-trigger = يُرسل فقط عندما تتضمن رسالتك واحدًا من هذه.
+settings-ai-prompts-injected-block-browser-console = أخطاء وحدة التحكم
+settings-ai-prompts-injected-block-browser-console-when = يُرسل مع الأخطاء التي ترفقها من علامة تبويب متصفح.
+settings-ai-prompts-injected-block-browser-annotations-standard = ملاحظات على صفحة ويب
+settings-ai-prompts-injected-block-browser-annotations-standard-when = يُرسل مع الملاحظات التي تتركها على صفحة.
+settings-ai-prompts-injected-block-browser-annotations-artifact = ملاحظات على عنصر
+settings-ai-prompts-injected-block-browser-annotations-artifact-when = يُرسل مع كل ملاحظة. يطلب من الوكيل تحديث الأصل ونشره مجددًا.
+settings-ai-prompts-injected-block-mention-history = ⁨@history⁩
+settings-ai-prompts-injected-block-mention-history-when = يطلب من الوكيل البحث في محادثاتك المحفوظة وربط ما يجده.
+settings-ai-prompts-injected-block-mention-browser = ⁨@browser⁩
+settings-ai-prompts-injected-block-mention-browser-when = يخبر الوكيل كيف يستخدم متصفح التطبيق.
+settings-ai-prompts-injected-block-mention-browser-tab = علامة تبويب متصفح
+settings-ai-prompts-injected-block-mention-browser-tab-when = يعطي الوكيل معرّف علامة التبويب ورابطها وعنوانها.
+settings-ai-prompts-branch-name = أسماء الفروع
+settings-ai-prompts-feature-label = تسميات أشجار العمل
+settings-ai-prompts-feature-label-description = الاسم في الشريط الجانبي ومبدّل علامات التبويب. ست كلمات كحد أقصى.
+settings-ai-prompts-branch-footnote = تُستخدم لأشجار العمل التي تبدأ من مطالبة أو مشكلة مرتبطة أو رسالتك الأولى.
+settings-ai-prompts-feature-label-footnote = تُستخدم للأسماء التلقائية وعند إعادة إنشاء اسم.
+settings-ai-prompts-builtin-default = النص المدمج
+settings-ai-prompts-filter-placeholder = البحث في المطالبات ونصوصها
+settings-ai-prompts-filter-modified = المُغيَّرة
+settings-ai-prompts-example-heading = مثال بالقواعد المدمجة
 settings-ai-prompts-example-prompt = «اسمح للمستخدمين بتصفية موجز النشاط حسب المشروع.»
 settings-ai-prompts-example-label = تصفية النشاط حسب المشروع
-settings-ai-prompts-word-count = { $count } / 6 كلمات
-settings-ai-prompts-token-estimate = ~{ $count } رمز
-settings-ai-prompts-mode-write = كتابة
-settings-ai-prompts-mode-diff = الفروقات
-settings-ai-prompts-edit-to-override = حرّر للتجاوز في هذا النطاق
-settings-ai-prompts-reset-to-source = إعادة التعيين إلى { $source }
-settings-ai-prompts-reset-scope = إعادة تعيين { $scope }…
-settings-ai-prompts-reset-scope-confirm = إعادة تعيين { $count } في { $scope }؟
-settings-ai-prompts-undo-reset = التراجع عن إعادة التعيين
-settings-ai-prompts-undo-remove = التراجع عن الإزالة
-settings-ai-prompts-overridden-in-child = متجاوَز في { $scopes } — تنطبق التعديلات هنا على النطاقات الأخرى.
-settings-ai-prompts-inspect-scope = فحص { $scope } ←
-settings-ai-prompts-comparing-against = المقارنة مع { $source }
-settings-ai-prompts-diff-identical = مطابق لـ { $source }. حرّر التعليمات لترى التغييرات هنا.
+settings-ai-prompts-token-estimate = نحو { $count } من الرموز
+settings-ai-prompts-mode-write = تحرير
+settings-ai-prompts-mode-diff = مقارنة
+settings-prompts-follows-workspace = يُستخدم { $source }. حرّره ليصبح لمساحة العمل هذه نصها الخاص.
+settings-prompts-follows-project = يُستخدم { $source }. حرّره ليصبح لهذا المشروع نصه الخاص.
+settings-ai-prompts-reset-scope = إعادة تعيين الكل…
+settings-ai-prompts-reset-scope-confirm = إعادة تعيين تغييراتك في { $scope }؟
+settings-ai-prompts-comparing-against = مقارنةً مع { $source }
+settings-ai-prompts-diff-identical = لا اختلافات عن { $source }.
 settings-ai-rule = القاعدة
-settings-ai-naming-model = نموذج التسمية
-settings-ai-naming-model-description = السيارات تتبع التوجيه السريع؛ يتم التجاوز فقط عندما تختلف التسمية.
+settings-ai-naming-model = أسماء أشجار العمل وعناوين علامات التبويب
+settings-ai-naming-model-description = إذا لم يكن ذلك النموذج متاحًا، يُستخدم نموذج سريع آخر.
 settings-ai-prompt-enhancement-model = نموذج تحسين المطالبة
 settings-ai-prompt-enhancement-model-description = يستخدم الوضع التلقائي النموذج السريع؛ لا تتجاوزه إلا عندما ينبغي أن يستخدم تحسين المطالبة نموذجًا مختلفًا.
-settings-ai-new-tabs-open-in = علامات تبويب جديدة مفتوحة في
-settings-ai-profile-command-override-description = يمكن للملفات الشخصية تجاوز هذا لكل ملف تعريف.
-settings-ai-add-profile = إضافة الملف الشخصي
-settings-ai-no-custom-profiles = لا توجد ملفات تعريف مخصصة مضبوطة. تستخدم عمليات تشغيل المزودين الإعداد الافتراضي CLI.
-settings-ai-cli-default = CLI الافتراضي
+settings-ai-profile-command-override-description = يمكن أن يكون للحساب أمره الخاص.
+settings-ai-follow-account = اتباع حساب { $agent }
+settings-list-separator = { "، " }
+settings-list-and = { $items } و{ $last }
+settings-agents-more =
+    { $count ->
+        [zero] لا وكلاء آخرين
+        [one] وكيل آخر
+        [two] وكيلان آخران
+        [few] { $count } وكلاء آخرين
+        [many] { $count } وكيلًا آخر
+       *[other] { $count } وكيل آخر
+    }
+settings-agents-show-fewer = عرض أقل
+settings-agents-off-everywhere = معطّلون لكل مساحات العمل. فعّل أحدهم لاستخدامه هنا فقط.
+settings-agents-same-everywhere = أذونات البدء وخيارات بدء التشغيل وقوائم النماذج هي نفسها في كل مكان. { $link }
+settings-agents-change-everywhere = تغييرها لكل مساحات العمل
+settings-agents-jcode-never-asks = لا يمكنه السؤال أولًا. يشغّل كل أداة تسمح بها إعداداته.
+settings-agents-terminal-only-mode = الوضع «{ $mode }» للطرفية فقط. تستخدم المحادثات «{ $other }».
+settings-agents-mode-default = الافتراضي.
+settings-agents-mode-terminal-only = للطرفية فقط. تستخدم المحادثات «{ $other }».
+settings-agents-account-count =
+    { $count ->
+        [zero] لا حسابات
+        [one] حساب واحد
+        [two] حسابان
+        [few] { $count } حسابات
+        [many] { $count } حسابًا
+       *[other] { $count } حساب
+    }
+settings-agents-no-models-chosen = لم يُختر أي نموذج
+settings-agents-no-models-chosen-description = لا تعرض قوائم الاختيار سوى النموذج الافتراضي حتى تختار نماذج.
+settings-agents-command = الأمر
+settings-agents-command-help = استدعِه باسمه (⁨{ $command }⁩) لا بمساره الكامل، وإلا تتوقف الحالة المباشرة والتبديل إلى عرض المحادثة عن العمل.
+settings-agents-launch-flags-description = تُضاف كلما بدأ { $agent }.
+settings-agents-launch-flags-help = ضع القيم التي تحتوي على مسافات بين علامتي اقتباس. قد يمنع خيار لا يعرفه { $agent } تشغيله.
+settings-agents-off-title = تعطيل { $agent }؟
+settings-agents-off-confirm = تعطيل
+settings-agents-off-new-sessions = تستخدمه المحادثات والطرفيات الجديدة، وستستخدم { $next } بدلًا منه.
+settings-agents-off-tasks =
+    { $count ->
+        [zero] تعود { $tasks } إلى اتباع { $parents }.
+        [one] تعود { $tasks } إلى اتباع { $parents }.
+        [two] تعود { $tasks } إلى اتباع { $parents }.
+        [few] تعود { $tasks } إلى اتباع { $parents }.
+        [many] تعود { $tasks } إلى اتباع { $parents }.
+       *[other] تعود { $tasks } إلى اتباع { $parents }.
+    }
+settings-agents-off-place = { $place }
+settings-agents-off-places =
+    { $count ->
+        [zero] لا يُستخدم في أماكن أخرى.
+        [one] يُستخدم أيضًا في { $places }. يبقى ذلك الاختيار، ويعمل { $next } هناك حتى تفعّل { $agent }.
+        [two] يُستخدم أيضًا في { $places }. يبقى الاختياران، ويعمل { $next } هناك حتى تفعّل { $agent }.
+        [few] يُستخدم أيضًا في { $places }. تبقى تلك الاختيارات، ويعمل { $next } هناك حتى تفعّل { $agent }.
+        [many] يُستخدم أيضًا في { $places }. تبقى تلك الاختيارات، ويعمل { $next } هناك حتى تفعّل { $agent }.
+       *[other] يُستخدم أيضًا في { $places }. تبقى تلك الاختيارات، ويعمل { $next } هناك حتى تفعّل { $agent }.
+    }
+settings-agents-off-rest = يبقى كل شيء آخر في «النماذج» وحساباتك كما هو.
+settings-models-default-model = النموذج الافتراضي
+settings-models-default-model-known = ⁨{ $model }⁩، محدد في { $agent }
+settings-models-default-model-unknown = محدد في { $agent }
+settings-models-system-default-on = الإعداد الافتراضي للنظام على ⁨{ $host }⁩
+settings-models-system-default-explained-host = «الإعداد الافتراضي للنظام» هو الحساب الذي سُجّل به الدخول في الأمر ⁨{ $command }⁩ على ⁨{ $host }⁩.
+settings-models-add-account-on = إضافة حساب على ⁨{ $host }⁩…
+settings-models-own-sign-in = تسجيل دخوله الخاص
+settings-models-account-here-mac = حساب على جهاز Mac هذا
+settings-models-account-here = حساب على هذا الكمبيوتر
+settings-models-naming-agents = لا يُدرج سوى الوكلاء القادرين على الإجابة عن طلب واحد.
+settings-models-thinking-default = الافتراضي
+settings-models-thinking-default-level = الافتراضي ({ $level })
+settings-models-choose-shown = اختيار ما يظهر
+settings-models-stops-following = تغيير الوكيل أو النموذج أو التفكير يوقف اتباع «{ $task }».
+settings-models-agent-off = ⁨{ $agent }⁩ معطّل، لذا يعمل { $next } بدلًا منه.
+settings-models-agent-off-here = ⁨{ $agent }⁩ معطّل هنا، لذا يعمل { $next } بدلًا منه.
+settings-models-agent-off-nothing = ⁨{ $agent }⁩ معطّل، لذا لا يعمل هذا.
+settings-models-agent-off-nothing-here = ⁨{ $agent }⁩ معطّل هنا، لذا لا يعمل هذا.
+settings-models-choice-kept = اختيارك محفوظ.
+settings-models-turn-it-on = تفعيله
+settings-models-turn-agent-on = تفعيل { $agent }
+settings-models-account-description-here =
+    للمهام على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    } التي ليس لها حساب خاص.
+settings-models-account-description-host = للمهام على ⁨{ $host }⁩ التي ليس لها حساب خاص.
+settings-models-other-account = تستخدم «{ $task }» حسابًا آخر.
+settings-models-other-accounts =
+    { $count ->
+        [zero] لا مهام تستخدم حسابًا آخر.
+        [one] مهمة واحدة تستخدم حسابًا آخر.
+        [two] مهمتان تستخدمان حسابًا آخر.
+        [few] { $count } مهام تستخدم حسابًا آخر.
+        [many] { $count } مهمة تستخدم حسابًا آخر.
+       *[other] { $count } مهمة تستخدم حسابًا آخر.
+    }
+settings-models-use-for-it = استخدام هذا الحساب لها أيضًا…
+settings-models-use-for-them = استخدام هذا الحساب لها كلها أيضًا…
+settings-models-use-account-title = استخدام { $account } لكل مهام { $agent } في { $scope }؟
+settings-models-use-account-switch =
+    { $count ->
+        [zero] لا شيء ينتقل إليه:
+        [one] تنتقل إليه هذه المهمة:
+        [two] تنتقل إليه هاتان المهمتان:
+        [few] تنتقل إليه هذه المهام:
+        [many] تنتقل إليه هذه المهام:
+       *[other] تنتقل إليه هذه المهام:
+    }
+settings-models-use-account-switch-followers =
+    { $count ->
+        [zero] لا شيء ينتقل إليه:
+        [one] تنتقل إليه هذه المهمة مع المهام التي تتبعها:
+        [two] تنتقل إليه هاتان المهمتان مع المهام التي تتبعهما:
+        [few] تنتقل إليه هذه المهام مع المهام التي تتبعها:
+        [many] تنتقل إليه هذه المهام مع المهام التي تتبعها:
+       *[other] تنتقل إليه هذه المهام مع المهام التي تتبعها:
+    }
+settings-models-use-account-task = { $task } (تستخدم الآن { $account })
+settings-models-use-account-after =
+    { $count ->
+        [zero] ستتبع
+        [one] ستتبع
+        [two] ستتبعان
+        [few] ستتبع
+        [many] ستتبع
+       *[other] ستتبع
+    } حساب { $agent } من الآن فصاعدًا، حتى عند تغييره. يبقى الوكلاء والنماذج كما هم. تحتفظ مساحات العمل والمشاريع التي لها اختيارها الخاص به.
+settings-models-use-account-after-workspace =
+    { $count ->
+        [zero] ستتبع
+        [one] ستتبع
+        [two] ستتبعان
+        [few] ستتبع
+        [many] ستتبع
+       *[other] ستتبع
+    } حساب { $agent } من الآن فصاعدًا، حتى عند تغييره. يبقى الوكلاء والنماذج كما هم. تحتفظ المشاريع التي لها اختيارها الخاص به.
+settings-models-use-account-after-project =
+    { $count ->
+        [zero] ستتبع
+        [one] ستتبع
+        [two] ستتبعان
+        [few] ستتبع
+        [many] ستتبع
+       *[other] ستتبع
+    } حساب { $agent } من الآن فصاعدًا، حتى عند تغييره. يبقى الوكلاء والنماذج كما هم.
+settings-models-use-account-confirm = استخدام لكل المهام
+settings-models-manage-accounts = إدارة الحسابات
+settings-models-manage-accounts-ssh = بالنسبة إلى مساحة عمل SSH، اخترها ضمن «ينطبق على»، أو اختر الحساب في محادثة هناك.
+settings-models-click-behavior = عند النقر على زر Git
+settings-models-click-behavior-description = تملأ النقرة المحادثة الحالية، ويرسل النقر مع ⁨{ $modifier }⁩ في علامة تبويب جديدة.
+settings-models-click-behavior-exceptions = تملأ النقرة المحادثة الحالية، ويرسل النقر مع ⁨{ $modifier }⁩ في علامة تبويب جديدة، ما لم يُذكر غير ذلك عند زر معين.
+settings-models-click-value = { $click }: { $action }
+settings-models-fill-current-description = لترسله بنفسك. تحتفظ المحادثة بوكيلها ونموذجها. تُفتح علامة تبويب جديدة إذا لم تكن هناك محادثة في المقدمة.
+settings-models-send-current-description = تحتفظ المحادثة بوكيلها ونموذجها. تُفتح علامة تبويب جديدة إذا لم تكن هناك محادثة في المقدمة.
+settings-models-fill-new-description = يفتح علامة تبويب فيها المطالبة، لترسلها بنفسك.
+settings-models-send-new-description = يفتح علامة تبويب ويرسلها.
+settings-models-background-description = يعمل دون فتح علامة تبويب. لا يمكنه أن يسألك عن شيء، لذا يتخطى طلبات الإذن.
+settings-models-inline-commit-description = يكتب مسودتها زر النجمة اللامعة في «التغييرات». يبقى تنفيذ الالتزام بيدك.
+settings-models-review-replies-description = إجابات عن تعليقات المراجعة.
+settings-models-runs-here =
+    يعمل دائمًا على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }، حتى لعمل SSH.
+settings-models-runs-here-not-host =
+    يعمل على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }، لا على ⁨{ $host }⁩.
+settings-models-runs-here-with-account-mac = يعمل على جهاز Mac هذا، لا على ⁨{ $host }⁩، باستخدام { $account } من { $scope }.
+settings-models-runs-here-with-account = يعمل على هذا الكمبيوتر، لا على ⁨{ $host }⁩، باستخدام { $account } من { $scope }.
+settings-models-shown-link = لاختيار النماذج التي تظهر في هذه القوائم، افتح { $agents }.
+settings-ai-add-profile = إضافة حساب…
+settings-ai-cli-default = الإعداد الافتراضي لواجهة CLI
 settings-ai-selected = مختارة
 settings-ai-use = استخدم
-settings-ai-config-directory = دليل التكوين
+settings-ai-config-directory = مجلد التكوين
 settings-ai-done = تم
 settings-ai-edit = تحرير
 settings-ai-name = الاسم
-settings-ai-browse = تصفح
-settings-ai-badge-color = لون الشارة
-settings-ai-command = القيادة
+settings-ai-browse = استعراض…
+settings-ai-badge-color = اللون
+settings-ai-command = الأمر
 settings-ai-command-icon = الأيقونة
-settings-ai-command-icon-description = تظهر على بطاقة الإجراء. يختار الوضع التلقائي أيقونة من اسم الأمر أو المطالبة.
+settings-ai-command-icon-description = تُختار من الاسم أو المطالبة.
 settings-ai-command-icon-automatic = تلقائي
-settings-ai-command-icon-custom = مخصص
-settings-ai-launch-flags = إطلاق الأعلام
+settings-ai-launch-flags = خيارات بدء التشغيل
 settings-ai-add-override = إضافة تجاوز
-settings-ai-instructions = تعليمات
-settings-ai-user-message = رسالة المستخدم
+settings-ai-instructions = التعليمات
+settings-ai-user-message = الرسالة
 settings-ai-prompt-templates-section = قوالب سريعة
 settings-ai-prompt-actions-heading = الإجراءات
-settings-ai-prompt-fix-group-description = يظهر للتعليقات غير المحلولة أو التغييرات المطلوبة.
 settings-ai-prompt-fix-group-routes = مساران
-settings-ai-none = لا شيء
 settings-ai-remove = إزالة
-settings-ai-auto-submit = الإرسال التلقائي
-settings-ai-opens-in = يفتح في
-settings-ai-provider = مزود
+settings-ai-auto-submit = إرسال فورًا
+settings-ai-opens-in = الفتح كـ
+settings-ai-provider = الوكيل
 settings-ai-no-commands = لا توجد أوامر في هذا النطاق.
-settings-ai-custom-commands-section = أوامر مخصصة
 settings-ai-add-command = إضافة أمر
-settings-ai-global-commands-description = تظهر الأوامر العامة في كل مساحة عمل ومشروع.
-settings-ai-workspace-commands-description = تتم إضافة أوامر مساحة العمل أعلى الأوامر العامة الموروثة.
-settings-ai-project-commands-description = تتم إضافة أوامر المشروع أعلى مساحة العمل/الأوامر العامة الموروثة.
-settings-ai-starting-mode-label = وضع البدء
-settings-ai-starting-mode-description = وضع الأذونات الذي تبدأ به علامات تبويب الدردشة والطرفية الجديدة. يمكن لكل دردشة تغيير الوضع من مربع الكتابة.
-settings-ai-checking-connection = التحقق من الاتصال
-settings-ai-check-connection = تحقق من الاتصال
-settings-ai-creating-profile-directory = إنشاء دليل الملف الشخصي.
-settings-ai-create-profile-directory = إنشاء دليل الملف الشخصي.
+settings-ai-global-commands-description = متاحة في كل مساحة عمل ومشروع.
+settings-ai-workspace-commands-description = متاحة في مساحة العمل هذه، إلى جانب أوامر «كل مساحات العمل».
+settings-ai-project-commands-description = متاحة في هذا المشروع، إلى جانب أوامر مساحة عمله و«كل مساحات العمل».
+settings-ai-starting-mode-description = القائمة على كل وكيل هي إذن البدء، للمحادثات والطرفيات الجديدة. إذا كان الوكيل يتيح ذلك، يمكنك تغييره في محرر الرسائل في المحادثة.
+settings-ai-checking-connection = جارٍ التحقق…
+settings-ai-check-connection = التحقق من الإعداد
+settings-ai-create-profile-directory = إنشاء المجلد
 settings-ai-clear = واضح
-settings-ai-model-visibility-description = تظهر في القوائم المنسدلة ومنتقي الدردشة
-settings-ai-no-models = لا توجد نماذج متاحة.
-settings-ai-no-matching-models = لا توجد نماذج مطابقة.
+settings-ai-model-visibility-description = إخفاء نموذج لا يغيّر العمل المضبوط على استخدامه.
+settings-ai-no-models = لم يُعثر على نماذج بعد. حدّث النماذج للبحث مجددًا.
+settings-ai-no-matching-models = لا نماذج مطابقة.
 settings-ai-action-overrides-description = لا يمكن تجاوز إجراءات محددة إلا عندما لا يكون الإعداد الافتراضي كافيًا.
-settings-ai-model-column = نموذج
-settings-customize = تخصيص
+settings-ai-model-column = النموذج
+settings-customize = تخصيص…
 settings-all = الكل
-settings-limited = محدودة
-settings-nightly = ليلا
+settings-limited = محدود
+settings-worktrees-all-listed = كل أشجار العمل معروضة.
 settings-open = مفتوح
-settings-privacy-what-we-send = ما نرسله
-settings-privacy-what-we-never-send = ما لا نرسله أبدًا
-settings-privacy-ip-data-capture = التقاط بيانات IP
-settings-privacy-update-checks = تحديث الشيكات
-settings-privacy-what-gets-sent = ما يتم إرساله
-settings-privacy-details-description = محتويات واستثناءات القياس عن بعد باللغة البسيطة.
-settings-once = مرة واحدة
-settings-configure-in-agents = تكوين في الوكلاء
+settings-privacy-what-we-send = يُرسل
+settings-privacy-what-we-never-send = لا يُرسل أبدًا
+settings-privacy-sent-install-id = معرّف عشوائي لهذا التثبيت، لنتمكن من عدّ التثبيتات العائدة
+settings-privacy-sent-session-id = معرّف عشوائي لكل جلسة
+settings-privacy-sent-activity = وقت فتح التطبيق، ووقت أول استخدام له في يوم جديد
+settings-privacy-sent-duration = مدة كل جلسة، وما إذا انتهت بشكل طبيعي
+settings-privacy-sent-version = إصدار التطبيق وقناة التحديث
+settings-privacy-sent-system = نظام التشغيل وإصداره ونوع معالج التطبيق
+settings-privacy-never-identity = اسمك أو بريدك الإلكتروني أو اسم الكمبيوتر
+settings-privacy-never-content = المحادثات أو الشيفرة أو الحافظة
+settings-privacy-never-commands = الأوامر التي تكتبها
+settings-privacy-never-paths = مسارات الملفات والمجلدات
+settings-privacy-never-names = أسماء المشاريع والفروع
+settings-privacy-ip-address = يتلقى PostHog عنوان IP الخاص بك مع كل طلب. نطلب منه ألا يبحث عن الموقع الجغرافي.
+settings-privacy-posthog-link = مستندات الخصوصية لدى PostHog
+settings-privacy-install-id-kept = محفوظ في ⁨{ $path }⁩. احذف الملف وأعد التشغيل للحصول على معرّف جديد.
+settings-privacy-off-label = عند تعطيل هذا الخيار
+settings-privacy-off-detail = لا يُرسل أي شيء جديد، ولا حتى حدث أخير. تُحذف تفاصيل الجلسات من هذا الكمبيوتر. يبقى معرّف التثبيت هنا تحسبًا لتفعيل الخيار مجددًا. البيانات المرسلة سابقًا لا تُمحى.
+settings-privacy-code-label = عرض الشيفرة التي تقوم بذلك
+settings-privacy-updates-heading = التحقق من التحديثات
+settings-privacy-checking-for-updates = التحقق من وجود تحديثات
+settings-privacy-update-checks-on = تحدّث هذه النسخة نفسها، لذا تتحقق كل ساعة حتى عند تعطيل بيانات الاستخدام. تُعدّ التثبيتات دون تحديد هوية تثبيتك.
+settings-privacy-update-checks-none = لا تحدّث هذه النسخة نفسها، لذا لا تتحقق أبدًا.
+settings-privacy-update-details = تذهب عمليات التحقق إلى ⁨releases.super.engineering⁩. ترسل كل عملية نوع المعالج الذي بُني التطبيق له، وعلى Mac ما إذا كان التطبيق يحمل معرّفه القديم أم الجديد. تحمل أول عملية في كل يوم حسب توقيت ⁨UTC⁩ أيضًا علامة تَعدّ تثبيتًا واحدًا دون معرّف. يحفظ التطبيق ذلك اليوم في ⁨{ $path }⁩ حتى لا يُعدّ مرتين.
+settings-privacy-update-notes = تنزّل كل نسخة أيضًا ملاحظات الإصدار عند بدء تشغيلها.
+settings-privacy-others = هذا ما يجمعه super.engineering. الوكلاء والخدمات التي تربطها، مثل Claude وCodex وGitHub، تتلقى ما ترسله إليها وفق شروطها الخاصة.
+settings-privacy-ip-data-capture = عنوان IP
+settings-privacy-what-gets-sent = ما تتضمنه بيانات الاستخدام
+settings-configure-in-agents = ضبط في «الوكلاء»
+settings-edit-in-prompts = المطالبات
 workspace-configure = تكوين
-settings-search-docs = ابحث في المستندات
-settings-copy-ssh-config = انسخ SSH الإعدادات
+settings-search-docs = البحث في المستندات
 settings-cancel = إلغاء
-settings-refresh = تحديث
+settings-row-menu = إجراءات أخرى
+settings-undo = تراجع
+settings-font-search = البحث في الخطوط
+settings-font-search-enter = اضغط ⁨Enter⁩ لاستخدام هذا الاسم
+settings-font-bundled = مضمّن
+settings-font-installed = على هذا الكمبيوتر
+settings-font-loading = جارٍ البحث عن الخطوط…
+settings-font-missing = الخط ⁨{ $font }⁩ غير مثبّت على هذا الكمبيوتر، لذا يظهر خط آخر.
+settings-reset = إعادة تعيين
+settings-reset-tooltip = إعادة التعيين إلى الافتراضي
+settings-reset-tooltip-default = إعادة التعيين إلى { $default }
+settings-undo-reset = أُعيد تعيين الإعداد.
+settings-undo-follows = يستخدم الآن إعداد { $source }.
+settings-back-search = نتائج البحث
+settings-link-gone = يشير هذا الرابط إلى مساحة عمل أو مشروع لم يعد موجودًا هنا.
+settings-link-page-off = صفحة «{ $page }» معطّلة.
+settings-link-page-off-switch = صفحة «{ $page }» معطّلة. يمكنك تفعيلها في صفحة «تجريبي».
+settings-scope-applies-to = ينطبق على
+settings-scope-all = كل مساحات العمل
+settings-scope-workspace = مساحة العمل { $name }
+settings-scope-project = المشروع { $name }
+settings-scope-changed-count = المُغيَّر: { $count }
+settings-scope-no-workspace = ليس في مساحة عمل
+settings-scope-rest = الباقي يتبع كل مساحات العمل.
+settings-scope-rest-one = الباقي يتبع { $workspace }، ثم كل مساحات العمل.
+settings-scope-rest-many = الباقي يتبع مساحة العمل المفتوح فيها، ثم كل مساحات العمل.
+settings-scope-showing = كما يظهر في
+settings-scope-showing-note = ما تحدده هنا ينطبق على كل مساحة عمل.
+settings-scope-nothing-changed = لا تغييرات هنا
+settings-scope-set-workspace = محدد لمساحة العمل هذه.
+settings-scope-set-project = محدد لهذا المشروع.
+settings-scope-use = استخدام إعداد { $source }
+settings-scope-different-in = مختلف في { $place }
+settings-scope-different-in-many =
+    { $count ->
+        [zero] لا يختلف في أي مكان
+        [one] مختلف في مكان واحد
+        [two] مختلف في مكانين
+        [few] مختلف في { $count } أماكن
+        [many] مختلف في { $count } مكانًا
+       *[other] مختلف في { $count } مكان
+    }
+settings-undo-agent-off = عُطّل { $agent }.
+settings-undo-models = تغيّر اختيار النموذج.
+settings-undo-prompt-reset = أُعيد تعيين المطالبة.
+settings-undo-prompts-reset = أُعيد تعيين المطالبات.
+settings-browser-needs-app-links = بعض هذه الصفحات لا يعمل جيدًا هنا. فعّل «فتح الروابط في التطبيق» لاستخدام هذا الخيار.
+settings-refresh = إعادة العدّ
 settings-fun = متعة
-settings-category-heading = الفئة
+settings-loading-indicator-group-spinners = الدوّارات
+settings-loading-indicator-group-orbs = الكرات
+settings-loading-indicator-group-dots = النقاط
+settings-loading-indicator-group-shapes = الأشكال
+settings-category-heading = الصفحات
 dock-menu-more = المزيد
 dock-menu-recent = الأخيرة
 dock-menu-unread = غير مقروءة
@@ -1192,39 +1740,95 @@ chat-markdown-nested-truncated = [… العلامة المتداخلة المخ
 settings-section-language = اللغة
 settings-section-updates = التحديثات
 settings-section-behavior = السلوك
+settings-search-section-opening-and-closing = الفتح والإغلاق
+settings-search-section-support = الدعم
+settings-search-section-number-keys = مفاتيح الأرقام
+settings-search-section-results = النتائج
+settings-search-section-display = العرض
 settings-section-open-in-apps = تطبيقات Open In
 settings-section-storage = التخزين
-settings-section-diagnostics = التشخيصات
-settings-section-theme = الموضوع
-settings-section-layout = التصميم
-settings-section-chat = الدردشة
+settings-section-diagnostics = التشخيص
+settings-section-theme = السمة
+settings-section-sidebar = الشريط الجانبي
+settings-section-tabs-and-panels = علامات التبويب واللوحات
+settings-section-chat = المحادثة
 settings-section-files-diffs = الملفات والفروقات
-settings-section-usage-cost = الاستخدام والتكلفة
-settings-section-delivery = التسليم
-settings-section-queue = قائمة الانتظار
+settings-section-usage-cost = التكلفة
+settings-section-replies = الردود
+settings-section-delivery = التنبيهات
+settings-section-queue = قائمة انتظار الإشعارات
+settings-section-dock-and-phone = ⁨Dock⁩ والهاتف
 settings-section-reminders = التذكيرات
-settings-notifications-reminders-description = خصّص الخيارات السريعة المعروضة في قائمة «ذكّرني» في منضدة العمل وقائمة انتظار الإشعارات.
-settings-notifications-reminders-add-preset = إضافة خيار مسبق
-settings-notifications-reminders-reset = إعادة التعيين إلى الافتراضيات
+settings-notifications-reminders-description = الخيارات في منضدة العمل وقائمة انتظار الإشعارات. تعرض القائمة الأقرب أولًا.
+settings-notifications-reminders-add-preset = إضافة وقت
 settings-notifications-reminders-kind-after = بعد
 settings-notifications-reminders-kind-at = في
 settings-notifications-reminders-passed-today = مضى اليوم
-settings-section-workbench = منضدة العمل
-settings-section-per-type-overrides = تجاوزات لكل نوع
-settings-section-defaults = التعثر عن السداد
-settings-section-routing = التوجيه
-settings-section-providers = مقدمو الخدمات
-settings-section-profiles = الملفات الشخصية
-settings-section-defaults-by-scope = الافتراضيات حسب النطاق
-settings-section-custom-commands = أوامر مخصصة
-settings-section-prompt-templates = قوالب الأوامر
-settings-section-location = الموقع
-settings-section-cleanup = التنظيف
+settings-notifications-reminders-label = قائمة «ذكّرني»
+settings-notifications-reminders-full = هذه هي الخيارات الثمانية كلها. أزل واحدًا لإضافة آخر.
+settings-notifications-reminders-remove = إزالة
+settings-notifications-reminders-hidden = مخفي من القائمة حتى الغد.
+settings-notifications-reminders-duplicate = موجود في القائمة بالفعل. غيّره، وإلا فإن إغلاق هذا يعيد اختيارك السابق.
+settings-notifications-reminders-keep-one = احتفظ بخيار واحد على الأقل.
+settings-notifications-reminders-more = أكثر
+settings-notifications-reminders-less = أقل
+settings-reminder-day-today = اليوم
+settings-reminder-day-tomorrow = غدًا
+settings-reminder-day-monday = الاثنين
+settings-reminder-day-tuesday = الثلاثاء
+settings-reminder-day-wednesday = الأربعاء
+settings-reminder-day-thursday = الخميس
+settings-reminder-day-friday = الجمعة
+settings-reminder-day-saturday = السبت
+settings-reminder-day-sunday = الأحد
+settings-reminder-unit-minutes =
+    { $count ->
+        [zero] دقيقة
+        [one] دقيقة
+        [two] دقيقة
+        [few] دقائق
+        [many] دقيقة
+       *[other] دقيقة
+    }
+settings-reminder-unit-hours =
+    { $count ->
+        [zero] ساعة
+        [one] ساعة
+        [two] ساعة
+        [few] ساعات
+        [many] ساعة
+       *[other] ساعة
+    }
+settings-reminder-unit-days =
+    { $count ->
+        [zero] يوم
+        [one] يوم
+        [two] يوم
+        [few] أيام
+        [many] يومًا
+       *[other] يوم
+    }
+settings-section-workbench = الإرسال والبطاقات
+settings-section-defaults = الإعدادات الافتراضية
+settings-section-routing = النماذج
+settings-section-quick-access = الوصول السريع
+settings-quick-starting-permissions-label = أذونات البدء
+settings-quick-starting-permissions-description = ما يمكن للوكيل فعله قبل أن يسأل. لكل وكيل إذنه الخاص.
+settings-section-providers = وكلاؤك
+settings-section-claude = Claude Code
+settings-section-codex = Codex
+settings-section-new-tabs = علامات التبويب الجديدة
+settings-section-profiles = الحسابات
+settings-section-defaults-by-scope = الإعدادات الافتراضية حسب النطاق
+settings-section-custom-commands = الأوامر المخصصة
+settings-section-prompt-templates = أزرار Git
+settings-section-injected-instructions = ما يقوله التطبيق للوكلاء
+settings-section-location = أشجار العمل الجديدة
+settings-section-cleanup = الحذف
 settings-section-syncing = المزامنة
-settings-section-automatic-naming = التسمية التلقائية
 settings-theme-system = النظام
-settings-theme-light = الضوء
-settings-theme-dark = دارك
+settings-theme-light = فاتح
+settings-theme-dark = داكن
 settings-contrast-system = النظام
 settings-contrast-standard = قياسي
 settings-contrast-more = أعلى
@@ -1232,24 +1836,45 @@ settings-tab-placement-top = الأعلى
 settings-tab-placement-bottom = الأسفل
 settings-tab-placement-left = يسار
 settings-tab-placement-right = يمين
-settings-pinned-tab-compact = المضغوط
-settings-pinned-tab-full-width = العرض الكامل
-settings-pinned-tab-compact-description = قم بطي علامات التبويب المثبتة غير النشطة على أيقوناتها.
-settings-pinned-tab-full-width-description = احتفظ بتسميات التبويب المثبتة ظاهرة بعرضها الطبيعي.
+settings-pinned-tab-compact = الأيقونة فقط
+settings-pinned-tab-full-width = الأيقونة والاسم
+settings-pinned-tab-needs-horizontal = فقط عندما تكون علامات التبويب في الأعلى أو الأسفل.
 settings-sidebar-label-description = الوصف
 settings-sidebar-label-branch-name = اسم الفرع
-settings-sidebar-label-description-description = استخدم أوصاف الميزات التي تم إنشاؤها أو إعادة تسميتها.
-settings-sidebar-label-branch-description = اعرض اسم فرع git في هذا التخطيط.
-settings-right-panel-stacked-panes = الألواح المكدسة
-settings-right-panel-scrollable = قابلة للتمرير
-settings-notification-delivery-always = دائما
-settings-notification-delivery-not-focused = فقط عندما لا يكون مركزا
-settings-notification-delivery-never = أبدا
+settings-right-panel-stacked-panes = مكدّس
+settings-right-panel-scrollable = جنبًا إلى جنب
+settings-right-panel-stacked-panes-description = في اللوحة اليمنى، أسفل الأدوات.
+settings-right-panel-scrollable-description = في اللوحة اليمنى، بالتناوب مع الأدوات.
+settings-right-panel-bottom = الأسفل
+settings-right-panel-bottom-description = على امتداد الأسفل، تحت محادثاتك.
+settings-notification-delivery-always = دائمًا
+settings-notification-delivery-not-focused = خارج مساحة العمل هذه
+settings-notification-delivery-outside-app = في تطبيق آخر
+settings-notification-delivery-outside-app-detail = صامت لكل مساحات العمل أثناء استخدامك هذا التطبيق.
+settings-notification-delivery-never = أبدًا
+settings-notification-delivery-not-focused-detail = أنت في تطبيق آخر أو مساحة عمل أخرى. لا تُحسب محادثة أخرى هنا.
+settings-notifications-timing-differs = مختلف لكل تنبيه
+settings-notifications-timing-shared = يتبع كلا التنبيهين هذا الآن
+settings-notification-never-description = هذا مضبوط على «أبدًا». تحتاج الأصوات إلى تنبيه.
+settings-notification-never-finish-description = معطّل أيضًا للأخطاء وتنبيهات «ذكّرني». تحتاج الأصوات إلى تنبيه.
+settings-notification-sound-default = الصوت الافتراضي
+settings-notification-sound-play = تشغيل { $sound }
+settings-notifications-blocked = يحظر macOS تنبيهات super.engineering.
+settings-notifications-open-macos-settings = فتح إعدادات macOS
+settings-notifications-unavailable = غير متاحة على Windows أو Linux بعد. تظل المحادثات التي تحتاج إليك تتجمع في قائمة انتظار الإشعارات، ويمكن لهاتف مقترن تنبيهك.
+settings-notifications-phone-alerts = تنبيهات الهاتف
+settings-notifications-phone-alerts-value =
+    { $count ->
+        [0] فورًا
+       *[other] بعد غياب { $count } د
+    }
+settings-notifications-phone-alerts-none = لا هاتف مقترن
+settings-notifications-phone-alerts-off = الوصول عبر الهاتف معطّل
 settings-storage-not-analyzed-description = حلل تخزين المحادثات المحفوظ عندما تحتاج إلى أرقام الأقراص والتنظيف الحالية.
 settings-storage-analyzing-description = تحليل تخزين المحادثات المحفوظ...
 settings-storage-used-description = التخزين المستخدم من قبل المحادثات المحفوظة.
-settings-storage-not-analyzed = لم يتم تحليله
-settings-storage-analyzing = يحلل...
+settings-storage-not-analyzed = لم يُعدّ بعد
+settings-storage-analyzing = جارٍ العدّ…
 settings-storage-unavailable = غير متوفر
 settings-ai-detecting-models = اكتشاف النماذج...
 settings-ai-provider-cli-default = { $provider } (CLI الافتراضي)
@@ -1259,63 +1884,62 @@ settings-ai-auto-no-prompt-enhancement-provider = تلقائي (لا يوجد م
 settings-ai-auto-follows-fast = أوتو (يتبع بسرعة)
 settings-ai-recommended = موصى به
 settings-ai-recommended-description = يستخدم اختيار نموذج Fast الخاص بك.
-settings-ai-profile-checking = أتحقق...
-settings-ai-profile-creating = الخلق...
-settings-ai-profile-created = تم إنشاء الملف الشخصي بنجاح. سيتم إكمالها عند فتح أول تبويب لك مع هذا الملف الشخصي.
-settings-ai-profile-directory-missing = لم نعثر على ملف تعريف موجود. سيتم إنشاء ملف تعريف جديد عند فتح تبويب جديد بهذا الملف.
-settings-ai-claude-profile-not-initialized = تم العثور على الدليل. الملف الشخصي غير مهيأ. افتح هذا الملف في تبويب جديد لتهيئة الملف الشخصي.
-settings-ai-codex-profile-not-initialized = تم العثور على الدليل. الملف الشخصي غير مهيأ. افتح هذا الملف في تبويب جديد لتهيئة الملف الشخصي.
-settings-ai-profile-path-required = مسار الملف الشخصي مطلوب
-settings-ai-profile-home-unavailable = لم أتمكن من حل مجلد الصفحة الرئيسية
-settings-ai-profile-path-stay-inside-home = يجب أن يبقى مسار الملف الشخصي داخل مجلد الصفحة الرئيسية الخاص بك
-settings-ai-profile-path-inside-home = يجب أن يكون مسار الملف الشخصي داخل مجلد الصفحة الرئيسية الخاص بك
-settings-ai-profile-path-below-home = يجب أن يكون مسار الملف الشخصي أسفل مجلد الصفحة الرئيسية الخاص بك
-settings-ai-profile-existing-parent = يجب أن يحتوي مسار الملف الشخصي على جهة أصل موجودة داخل مجلد الصفحة الرئيسية الخاص بك
-settings-ai-profile-path-not-directory = مسار الملف الشخصي موجود لكنه ليس دليلا
-settings-ai-profile-command-missing = أمر المزود المفقود
-settings-ai-profile-directory-required = دليل الملفات الشخصية المفقود
-settings-ai-default-action-terminal = المحطة
-settings-ai-default-action-chat-ui = واجهة الدردشة
-settings-ai-chat-ui-unsupported = هذا المزود لا يدعم واجهة الدردشة داخل التطبيق — فسيتم فتح علامات تبويب جديدة في الطرفية.
-settings-ai-target-session-default = افتراضي الجلسة
-settings-ai-target-inline-commit = رسالة التزام داخل الخط
+settings-ai-profile-checking = جارٍ التحقق…
+settings-ai-profile-creating = جارٍ إنشاء المجلد…
+settings-ai-profile-created = أُنشئ المجلد. افتح علامة تبويب بهذا الحساب لإكمال إعداده.
+settings-ai-profile-directory-missing = هذا المجلد غير موجود بعد. يُنشأ عند فتح علامة تبويب بهذا الحساب.
+settings-ai-claude-profile-not-initialized = لم يستخدم Claude Code هذا المجلد بعد. افتح علامة تبويب بهذا الحساب لإعداده.
+settings-ai-codex-profile-not-initialized = لم يستخدم Codex هذا المجلد بعد. افتح علامة تبويب بهذا الحساب لإعداده.
+settings-ai-profile-path-required = اختر مجلدًا أولًا.
+settings-ai-profile-home-unavailable = تعذّر العثور على مجلدك الرئيسي.
+settings-ai-profile-path-stay-inside-home = اختر مجلدًا داخل مجلدك الرئيسي.
+settings-ai-profile-path-inside-home = اختر مجلدًا داخل مجلدك الرئيسي.
+settings-ai-profile-path-below-home = اختر مجلدًا داخل مجلدك الرئيسي.
+settings-ai-profile-existing-parent = المجلد الذي يحتوي هذا المجلد غير موجود.
+settings-ai-profile-path-not-directory = هذا ملف. اختر مجلدًا.
+settings-ai-profile-command-missing = لم يُحدد أمر لـ { $agent }.
+settings-ai-profile-directory-required = اختر مجلدًا أولًا.
+settings-ai-default-action-terminal = الطرفية
+settings-ai-default-action-chat-ui = المحادثة
+settings-ai-chat-ui-unsupported = ليس لـ { $agent } عرض محادثة
+settings-ai-target-session-default = الوكيل والنموذج الافتراضيان
+settings-ai-target-inline-commit = مسودات رسائل الالتزام
 settings-ai-target-prompt-improvement = تحسين المطالبة
-settings-ai-target-create-pr = إنشاء طلب مراجعة
-settings-ai-target-commit-push = الالتزام والدفع
-settings-ai-target-commit = الالتزام
+settings-ai-target-create-pr = إنشاء PR
+settings-ai-target-commit-push = التزام ودفع
+settings-ai-target-commit = التزام
 settings-ai-target-resolve-conflicts = حل النزاعات
 settings-ai-target-review-replies = ردود المراجعة
 settings-ai-target-fix-ci = إصلاح CI
-settings-ai-target-fix-blocked-merge = إصلاح الدمج المحجب
+settings-ai-target-fix-blocked-merge = إصلاح الدمج المحجوب
 settings-ai-target-fix-comments = إصلاح التعليقات
-settings-ai-target-fix-changes = تغييرات الإصلاح
-settings-ai-target-session-default-description = جلسات البرمجة العامة وعلامات التبويب الجديدة الافتراضية.
-settings-ai-target-inline-commit-description = رسائل الالتزام المولدة بواسطة Sparkle في شريط التغييرات.
-settings-ai-target-prompt-improvement-description = تحسين إضافي للمطالبة يحافظ على المسودة الأصلية.
-settings-ai-target-create-pr-description = توليد طلبات المراجعة.
-settings-ai-target-commit-push-description = الالتزام وادفع التدفقات.
-settings-ai-target-commit-description = تدفقات الالتزام المحلية (بدون دفع).
-settings-ai-target-resolve-conflicts-description = دمج حل النزاعات.
-settings-ai-target-review-replies-description = مراجعة التعليقات وتوليد الردود على التصحيح.
-settings-ai-target-fix-ci-description = CI التحقيق والإصلاح في الفشل.
-settings-ai-target-fix-blocked-merge-description = تحقيق وإصلاح حاجب الاندماج.
-settings-ai-target-fix-comments-description = عالج تعليقات المراجعة غير المحلولة.
-settings-ai-target-fix-changes-description = مراجعات التغييرات المطلوبة للعنوان.
+settings-ai-target-fix-changes = إصلاح التغييرات المطلوبة
+settings-ai-target-session-default-description = تتبعه المهام السريعة والدقيقة حتى تغيّرها.
+settings-ai-target-inline-commit-description = رسائل الالتزام التي ينشئها زر النجمة اللامعة في التغييرات.
+settings-ai-target-prompt-improvement-description = يحسّن المطالبة مع الحفاظ على مسودتك الأصلية.
+settings-ai-target-create-pr-description = إنشاء طلبات المراجعة.
+settings-ai-target-commit-push-description = تنفيذ الالتزام ثم الدفع.
+settings-ai-target-commit-description = التزامات محلية دون دفع.
+settings-ai-target-resolve-conflicts-description = حل نزاعات الدمج.
+settings-ai-target-review-replies-description = مراجعة التعليقات والرد عليها بعد إصلاحها.
+settings-ai-target-fix-ci-description = التحقيق في فشل CI وإصلاحه.
+settings-ai-target-fix-blocked-merge-description = التحقيق فيما يمنع الدمج وإصلاحه.
+settings-ai-target-fix-comments-description = معالجة تعليقات المراجعة التي لم تُحل.
+settings-ai-target-fix-changes-description = معالجة المراجعات التي تطلب تغييرات.
 settings-ai-fast-actions = الأفعال السريعة
 settings-ai-fast-actions-description = commit داخلي، تحسين المطالبة، إنشاء طلب مراجعة، commit & push، commit
 settings-ai-thorough-actions = إجراءات شاملة
 settings-ai-thorough-actions-description = إصلاح CI، إصلاح الدمج المحجوب، إصلاح التعليقات، إصلاح التغييرات، حل التعارضات، مراجعة
-settings-ai-reset-to-default = إعادة التعيين إلى الوضع الافتراضي
+settings-ai-reset-to-default = إعادة التعيين إلى المدمج
 settings-ai-reset-to-inherited = إعادة التعيين إلى الوراثة
-settings-ai-system-instructions-placeholder = تعليمات النظام...
-settings-ai-user-message-placeholder = رسالة المستخدم...
-settings-ai-launch-flags-description = يستخدم في كل إطلاق لهذا المزود. يتم إضافة هذه أولا.
-settings-ai-launch-flags-placeholders = استخدم { $placeholders } لإدراج اسم الشجرة أو الفرع أو المشروع في كل إطلاق.
+settings-ai-user-message-placeholder = اختياري
+settings-ai-launch-flags-description = تُضاف كلما بدأ { $agent }، قبل خيارات أي حساب.
+settings-ai-launch-flags-placeholders = تُملأ ⁨{ $placeholders }⁩ عند بدء التشغيل.
 settings-ai-profile-definitions = تعريفات الملف الشخصي
-settings-ai-global-default = التخلف عن السداد العالمي
-settings-ai-workspace-override = تجاوز مساحة العمل
-settings-ai-workspace-default = إعدادات مساحة العمل الافتراضية
-settings-ai-project-override = تجاوز المشروع
+settings-ai-workspace-override = محدد لمساحة العمل هذه
+settings-ai-project-override = محدد لهذا المشروع
+settings-prompts-source-all = نص «كل مساحات العمل»
+settings-prompts-source-workspace = نص مساحة العمل { $name }
 settings-ai-project-default = افتراضي المشروع
 settings-ai-workspace-override-name = تجاوز مساحة العمل: { $name }
 settings-ai-workspace-default-name = الإعداد الافتراضي لمساحة العمل: { $name }
@@ -1324,13 +1948,22 @@ settings-ai-project-default-name = الافتراضي للمشروع: { $name }
 settings-ai-profile-definitions-description = إعدادات CLI محلية قابلة لإعادة الاستخدام. { $environment } يتحكم في مسارات الملف الشخصي.
 settings-ai-profiles-description = الملفات الشخصية تختار إعدادات CLI المحلية التي يستخدمها super.engineering. أعلام الإطلاق هي أرجستير اختيارية تضاف عند بدء المزود.
 settings-ai-overrides-global-profile = تجاوز الملف العام: { $profile }
-settings-ai-all-models = جميع الطرازات
-settings-ai-select-models = نماذج مختارة
-settings-ai-select-models-count = نماذج مختارة ({ $count })
-settings-ai-model-visibility = رؤية النموذج
-settings-ai-claude-interactive-mode-tooltip = عند الإيقاف، أو في مساحة عمل SSH، تستخدم محادثة Claude وضع الطباعة (claude -p).
-settings-ai-claude-interactive-mode = الوضع التفاعلي
-settings-ai-claude-interactive-mode-description = شغّل محادثات Claude المحلية في الوضع التفاعلي لـ Claude Code بدلاً من وضع الطباعة (claude -p). تستخدم مساحات عمل SSH وضع الطباعة دائماً.
+settings-ai-all-models = كل النماذج
+settings-ai-select-models-count =
+    { $count ->
+        [zero] لا نماذج
+        [one] نموذج واحد
+        [two] نموذجان
+        [few] { $count } نماذج
+        [many] { $count } نموذجًا
+       *[other] { $count } نموذج
+    }
+settings-ai-model-visibility = النماذج المعروضة في قوائم الاختيار
+settings-ai-claude-interactive-mode = تشغيل المحادثات في الوضع التفاعلي
+settings-ai-claude-interactive-mode-description = عند التعطيل يُستخدم وضع الطباعة (⁨claude -p⁩)، كما تفعل مساحات عمل SSH دائمًا. للمحادثات الجديدة فقط.
+settings-ai-codex-archive-threads = أرشفة المحادثات في تطبيق Codex
+settings-ai-codex-archive-threads-description = يزيل من شريطه الجانبي كل محادثات super.engineering غير قيد التشغيل، وأي محادثات من أشجار عمل محذوفة.
+settings-ai-codex-archive-threads-button = أرشفة
 settings-ai-action-model-pins = متقدمة — دبابيس النموذج لكل إجراء
 settings-ai-action-model-pins-description = نماذج التثبيت لإجراءات محددة فقط عندما لا يكون الافتراضي كافيا.
 settings-ai-session-model-description = النموذج المستخدم للجلسات الجديدة بشكل افتراضي.
@@ -1340,15 +1973,15 @@ settings-ai-fast = سريع
 settings-ai-thorough = دقيق
 settings-ai-all-buckets-cli-default = جميع الدلاء تستخدم النموذج الافتراضي CLI.
 settings-ai-inheriting-parent-scope = الوراثة من نطاق الوالد.
-settings-ai-customized = مخصص
+settings-ai-customized = مُغيَّر
 settings-ai-cli-default-models = CLI النماذج الافتراضية
 settings-ai-configuration = التكوين
 settings-ai-configuration-description = النماذج، الرؤية، الدبابيس المتقدمة، وأعلام الإطلاق.
 settings-ai-on = مفعّل
 settings-ai-off = معطّل
 settings-ai-inherit = الوراثة
-settings-ai-refreshing-models = منعش...
-settings-ai-refresh-model-caches = تحديث ذاكرة التخزين المؤقت للنماذج
+settings-ai-refreshing-models = جارٍ تحديث النماذج…
+settings-ai-refresh-model-caches = تحديث النماذج
 plan-executing = التنفيذ
 plan-executing-plan = تنفيذ الخطة
 chat-fast-mode-with-rate = الوضع السريع: أسرع بمقدار 1.5 مرة، يستخدم { $rate } اعتمادات.
@@ -1364,7 +1997,7 @@ chat-code-review-count = مراجعة الكود ({ $count })
 chat-system-instructions = تعليمات النظام
 action-review = مراجعة
 subagent-preparing-transcript = إعداد النص المكتوب...
-common-read-only = قراءة فقط
+common-read-only = للقراءة فقط
 subagent-loading-transcript = يتم تحميل نص الوكيل الفرعي...
 subagent-transcript-unavailable = النص غير متوفر
 action-back = رجوع
@@ -1372,7 +2005,7 @@ subagent-no-transcript = لم يتم تسجيل النص حتى الآن.
 action-confirm = تأكيد
 changes-no-changes = لا تغييرات
 changes-commits = الالتزامات
-common-all = الجميع
+common-all = الكل
 review-resolved-count = تم الحل ({ $count })
 right-panel-setup = الإعداد
 action-stop = إيقاف
@@ -1401,7 +2034,7 @@ action-generate = توليد
 shared-context-add-repositories = أضف المستودعات...
 shared-context-repositories = المستودعات
 shared-context-add-missing-project = أضف المشروع المفقود
-common-running = الجري
+common-running = قيد التشغيل
 shared-context-add-run-script = أضف سكريبت الجري...
 run-picker-running = قيد التشغيل
 run-picker-running-for = قيد التشغيل منذ { $elapsed }
@@ -1471,15 +2104,15 @@ permission-yolo = يولو
 permission-built-ins-off = الأقراص المدمجة غير متوفرة
 permission-no-tools = لا أدوات
 permission-auto = أوتو
-permission-bypass = التجاوز
+permission-bypass = بدون سؤال
 permission-manual = يدوي
 permission-normal = عادي
-permission-always-ask = اسأل دائمًا
+permission-always-ask = السؤال دائمًا
 permission-ask-when-needed = اسأل عند الحاجة
 permission-approve-for-me = وافق نيابةً عني
 permission-full-access = وصول كامل
 permission-auto-review = مراجعة تلقائية
-permission-always-approve = وافق دائمًا
+permission-always-approve = الموافقة دائمًا
 permission-smart = ذكي
 permission-smart-auto = تلقائي ذكي
 permission-run-everything = شغّل كل شيء
@@ -1496,16 +2129,18 @@ permission-allow-all = السماح بالكل
 permission-never-ask = لا تسأل أبدًا
 permission-full-access-terminal = وصول كامل (الطرفية فقط)
 permission-trust-all-tools = الثقة بكل الأدوات
-permission-provider-config-description = يستخدم إعدادات الأذونات الخاصة بالمزوّد.
+permission-provider-config-description = يستخدم إعدادات الأذونات الخاصة بـ { $agent }.
 permission-tools-description = جميع الأدوات متاحة.
-permission-read-only-description = يقرأ الملفات؛ ويسأل قبل التعديلات والأوامر.
+permission-read-only-description = يقرأ الملفات. يسأل قبل التعديلات والأوامر.
 permission-read-only-tools-description = تتوفر أدوات القراءة فقط.
-permission-dont-ask-description = ينفّذ الإجراءات المعتمدة مسبقًا فقط ويرفض الباقي.
-permission-ask-description = يسأل قبل الإجراءات التي تحتاج إلى موافقة.
-permission-accept-edits-description = يعدّل الملفات دون أن يسأل؛ ويسأل قبل الأوامر.
-permission-auto-review-description = يوافق على الإجراءات الروتينية؛ ويسأل عن الإجراءات الخطرة أو يمنعها.
-permission-allow-most-description = ينفّذ كل شيء تقريبًا؛ مع حماية أخطر الإجراءات.
+permission-dont-ask-description = يشغّل ما سمحت به سابقًا فقط، ويرفض الباقي.
+permission-ask-description = يسأل قبل أي شيء يحتاج إلى موافقة.
+permission-sandboxed-description = يعدّل شجرة العمل هذه ويشغّل الأوامر في بيئة معزولة. يسأل قبل تجاوز ذلك.
+permission-accept-edits-description = يعدّل الملفات دون سؤال. يسأل قبل الأوامر.
+permission-auto-review-description = يوافق على الإجراءات الروتينية. يسأل عن الإجراءات الخطرة أو يمنعها.
+permission-allow-most-description = يشغّل كل شيء تقريبًا. يظل يحمي من أخطر الإجراءات.
 permission-bypass-description = ينفّذ كل شيء دون أن يسأل.
+permission-full-access-description = يشغّل كل شيء دون سؤال، خارج البيئة المعزولة.
 permission-built-ins-off-description = الأدوات المدمجة معطّلة؛ وتبقى أدوات الإضافات مفعّلة.
 permission-no-tools-description = لا تتوفر أي أدوات.
 agent-action-open-output = المخرج المفتوح
@@ -1513,7 +2148,7 @@ agent-action-send-current-diff = إرسال فرق التيار
 agent-action-choose-files = اختر الملفات...
 agent-action-reply = رد...
 chat-changes = التغييرات
-common-working = يعمل...
+common-working = جارٍ العمل…
 chat-thinking = يفكر
 chat-thinking-in-progress = يفكر…
 chat-thinking-count = يفكر ({ $count })
@@ -1774,7 +2409,7 @@ clone-status-canceling = إلغاء { $repository }
 clone-status-cloned = { $repository } المستنسخ
 clone-status-failed = فشل الاستنساخ: { $repository }
 clone-status-canceled = تم إلغاء نسخة مستنسخة: { $repository }
-file-dialog-select-profile-folder = اختر مجلد ملف تعريف
+file-dialog-select-profile-folder = اختر مجلد تكوين
 notification-app-up-to-date = { $app_name } محدث
 notification-pasting-image = ألصق الصورة...
 notification-status-running = الجري
@@ -2185,9 +2820,9 @@ review-no-enabled-agents = لا يوجد وكلاء مفعلون
 
 review-file-count = الملفات: { $count }
 
-settings-ai-codex-profile-directory-missing = Codex دليل الملف الشخصي غير موجود. أنشئ الملف قبل إطلاق هذا الملف الشخصي.
+settings-ai-codex-profile-directory-missing = هذا المجلد غير موجود بعد. يحتاج إليه Codex قبل أن يبدأ.
 
-common-subagent = الوكيل الفرعي
+common-subagent = وكيل فرعي
 
 welcome-git-title = اذهب
 welcome-github-cli-title = GitHub CLI
@@ -2196,43 +2831,64 @@ workspace-remote-cli-install-enabled-title = سيتم تثبيت { $app_name } C
 workspace-remote-cli-install-enabled-description = تحديثات Git مباشرة، إشعارات الوكلاء، وتسمية الفروع تلقائيا.
 workspace-remote-cli-install-disabled-title = لن يتم تركيب { $app_name } CLI
 workspace-remote-cli-install-disabled-description = سيتم تحديث هذا المجال عن طريق الاستطلاع البطيء، وسيعمل الوكلاء بدون إشعارات أو خطافات أو تسمية تلقائية للفروع.
-settings-remote-error-label = خطأ
-settings-remote-background-auth-label = المصادقة الخلفية
-settings-remote-background-auth-description = تحديث الخلفية يحتاج إلى مصادقة بدون كلمة مرور. استخدم إعدادات SSH أو وكيل خاص بك، أو ثبت المفتاح المخصص تحت SSH المصادقة أدناه.
-settings-remote-ssh-auth-label = SSH المصادقة
-settings-remote-ssh-auth-description = استخدم SSH المفاتيح مع وكيل ssh في النظام أو macOS سلسلة المفاتيح. تحديثات الخلفية عن بعد لا تطلب كلمات المرور أبدا.
+settings-remote-background-auth-description = لا تكفي كلمة المرور هنا. يتحقق super.engineering من التغييرات في الخلفية، حيث لا يمكنه طلبها. أعدّ مفتاحًا أدناه.
+settings-remote-ssh-auth-label = مصادقة SSH
 settings-remote-cli-label = { $app_name } CLI
-settings-remote-cli-description = ثبّت أداة سطر الأوامر ⁨`se`⁩ على المضيف أو حدّثها. تتيح هذه الأداة تحديثات Git المباشرة وإشعارات الوكلاء والتسمية التلقائية للفروع.
-settings-remote-cli-auto-update-label = حافظ على تحديث CLI تلقائيا
-settings-remote-cli-auto-update-description = قم بتثبيت وتحديث CLI على هذا المضيف دون أن تسأل إذا كان مفقودا أو قديما. إذا تم تعطيله، سيتم الاستفسار منك ويمكنك استخدام الزر أعلاه.
-settings-remote-cli-installing = جاري التركيب...
-settings-remote-install-ssh-key = تثبيت SSH المفتاح
-settings-remote-cli-test-first = قم بإجراء اختبار اتصال أولا
-settings-remote-cli-install-update = تثبيت / تحديث CLI
-settings-remote-cli-authenticated = تم التحقق من صحتها
-settings-remote-cli-not-authenticated = غير مصادق — شغل `{ $cli } auth login` على المضيف
-settings-remote-cli-not-installed = غير مثبت
-settings-remote-cli-unknown = غير معروف — اختبر الاتصال
-settings-remote-github-cli-label = GitHub CLI على المذيع
-settings-remote-github-cli-description = مع تثبيت `gh` ومصادقته على المضيف، يقوم Create PR بتسليم التدفق الكامل للوكيل هناك — فهو يلتزم بعملك ويعمل `gh pr create` نفسه. بدونه، يعود التطبيق إلى Commit Composer وينشئ PR من هذا الجهاز.
-settings-remote-gitlab-cli-label = GitLab CLI على المذيع
-settings-remote-gitlab-cli-description = بالنسبة لطلبات GitLab الدمج، يمكن `glab` المصادق على المضيف التدفق المدفوع بالوكيل؛ وإلا فإن المؤلف و `glab` هذا الماك يستخدمان.
-settings-remote-bitbucket-cli-label = Bitbucket CLI على المضيف
-settings-remote-bitbucket-cli-description = بالنسبة لطلبات السحب في Bitbucket، يُتيح `bkt` مُصادَق عليه مع سياق Cloud صالح على المضيف التدفقَ الذي يقوده الوكيل؛ وإلا فسيُستخدم محرر الإيداع و`bkt` الموجود على هذا الـ Mac.
-settings-search-results-title = نتائج "{ $query }"
-settings-search-no-results = لا توجد إعدادات تطابق "{ $query }". اضغط على ESC لمسح البحث.
-settings-search-results-summary = النتائج: { $result_count } · التصنيفات: { $category_count }
-settings-search-hidden-results = تطابقات إضافية: { $count } — استمر في الكتابة لتضييق نطاق بحثك.
-settings-experimental-heading = تجريبي
-settings-experimental-shared-context-label = مساحات العمل المشتركة للسياق
-settings-experimental-shared-context-description = أنشئ مساحات عمل «السياق المشترك» عبر مستودعات متعددة. تستمر مساحات عمل «السياق المشترك» الحالية في العمل عند التعطيل.
+settings-remote-cli-description = تتيح حالة Git المباشرة وإشعارات الوكلاء وأسماء الفروع التلقائية.
+settings-remote-cli-auto-update-label = تثبيت واجهة CLI وتحديثها تلقائيًا
+settings-remote-cli-auto-update-description = عند التعطيل، تُسأل أولًا.
+settings-remote-cli-installing = جارٍ التثبيت…
+settings-remote-install-ssh-key = إعداد…
+settings-remote-cli-test-first = اختبر الاتصال أولًا
+settings-remote-cli-install-update = تثبيت أو تحديث
+settings-remote-cli-authenticated = سُجّل الدخول
+settings-remote-cli-not-installed = غير مثبّت
+settings-remote-cli-unknown = لم يُفحص بعد
+settings-remote-github-cli-label = GitHub CLI
+settings-remote-gitlab-cli-label = GitLab CLI
+settings-remote-bitbucket-cli-label = Bitbucket CLI
+settings-remote-bitbucket-cli-description = يدعم Bitbucket Cloud فقط.
+settings-search-results-title = نتائج «{ $query }»
+settings-search-no-results = لا إعدادات تطابق «{ $query }». اضغط ⁨esc⁩ لمسح البحث.
+settings-search-results-summary =
+    { $result_count ->
+        [zero] لا نتائج
+        [one] نتيجة واحدة
+        [two] نتيجتان
+        [few] { $result_count } نتائج
+        [many] { $result_count } نتيجة
+       *[other] { $result_count } نتيجة
+    } { $category_count ->
+        [zero] في أي صفحة
+        [one] في صفحة واحدة
+        [two] في صفحتين
+        [few] في { $category_count } صفحات
+        [many] في { $category_count } صفحة
+       *[other] في { $category_count } صفحة
+    }
+settings-search-hidden-results = { $count } أخرى. واصل الكتابة لتضييق النتائج.
+settings-experimental-shared-context-label = مساحات عمل ذات سياق مشترك
+settings-experimental-shared-context-description = مساحة عمل واحدة تشمل عدة مستودعات. تظل المساحات الموجودة لديك تعمل عند التعطيل.
 settings-experimental-remote-workspaces-label = مساحات العمل البعيدة
-settings-experimental-remote-workspaces-description = أنشئ مساحات عمل تعيش على جهاز عن بعد عبر SSH. تستمر مساحات العمل البعيدة الحالية في العمل عند تعطيلها.
-settings-experimental-non-git-projects-label = مشاريع غير Git
-settings-experimental-non-git-projects-description = السماح بإضافة مجلدات بدون Git بيانات وصفية. تبقى المشاريع الموجودة في المجلدات العادية مرئية إذا تم تعطيل ذلك.
-settings-experimental-review-label = مراجعة
-settings-experimental-review-description = شغل عمليات المراجعة في محطات مزود الخدمة بدون رأس واحتفظ بسجل مهام AI.
+settings-experimental-remote-workspaces-description = العمل على جهاز آخر عبر SSH. تظل المساحات الموجودة لديك تعمل عند التعطيل.
+settings-experimental-non-git-projects-label = مشاريع دون Git
+settings-experimental-non-git-projects-description = يتيح لك إضافة مجلدات عادية. تبقى المجلدات الموجودة لديك عند التعطيل.
+settings-experimental-review-label = المراجعة
+settings-experimental-review-description = يشغّل المراجعات في الخلفية ويحتفظ بسجل لمهام AI.
 settings-experimental-remote-access-label = الوصول عن بُعد
+settings-experimental-remote-access-description = الوصول إلى هذا الكمبيوتر من هاتفك على أي شبكة. يضيف صفًا إلى «الأجهزة».
+settings-experimental-section-chat = ميزات المحادثة
+settings-experimental-section-workspaces = أنواع مساحات العمل
+settings-experimental-section-tools = ميزات الأدوات
+settings-experimental-section-in-development = قيد التطوير
+settings-experimental-open-predictions = إعدادات التنبؤات
+settings-experimental-open-extensions = إعدادات الإضافات
+settings-experimental-open-notes = إعدادات الملاحظات
+settings-experimental-extensions-description-no-browser = عروض تبنيها مع وكيل، وتُفتح كعلامات تبويب أو أجزاء أو نوافذ حوار. العروض المبنية بلغة HTML تحتاج إلى Mac. يتطلب التفعيل أو التعطيل إعادة التشغيل.
+settings-experimental-extensions-restart-on = أعد تشغيل super.engineering لتفعيلها.
+settings-experimental-extensions-restart-off = أعد تشغيل super.engineering لتعطيلها.
+settings-experimental-notes-description-memory = يوميات فيها صفحات مرتبطة، محفوظة كملفات Markdown. يؤدي التعطيل أيضًا إلى إيقاف ذاكرة المشروع مؤقتًا.
+settings-experimental-memory-paused = ذاكرة المشروع متوقفة مؤقتًا. إعادة تفعيل «الملاحظات» تستأنف الذاكرة للردود الجديدة، بما فيها ردود المحادثات الحالية. تُتخطى الردود التي انتهت أثناء التوقف.
 settings-storage-conversation-label = تخزين المحادثات
 settings-storage-status-label = الحالة
 settings-storage-analyze = تحليل
@@ -2257,100 +2913,128 @@ settings-storage-optimize-description = التوفير المقدّر: { $size }
 settings-storage-optimize-not-needed = حمولات الأدوات والسجل محسّنة بالفعل.
 settings-storage-prune-description = المحادثات الفارغة القديمة المؤهلة للتقليم: { $count }. يحافظ على المحادثات المفتوحة والمحادثات مع الرسائل المحفوظة.
 settings-storage-prune-not-needed = لا حاجة لتقليم محادثات فارغة قديمة.
-settings-diagnostics-creating-bundle = إنشاء حزمة تشخيصية...
-settings-diagnostics-cleanup-prompt-title = تنظيف عمليات المساعدة Codex؟
-settings-diagnostics-cleanup-prompt-description = هذا يعيد تشغيل super.engineering. يتم إيقاف أشجار Codex الخادم المدارة أولا؛ يتم إيقاف المشتبه بهم في إعادة تربية MCP فقط لأنك أكدت هذا التنظيف الأوسع.
-settings-diagnostics-cleanup-confirm = تنظيف وإعادة التشغيل
-settings-diagnostics-cleaning = التنظيف...
-settings-diagnostics-cleanup = نظف...
-settings-diagnostics-no-suspected-helpers = لا يوجد مشتبه بهم في المساعدين
-settings-diagnostics-generating = يولد...
-settings-diagnostics-generate = توليد
-settings-diagnostics-helper-description = المشتبه في إعادة تربية MCP المساعدين: { $suspected_count }؛ أشجار الخوادم والتطبيقات المدارة: { $managed_count }. المساعدون الغامضون لا يتوقفون أبدا دون تأكيد.
-settings-diagnostics-helper-label = تنظيف Codex مساعد
-settings-diagnostics-bundle-label = حزمة التشخيص
-settings-diagnostics-bundle-description = أنشئ أرشيف دعم يحتوي على سجلات محدودة، وتفريغ تعليق، وعينات CPU الارتفاعات، وتقارير الأعطال الأصلية الأخيرة، وملخصات الأحجام. يتم استبعاد أشجار العمل، والجلسات، والإعدادات، ومحتويات قواعد البيانات.
-settings-diagnostics-helper-status-label = Codex حالة مساعد
-settings-diagnostics-status-label = حالة التشخيص
-settings-privacy-telemetry-heading = القياس عن بعد
+settings-diagnostics-creating-bundle = جارٍ جمع السجلات. قد يستغرق ذلك دقيقة.
+settings-diagnostics-cleanup-prompt-title = إيقاف العمليات المساعدة وCodex ثم إعادة التشغيل؟
+settings-diagnostics-cleanup-prompt-description = يوقف هذا إجباريًا عمليات المتصفح المساعدة التي تبدو متبقية، مثل Chrome DevTools وPlaywright. قد تكون تابعة لتطبيق آخر.
+settings-diagnostics-cleanup-confirm = إيقاف وإعادة تشغيل
+settings-diagnostics-cleanup = تنظيف…
+settings-diagnostics-generating = جارٍ الإنشاء…
+settings-diagnostics-generate = إنشاء
+settings-diagnostics-contents-macos = يجمع السجلات الأخيرة وتقارير الأعطال وعينات الأداء في ملف واحد يمكنك إرساله إلى الدعم. يذكر أيضًا أسماء تطبيقاتك قيد التشغيل ومسارات المجلدات وعناوين الشبكة للهواتف المقترنة. لا ينسخ أشجار عملك أو محادثاتك أو إعداداتك. لا يُرسل شيء تلقائيًا.
+settings-diagnostics-contents-linux = يجمع السجلات الأخيرة في ملف واحد يمكنك إرساله إلى الدعم. يذكر أيضًا أسماء تطبيقاتك قيد التشغيل ومسارات المجلدات وعناوين الشبكة للهواتف المقترنة. لا ينسخ أشجار عملك أو محادثاتك أو إعداداتك. لا يُرسل شيء تلقائيًا.
+settings-diagnostics-contents-windows = يجمع السجلات الأخيرة في ملف واحد يمكنك إرساله إلى الدعم. يذكر أيضًا مسارات المجلدات وعناوين الشبكة للهواتف المقترنة. لا ينسخ أشجار عملك أو محادثاتك أو إعداداتك. لا يُرسل شيء تلقائيًا.
+settings-diagnostics-generate-again = إنشاء ملف آخر
+settings-diagnostics-show-macos = إظهار في Finder
+settings-diagnostics-show-windows = إظهار في Explorer
+settings-diagnostics-show-linux = إظهار في المجلد
+settings-diagnostics-failed = تعذّر إنشاء الملف. { $error }
+settings-diagnostics-helper-stopped =
+    { $count ->
+        [zero] لم تُوقف أي عمليات. جارٍ إعادة تشغيل super.engineering…
+        [one] أُوقفت عملية واحدة. جارٍ إعادة تشغيل super.engineering…
+        [two] أُوقفت عمليتان. جارٍ إعادة تشغيل super.engineering…
+        [few] أُوقفت { $count } عمليات. جارٍ إعادة تشغيل super.engineering…
+        [many] أُوقفت { $count } عملية. جارٍ إعادة تشغيل super.engineering…
+       *[other] أُوقفت { $count } عملية. جارٍ إعادة تشغيل super.engineering…
+    }
+settings-diagnostics-helper-failed = تعذّر التنظيف. لم يُوقف أي شيء.
+settings-diagnostics-cleanup-prompt-codex = يوقف أيضًا Codex إجباريًا ويعيد تشغيل super.engineering. ينقطع أي وكيل أو أمر قيد التشغيل. يبقى سجل المحادثات.
+toast-leftover-helpers-title = قد تكون هناك عمليات مساعدة متبقية
+toast-leftover-helpers = نظّفها من الإعدادات، ضمن عام › الدعم.
+toast-restarting-after-helper-cleanup = جارٍ إعادة التشغيل بعد إيقاف العمليات المساعدة وCodex
+settings-diagnostics-helper-description =
+    { $suspected_count ->
+        [zero] لم تكن هناك عمليات متصفح مساعدة متبقية عند فتح التطبيق.
+        [one] عند فتح التطبيق كانت عملية متصفح مساعدة واحدة تبدو متبقية قيد التشغيل.
+        [two] عند فتح التطبيق كانت عمليتا متصفح مساعدتان تبدوان متبقيتين قيد التشغيل.
+        [few] عند فتح التطبيق كانت { $suspected_count } عمليات متصفح مساعدة تبدو متبقية قيد التشغيل.
+        [many] عند فتح التطبيق كانت { $suspected_count } عملية متصفح مساعدة تبدو متبقية قيد التشغيل.
+       *[other] عند فتح التطبيق كانت { $suspected_count } عملية متصفح مساعدة تبدو متبقية قيد التشغيل.
+    }
 settings-extensions-heading = الإضافات
 settings-category-extensions = الإضافات
 settings-category-extensions-description = العروض التي تبنيها أنت ووكلاؤك، ومتى تحتاج إلى موافقة.
-settings-extensions-builtins-description = الإضافات المدمجة أمثلة يمكنك تغييرها: حرّر إحداها أو اشتقّها، وأعد تعيينها في أي وقت.
 settings-extensions-build-label = إنشاء إضافة
-settings-extensions-build-description = صِف عرضًا وسيبنيه وكيلك معك، بجانب معاينة مباشرة.
+settings-extensions-build-description = صِف عرضًا وسيبنيه وكيل معك، بجانب معاينة مباشرة.
 settings-extensions-opens-tab = تُفتح كعلامة تبويب
 settings-extensions-opens-pane = تُفتح بجانب عملك
 settings-extensions-opens-dialog = تُفتح كنافذة حوار
-settings-extensions-opens-sidebar = تُفتح في الشريط الجانبي
-settings-extensions-opens-pip = يُفتح في صورة في صورة
-settings-extensions-empty = أنشئ واحدة بالزر أعلاه: تصفها في محادثة مع وكيلك، بجانب معاينة مباشرة.
+settings-extensions-opens-sidebar = تُفتح في اللوحة اليمنى
+settings-extensions-opens-pip = تُفتح في نافذة عائمة
 settings-extensions-search = البحث في الإضافات
 settings-extensions-yours = إضافاتك
 settings-extensions-repository = من هذا المستودع
+settings-extensions-from-project = من مستودع { $project }
+settings-extensions-context = المعروض هو المتاح في { $workspace }، { $project }.
 settings-extensions-builtins = المدمجة
-settings-extensions-no-match = لا إضافات تطابق بحثك.
+settings-extensions-no-match = لا إضافات تطابق «{ $query }».
 settings-extensions-approval-heading = الموافقة
-settings-extensions-trust-label = السؤال قبل التشغيل
-settings-extensions-trust-description = الإضافات التي تصنعها أنت أو وكلاؤك تعمل فورًا. أما المرفقة بمستودع فتشغّل شيفرة شخص آخر، لذا تسأل أولًا.
-settings-extensions-trust-ask-imported = المشتركة
+settings-extensions-trust-label = السؤال قبل تشغيل الإضافات
+settings-extensions-trust-description = ترى ما يمكنها فعله، ثم توافق عليها مرة واحدة. وستطلب موافقتك مجددًا إذا أرادت لاحقًا وصولًا أوسع. الإضافات المدمجة غير المعدّلة لا تطلب الموافقة أبدًا.
+settings-extensions-trust-ask-imported = من المستودعات فقط
+settings-extensions-trust-ask-imported-description = تلك تشغّل شيفرة شخص آخر. إضافاتك تبدأ فورًا.
+settings-extensions-trust-ask-all-description = يشمل إضافاتك ونسخك من الإضافات المدمجة.
+settings-extensions-trust-all-description = تعمل كل إضافة بأي وصول تطلبه، حتى لو كانت من مستودع استنسخته للتو.
 settings-extensions-trust-ask-all = دائمًا
 settings-extensions-trust-all = أبدًا
 settings-extensions-approvals-label = الإضافات الموافق عليها
-settings-extensions-approvals-count = { $count ->
-    [zero] لا توجد إضافات يمكنها العمل دون سؤال
-    [one] إضافة واحدة يمكنها العمل دون سؤال
-    [two] إضافتان يمكنهما العمل دون سؤال
-    [few] { $count } إضافات يمكنها العمل دون سؤال
-    [many] { $count } إضافة يمكنها العمل دون سؤال
-   *[other] { $count } إضافة يمكنها العمل دون سؤال
+settings-extensions-approvals-count =
+    { $count ->
+        [zero] لا موافقات محفوظة في كل مساحات العمل.
+        [one] موافقة واحدة محفوظة في كل مساحات العمل.
+        [two] موافقتان محفوظتان في كل مساحات العمل.
+        [few] { $count } موافقات محفوظة في كل مساحات العمل.
+        [many] { $count } موافقة محفوظة في كل مساحات العمل.
+       *[other] { $count } موافقة محفوظة في كل مساحات العمل.
     }
-settings-extensions-forget = إلغاء الموافقات
+settings-extensions-forget = سحب الكل
 settings-secrets-heading = الأسرار المحفوظة
-settings-secrets-intro-label = الأسرار المحفوظة
-settings-secrets-intro-detail = تُحفظ في سلسلة مفاتيح النظام حتى تحذفها. أدرج المفاتيح ورموز الوصول المدعومة في أي محادثة، أو اختر أي سر محفوظ عندما يطلب وكيل.
-settings-secrets-add = إضافة سر
-settings-secrets-replace = استبدال القيمة
-settings-secrets-empty = احفظ واحدًا من زر «حفظ…» لسرٍّ ملصق، أو عندما يطلب وكيل، أو عبر «إضافة سر».
-settings-secrets-empty-title = لا توجد أسرار محفوظة بعد
-settings-secrets-safety-heading = ما المحمي، وما غير المحمي
-settings-secrets-safety-use-label = يمكن للوكلاء استخدام أي شيء تعطيهم إياه
-settings-secrets-safety-use-description = حتى السر الذي لا يستطيع الوكيل قراءته يمكن استخدامه لأي شيء يسمح به المفتاح، لمدة 24 ساعة. أعطِ مفاتيح بصلاحيات محدودة يمكنك إلغاؤها.
-settings-secrets-safety-held-label = أسرار يحتفظ بها super.engineering
-settings-secrets-safety-held-description = بالنسبة لمفاتيح SSH ورموز الوصول إلى API المدعومة، يحتفظ التطبيق بالقيمة في الذاكرة ويستخدمها نيابةً عن الوكيل — لا يرى الوكيل السر أبدًا.
-settings-secrets-safety-held-point-ssh = تذهب مفاتيح SSH الخاصة إلى وكيل SSH الخاص بالتطبيق: يشغّل الوكيل ⁨ssh⁩ أو ⁨git⁩، ويتولى التطبيق التوقيع. يمكن للوكلاء والتطبيقات الأخرى التي تعمل باسمك التوقيع به أيضًا، لكن لا يمكنها نسخ المفتاح. المفاتيح المحمية بعبارة مرور وصيغ المفاتيح غير المدعومة لا يمكن تقديمها إلا كملف.
-settings-secrets-safety-held-point-http = تعمل رموز الوصول المدعومة من GitHub وGitLab وOpenAI وAnthropic وHugging Face وnpm وDigitalOcean وSendGrid وSlack وStripe وLinear عبر ⁨se secret http⁩: تُرسل الطلبات عبر HTTPS فقط إلى مضيفي تلك الخدمة (دون إعادة توجيه) ويُخفى الرمز في الردود. بالنسبة إلى GitHub وGitLab، تؤكد الخدمة العامة قبل أول استخدام. أما أدوات مثل ⁨gh⁩ وحزم SDK وبيانات الاعتماد المستضافة ذاتيًا وعناوين URL لخطافات الويب ورموز التحديث فتحتاج إلى ملف قابل للقراءة بدلًا من ذلك.
-settings-secrets-safety-held-point-dig = يمنع هذا تسليم القيمة إلى الوكيل، لكنه لا يمنع وكيلًا مُصرًّا يعمل باسمك. يمسح super.engineering الحافظة بعد أن تلصق سرًا أو تحفظه، لكن قد يقرؤه وكيل أو مدير حافظة قبل ذلك، أو يغيّر إعدادات الصدفة لديك لالتقاط سر تكتبه لاحقًا.
-settings-secrets-safety-held-point-restart = تبقى الأسرار المحتفظ بها في الذاكرة — ولا تُكتب على القرص أبدًا — وتُنسى عند إنهاء التطبيق. تمنع الإصدارات الرسمية على macOS وLinux التطبيقات الأخرى التي تعمل باسمك من قراءة ذاكرة التطبيق.
-settings-secrets-safety-held-point-ssh-hosts = على مضيفي SSH، لا تغادر المفاتيح والرموز المحتفظ بها هذا الكمبيوتر أبدًا — تخرج الطلبات من هنا. أثناء تشغيل الجلسة، يمكن للبرامج الأخرى على المضيف التوقيع باستخدام الوكيل المُمرَّر، لكن لا يمكنها نسخ المفتاح.
+settings-secrets-intro-label = إضافة سر
+settings-secrets-intro-detail = يبقى في سلسلة مفاتيح نظامك حتى تحذفه. أدرج المفاتيح والرموز المدعومة في محادثة، أو اختر أي سر محفوظ عندما يطلبه وكيل.
+settings-secrets-add = إضافة سر…
+settings-secrets-replace = استبدال
+settings-secrets-removed-projects = المشاريع المُزالة
+settings-secrets-removed-detail = لم يعد أي مشروع يتيح هذه الأسرار.
+settings-secrets-safety-heading = ما هو محمي وما ليس محميًا
+settings-secrets-safety-section = ما هو محمي
+settings-secrets-safety-use-label = يمكن للوكيل فعل أي شيء يسمح به السر
+settings-secrets-safety-use-description = لمدة تصل إلى 24 ساعة، حتى لو لم يستطع قراءة السر. أعطِ مفاتيح ذات وصول محدود يمكنك إبطالها.
+settings-secrets-safety-held-label = أسرار يستخدمها التطبيق نيابة عن الوكيل
+settings-secrets-safety-held-description = تبقى مفاتيح SSH ورموز الوصول المدعومة في ذاكرة التطبيق. لا يُعطى الوكيل القيمة.
+settings-secrets-safety-held-description-windows = تبقى رموز الوصول المدعومة في ذاكرة التطبيق. لا يُعطى الوكيل القيمة. تُعطى مفاتيح SSH كملف.
+settings-secrets-safety-held-point-ssh = مفاتيح SSH: يشغّل الوكيل ⁨ssh⁩ أو ⁨git⁩، ويتولى التطبيق التوقيع. يمكن للوكلاء والتطبيقات الأخرى التي تعمل باسمك التوقيع بالمفتاح أيضًا، لكن لا يمكنها نسخه. المفاتيح التي لها عبارة مرور أو صيغة غير مدعومة لا تُعطى إلا كملف.
+settings-secrets-safety-held-point-http = رموز الوصول: تعمل رموز GitHub وGitLab وOpenAI وAnthropic وHugging Face وnpm وDigitalOcean وSendGrid وSlack وStripe وLinear عبر ⁨se secret http⁩. تذهب الطلبات إلى تلك الخدمة وحدها، عبر HTTPS ودون إعادة توجيه، ويُخفى الرمز في الردود. بالنسبة إلى GitHub وGitLab، تؤكد الخدمة العامة قبل أول استخدام.
+settings-secrets-safety-held-point-other = غير مشمول: أدوات مثل ⁨gh⁩ وحزم SDK والخدمات المستضافة ذاتيًا وعناوين URL لخطافات الويب ورموز التحديث. تحتاج هذه إلى ملف يستطيع الوكيل قراءته.
+settings-secrets-safety-held-point-dig = يمنع هذا تسليم القيمة إلى الوكيل. لكن وكيلًا مصرًّا يعمل باسمك قد يحصل عليها مع ذلك: يمسح التطبيق الحافظة بعد أن تلصق سرًا أو تحفظه، لكن قد يقرؤها وكيل أو مدير حافظة قبل ذلك، أو يغيّر إعداد Shell لديك لالتقاط سر تكتبه لاحقًا.
+settings-secrets-safety-held-point-restart = النسخة التي يستخدمها التطبيق موجودة في الذاكرة فقط، وتُنسى عند إنهائه. على macOS وLinux، تمنع الإصدارات الرسمية التطبيقات الأخرى التي تعمل باسمك من قراءة ذاكرة التطبيق.
+settings-secrets-safety-held-point-ssh-hosts = على مضيفي SSH، تبقى هذه المفاتيح والرموز على هذا الكمبيوتر وتخرج الطلبات من هنا. أثناء عمل جلسة، يمكن لبرامج أخرى على المضيف التوقيع بالمفتاح، لكن لا يمكنها نسخه. الأسرار المعطاة كملف تُخزن على المضيف.
+settings-secrets-safety-held-point-ssh-hosts-windows = على مضيفي SSH، تبقى هذه الرموز على هذا الكمبيوتر وتخرج الطلبات من هنا. الأسرار المعطاة كملف تُخزن على المضيف.
 settings-secrets-safety-readable-label = أسرار يمكن للوكيل قراءتها
-settings-secrets-safety-readable-description = القيم الملصقة التي لا يستطيع super.engineering الاحتفاظ بها (أو الملصقة في أمر ⁨!⁩)، والأسرار التي تسمح للوكيل صراحةً بقراءتها، توضع في ملف خاص لمدة 24 ساعة. الأسرار المحفوظة المُدرجة في المحادثة لا تُقدَّم أبدًا كملف قابل للقراءة.
-settings-secrets-safety-file-point-readable = يقرؤه الوكيل من ملف خاص. يمكن للتطبيقات الأخرى التي تعمل باسمك قراءة ذلك الملف أيضًا.
-settings-secrets-safety-file-point-expiry = بعد 24 ساعة يفقد الوكيل الوصول. أعطه إياه مجددًا إن كان لا يزال يحتاج إليه. تبقى الأسرار المحفوظة محفوظة.
+settings-secrets-safety-readable-description = توضع بعض الأسرار في ملف خاص لمدة 24 ساعة: الملصقة التي لا يستطيع التطبيق الاحتفاظ بها، والملصقة في أمر ⁨!⁩، وتلك التي تسمح للوكيل بقراءتها. أما الأسرار المحفوظة التي تدرجها في محادثة فلا توضع فيه أبدًا.
+settings-secrets-safety-readable-description-windows = توضع بعض الأسرار في ملف لمدة 24 ساعة: الملصقة التي لا يستطيع التطبيق الاحتفاظ بها، والملصقة في أمر ⁨!⁩، وتلك التي تسمح للوكيل بقراءتها.
+settings-secrets-safety-file-point-readable = يمكن للتطبيقات الأخرى التي تعمل باسمك قراءة هذا الملف أيضًا.
+settings-secrets-safety-file-point-expiry = بعد 24 ساعة يفقد الوكيل الوصول. أعطه السر مجددًا إذا كان لا يزال يحتاج إليه. تبقى الأسرار المحفوظة محفوظة.
+settings-secrets-safety-file-point-expiry-windows = يحذف التطبيق الملف بعد 24 ساعة. أعطِ السر مجددًا إذا كان الوكيل لا يزال يحتاج إليه.
 settings-secrets-safety-file-point-cleanup = إذا أُعيد تشغيل الكمبيوتر قبل ذلك، فقد يبقى الملف مدة أطول.
-settings-secrets-safety-file-point-revoke = سحب الوصول لا يُلغي المفتاح ولا يزيل النسخ التي صنعها الوكيل.
-settings-secrets-safety-file-point-unrecognized = لا تُلتقط الأسرار الملصقة إلا عند التعرّف عليها. انقر بزر الماوس الأيمن واختر «لصق كسرّ» لأي شيء لا يُتعرّف عليه.
-settings-secrets-safety-keyring-label = الأسرار المحفوظة
-settings-secrets-safety-keyring-description = تُحفظ في سلسلة مفاتيح النظام حتى تحذفها، لتتمكن من إعادة استخدامها دون لصقها مجددًا.
-settings-secrets-safety-keyring-point-already-given = حذف سر أو استبداله لا يؤثر في الوكلاء الذين أعطيتهم إياه سابقًا.
-settings-secrets-safety-keyring-point-mac-prompt = على Mac، لا يمكن للتطبيقات الأخرى قراءة سر محفوظ إلا إذا سمحت بذلك. إذا طلبت نافذة Keychain السماح لبرنامج آخر باستخدام سر من super.engineering، فاختر «رفض».
-settings-secrets-safety-keyring-point-linux = على Linux، يمكن لأي تطبيق يعمل باسمك، بما في ذلك الوكلاء، قراءة كل سر محفوظ.
-settings-secrets-safety-output-label = إخفاء الأسرار في مخرجات الأوامر
-settings-secrets-safety-output-description = للأسرار المقدّمة كملف قابل للقراءة: بأفضل جهد، في إصدارات Claude Code الحديثة وفي مخرجات الصدفة المحلية التي تضيفها إلى رسالة. يرى الوكلاء الآخرون الأسرار المطبوعة.
-settings-secrets-safety-output-point-window = يعمل فقط خلال الـ 24 ساعة التي يملك فيها الوكيل السر.
+settings-secrets-safety-file-point-cleanup-windows = لا يُحذف الملف إلا أثناء عمل التطبيق. إذا أنهيته قبل مرور 24 ساعة، يبقى الملف حتى تفتح التطبيق مجددًا.
+settings-secrets-safety-file-point-revoke = سحب الوصول لا يبطل المفتاح، ولا يزيل النسخ التي أنشأها الوكيل.
+settings-secrets-safety-file-point-unrecognized = لا يلتقط التطبيق إلا الأسرار الملصقة التي يتعرف عليها. لأي شيء آخر، انقر بالزر الأيمن واختر «لصق كسرّ».
+settings-secrets-safety-keyring-label = الأسرار في سلسلة مفاتيحك
+settings-secrets-safety-keyring-description = تبقى الأسرار المحفوظة في سلسلة مفاتيح نظامك حتى تحذفها.
+settings-secrets-safety-keyring-point-already-given = حذف سر أو استبداله لا يؤثر في الوكلاء الذين أعطيتهم إياه.
+settings-secrets-safety-keyring-point-mac-prompt = لا يمكن للتطبيقات الأخرى قراءة سر محفوظ إلا إذا سمحت لها. إذا طلبت منك سلسلة المفاتيح السماح لبرنامج آخر باستخدام سر خاص بـ super.engineering، فاختر الرفض.
+settings-secrets-safety-keyring-point-linux = على Linux، يمكن لأي تطبيق يعمل باسمك قراءة كل الأسرار المحفوظة. يشمل ذلك الوكلاء.
+settings-secrets-safety-output-label = الأسرار في مخرجات الأوامر
+settings-secrets-safety-output-description = يحاول التطبيق إخفاء الأسرار التي أعطاها كملف، لكن فقط في إصدارات Claude Code الحديثة وفي مخرجات Shell المحلية التي تضيفها إلى رسالة. يراها الوكلاء الآخرون.
+settings-secrets-safety-output-point-window = يعمل ذلك فقط خلال الساعات الـ 24 التي يكون فيها السر مع الوكيل.
 settings-secrets-safety-output-point-misses = لا يلتقط الأوامر الفاشلة، ولا النسخ المرمّزة أو الجزئية، ولا القيم الأقصر من 8 أحرف.
-settings-secrets-safety-output-point-fails-open = إذا فشل الفحص أو انتهت مهلته، تمر المخرجات دون تغيير.
-settings-secrets-safety-output-point-leftovers = لا يزال بإمكان الخطافات الأخرى والقياس عن بُعد وسجل الصدفة والسجلات والملفات الاحتفاظ بالقيمة.
-settings-privacy-share-label = مشاركة بيانات الاستخدام المجهولة
-settings-privacy-share-description = يساعدنا على فهم كيفية استخدام super.engineering وإعطاء الأولوية للتحسينات. لا تغادر أي بيانات شخصية أو بيانات مشروع أو محتويات ملفات جهازك أبدا.
-settings-privacy-what-we-send-description = معرّف عشوائي لكل تثبيت، ومعرّف جلسة تطبيق عشوائي، وإصدار التطبيق، وقناة التحديث، واسم نظام التشغيل وإصداره، وبنية المعالج CPU، وطوابع زمنية لبدء الجلسة وانتهائها ومدتها، وحدث نشاط يومي عند الإطلاق أو عند أول تركيز/إدخال لاحق في التطبيق في كل يوم UTC. يؤدي إيقاف هذا الخيار إلى إيقاف إرسال بيانات القياس دون إرسال حدث إلغاء اشتراك أخير. يبقى معرّف التثبيت على جهازك ويُعاد استخدامه إذا فعّلت القياس مجددًا؛ وتُحذف حالة الجلسة.
-settings-privacy-what-we-never-send-description = اسمك، بريدك الإلكتروني، اسم المضيف، الأدلة العاملة، أسماء المشاريع، مسارات الملفات، أسماء الفروع، مدخلات الأوامر، محتويات لوحة الحافظ، أو أي كود. يتم تعطيل إثراء GeoIP في كل حدث.
-settings-privacy-ip-data-capture-description = قمنا بتعيين $geoip_disable: صحيح في كل حدث لذا PostHog يتخطى إثراء البلد أو المدينة. مشروع PostHog لدينا أيضا مهيأ لتجاهل عناوين IP للعملاء قبل التخزين — راجع Docs لمعرفة كيفية عمل ذلك من جانبهم.
-settings-privacy-update-checks-description = بعيدًا عن القياس عن بُعد، تتحقق نسخ الإصدار من releases.super.engineering كل ساعة بحثًا عن تحديثات. أول فحص ناجح في كل يوم UTC يحمل علامة مجهولة تُستخدم لعدّ التثبيتات النشطة بشكل مجمّع. لا تحتوي على أي معرّف ولا يُخزَّن أي شيء خاص بكل تثبيت على خوادمنا؛ يحتفظ التطبيق فقط بعلامة يوم محلية (~/.super.engineering/update_ping_day) لكي يرسل العلامة مرة واحدة يوميًا. يرسل كل فحص أيضًا بنية المعالج CPU للتطبيق (ARM أو Intel)، حتى يمكن تقسيم العدد حسب البنية. لا يتأثر بالمفتاح أعلاه.
-settings-privacy-install-id-location = معرف التثبيت الخاص بك موجود في ~/.super.engineering/install_id — قم بحذفه في أي وقت لإعادة الضبط.
-settings-privacy-install-id-disclosure = كيف يتم إنشاء معرف التثبيت الخاص بك
-settings-privacy-events-disclosure = كيف ترسل الأحداث
-settings-privacy-opt-out-disclosure = ماذا يحدث عندما تختار الانسحاب؟
+settings-secrets-safety-output-point-fails-open = إذا فشل الفحص أو استغرق وقتًا طويلًا، تمر المخرجات دون تغيير.
+settings-secrets-safety-output-point-leftovers = قد يظل السر موجودًا في خطافات أخرى وبيانات القياس عن بُعد وسجل Shell والسجلات والملفات.
+settings-privacy-share-label = مشاركة بيانات الاستخدام
+settings-privacy-share-description = تساعدنا على تحديد ما ينبغي تحسينه. ترتبط بمعرّف عشوائي، ولا تتضمن أبدًا اسمك أو شيفرتك أو ملفاتك أو محادثاتك أو أسماء مشاريعك.
+settings-privacy-install-id-disclosure = معرّف التثبيت
+settings-privacy-events-disclosure = الإرسال
+settings-privacy-opt-out-disclosure = التعطيل
 settings-color-gray = الرمادي
 settings-color-red = الأحمر
 settings-color-orange = البرتقالي
@@ -2369,431 +3053,431 @@ settings-search-section-storage = التخزين
 settings-search-section-keep-history = الاحتفاظ بالسجل
 settings-search-section-free-up-space = تحرير مساحة
 settings-search-section-by-project = حسب المشروع
-settings-search-section-diagnostics = التشخيصات
-settings-search-section-theme = الموضوع
-settings-search-section-layout = التصميم
-settings-search-section-chat = الدردشة
+settings-search-section-theme = السمة
+settings-search-section-sidebar = الشريط الجانبي
+settings-search-section-tabs-and-panels = علامات التبويب واللوحات
+settings-search-section-layout = التخطيط
+settings-search-section-chat = المحادثة
 settings-search-section-files---diffs = الملفات والفروقات
-settings-search-section-usage---cost = الاستخدام والتكلفة
-settings-search-section-delivery = التسليم
-settings-search-section-queue = قائمة الانتظار
-settings-search-section-workbench = منضدة العمل
-settings-search-section-per-type-overrides = تجاوزات لكل نوع
-settings-search-section-shortcuts = اختصارات
-settings-search-section-sources = المصادر
-settings-search-section-telemetry = القياس عن بعد
+settings-search-section-usage---cost = التكلفة
+settings-search-section-delivery = التنبيهات
+settings-search-section-queue = قائمة انتظار الإشعارات
+settings-search-section-replies = الردود
+settings-search-section-dock-and-phone = ⁨Dock⁩ والهاتف
+settings-search-section-workbench = الإرسال والبطاقات
+settings-search-section-shortcuts = الاختصارات
+settings-search-section-telemetry = بيانات الاستخدام
 settings-search-section-saved-secrets = الأسرار المحفوظة
-settings-search-section-secrets-safety = ما المحمي، وما غير المحمي
-settings-search-section-feature-flags = أعلام الميزة
-settings-search-section-location = الموقع
-settings-search-section-cleanup = التنظيف
+settings-search-section-secrets-safety = ما هو محمي وما ليس محميًا
+settings-search-section-feature-flags = مفاتيح الميزات
+settings-search-section-location = أشجار العمل الجديدة
+settings-search-section-cleanup = الحذف
 settings-search-section-syncing = المزامنة
-settings-search-section-automatic-naming = التسمية التلقائية
-settings-search-section-defaults = التعثر عن السداد
-settings-search-section-routing = التوجيه
-settings-search-section-providers = مقدمو الخدمات
-settings-search-section-profiles = الملفات الشخصية
-settings-search-section-defaults-by-scope = الافتراضيات حسب النطاق
-settings-search-section-custom-commands = أوامر مخصصة
-settings-search-section-prompt-templates = قوالب الأوامر
-settings-search-section-repository = المستودع
-settings-search-section-scripts = النصوص
+settings-search-section-defaults = الإعدادات الافتراضية
+settings-search-section-routing = النماذج
+settings-search-section-providers = وكلاؤك
+settings-search-section-profiles = الحسابات
+settings-search-section-defaults-by-scope = الإعدادات الافتراضية حسب النطاق
+settings-search-section-custom-commands = الأوامر المخصصة
+settings-search-section-prompt-templates = أزرار Git والكتابة والمراجعة
+settings-search-section-injected-instructions = ما يقوله التطبيق للوكلاء
+settings-search-section-repository = المشروع
+settings-search-section-scripts = النصوص البرمجية
 settings-search-section-issues = المشكلات
-settings-search-section-ai = AI
-settings-search-section-remote-ssh = SSH عن بعد
-settings-dynamic-search-project-root-label = مسار الجذر
-settings-dynamic-search-project-root-description = موقع { $project } على القرص: { $path }
-settings-dynamic-search-project-branches-label = الفروع
-settings-dynamic-search-project-branches-description = الفرع الافتراضي: { $default_branch }؛ الفرع المستهدف: { $target_branch }.
-settings-dynamic-search-project-worktree-root-label = جذر شجرة العمل
-settings-dynamic-search-project-worktree-root-description = تخزين شجرة العمل ل { $project }: { $path }
-settings-dynamic-search-project-icon-label = أيقونة المشروع
-settings-dynamic-search-project-icon-description = تظهر الأيقونة { $project } في قوائم المشاريع.
-settings-dynamic-search-setup-scripts-label = سكريبتات الإعداد
-settings-dynamic-search-setup-scripts-description = { $count } سكريبتات إعداد مهيأة ل { $project }.
-settings-dynamic-search-run-scripts-label = تشغيل السكريبتات
-settings-dynamic-search-run-scripts-description = { $count } تشغيل السكريبتات المهيأة ل { $project }.
-settings-dynamic-search-pre-cleanup-scripts-label = نصوص ما قبل التنظيف
-settings-dynamic-search-pre-cleanup-scripts-description = { $count } سكريبتات ما قبل التنظيف مهيأة ل { $project }.
-settings-dynamic-search-teardown-scripts-label = نصوص التفكيك
-settings-dynamic-search-teardown-scripts-description = { $count } سكريبتات تفكيك مهيأة ل { $project }.
-settings-dynamic-search-post-cleanup-scripts-label = نصوص ما بعد التنظيف
-settings-dynamic-search-post-cleanup-scripts-description = { $count } سكريبتات ما بعد التنظيف مهيأة ل { $project }.
+settings-search-section-ai = التجاوزات
+settings-search-section-remote-ssh = SSH
+settings-dynamic-search-project-name-description = اسمه وأيقونته.
+settings-dynamic-search-project-root-description = { $path }
+settings-dynamic-search-project-worktree-root-description = مكان حفظ أشجار عمله.
 settings-dynamic-search-project-issues-label = المشكلات
-settings-dynamic-search-project-issues-description = ابدأ العمل من مشكلة في GitHub أو Linear في { $project }.
-settings-dynamic-search-project-ai-tier-label = AI المستوى
-settings-dynamic-search-project-ai-tier-description = إعدادات الإضافات والمستويات الافتراضية ل { $project }.
-settings-dynamic-search-ssh-target-label = SSH الهدف
-settings-dynamic-search-ssh-target-description = وجهة SSH نائية { $workspace }: { $target }
-settings-dynamic-search-ssh-auth-label = SSH المصادقة
-settings-dynamic-search-ssh-auth-description = SSH إعدادات المفتاح / الاتصال ل { $workspace }.
-settings-dynamic-search-remote-cli-label = CLI الموصلات الفائقة
-settings-dynamic-search-remote-cli-description = قم بتثبيت أو تحديث CLI SC البعيد ل { $workspace }.
+settings-dynamic-search-project-issues-description = ابدأ العمل من مشكلة في GitHub أو Linear.
+settings-dynamic-search-linear-key-label = مفتاح API لـ Linear
+settings-dynamic-search-linear-key-description = مفتاح واحد لكل المشاريع.
+settings-dynamic-search-project-ai-tier-description = طرفية أو محادثة.
+settings-dynamic-search-ssh-target-description = تتصل مساحة العمل { $workspace } بالعنوان ⁨{ $target }⁩.
+settings-dynamic-search-ssh-auth-description = كيف يسجّل هذا الكمبيوتر الدخول إلى مساحة العمل { $workspace }.
+settings-dynamic-search-remote-cli-label = واجهة CLI لـ super.engineering
+settings-dynamic-search-remote-cli-description = تثبيت أو تحديث واجهة ⁨se⁩ على مضيف { $workspace }.
 settings-dynamic-search-host-details-label = تفاصيل المضيف
-settings-dynamic-search-host-details-description = حقائق المضيف المستأصلة { $workspace }: { $facts }.
-settings-dynamic-search-provider-profiles-label = ملفات { $provider }
-settings-dynamic-search-provider-profiles-description = افتح تبويب تعريفات الملف الشخصي { $provider }.
-settings-dynamic-search-global-profile-default-label = الافتراضي العالمي للملف الشخصي
-settings-dynamic-search-global-profile-default-description = اختيار ملف { $provider } الافتراضي للإصدارات العالمية.
-settings-dynamic-search-workspace-profile-default-label = ملف تعريف مساحة العمل الافتراضي
-settings-dynamic-search-workspace-profile-default-description = اختيار ملف تعريف افتراضي { $provider } لتشغيل Workspace.
-settings-dynamic-search-project-profile-default-label = الإعداد الافتراضي لملف المشروع
-settings-dynamic-search-project-profile-default-description = اختيار ملف تعريف افتراضي { $provider } لإطلاق المشروع.
-settings-dynamic-search-custom-profile-label = ملف { $profile }
-settings-dynamic-search-custom-profile-description = مسار { $provider } الإعدادات: { $path }
+settings-dynamic-search-host-details-description = معلومات المضيف لـ { $workspace }: { $facts }.
+settings-dynamic-search-provider-profiles-label = حسابات { $provider }
+settings-dynamic-search-provider-profiles-description = إضافة حساب أو تسجيل الدخول إليه أو إزالته.
+settings-dynamic-search-custom-profile-label = { $profile }
+settings-dynamic-search-custom-profile-description = حساب { $provider }، محفوظ في ⁨{ $path }⁩
 settings-search-entry-general-language-display-language-label = لغة العرض
 settings-search-entry-general-language-display-language-description = استخدم لغة النظام أو اختر لغة مدعومة أخرى.
-settings-search-entry-general-updates-update-channel-label = قناة التحديث
-settings-search-entry-general-updates-update-channel-description = Nightly هو حاليا الأغنية الوحيدة التي صدرت الإصدار.
-settings-search-entry-general-updates-current-version-label = النسخة الحالية
-settings-search-entry-general-updates-current-version-description = النسخة الحالية مثبتة super.engineering.
-settings-search-entry-general-updates-update-status-label = حالة التحديث
-settings-search-entry-general-updates-update-status-description = تحقق من وقم بتثبيت إصدارات super.engineering جديدة.
+settings-search-entry-general-updates-app-updates-label = تحديثات التطبيق
+settings-search-entry-general-updates-release-notes-label = ملاحظات الإصدار
+settings-search-entry-general-open-in-apps-add-app-label = إضافة تطبيق…
+settings-search-entry-general-support-diagnostics-file-label = ملف التشخيص
+settings-search-entry-general-support-leftover-helper-processes-label = العمليات المساعدة المتبقية
 settings-search-entry-general-behavior-keyboard-shortcuts-label = اختصارات لوحة المفاتيح
-settings-search-entry-general-behavior-keyboard-shortcuts-description = افتح وخصص إعدادات ربط المفاتيح.
-settings-search-entry-general-behavior-enhance-prompt-label = تحسين المطالبة
-settings-search-entry-general-behavior-enhance-prompt-description = إظهار إجراء «تحسين المطالبة» في محرر الدردشة ولوحة الأوامر.
-settings-search-entry-general-behavior-show-cmd-number-hints-on-cmd-hold-label = عرض تلميحات Cmd+Number على الانتظار Cmd
-settings-search-entry-general-behavior-show-cmd-number-hints-on-cmd-hold-description = اضغط مع الاستمرار مع الاستمرار على الأمر لمدة 0.5 ثانية لعرض اختصارات مرقمة لأشجار العمل أو علامات التبويب.
-settings-search-entry-general-behavior-use-cmd-number-to-switch-tabs-label = استخدم Cmd+Number لتبديل علامات التبويب
-settings-search-entry-general-behavior-use-cmd-number-to-switch-tabs-description = استخدم Cmd+1 إلى Cmd+9 لاختيار علامات التبويب في شجرة العمل النشطة بدلا من تبديل شجرات العمل.
+settings-search-entry-general-behavior-keyboard-shortcuts-description = فتح اختصارات لوحة المفاتيح وتخصيصها.
+settings-search-entry-general-behavior-enhance-prompt-label = إظهار «تحسين المطالبة»
+settings-search-entry-general-behavior-enhance-prompt-description = يحسّن مسودتك قبل إرسالها. في محرر الرسائل ولوحة الأوامر.
 settings-search-entry-general-behavior-project-header-click-label = النقر على اسم مشروع
-settings-search-entry-general-behavior-project-header-click-description = اختر ما يحدث عند النقر على اسم مشروع في الشريط الجانبي. السهم بجوار الاسم يوسّع ويطوي دائمًا.
-settings-search-entry-general-behavior-confirm-before-quitting-label = تأكد قبل الاستقالة
-settings-search-entry-general-behavior-confirm-before-quitting-description = عرض نافذة تأكيد عند الضغط على Cmd+Q أو اختيار الخروج من القائمة.
+settings-search-entry-general-behavior-project-header-click-description = السهم بجانبه يوسّعه ويطويه دائمًا.
+settings-search-entry-general-behavior-confirm-before-quitting-label = التأكيد قبل الإنهاء
+settings-search-entry-general-behavior-confirm-before-quitting-description = إغلاق النافذة ينهي التطبيق أيضًا.
 settings-search-entry-general-behavior-keep-running-when-the-window-closes-label = الاستمرار في العمل عند إغلاق النافذة
-settings-search-entry-general-behavior-keep-running-when-the-window-closes-description = تستمر المحادثات والوكلاء والأتمتة في العمل في الخلفية. انقر أيقونة التطبيق في Dock لإعادة النافذة.
-settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = تأكد قبل إغلاق تبويب جاري
-settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = عرض نافذة تأكيد عند إغلاق تبويب لا يزال الوكيل أو الطرفية فيه يعمل.
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = فتح الملفات والعناصر بجانب الدردشة
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = فتح الملفات والعناصر من الدردشة أو الشريط الجانبي في عرض مقسّم بجانب الدردشة، يُعاد استخدامه لعمليات الفتح اللاحقة، بدلاً من علامة تبويب تحل محلها. اضغط مع الاستمرار على Option أثناء النقر لفتح علامة تبويب بدلاً من ذلك.
-settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = فتح الملفات والعناصر من الدردشة أو الشريط الجانبي في عرض مقسّم بجانب الدردشة، يُعاد استخدامه لعمليات الفتح اللاحقة، بدلاً من علامة تبويب تحل محلها. اضغط مع الاستمرار على Alt أثناء النقر لفتح علامة تبويب بدلاً من ذلك.
-settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = فتح الروابط في المتصفح داخل التطبيق
-settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = فتح الروابط من الدردشة والطرفيات ومعاينات markdown في متصفح التطبيق. اضغط مع الاستمرار على Cmd (Cmd+Shift في الطرفيات) أثناء النقر لاستخدام متصفحك الافتراضي بدلاً من ذلك.
-settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = فتح روابط git في المتصفح داخل التطبيق
-settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-description = فتح روابط PR وCI والمضيف من أزرار إجراءات git ولوحة الفحوصات والشريط الجانبي في متصفح التطبيق. معطّل افتراضيًا. يتطلب أيضًا تفعيل «فتح الروابط في المتصفح داخل التطبيق». اضغط مع الاستمرار على Cmd أثناء النقر لعكس الإعداد المدمج.
-settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-label = فتح روابط المتصفح في عرض مقسّم جديد
-settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-description = فتح روابط المتصفح داخل التطبيق في عرض مقسّم مخصص بجانب علامات التبويب، يُعاد استخدامه لكل رابط، بدلاً من علامة تبويب كاملة.
+settings-search-entry-general-behavior-keep-running-when-the-window-closes-description = تستمر المحادثات والوكلاء والأتمتة. انقر على أيقونة Dock لإعادة النافذة.
+settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-label = التأكيد قبل إغلاق علامة تبويب قيد التشغيل
+settings-search-entry-general-behavior-confirm-before-closing-a-running-tab-description = عندما يكون وكيلها أو طرفيتها قيد التشغيل. تُسأل دائمًا إذا كان الوكلاء الذين بدأهم وكيلها يعملون.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-label = فتح الملفات والعناصر بجانب المحادثة
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-macos = من محادثة أو طرفية وكيل. تتشارك عرضًا مقسّمًا واحدًا، والنقر مع ⁨⌥⁩ يفتح علامة تبويب بدلًا من ذلك.
+settings-search-entry-general-behavior-open-files-and-artifacts-beside-the-chat-description-other = من محادثة أو طرفية وكيل. تتشارك عرضًا مقسّمًا واحدًا، والنقر مع ⁨Alt⁩ يفتح علامة تبويب بدلًا من ذلك.
+settings-search-entry-general-behavior-open-links-in-the-in-app-browser-label = فتح الروابط في التطبيق
+settings-search-entry-general-behavior-open-links-in-the-in-app-browser-description = من المحادثات والطرفيات ومعاينات Markdown. النقر مع ⁨⌘⁩ يفعل العكس. في الطرفيات، النقر مع ⁨⌘⇧⁩.
+settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-label = فتح روابط طلبات السحب وCI في التطبيق
+settings-search-entry-general-behavior-open-git-links-in-the-in-app-browser-description = بعض هذه الصفحات لا يعمل جيدًا هنا. النقر مع ⁨⌘⁩ يفعل العكس.
+settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-label = فتح الروابط بجانب العرض الحالي
+settings-search-entry-general-behavior-open-browser-links-in-a-new-split-view-description = الروابط التالية من العرض نفسه تعيد استخدام ذلك العرض المقسّم.
 settings-search-entry-general-open-in-apps-open-in-apps-label = تطبيقات Open In
-settings-search-entry-general-open-in-apps-open-in-apps-description = اختر أي من التطبيقات المثبتة لديك يظهر في أداة اختيار Open In، وترتيبها.
-settings-search-entry-general-open-in-apps-custom-app-label = تطبيق مخصص
-settings-search-entry-general-open-in-apps-custom-app-description = أضف تطبيقا مثبتا إلى أداة اختيار Open In.
+settings-search-entry-general-open-in-apps-open-in-apps-description = التطبيقات التي تعرضها قائمة Open In، وترتيبها.
+settings-search-entry-storage-keep-history-keep-chat-history-label = الاحتفاظ بالمحادثات لمدة
+settings-search-entry-storage-keep-history-keep-chat-history-description = كم تبقى المحادثات قبل مسحها.
 settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-label = عند حذف شجرة عمل
+settings-search-entry-storage-keep-history-when-a-worktree-is-deleted-description = مسح محادثاتها قبل غيرها.
+settings-search-entry-storage-free-up-space-clear-chats-by-age-label = مسح المحادثات
+settings-search-entry-storage-free-up-space-clear-chats-by-age-description = حسب آخر استخدام لها، أو كلها.
+settings-search-entry-storage-free-up-space-chats-from-deleted-worktrees-label = مسح محادثات أشجار العمل المحذوفة
+settings-search-entry-storage-free-up-space-chats-from-deleted-worktrees-description = في كل المشاريع.
 settings-search-entry-storage-free-up-space-tidy-up-storage-label = ترتيب التخزين
+settings-search-entry-storage-free-up-space-tidy-up-storage-description = يحرر المساحة غير المستخدمة. لا تُفقد أي رسائل أو ملفات.
 settings-search-entry-storage-by-project-clear-by-project-or-worktree-label = المسح حسب المشروع أو شجرة العمل
-settings-search-entry-general-diagnostics-codex-helper-cleanup-label = Codex تنظيف مساعد
-settings-search-entry-general-diagnostics-codex-helper-cleanup-description = راجع المساعدين المشتبه بهم Codex MCP القديمة وقم بإجراء عملية تنظيف مؤكدة.
-settings-search-entry-general-diagnostics-diagnostics-bundle-label = حزمة التشخيص
-settings-search-entry-general-diagnostics-diagnostics-bundle-description = أنشئ أرشيف دعم يحتوي على سجلات وتشخيصات محدودة.
-settings-search-entry-general-diagnostics-diagnostics-status-label = حالة التشخيص
-settings-search-entry-general-diagnostics-diagnostics-status-description = حالة توليد حزمة التشخيص الحالية.
-settings-search-entry-appearance-theme-theme-label = الموضوع
-settings-search-entry-appearance-theme-theme-description = مطابقة مظهر النظام أو وضع الإضاءة والظلام القسري.
+settings-search-entry-storage-by-project-clear-by-project-or-worktree-description = معرفة ما يشغله كل منها.
+settings-search-entry-appearance-theme-theme-label = السمة
+settings-search-entry-appearance-theme-theme-description = اتباع نظامك، أو استخدام الفاتح أو الداكن دائمًا.
 settings-search-entry-appearance-theme-contrast-label = التباين
-settings-search-entry-appearance-theme-contrast-description = زيادة تباين النص والحدود. يتبع خيار «النظام» إعداد «زيادة التباين» في نظام التشغيل.
+settings-contrast-description-no-system = نص وحدود أوضح.
+settings-search-entry-appearance-theme-contrast-description = نص وحدود أوضح. يتبع خيار «النظام» إعداد macOS لديك.
 settings-search-entry-appearance-theme-syntax-colors-label = ألوان الصياغة البرمجية
-settings-search-entry-appearance-theme-syntax-colors-description = لوحة ألوان الشيفرة في الفروقات والملفات والمحادثة والمحرر. تتبع الوضع الفاتح/الداكن تلقائيًا.
-settings-search-entry-appearance-theme-customize-theme-label = تخصيص الموضوع
-settings-search-entry-appearance-theme-customize-theme-description = افتح أداة تخصيص قالب مساحة العمل.
-settings-search-entry-appearance-theme-app-icon-label = أيقونة التطبيق
-settings-search-entry-appearance-theme-app-icon-description = اختر نمط أيقونة Dock أو اتبع مظهر النظام.
+settings-search-entry-appearance-theme-syntax-colors-description = الشيفرة في المحادثات والملفات والفروقات.
+settings-search-entry-appearance-theme-customize-theme-label = سمة مساحة العمل المفتوحة
+settings-theme-for-workspace = سمة { $workspace }
+settings-theme-for-workspace-description = ألوان مساحة العمل هذه وصورة خلفيتها.
+settings-theme-for-workbench = سمة منضدة العمل
+settings-theme-for-workbench-description = لمنضدة العمل ألوانها الخاصة.
+settings-search-entry-appearance-theme-customize-theme-description = ألوانها وصورة خلفيتها الخاصة.
+settings-search-entry-appearance-theme-app-icon-label = أيقونة Dock
 settings-search-entry-appearance-theme-loading-indicator-label = مؤشر التحميل
-settings-search-entry-appearance-theme-loading-indicator-description = اختر المحمل على مستوى التطبيق المعروض أثناء سير العمل.
-settings-search-entry-appearance-fonts-monospace-font-label = خط أحادي الفضاء
-settings-search-entry-appearance-fonts-monospace-font-description = الخط المستخدم للكود والفروقات.
-settings-search-entry-appearance-fonts-chat-text-scale-label = مقياس نص الدردشة
-settings-search-entry-appearance-fonts-chat-text-scale-description = مقياس نصوص فعال للدردشات وتبويبات طرفية الوكلاء.
-settings-search-entry-appearance-fonts-editor-font-size-label = حجم خط المحرر
-settings-search-entry-appearance-fonts-editor-font-size-description = حجم النص لمحرر الملفات والفروق المختلفة.
+settings-search-entry-appearance-fonts-monospace-font-label = خط الشيفرة
+settings-search-entry-appearance-fonts-monospace-font-description = الملفات والفروقات والشيفرة في المحادثات.
+settings-search-entry-appearance-fonts-chat-text-scale-label = حجم نص المحادثات
+settings-search-entry-appearance-fonts-chat-text-scale-description = المحادثات وعلامات تبويب طرفيات الوكلاء. يُضرب في «تكبير التطبيق».
+settings-search-entry-appearance-typography-app-zoom-label = تكبير التطبيق
+settings-search-entry-appearance-typography-app-zoom-description = كل ما في النافذة، بما في ذلك الإعدادات.
+settings-search-entry-appearance-fonts-editor-font-size-label = حجم نص المحرر
+settings-terminal-text-link = خط الطرفية وألوانها وحجم نصها
+settings-search-entry-appearance-fonts-editor-font-size-description = الملفات والفروقات.
 settings-search-entry-appearance-fonts-terminal-font-label = خط الطرفية
-settings-search-entry-appearance-fonts-terminal-font-description = الخط المستخدم في تبويبات الطرفيات.
-settings-search-entry-appearance-fonts-terminal-colors-label = ألوان الطرفيات
-settings-search-entry-appearance-fonts-terminal-colors-description = لوحة ألوان لأقراص الطرفيات. يتبع النور والظلام تلقائيا.
-settings-search-entry-appearance-fonts-terminal-tab-font-size-label = حجم خط تبويب الطرفية
-settings-search-entry-appearance-fonts-terminal-tab-font-size-description = حجم النص لتبويبات الطرفية الرئيسية.
-settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = حجم خط الطرف في الشريط الجانبي الأيمن
-settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = حجم النص الخاص بالإعداد، التشغيل، وطرفيات الشل في الشريط الجانبي الأيمن.
-settings-search-entry-appearance-layout-workspace-tabs-label = علامات تبويب مساحة العمل
-settings-search-entry-appearance-layout-workspace-tabs-description = اختر مكان ظهور علامات تبويب الدردشة ومساحة العمل.
-settings-search-entry-appearance-layout-worktree-label-label = إظهار تسمية شجرة العمل
-settings-search-entry-appearance-layout-worktree-label-description = اختر متى تظهر تسمية ميزة شجرة العمل الحالية. يُظهرها الخيار «تلقائي» عندما يكون الشريط الجانبي مخفيًا أو لا تكون علامات التبويب في الأعلى.
-settings-search-entry-appearance-layout-floating-worktree-label-label = تسمية عائمة فوق المحادثات
-settings-search-entry-appearance-layout-floating-worktree-label-description = انقل تسمية شجرة العمل من شريط علامات التبويب إلى أعلى يسار كل محادثة، فتمر الرسائل خلفها عند التمرير. عندئذٍ يُظهرها الخيار «تلقائي» فقط عندما يكون الشريط الجانبي مخفيًا.
+settings-search-entry-appearance-fonts-terminal-colors-label = ألوان الطرفية
+settings-search-entry-appearance-fonts-terminal-colors-description = لكل مجموعة نسخة فاتحة وأخرى داكنة.
+settings-search-entry-appearance-fonts-terminal-tab-font-size-label = حجم نص علامة تبويب الطرفية
+settings-search-entry-appearance-fonts-terminal-tab-font-size-description = تتغيّر طرفيات الوكلاء أيضًا مع «حجم نص المحادثات».
+settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-label = حجم نص طرفية اللوحة اليمنى
+settings-search-entry-appearance-fonts-right-sidebar-terminal-font-size-description = طرفيات الإعداد والتشغيل وShell.
+settings-search-entry-appearance-layout-workspace-tabs-label = موضع علامات التبويب
+settings-search-entry-appearance-layout-worktree-label-label = تسمية شجرة العمل
+settings-search-entry-appearance-layout-worktree-label-description = متى يظهر اسم شجرة العمل الحالية.
+settings-search-entry-appearance-layout-floating-worktree-label-label = تسمية شجرة عمل عائمة فوق المحادثات
+settings-search-entry-appearance-layout-floating-worktree-label-description = أعلى يسار كل محادثة. تمر الرسائل خلفها عند التمرير.
 settings-worktree-label-always = دائمًا
 settings-worktree-label-automatic = تلقائي
 settings-worktree-label-never = أبدًا
-settings-search-entry-appearance-layout-pinned-tab-style-label = نمط التبويب المثبت
-settings-search-entry-appearance-layout-pinned-tab-style-description = اختر علامات تبويب أيقونات مضغوطة أو تسميات مرئية دائما.
-settings-search-entry-appearance-layout-left-sidebar-layout-label = تصميم الشريط الجانبي الأيسر
-settings-search-entry-appearance-layout-left-sidebar-layout-description = اختر صفوفًا مدمجة موجزة تعرض التفاصيل عند التمرير، أو صفوفًا تفصيلية من سطرين.
-settings-search-entry-appearance-layout-sidebar-label-label = ملصق الشريط الجانبي
-settings-search-entry-appearance-layout-sidebar-label-description = اختر ما يعرضه تخطيط الشريط الجانبي المحدد كملصق رئيسي.
-settings-search-entry-appearance-layout-visible-worktrees-per-project-label = أشجار العمل المرئية لكل مشروع
-settings-search-entry-appearance-layout-visible-worktrees-per-project-description = حدد قوائم المشاريع الطويلة في الشريط الجانبي الأيسر.
-settings-search-entry-appearance-layout-sidebar-commit-status-label = حالة الالتزام في الشريط الجانبي
-settings-search-entry-appearance-layout-sidebar-commit-status-description = عرض حالة الالتزام المحلي والدفع قبل طلب المراجعة وتحديث الحالة في صفوف الشريط الجانبي.
-settings-search-entry-appearance-layout-default-right-panel-layout-label = تخطيط اللوحة اليمنى الافتراضي
-settings-search-entry-appearance-layout-default-right-panel-layout-description = اختر التخطيط الافتراضي لمساحات العمل الجديدة: ألواح مكدسة أو قابلة للتمرير.
-settings-search-entry-appearance-layout-auto-hide-sidebars-label = الشرائط الجانبية للإخفاء التلقائي
-settings-search-entry-appearance-layout-auto-hide-sidebars-description = اكشف عن الشرائط الجانبية المنهارة عن طريق رفع حافة النافذة.
-settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-label = لف الكلمات في الفرق والمحرر
-settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description = لف الخطوط الطويلة في عروض التفاضل وتبويبات محرر الملفات.
-settings-search-entry-appearance-layout-show-live-edits-in-chat-label = عرض التعديلات الحية في الدردشة
-settings-search-entry-appearance-layout-show-live-edits-in-chat-description = عرض الاختلافات في تحرير الملفات داخل المحادثات أثناء الدردشة.
-settings-search-entry-appearance-layout-expand-thinking-by-default-label = توسيع التفكير افتراضيًا
-settings-search-entry-appearance-layout-expand-thinking-by-default-description = افتح كتل التفكير تلقائيًا عندما تكون مرئية.
+settings-worktree-label-automatic-description = تختفي عندما يكون الشريط الجانبي مفتوحًا وعلامات التبويب في الأعلى.
+settings-worktree-label-automatic-floating-description = تختفي عندما يكون الشريط الجانبي مفتوحًا.
+settings-worktree-label-floating-needs-label = فقط عند إظهار تسمية شجرة العمل.
+settings-search-entry-appearance-layout-pinned-tab-style-label = علامات التبويب المثبّتة
+settings-search-entry-appearance-layout-pinned-tab-style-description = عندما لا تكون محددة.
+settings-search-entry-appearance-layout-left-sidebar-layout-label = صفوف الشريط الجانبي
+settings-undo-sidebar-rows = جرى التبديل إلى «{ $layout }». استُبدل تخطيطك المخصص.
+settings-search-entry-appearance-layout-sidebar-label-label = عنوان صف الشريط الجانبي
+settings-search-entry-appearance-layout-sidebar-label-description = لكل من «مضغوط» و«مفصّل» عنوانه الخاص.
+settings-search-entry-appearance-layout-hover-preview-label = معاينة صفوف الشريط الجانبي عند المرور فوقها
+settings-search-entry-appearance-layout-hover-preview-description = حالة Git والأسطر المتغيّرة وطلب السحب. تكون مفعّلة في البداية للصفوف ذات السطر الواحد، ومعطّلة للصفوف الأطول.
+settings-search-entry-appearance-layout-visible-worktrees-per-project-label = أشجار العمل المعروضة لكل مشروع
+settings-search-entry-appearance-layout-visible-worktrees-per-project-description = البقية خلف «عرض المزيد».
+settings-search-entry-appearance-layout-sidebar-commit-status-label = إظهار حالة الالتزام والدفع
+settings-search-entry-appearance-layout-sidebar-commit-status-description = يظهر العمل غير الملتزم به أو غير المدفوع قبل حالة طلب السحب.
+settings-search-entry-appearance-layout-default-right-panel-layout-label = الطرفية في مساحات العمل الجديدة
+settings-search-entry-appearance-layout-auto-hide-sidebars-label = كشف اللوحات المخفية عند حافة النافذة
+settings-search-entry-appearance-layout-auto-hide-sidebars-description = أشر إلى الحافة لإلقاء نظرة على الشريط الجانبي أو اللوحة اليمنى.
+settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-label = التفاف الأسطر الطويلة
+settings-search-entry-appearance-layout-word-wrap-in-diff-and-editor-description = في الملفات والفروقات.
+settings-search-entry-appearance-layout-show-live-edits-in-chat-label = إظهار الفروقات أثناء تعديل الملفات
+settings-search-entry-appearance-layout-show-live-edits-in-chat-description = فقط أثناء عمل الوكيل، بعد أن تفتح خطواته.
+settings-chat-live-edits-everything-description = فقط أثناء عمل الوكيل.
+settings-search-entry-appearance-layout-expand-thinking-by-default-label = إظهار التفكير موسّعًا
+settings-chat-live-activity-samples-description = ما تراه أثناء عمل وكيل.
+settings-chat-sample-step = يقرأ ⁨session.rs⁩
+settings-chat-sample-first-note = تنتهي مهلة اختبار تسجيل الدخول.
+settings-chat-sample-latest-note = سأتحقق من مكان تحديد المهلة.
+settings-chat-sample-command = شغّل اختبار تسجيل الدخول
+settings-chat-sample-reply = إليك الشاشات الجديدة.
 settings-chat-activity-summary = ملخص
 settings-chat-activity-updates = التحديثات
-settings-chat-activity-all = الكل
+settings-chat-activity-all = كل شيء
 settings-search-entry-chat-appearance-live-activity-label = النشاط المباشر
-settings-search-entry-chat-appearance-live-activity-description = اعرض معاينة لآخر تحديث، أو كل التقدم والتفكير، أو أضف استدعاءات الأدوات أيضًا.
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = إبقاء نشاط الأدوات المكتمل موسّعًا
-settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = اعرض كل تحديثات التقدم واستدعاءات الأدوات بعد انتهاء الرد.
-settings-search-entry-appearance-layout-media-in-replies-label = الوسائط في الردود
-settings-search-entry-appearance-layout-media-in-replies-description = اعرض الصور ومقاطع الفيديو التي يذكرها الرد في صف واحد مضغوط، أو كلًّا منها بعرض المحادثة.
+settings-search-entry-chat-appearance-live-activity-description = «ملخص» هو آخر خطوة وملاحظة. «التحديثات» تحتفظ بكل ملاحظة وتفكير. «كل شيء» يضيف استدعاءات الأدوات.
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-label = إظهار الخطوات المنتهية موسّعة
+settings-search-entry-appearance-layout-keep-completed-tool-activity-expanded-description = وإلا يُطوى التقدم واستدعاءات الأدوات عند اكتمال الرد.
+settings-search-entry-appearance-layout-media-in-replies-label = الصور ومقاطع الفيديو في الردود
+settings-search-entry-appearance-layout-media-in-replies-description = «مضغوط» يضعها في صف واحد. «كبير» يعطي كل واحد منها عرض المحادثة.
 settings-reply-media-size-compact = مضغوط
 settings-reply-media-size-large = كبير
-settings-search-entry-appearance-layout-show-files-changed-summary-label = إظهار ملخص الملفات المتغيرة
-settings-search-entry-appearance-layout-show-files-changed-summary-description = اعرض ملخص «الملفات المتغيرة» بعد الأدوار التي تُعدّل الملفات.
-settings-search-entry-appearance-layout-rich-markdown-composer-label = محرر Markdown المنسّق
-settings-search-entry-appearance-layout-rich-markdown-composer-description = تنسيق Markdown أثناء الكتابة في محرر الدردشة. أوقفه لاستخدام محرر النص العادي.
+settings-search-entry-appearance-layout-show-files-changed-summary-label = عرض الملفات المتغيّرة بعد الرد
+settings-search-entry-appearance-layout-rich-markdown-composer-label = تنسيق Markdown أثناء الكتابة
 settings-search-entry-notifications-delivery-system-notifications-label = إشعارات النظام
-settings-search-entry-notifications-delivery-system-notifications-description = السلوك الافتراضي لإشعارات macOS عبر إتمام المهام وإشعارات الموافقة/الإدخال.
-settings-search-entry-notifications-delivery-persistent-alerts-label = تنبيهات مستمرة
-settings-search-entry-notifications-delivery-persistent-alerts-description = للحفاظ على الإشعارات على الشاشة حتى يتم إلغاؤها، اضبط نمط التنبيه على التنبيهات في إعدادات macOS.
-settings-search-entry-notifications-delivery-break-through-focus-label = اختراق التركيز
-settings-search-entry-notifications-delivery-break-through-focus-description = توصيل الإشعارات حتى عندما يكون وضع التركيز نشطا.
-settings-search-entry-notifications-delivery-dock-badge-label = شارة Dock
-settings-search-entry-notifications-delivery-dock-badge-description = اعرض على أيقونة Dock عدد المحادثات التي تنتظرك: الأدوار المنتهية التي لم تفتحها والموافقات والأسئلة.
-settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-label = امسح عناصر الطابور عند زيارة التبويب
-settings-search-entry-notifications-delivery-clear-queue-items-on-tab-visit-description = عند التشغيل، اختيار عنصر في قائمة الانتظار يحدد أنه قرأ، وزيارة تبويبه تزيل العنصر.
-settings-search-entry-notifications-delivery-next-queue-item-label = عنصر قائمة الانتظار التالي
-settings-search-entry-notifications-delivery-next-queue-item-description = اختر الترتيب الذي تعالج به قائمة الانتظار العناصر الجاهزة: «أقدم» من الأحدث إلى الأقدم، و«أحدث» من الأقدم إلى الأحدث. تؤدي زيارة عنصر أو الرد من معاينته أو تجاهله إلى الانتقال إلى العنصر التالي في هذا الاتجاه، وتُفتح قائمة الانتظار مجددًا عنده.
-settings-search-entry-notifications-delivery-queue-on-open-label = قائمة الانتظار عند الفتح
-settings-search-entry-notifications-delivery-queue-on-open-description = تُفتح قائمة الانتظار على «جاهز» كلما احتوت «جاهز» على عناصر. وفي غير ذلك، يعيد «إبقاء» فتحها على الصفحة التي تركتها ويحتفظ بموضعك في «جاهز» و«الجري»؛ أما «مفتوحة» فتبدأ دائمًا من صفّها الأول. «إعادة تعيين» يبدأ كل فتح في «جاهز» عند أول عنصر حسب ترتيب «عنصر قائمة الانتظار التالي»، مع عودة بطاقات أشجار العمل إلى حالة التوسيع الافتراضية.
-settings-search-entry-notifications-workbench-advance-after-sending-label = الانتقال بعد الإرسال
-settings-search-entry-notifications-workbench-advance-after-sending-description = اختر ما إذا كان ⁨⌘Enter⁩ (⁨Ctrl+Enter⁩ على Linux وWindows) أو ⁨Enter⁩ ينتقل إلى التالي بعد إرسال رسالة أثناء نشاط منضدة العمل. يُبقيك المفتاح الآخر في المحادثة الحالية.
-settings-search-entry-notifications-workbench-when-advancing-label = عند الانتقال
-settings-search-entry-notifications-workbench-when-advancing-description = افتح شجرة العمل أو المحادثة النشطة التالية مباشرةً، أو أبقِ المحادثة الحالية ظاهرة وانقل التركيز إلى العنصر التالي في الشريط الجانبي لمنضدة العمل.
-settings-notification-queue-on-open-keep = إبقاء
-settings-notification-queue-on-open-reset = إعادة تعيين
-settings-notification-queue-next-item-newer = أحدث
-settings-notification-queue-next-item-older = أقدم
-settings-workbench-after-send-trigger-description-macos = اختر ما إذا كان ⁨⌘Enter⁩ أو ⁨Enter⁩ ينتقل إلى التالي بعد إرسال رسالة أثناء نشاط منضدة العمل. يُبقيك المفتاح الآخر في المحادثة الحالية.
-settings-workbench-after-send-trigger-description-other = اختر ما إذا كان ⁨Ctrl+Enter⁩ أو ⁨Enter⁩ ينتقل إلى التالي بعد إرسال رسالة أثناء نشاط منضدة العمل. يُبقيك المفتاح الآخر في المحادثة الحالية.
+settings-search-entry-notifications-delivery-system-notifications-description = عندما ينتهي وكيل أو يحتاج إليك.
+settings-search-entry-notifications-delivery-persistent-alerts-label = إبقاء التنبيهات على الشاشة
+settings-search-entry-notifications-delivery-persistent-alerts-description = اختر «مستمر» كنمط التنبيه. تسميه إصدارات macOS الأقدم «تنبيهات».
+settings-search-entry-notifications-delivery-break-through-focus-label = تجاوز وضع التركيز
+settings-search-entry-notifications-delivery-break-through-focus-description = إذا كان وضع التركيز لديك يسمح بالتنبيهات العاجلة. التذكيرات المضبوطة في محادثة تفعل ذلك دائمًا.
+settings-search-entry-notifications-delivery-dock-badge-label = عدد المحادثات المنتظرة على أيقونة Dock
+settings-search-entry-notifications-delivery-dock-badge-description = الأدوار المنتهية التي لم تفتحها وطلبات الموافقة والأسئلة.
+settings-search-entry-notifications-delivery-next-queue-item-label = التنقل في قائمة الانتظار
+settings-search-entry-notifications-delivery-next-queue-item-description = بعد فتح عنصر أو الرد عليه أو استبعاده، تتابع القائمة من العنصر التالي له.
+settings-search-entry-notifications-delivery-queue-on-open-label = عند فتح قائمة الانتظار
+settings-search-entry-notifications-delivery-queue-on-open-description = «الاحتفاظ بموضعي» يتذكر العنصر والبطاقات المفتوحة. «البدء من جديد» يبدأ من أول عنصر جاهز.
+settings-search-entry-notifications-workbench-advance-after-sending-label = الإرسال والانتقال إلى التالي باستخدام
+settings-search-entry-notifications-workbench-advance-after-sending-description = ⁨⌘Enter⁩ أو ⁨Enter⁩ (⁨Ctrl+Enter⁩ على Windows وLinux).
+settings-search-entry-notifications-workbench-when-advancing-label = عند الانتقال إلى التالي
+settings-search-entry-notifications-workbench-when-advancing-description = تحديده يُبقي هذه المحادثة على الشاشة.
+settings-search-entry-notifications-workbench-cards-label = بطاقات منضدة العمل
+settings-search-entry-notifications-workbench-cards-description = التفاصيل التي تعرضها كل بطاقة، هنا وعلى هاتفك.
+settings-notification-queue-on-open-keep = الاحتفاظ بموضعي
+settings-notification-queue-on-open-reset = البدء من جديد
+settings-notification-queue-next-item-newer = الأقدم أولًا
+settings-notification-queue-next-item-older = الأحدث أولًا
 settings-workbench-after-send-trigger-cmd-enter-macos = ⌘Enter
 settings-workbench-after-send-trigger-cmd-enter-other = Ctrl+Enter
 settings-workbench-after-send-trigger-enter = Enter
+settings-workbench-trigger-stays = يرسل ⁨{ $key }⁩ ويبقى في المحادثة.
+settings-workbench-trigger-same-key = يرسل ⁨{ $key }⁩ وينتقل إلى التالي. انقر على «إرسال» للبقاء في المحادثة.
+settings-workbench-trigger-newline = يبدأ ⁨Enter⁩ سطرًا جديدًا، لذا انقر على «إرسال» للانتقال إلى التالي. يرسل ⁨{ $key }⁩ ويبقى.
+settings-workbench-cards-customize = تخصيص…
 settings-workbench-after-send-action-open-next = فتح العنصر التالي
-settings-workbench-after-send-action-focus-sidebar = التركيز في الشريط الجانبي
-settings-search-entry-notifications-per-type-overrides-task-complete-delivery-label = تسليم المهمة بعد إكمال المهمة
-settings-search-entry-notifications-per-type-overrides-task-complete-delivery-description = يتحكم في ظهور إشعارات macOS للجولات المكتملة أو الخاطئة.
-settings-search-entry-notifications-per-type-overrides-task-complete-sound-label = صوت المهمة مكتمل
-settings-search-entry-notifications-per-type-overrides-task-complete-sound-description = تلعب عندما يكتمل أو يخطئ أحد الوكلاء.
-settings-search-entry-notifications-per-type-overrides-approval---input-delivery-label = الموافقة / تسليم المدخلات
-settings-search-entry-notifications-per-type-overrides-approval---input-delivery-description = يتحكم في ظهور إشعارات macOS لطلبات الأذونات ومطالبات إدخال المستخدم.
-settings-search-entry-notifications-per-type-overrides-approval---input-sound-label = صوت الموافقة / الإدخال
-settings-search-entry-notifications-per-type-overrides-approval---input-sound-description = تلعب عندما يطلب العميل إذنا أو مدخلا إضافيا.
+settings-workbench-after-send-action-focus-sidebar = تحديده في الشريط الجانبي
+settings-search-entry-notifications-per-type-overrides-task-complete-delivery-label = التنبيه عند انتهاء وكيل
+settings-search-entry-notifications-per-type-overrides-task-complete-delivery-description = تتبعه أيضًا الأخطاء وتنبيهات «ذكّرني».
+settings-search-entry-notifications-per-type-overrides-task-complete-sound-label = الصوت عند انتهاء وكيل
+settings-search-entry-notifications-per-type-overrides-task-complete-sound-description = تستخدمه أيضًا تنبيهات «ذكّرني». الأخطاء تشغّل ⁨Basso⁩ دائمًا.
+settings-search-entry-notifications-per-type-overrides-approval---input-delivery-label = التنبيه عندما يحتاج إليك وكيل
+settings-search-entry-notifications-per-type-overrides-approval---input-delivery-description = طلبات الموافقة والأسئلة.
+settings-search-entry-notifications-per-type-overrides-approval---input-sound-label = الصوت عندما يحتاج إليك وكيل
+settings-search-entry-notifications-per-type-overrides-approval---input-sound-description = طلبات الموافقة والأسئلة.
 settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-label = اختصارات لوحة المفاتيح
-settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-description = ابحث وسجل وحرر وأعد ضبط اختصارات لوحة المفاتيح.
-settings-search-entry-palette-sources-keyboard-shortcut-label = اختصار لوحة المفاتيح
-settings-search-entry-palette-sources-keyboard-shortcut-description = افتح لوحة الأوامر باستخدام الاختصار المكون.
-settings-search-entry-palette-sources-show-files-label = عرض الملفات
-settings-search-entry-palette-sources-show-files-description = أدرج ملفات مساحة العمل في لوحة الألوان.
-settings-search-entry-palette-sources-show-files-in-all-label = إظهار الملفات في «الكل»
-settings-search-entry-palette-sources-show-files-in-all-description = عرض ملفات مساحة العمل المطابقة أسفل قائمة «الكل». لا يتأثر وضع «الملفات».
-settings-search-entry-palette-sources-show-worktrees-label = أشجار العمل العرضية
-settings-search-entry-palette-sources-show-worktrees-description = أضف أشجار عمل git حتى تتمكن من التبديل أو التركيز عليها من لوحة اللوحة.
+settings-search-entry-keyboard-shortcuts-shortcuts-keyboard-shortcuts-description = البحث عن أي اختصار وتغييره وتعطيله وإعادة تعيينه.
+settings-search-entry-palette-sources-keyboard-shortcut-label = فتح لوحة الأوامر
+settings-search-entry-palette-sources-show-files-label = الملفات
+settings-search-entry-palette-sources-show-files-in-all-label = الملفات في قائمة «الكل»
+settings-search-entry-palette-sources-show-files-in-all-description = تحت كل شيء آخر. تظهر دائمًا في عامل التصفية «الملفات».
+settings-search-entry-palette-sources-show-worktrees-label = أشجار العمل
+settings-search-entry-palette-sources-show-worktrees-description = تشمل طلبات السحب والمشكلات.
 settings-search-entry-palette-sources-show-tabs-label = علامات التبويب
-settings-search-entry-palette-sources-show-tabs-description = أضف علامات تبويب مفتوحة عبر كل مساحة عمل محملة.
-settings-search-entry-palette-sources-show-commands-label = أوامر العرض
-settings-search-entry-palette-sources-show-commands-description = أدرج أوامر التطبيقات، وإجراءات اللوحة، والإعدادات، وتبديل الثيمات.
-settings-search-entry-palette-sources-show-conversations-label = Show conversations
-settings-search-entry-palette-sources-show-conversations-description = Search conversation history from the command palette.
-settings-search-entry-palette-sources-show-breadcrumbs-label = فتات العرض
-settings-search-entry-palette-sources-show-breadcrumbs-description = قم بعرض فتات مساحة العمل/المشروع تحت صفوف التبويب وورشتر.
-settings-search-entry-privacy-telemetry-share-anonymous-usage-data-label = مشاركة بيانات الاستخدام المجهولة
-settings-search-entry-privacy-telemetry-share-anonymous-usage-data-description = يساعدنا على فهم كيفية استخدام super.engineering وإعطاء الأولوية للتحسينات.
+settings-search-entry-palette-sources-show-tabs-description = من كل مساحة عمل مفتوحة.
+settings-search-entry-palette-sources-show-commands-label = الأوامر
+settings-search-entry-palette-sources-show-commands-description = إجراءات التطبيق وإعداداته وسماته.
+settings-search-entry-palette-sources-show-conversations-label = المحادثات
+settings-search-entry-palette-sources-show-conversations-description = البحث في سجل محادثاتك.
+settings-search-entry-palette-sources-show-breadcrumbs-label = إظهار اسم مساحة العمل والمشروع
+settings-search-entry-palette-sources-show-breadcrumbs-description = تحت كل علامة تبويب وشجرة عمل.
+settings-palette-needs-files = فعّل «الملفات» لاستخدام هذا الخيار.
+settings-palette-filters-label = عوامل التصفية
+settings-palette-filters-description = أثناء فتح اللوحة، اضغط أحدها لعرض ذلك النوع فقط.
+settings-palette-filter-pull-requests = طلبات السحب
+settings-palette-next-filter = عامل التصفية التالي
+settings-search-entry-privacy-telemetry-share-anonymous-usage-data-label = مشاركة بيانات الاستخدام
+settings-search-entry-privacy-telemetry-share-anonymous-usage-data-description = تساعدنا على تحديد ما ينبغي تحسينه.
 settings-search-entry-secrets-saved-secrets-label = الأسرار المحفوظة
-settings-search-entry-secrets-saved-secrets-description = مفاتيح API والرموز المميزة وكلمات المرور المحفوظة في سلسلة مفاتيح النظام لكل المشاريع أو لمشروع واحد.
-settings-search-entry-secrets-safety-label = ما المحمي، وما غير المحمي
+settings-search-entry-secrets-saved-secrets-description = مفاتيح ورموز مميزة وكلمات مرور يمكنك إعطاؤها للوكلاء.
+settings-search-entry-secrets-safety-label = ما هو محمي وما ليس محميًا
 settings-search-entry-secrets-safety-description = ما يحصل عليه الوكلاء، وأين تُحفظ الأسرار، وما الذي قد يتسرّب.
-settings-search-entry-experimental-feature-flags-shared-context-workspaces-label = مساحات العمل المشتركة للسياق
-settings-search-entry-experimental-feature-flags-shared-context-workspaces-description = أنشئ مساحات عمل «السياق المشترك» عبر مستودعات متعددة. تستمر مساحات عمل «السياق المشترك» الحالية في العمل عند التعطيل.
+settings-search-entry-experimental-feature-flags-shared-context-workspaces-label = مساحات عمل ذات سياق مشترك
+settings-search-entry-experimental-feature-flags-shared-context-workspaces-description = مساحة عمل واحدة تشمل عدة مستودعات. تظل المساحات الموجودة لديك تعمل عند التعطيل.
 settings-search-entry-experimental-feature-flags-remote-workspaces-label = مساحات العمل البعيدة
-settings-search-entry-experimental-feature-flags-remote-workspaces-description = أنشئ مساحات عمل تعمل على جهاز بعيد عبر SSH. تستمر مساحات العمل البعيدة الحالية في العمل عند تعطيلها.
-settings-search-entry-experimental-feature-flags-non-git-projects-label = مشاريع غير Git
-settings-search-entry-experimental-feature-flags-non-git-projects-description = السماح بإضافة مجلدات بدون Git بيانات وصفية.
-settings-search-entry-general-behavior-agent-orchestration-label = توزيع الوكلاء
-settings-search-entry-general-behavior-agent-orchestration-description = اجعل أوامر التنسيق متاحة للوكلاء. لا يزال كل استخدام يتطلب طلبًا صريحًا ومطابقًا منك.
-settings-search-entry-experimental-feature-flags-review-label = مراجعة
-settings-search-entry-experimental-feature-flags-review-description = شغل عمليات المراجعة في محطات مزود الخدمة بدون رأس واحتفظ بسجل مهام AI.
+settings-search-entry-experimental-feature-flags-remote-workspaces-description = العمل على جهاز آخر عبر SSH. تظل المساحات الموجودة لديك تعمل عند التعطيل.
+settings-search-entry-experimental-feature-flags-non-git-projects-label = مشاريع دون Git
+settings-search-entry-experimental-feature-flags-non-git-projects-description = يتيح لك إضافة مجلدات عادية. تبقى المجلدات الموجودة لديك عند التعطيل.
+settings-search-entry-general-behavior-agent-orchestration-label = السماح للوكلاء بتشغيل وكلاء آخرين
+settings-search-entry-general-behavior-agent-orchestration-description = فقط عندما تطلب ذلك.
+settings-search-entry-experimental-feature-flags-review-label = المراجعة
+settings-search-entry-experimental-feature-flags-review-description = يشغّل المراجعات في الخلفية ويحتفظ بسجل لمهام AI.
 settings-search-entry-experimental-feature-flags-resource-monitor-label = مراقب الموارد
-settings-search-entry-experimental-feature-flags-resource-monitor-description = إظهار زر الموارد في شريط العنوان، مع الذاكرة والمعالج (CPU) لكل شجرة عمل وتبويب وعملية مساعدة.
-settings-search-entry-worktrees-location-default-worktree-root-label = جذر شجرة العمل الافتراضي
-settings-search-entry-worktrees-location-default-worktree-root-description = الدليل الافتراضي لأشجار العمل الجديدة للمشاريع الجديدة. يستخدم الفراغ ~/.super.engineering/worktrees<project-name>/.
-settings-search-entry-worktrees-cleanup-delete-local-branch-label = حذف الفرع المحلي
-settings-search-entry-worktrees-cleanup-delete-local-branch-description = عند إزالة شجرة، قم أيضا بحذف فرع git المحلي الخاص بها.
-settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-label = حذف مراجع التتبع عن بعد
-settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-description = عند إزالة شجرة العمل، قم أيضا بحذف مراجع تتبع البعد المحلية.
-settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--label = فروع التقديم التلقائي (موصى بها)
-settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--description = قم تلقائيا بنقل فروع شجرة العمل النظيفة إلى أعلى التيار بعد كل جلب.
-settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--label = الفرع الافتراضي التلقائي للتقديم السريع (موصى به)
-settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--description = قم تلقائيا بإعادة الفرع الافتراضي النظيف إلى المسار العلوي بعد كل جلب.
-settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--label = التسمية التلقائية لشجرة العمل (موصى بها)
-settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--description = قم بتسمية أشجار العمل الجديدة من الرسالة الأولى بدلا من الطلب.
-settings-search-entry-worktrees-automatic-naming-automatic-tab-titles-label = عناوين التبويب التلقائية
-settings-search-entry-worktrees-automatic-naming-automatic-tab-titles-description = تسمية علامات تبويب جديدة مرة واحدة من أول طلب ذي معنى.
-settings-search-entry-worktrees-automatic-naming-branch-name-rules-label = قواعد أسماء الفروع
-settings-search-entry-worktrees-automatic-naming-branch-name-rules-description = تم تكوينه في الوكلاء > الجلسة الافتراضية > تسمية الفروع.
-settings-search-entry-agents-defaults-new-tabs-open-in-label = تبويبات جديدة تفتح في
-settings-search-entry-agents-defaults-new-tabs-open-in-description = افتح مزود الجلسة الافتراضي في تبويب الطرفية أو واجهة الدردشة.
-settings-search-entry-agents-defaults-naming-model-label = نموذج التسمية
-settings-search-entry-agents-defaults-naming-model-description = المزود/النموذج المستخدم لإنشاء أسماء شجرة العمل التلقائية.
-settings-search-entry-agents-defaults-prompt-enhancement-model-label = نموذج تحسين المطالبة
-settings-search-entry-agents-defaults-prompt-enhancement-model-description = الموفّر/النموذج المستخدم لتحسين إضافي للمطالبة يحافظ على المسودة الأصلية.
-settings-search-entry-agents-defaults-branch-name-rules-label = قواعد أسماء الفروع
-settings-search-entry-agents-defaults-branch-name-rules-description = القواعد المستخدمة لتسمية الفروع تلقائيا.
-settings-search-entry-agents-routing-session-default-label = افتراضي الجلسة
-settings-search-entry-agents-routing-session-default-description = المزود الافتراضي المستخدم لجلسات الوكيل الجديدة.
-settings-search-entry-agents-routing-fast-actions-label = الأفعال السريعة
-settings-search-entry-agents-routing-fast-actions-description = commit داخلي، تحسين المطالبة، إنشاء طلب مراجعة، commit & push، commit.
-settings-search-entry-agents-routing-thorough-actions-label = إجراءات شاملة
-settings-search-entry-agents-routing-thorough-actions-description = إصلاح CI، الدمج المحجوب، التعليقات، التغييرات، التعارضات، والمراجعات.
-settings-search-entry-agents-providers-claude-code-provider-label = مزود Claude Code
-settings-search-entry-agents-providers-claude-code-provider-description = تمكين Claude Code وقم بتكوين نماذجه وملفائه الشخصية وعلامات الإطلاق.
+settings-search-entry-experimental-feature-flags-resource-monitor-description = الذاكرة وCPU لكل شجرة عمل وعلامة تبويب وعملية مساعدة، في شريط العنوان.
+settings-search-entry-worktrees-location-default-worktree-root-label = مجلد أشجار العمل
+settings-search-entry-worktrees-location-default-worktree-root-description = يحصل كل مشروع على مجلد خاص داخله.
+settings-search-entry-worktrees-cleanup-delete-local-branch-label = حذف الفرع المحلي أيضًا
+settings-search-entry-worktrees-cleanup-delete-local-branch-description = حتى لو لم تُدفع التزاماته. يمكنك الاحتفاظ به من نافذة الحذف، التي تُتخطى لأشجار العمل المدموجة وغير المستخدمة.
+settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-label = حذف مراجع التتبع البعيد أيضًا
+settings-search-entry-worktrees-cleanup-delete-remote-tracking-refs-description = سجل Git المحلي فقط. يبقى الفرع على المستودع البعيد.
+settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--label = تقديم فروع أشجار العمل سريعًا
+settings-search-entry-worktrees-syncing-auto-fast-forward-branches--recommended--description = بعد كل جلب، إذا لم تكن هناك تغييرات محلية (⁨fast-forward⁩). لا يدمج ولا يعيد التأسيس أبدًا.
+settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--label = تقديم الفرع الافتراضي سريعًا
+settings-search-entry-worktrees-syncing-auto-fast-forward-default-branch--recommended--description = بعد كل جلب، عندما تكون شجرة عملك الرئيسية عليه دون تغييرات محلية (⁨fast-forward⁩).
+settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--label = تسمية أشجار العمل من الرسالة الأولى
+settings-search-entry-worktrees-automatic-naming-automatic-worktree-naming--recommended--description = عند التعطيل، يُطلب منك اسم. في الحالتين تُسمّى علامات التبويب من رسالتها الأولى.
+settings-search-entry-worktrees-automatic-naming-branch-name-rules-label = أسماء الفروع
+settings-search-entry-worktrees-automatic-naming-branch-name-rules-description = كيف تُسمّى الفروع الجديدة.
+settings-search-entry-agents-defaults-new-tabs-open-in-label = فتح علامات التبويب الجديدة في
+settings-search-entry-agents-defaults-new-tabs-open-in-description = الوكلاء الذين ليس لهم عرض محادثة يُفتحون دائمًا في طرفية.
+settings-search-entry-agents-defaults-naming-model-label = أسماء أشجار العمل وعناوين علامات التبويب
+settings-search-entry-agents-defaults-naming-model-description = إذا لم يكن ذلك النموذج متاحًا، يُستخدم نموذج سريع آخر.
+settings-search-entry-agents-defaults-prompt-enhancement-model-label = تحسين المطالبة
+settings-search-entry-agents-defaults-prompt-enhancement-model-description = النموذج الذي يحسّن المطالبة.
+settings-search-entry-agents-defaults-branch-name-rules-label = أسماء الفروع
+settings-search-entry-agents-defaults-branch-name-rules-description = كيف تُسمّى الفروع الجديدة.
+settings-search-entry-agents-routing-session-default-label = الوكيل والنموذج الافتراضيان
+settings-search-entry-agents-routing-session-default-description = تتبعه المهام السريعة والدقيقة حتى تغيّرها.
+settings-search-entry-agents-routing-fast-actions-label = المهام السريعة
+settings-search-entry-agents-routing-fast-actions-description = الالتزامات وطلبات السحب والأسماء والمطالبات.
+settings-search-entry-agents-routing-thorough-actions-label = المهام الدقيقة
+settings-search-entry-agents-routing-thorough-actions-description = الإصلاحات والنزاعات وردود المراجعة.
+settings-search-entry-routing-accounts-claude-code-account-label = حساب Claude Code
+settings-search-entry-routing-accounts-codex-account-label = حساب Codex
+settings-search-entry-routing-git-buttons-click-behavior-label = عند النقر على زر Git
+settings-search-entry-routing-git-buttons-commit-label = التزام
+settings-search-entry-routing-git-buttons-commit-and-push-label = التزام ودفع
+settings-search-entry-routing-git-buttons-create-pr-label = إنشاء PR
+settings-search-entry-routing-git-buttons-resolve-conflicts-label = حل النزاعات
+settings-search-entry-routing-git-buttons-fix-ci-label = إصلاح CI
+settings-search-entry-routing-git-buttons-fix-blocked-merge-label = إصلاح الدمج المحجوب
+settings-search-entry-routing-git-buttons-fix-comments-label = إصلاح التعليقات
+settings-search-entry-routing-git-buttons-fix-requested-changes-label = إصلاح التغييرات المطلوبة
+settings-search-entry-routing-writing-and-review-generated-commit-messages-label = مسودات رسائل الالتزام
+settings-search-entry-routing-writing-and-review-review-replies-label = ردود المراجعة
+settings-search-entry-agents-providers-claude-code-provider-label = Claude Code
+settings-search-entry-agents-providers-claude-code-provider-description = النماذج والحسابات وخيارات بدء التشغيل.
 settings-search-entry-agents-providers-claude-interactive-mode-label = الوضع التفاعلي لـ Claude
 settings-search-entry-agents-providers-claude-interactive-mode-description = شغّل محادثات Claude المحلية في الوضع التفاعلي لـ Claude Code بدلاً من وضع الطباعة (claude -p). تستخدم مساحات عمل SSH وضع الطباعة دائماً. ينطبق على المحادثات المفتوحة حديثاً.
-settings-search-entry-agents-providers-codex-provider-label = مزود Codex
-settings-search-entry-agents-providers-codex-provider-description = قم بتمكين Codex وقم بتكوين نماذجه وملفائه الشخصية وأعلام الإطلاق.
-settings-search-entry-agents-providers-pi-provider-label = مزود Pi
-settings-search-entry-agents-providers-pi-provider-description = تمكين Pi وتكوين نماذجه وإطلاق الأعلام.
-settings-search-entry-agents-providers-oh-my-pi-provider-label = Oh My Pi المزود
-settings-search-entry-agents-providers-oh-my-pi-provider-description = قم بتمكين Oh My Pi وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-prime-agent-provider-label = Prime Agent المزود
-settings-search-entry-agents-providers-prime-agent-provider-description = قم بتمكين Prime Agent وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-grok-provider-label = Grok المزود
-settings-search-entry-agents-providers-grok-provider-description = قم بتمكين Grok وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-factory-provider-label = مزود المصنع
-settings-search-entry-agents-providers-factory-provider-description = فعل المصنع وقم بتكوين نماذجه وأعلام الإطلاق.
-settings-search-entry-agents-providers-cursor-provider-label = مزود Cursor
-settings-search-entry-agents-providers-cursor-provider-description = قم بتمكين Cursor وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-antigravity-provider-label = مزود مضاد الجاذبية
-settings-search-entry-agents-providers-antigravity-provider-description = فعل Antigravity وقم بتكوين نماذجه وأعلام الإطلاق.
-settings-search-entry-agents-providers-hermes-provider-label = Hermes المزود
-settings-search-entry-agents-providers-hermes-provider-description = قم بتمكين Hermes وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-mistral-vibe-provider-label = مزود Mistral Vibe
-settings-search-entry-agents-providers-mistral-vibe-provider-description = فعّل Mistral Vibe واضبط علامات تشغيله.
-settings-search-entry-agents-providers-qwen-code-provider-label = Qwen Code المزود
-settings-search-entry-agents-providers-qwen-code-provider-description = قم بتمكين Qwen Code وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-kimi-code-provider-label = Kimi Code المزود
-settings-search-entry-agents-providers-kimi-code-provider-description = قم بتمكين Kimi Code وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-gemini-provider-label = Gemini المزود
-settings-search-entry-agents-providers-gemini-provider-description = قم بتمكين Gemini وقم بتكوين نماذجه وعلامات الإطلاق.
-settings-search-entry-agents-providers-kiro-provider-label = مزود Kiro
-settings-search-entry-agents-providers-kiro-provider-description = قم بتمكين Kiro وقم بتكوين نماذجه وأعلام الإطلاق.
-settings-search-entry-agents-providers-traecli-provider-label = موفر TRAE CLI
-settings-search-entry-agents-providers-traecli-provider-description = تفعيل TRAE CLI وتهيئة علامات التشغيل الخاصة به.
-settings-search-entry-agents-providers-opencode-provider-label = مزود OpenCode
-settings-search-entry-agents-providers-opencode-provider-description = قم بتمكين OpenCode وقم بتكوين نماذجه وأعلام الإطلاق.
-settings-search-entry-agents-providers-copilot-provider-label = Copilot المزود
-settings-search-entry-agents-providers-copilot-provider-description = تمكين Copilot وقم بتكوين نماذجه وإطلاق الأعلام.
-settings-search-entry-agents-providers-provider-model-defaults-label = إعدادات نموذج المزود
-settings-search-entry-agents-providers-provider-model-defaults-description = اختر النماذج الافتراضية لكل مزود للجلسات والسريعة والشاملة والإجراءات المثبتة.
-settings-search-entry-agents-providers-shared-launch-flags-label = أعلام الإطلاق المشترك
-settings-search-entry-agents-providers-shared-launch-flags-description = تمت إضافة الأعلام إلى كل إطلاق لمزود الخدمة.
-settings-search-entry-agents-providers-starting-mode-label = وضع البدء
-settings-search-entry-agents-providers-starting-mode-description = وضع الأذونات الذي تبدأ به علامات تبويب الدردشة والطرفية الجديدة، بالاسم الذي يستخدمه كل مزوّد.
-settings-search-entry-profiles-profiles-profile-definitions-label = تعريفات الملف الشخصي
-settings-search-entry-profiles-profiles-profile-definitions-description = إعدادات CLI المحلية القابلة لإعادة الاستخدام ومسارات الملفات الشخصية لمزودي الخدمة المدعومين.
-settings-search-entry-profiles-defaults-by-scope-provider-profile-defaults-label = إعدادات ملفات تعريف المزودين
-settings-search-entry-profiles-defaults-by-scope-provider-profile-defaults-description = اختر الملف الشخصي المستخدم لمزود حسب نطاق Global أو Workspace أو Project.
-settings-search-entry-commands-custom-commands-custom-commands-label = أوامر مخصصة
-settings-search-entry-commands-custom-commands-custom-commands-description = إنشاء وتحرير قوالب أوامر AI مخصصة للنطاق النشط.
-settings-search-entry-commands-prompt-templates-inline-commit-prompt-label = موجه الالتزام الداخلي
-settings-search-entry-commands-prompt-templates-inline-commit-prompt-description = قالب التوجيه لإجراءات الالتزام الداخلي.
-settings-search-entry-commands-prompt-templates-create-pr-prompt-label = إنشاء PR الموضوع
-settings-search-entry-commands-prompt-templates-create-pr-prompt-description = قالب المطالبة لإنشاء PR الإجراءات.
-settings-search-entry-commands-prompt-templates-commit---push-prompt-label = ملف الالتزام والدفع
-settings-search-entry-commands-prompt-templates-commit---push-prompt-description = قالب المطالبة لإجراءات الالتزام والدفع.
-settings-search-entry-commands-prompt-templates-commit-prompt-label = طلب الالتزام
-settings-search-entry-commands-prompt-templates-commit-prompt-description = قالب مطالبة لإجراءات الالتزام المحلية فقط.
-settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-label = محفز حل النزاعات
-settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-description = قالب التوجيه لإجراءات حل النزاعات.
-settings-search-entry-commands-prompt-templates-review-prompt-label = موضوع المراجعة
-settings-search-entry-commands-prompt-templates-review-prompt-description = قالب التوجيه لإجراءات المراجعة.
-settings-search-entry-commands-prompt-templates-fix-ci-prompt-label = إصلاح CI الموضوع
-settings-search-entry-commands-prompt-templates-fix-ci-prompt-description = قالب التوجيه لإجراءات إصلاح CI.
-settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-label = إصلاح موجه الدمج المحجب
-settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-description = قالب المطالبة لإصلاح إجراءات الدمج المحجوبة.
-settings-search-entry-commands-prompt-templates-fix-comments-prompt-label = إصلاح موضوع التعليقات
-settings-search-entry-commands-prompt-templates-fix-comments-prompt-description = قالب المطالبة لإجراءات إصلاح التعليقات.
-settings-search-entry-commands-prompt-templates-fix-changes-prompt-label = ملف إصلاح التغييرات
-settings-search-entry-commands-prompt-templates-fix-changes-prompt-description = قالب المطالبة لإجراءات إصلاح التغييرات.
+settings-search-entry-agents-providers-codex-provider-label = Codex
+settings-search-entry-agents-providers-codex-provider-description = إذن البدء والنماذج والحسابات وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-hide-threads-from-codex-app-label = إبقاء المحادثات الجديدة خارج تطبيق Codex
+settings-search-entry-agents-providers-hide-threads-from-codex-app-description = المحادثات الموجودة لديك وما يتفرع منها تبقى في مكانها.
+settings-search-entry-agents-providers-pi-provider-label = Pi
+settings-search-entry-agents-providers-pi-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-oh-my-pi-provider-label = OMP
+settings-search-entry-agents-providers-oh-my-pi-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-prime-agent-provider-label = Prime Agent
+settings-search-entry-agents-providers-prime-agent-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-grok-provider-label = Grok
+settings-search-entry-agents-providers-grok-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-factory-provider-label = Factory
+settings-search-entry-agents-providers-factory-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-cursor-provider-label = Cursor
+settings-search-entry-agents-providers-cursor-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-antigravity-provider-label = Antigravity
+settings-search-entry-agents-providers-antigravity-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-hermes-provider-label = Hermes
+settings-search-entry-agents-providers-hermes-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-mistral-vibe-provider-label = Mistral Vibe
+settings-search-entry-agents-providers-mistral-vibe-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-qwen-code-provider-label = Qwen Code
+settings-search-entry-agents-providers-qwen-code-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-kimi-code-provider-label = Kimi Code
+settings-search-entry-agents-providers-kimi-code-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-gemini-provider-label = Gemini
+settings-search-entry-agents-providers-gemini-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-kiro-provider-label = Kiro
+settings-search-entry-agents-providers-kiro-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-traecli-provider-label = TRAE CLI
+settings-search-entry-agents-providers-traecli-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-opencode-provider-label = OpenCode
+settings-search-entry-agents-providers-opencode-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-copilot-provider-label = Copilot
+settings-search-entry-agents-providers-copilot-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-provider-model-defaults-label = النماذج المعروضة في قوائم الاختيار
+settings-search-entry-agents-providers-provider-model-defaults-description = إخفاء النماذج التي لا تستخدمها، لكل وكيل.
+settings-search-entry-agents-providers-shared-launch-flags-label = خيارات بدء التشغيل
+settings-search-entry-agents-providers-shared-launch-flags-description = تُضاف كلما بدأ وكيل.
+settings-search-entry-agents-providers-starting-mode-label = أذونات البدء
+settings-search-entry-agents-providers-starting-mode-description = مقدار ما يفعله الوكيل قبل أن يسأل، في المحادثات والطرفيات الجديدة.
+settings-search-entry-profiles-profiles-profile-definitions-label = الحسابات
+settings-search-entry-profiles-profiles-profile-definitions-description = إضافة الحسابات التي يستخدمها وكلاؤك وتسجيل الدخول إليها وإزالتها.
+settings-search-entry-commands-custom-commands-custom-commands-label = الأوامر المخصصة
+settings-search-entry-commands-custom-commands-custom-commands-description = مطالباتك وأوامر Shell الخاصة بك، بنقرة واحدة.
+settings-search-entry-commands-prompt-templates-enhance-prompt-instructions-label = تعليمات تحسين المطالبة
+settings-search-entry-commands-prompt-templates-enhance-prompt-instructions-description = كيف تُعاد كتابة مسودتك عند استخدام «تحسين المطالبة».
+settings-search-entry-commands-branch-naming-worktree-labels-label = تسميات أشجار العمل
+settings-search-entry-commands-branch-naming-worktree-labels-description = قاعدة الأسماء القصيرة التي تحصل عليها أشجار العمل في الشريط الجانبي.
+settings-search-entry-commands-prompt-templates-inline-commit-prompt-label = مطالبة مسودات رسائل الالتزام
+settings-search-entry-commands-prompt-templates-inline-commit-prompt-description = التعليمات وراء رسائل الالتزام المُنشأة.
+settings-search-entry-commands-prompt-templates-create-pr-prompt-label = مطالبة إنشاء PR
+settings-search-entry-commands-prompt-templates-create-pr-prompt-description = النص وراء زر «إنشاء PR».
+settings-search-entry-commands-prompt-templates-commit---push-prompt-label = مطالبة الالتزام والدفع
+settings-search-entry-commands-prompt-templates-commit---push-prompt-description = النص وراء زر «التزام ودفع».
+settings-search-entry-commands-prompt-templates-commit-prompt-label = مطالبة الالتزام
+settings-search-entry-commands-prompt-templates-commit-prompt-description = النص وراء زر «التزام».
+settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-label = مطالبة حل النزاعات
+settings-search-entry-commands-prompt-templates-resolve-conflicts-prompt-description = النص وراء زر «حل».
+settings-search-entry-commands-prompt-templates-review-prompt-label = مطالبة ردود المراجعة
+settings-search-entry-commands-prompt-templates-review-prompt-description = لتعليقات المراجعة التي تُعالَج في طرفية أو في الخلفية.
+settings-search-entry-commands-prompt-templates-fix-ci-prompt-label = مطالبة إصلاح CI
+settings-search-entry-commands-prompt-templates-fix-ci-prompt-description = النص وراء زر «إصلاح» عند فشل الفحوصات.
+settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-label = مطالبة إصلاح الدمج المحجوب
+settings-search-entry-commands-prompt-templates-fix-blocked-merge-prompt-description = النص وراء زر «تحقيق» عندما لا يمكن دمج طلب سحب.
+settings-search-entry-commands-prompt-templates-fix-comments-prompt-label = مطالبة إصلاح التعليقات
+settings-search-entry-commands-prompt-templates-fix-comments-prompt-description = النص وراء زر «إصلاح» عند وجود تعليقات لم تُحل.
+settings-search-entry-commands-prompt-templates-fix-changes-prompt-label = مطالبة إصلاح التغييرات المطلوبة
+settings-search-entry-commands-prompt-templates-fix-changes-prompt-description = النص وراء زر «إصلاح» عندما تطلب مراجعة تغييرات.
+settings-search-entry-commands-injected-instructions-session-context-prompt-label = تعليمات البدء
+settings-search-entry-commands-injected-instructions-session-context-prompt-description = اقرأ أو غيّر ما يُقال لكل وكيل عند بدئه.
+settings-search-entry-commands-injected-instructions-plan-mode---handoff-label = تعليمات وضع الخطة
+settings-search-entry-commands-injected-instructions-plan-mode---handoff-description = اقرأ ما يُقال للوكلاء أثناء التخطيط.
+settings-search-entry-commands-injected-instructions-compacted-conversation-seed-label = تعليمات المحادثات المضغوطة
+settings-search-entry-commands-injected-instructions-compacted-conversation-seed-description = اقرأ ما يرافق ملخص المحادثة المضغوطة.
+settings-search-entry-commands-injected-instructions-worktree---branch-group-setup-label = تعليمات أشجار العمل الجديدة والسياق المشترك
+settings-search-entry-commands-injected-instructions-worktree---branch-group-setup-description = اقرأ ما يُقال لأول محادثة أو طرفية في شجرة عمل جديدة.
+settings-search-entry-commands-injected-instructions-review-comment-dispatch-label = تعليمات تعليقات المراجعة
+settings-search-entry-commands-injected-instructions-review-comment-dispatch-description = اقرأ ما يرافق التعليقات التي تسلّمها إلى وكيل.
+settings-search-entry-commands-injected-instructions-naming---title-wrappers-label = تعليمات الأسماء والعناوين
+settings-search-entry-commands-injected-instructions-naming---title-wrappers-description = اقرأ الطلب الكامل وراء الأسماء والعناوين.
+settings-search-entry-commands-injected-instructions-commit--pr---rewrite-wrappers-label = تعليمات المسودات والتنبؤات
+settings-search-entry-commands-injected-instructions-commit--pr---rewrite-wrappers-description = اقرأ قواعد رسائل الالتزام ونص طلبات السحب والتنبؤات.
+settings-search-entry-commands-injected-instructions-automation-contracts-label = تعليمات الأتمتة
+settings-search-entry-commands-injected-instructions-automation-contracts-description = اقرأ ما يُقال لعمليات التشغيل غير المراقبة.
+settings-search-entry-commands-injected-instructions-browser-blocks----mentions-label = تعليمات المتصفح و⁨@mentions⁩
+settings-search-entry-commands-injected-instructions-browser-blocks----mentions-description = اقرأ ما يرافق ملاحظات الصفحات وأخطاء وحدة التحكم والإشارات.
 settings-search-entry-extensions-build-label = إنشاء إضافة
-settings-search-entry-extensions-build-description = صِف عرضًا وسيبنيه وكيلك معك.
-settings-search-entry-extensions-approval-label = السؤال قبل التشغيل
-settings-search-entry-extensions-approval-description = متى تحتاج الإضافات إلى موافقتك قبل تشغيلها.
-settings-ai-untitled-command = أمر غير معنون
+settings-search-entry-extensions-build-description = صِف عرضًا وسيبنيه وكيل معك، بجانب معاينة مباشرة.
+settings-search-entry-extensions-approval-label = السؤال قبل تشغيل الإضافات
+settings-search-entry-extensions-approval-description = ترى ما يمكنها فعله، ثم توافق عليها مرة واحدة. وستطلب موافقتك مجددًا إذا أرادت لاحقًا وصولًا أوسع.
+settings-ai-untitled-command = أمر دون عنوان
 settings-ai-no-command-yet = لا يوجد أمر حتى الآن
-settings-ai-command-name-placeholder = اسم الأمر
-settings-ai-command-text-placeholder = نص الأمر...
-settings-ai-command-injection-tooltip = في دردشة API، يُضاف هذا النص كتعليمات إعداد مخفية. أمّا في دردشات الطرفية، فيظهر نص الأمر للمستخدم.
-settings-ai-command-auto-submit-description = في API الدردشة، يصبح الاسم هو الرسالة المرئية فقط عندما يكون الإرسال التلقائي مفعلا.
-settings-ai-command-launch-behavior-description = هذا هو الوضع الافتراضي. اضغط باستمرار على زر Cmd عند الإطلاق لاستخدام الوضع البديل.
-settings-ai-command-open-location-description = اختر مكان فتح علامات التبويب الجديدة لهذا الأمر. الإعداد الافتراضي يتبع الإعداد العام.
-settings-ai-command-provider-description = تجاوز اختياري لمزود AI. الإعداد الافتراضي يتبع توجيه الجلسة الافتراضي. اختر None لتشغيل الأمر كأمر shell خام (يفتح دائما تبويب طرفية جديد).
-settings-ai-branch-naming-rule-description = قاعدة لفروع شجرة العمل المؤقتة التي أعيدت تسميتها AI، على سبيل المثال `feat/oauth2-login`.
-settings-ai-new-tabs-open-description = اختر مكان فتح علامات تبويب الجلسات الجديدة.
-settings-ai-new-tabs-chat-unsupported = { $provider } لا يدعم واجهة الدردشة — تبويبات جديدة تفتح في الطرفية.
-settings-ai-inherited-from-global = الموروثة من جلوبال
-settings-ai-inherited-from-workspace-global = موروث من Workspace/Global
+settings-ai-command-name-placeholder = الاسم
+settings-ai-command-text-placeholder = ما الذي ينبغي أن يفعله الوكيل؟
+settings-ai-command-auto-submit-description = تعرض المحادثة اسم الأمر وتعطي الوكيل المطالبة. تعرض الطرفية المطالبة نفسها. عند التعطيل، تنتظر المطالبة أن تحررها وترسلها.
+settings-ai-command-launch-behavior-description = المحادثة الحالية هي المحادثة أو طرفية الوكيل التي في المقدمة. اضغط باستمرار على ⁨{ $modifier }⁩ في قائمة «الأوامر» للخيار الآخر. تستخدم البطاقات في محادثة جديدة تلك المحادثة دائمًا.
+settings-ai-command-provider-description = إذا لم يكن متاحًا، يُستخدم الوكيل الافتراضي.
+settings-ai-branch-naming-rule-description = كيف تُسمّى الفروع تلقائيًا، مثل ⁨feat/oauth2-login⁩.
+settings-ai-new-tabs-open-description = الوكلاء الذين ليس لهم عرض محادثة يُفتحون دائمًا في طرفية.
+settings-ai-new-tabs-chat-unsupported = ليس لـ { $provider } عرض محادثة، لذا تُفتح علامات تبويبه في طرفية. يبقى «{ $saved }» محفوظًا للوكلاء الذين لهم هذا العرض.
 settings-ai-using-default = استخدام الافتراضي
-settings-ai-override = تجاوز
-settings-ai-session-default-provider = افتراضي الجلسة ({ $provider })
-settings-ai-dispatch-reuse-prepare = تبويب إعادة الاستخدام (تحضير)
-settings-ai-dispatch-reuse-submit = تبويب إعادة الاستخدام (إرسال)
-settings-ai-dispatch-new-prepare = تبويب جديد (تحضير)
-settings-ai-dispatch-new-submit = تبويب جديد (إرسال)
-settings-ai-dispatch-background = في الخلفية
-settings-ai-dispatch-reuse = تبويب إعادة الاستخدام
-settings-ai-dispatch-new = تبويب جديد
-settings-ai-mixed = مختلط
-settings-ai-current-chat = الدردشة الحالية
-settings-ai-provider-toggle-description = اعرض هذا المزود في قائمة التبويب الجديد وواجهة الدردشة.
-settings-ai-provider-last-enabled-description = { $description } يجب أن يبقى مزود واحد على الأقل مفعلا.
-settings-ai-provider-status-chat-terminal = المحادثة والطرفية
-settings-ai-provider-status-terminal = الطرفية
-settings-ai-provider-status-disabled = معطّل
-settings-ai-provider-disabled-detail = فعّل { $provider } لضبط نماذجه وخيارات تشغيله.
+settings-ai-override = استبدال نص التطبيق
+settings-ai-session-default-provider = الافتراضي ({ $provider })
+settings-ai-dispatch-reuse-prepare = ملء المحادثة الحالية
+settings-ai-dispatch-reuse-submit = إرسال في المحادثة الحالية
+settings-ai-dispatch-new-prepare = ملء علامة تبويب جديدة
+settings-ai-dispatch-new-submit = إرسال في علامة تبويب جديدة
+settings-ai-dispatch-background = تشغيل في الخلفية
+settings-ai-dispatch-new = علامة تبويب جديدة
+settings-ai-current-chat = المحادثة الحالية
+settings-ai-provider-toggle-description = يتطلب الأمر ⁨{ $command }⁩.
+settings-ai-provider-last-enabled-description = يجب أن يبقى وكيل واحد على الأقل مفعّلًا.
+settings-ai-provider-status-terminal = للطرفية فقط
 settings-ai-provider-section-models = النماذج
-settings-ai-provider-section-chat = المحادثة
-settings-ai-provider-section-runtime = بيئة التشغيل
-settings-ai-provider-profiles-description = الحسابات ومجلدات الإعداد لهذا المزوّد.
-settings-ai-provider-manage-profiles = إدارة الملفات الشخصية
-settings-ai-provider-antigravity-description = تفعيل دعم محادثات Antigravity والطرفية (يتطلب تثبيت Antigravity CLI `agy`).
-settings-ai-provider-hermes-description = تفعيل هيرميس كمزود طرفية (يتطلب تثبيت `hermes` Hermes Agent).
-settings-ai-provider-vibe-description = تفعيل Mistral Vibe كمزود طرفية (يتطلب تثبيت واجهة سطر الأوامر `vibe`).
-settings-ai-provider-qwen-description = تفعيل كود كوين كمزود طرفية (يتطلب تثبيت كود كوين CLI `qwen`).
-settings-ai-provider-kimi-description = تفعيل رمز Kimi كمزود دردشة وطرفية (يتطلب تثبيت رمز Kimi الحالي CLI `kimi`).
-settings-ai-provider-gemini-legacy-description = تفعيل Gemini CLI القديم كمزود طرفية (يتطلب Gemini CLI مثبتا).
-settings-ai-provider-kiro-description = تمكين Kiro كمزود طرفية (يتطلب تثبيت kiro-cli).
-settings-ai-provider-copilot-description = تفعيل Copilot كمزود طرفية (يتطلب GitHub Copilot CLI مثبتا).
-settings-ai-provider-factory-description = تفعيل درويد المصنع كمزود طرفية (يتطلب تثبيت CLI `droid` درويد المصنع).
-settings-ai-provider-traecli-description = تفعيل TRAE CLI كموفر للطرفية (يتطلب TRAE CLI 2.0 ⁨`traecli`⁩ وخطة TRAE Enterprise مع إمكانية الوصول إلى CLI).
-settings-ai-profile = الملف الشخصي
+settings-ai-provider-gemini-legacy-description = يتطلب الأمر ⁨gemini⁩. هذا هو Gemini CLI الأقدم.
+settings-ai-provider-traecli-description = يتطلب ⁨traecli 2.0⁩ وخطة TRAE Enterprise تتيح الوصول إلى CLI.
+settings-ai-profile = الحساب
 settings-ai-profile-description = ملف CLI المحلي المستخدم عند إطلاق هذا المزود.
-settings-ai-provider-command-override-description = يتجاوز الملف التنفيذي المستخدم لتشغيل هذا المزوّد (مثل غلاف كـ 'headroom wrap claude'). يجب أن يشغّل أمرك المزوّد باسمه، مثل 'claude'، لا بمسار كامل، كي يتمكن super.engineering من إضافة خطافاته. بدونها يتوقف «التبديل إلى عرض المحادثة» وحالة الوكيل المباشرة عن العمل.
-settings-ai-provider-default = افتراضي المزود
-settings-ai-untitled-profile = الملف الشخصي غير المعنون
-settings-ai-remove-profile = إزالة الملف الشخصي
-settings-ai-profile-command-description = يتجاوز ملف التنفيذ المستخدم لتشغيل هذا المزود. انتهى بالاسم الثنائي لمزود الخدمة (مثل claude) للحفاظ على تفعيل تكامل الموصلات الفائقة.
-settings-ai-profile-config-description = دليل الإعدادات: الصق مسار مخفي مثل ~/.claude، أو تصفح من المنزل. يتم إنشاء ملف تعريف جديد إذا لم يكن موجودا. تطبق أعلام الإطلاق فقط مع هذا الملف الشخصي، بعد المشاركة.
+settings-ai-provider-command-override-description = بدء { $agent } بطريقة أخرى، مثلًا عبر برنامج وسيط.
+settings-ai-untitled-profile = دون عنوان
+settings-ai-remove-profile = إزالة…
+settings-ai-profile-command-description = يحل محل أمر { $agent } لهذا الحساب. اختمه بـ ⁨{ $command }⁩.
+settings-ai-profile-config-description = تُضاف بعد خيارات { $agent } نفسه. تُملأ ⁨{ $placeholders }⁩ عند بدء التشغيل.
+settings-ai-ssh-profile-config-description = على ⁨{ $host }⁩. استخدم مسارًا مطلقًا، أو ابدأ بـ ⁨~/⁩. يُنشئه تسجيل الدخول عند الحاجة.
 settings-ai-global = عالمي
-settings-ai-workspace = مساحة العمل
-settings-ai-project = المشروع
-settings-ai-no-workspaces-configured = لا توجد مساحات عمل مضبوطة.
-settings-ai-no-projects-configured = لا مشاريع مهيأة.
 settings-ai-no-workspace = لا مساحة عمل
 settings-ai-no-project = لا مشروع
 settings-ai-no-workspace-selected = لا يوجد مساحة عمل محددة
@@ -2803,68 +3487,68 @@ settings-ai-global-profile-default-description = احتياطي لجميع أم�
 settings-ai-workspace-profile-default-description = يتجاوز الوضع بشكل عام لمساحة العمل المختارة.
 settings-ai-project-profile-default-description = يتجاوز مساحة العمل/الوضع العام للمشروع المحدد.
 settings-ai-model-defaults = إعدادات النماذج الافتراضية
-common-select = سيلكت
+common-select = تحديد
 settings-keybinding-action-new-tab = علامة تبويب جديدة
-settings-keybinding-action-new-tab-in = علامة تبويب جديدة في
-settings-keybinding-action-choose-open-app = اختيار تطبيق للفتح
+settings-keybinding-action-new-tab-in = علامة تبويب جديدة من نوع…
+settings-keybinding-action-choose-open-app = فتح في تطبيق آخر…
 settings-keybinding-action-custom-commands = الأوامر المخصصة
 settings-keybinding-action-notifications-show-queue = التركيز على قائمة الانتظار أو منضدة العمل
-settings-keybinding-action-notifications-jump-latest = قائمة الانتظار / منضدة العمل: الانتقال إلى الأحدث
-settings-keybinding-action-notifications-add-chat = قائمة الانتظار: إضافة الدردشة الحالية كغير مقروءة
-settings-keybinding-action-notifications-toggle-unread = قائمة الانتظار: تبديل حالة العنصر المحدد كغير مقروء
+settings-keybinding-action-notifications-jump-latest = قائمة الانتظار أو منضدة العمل: الانتقال إلى أول عنصر غير مقروء أو جاهز
+settings-keybinding-action-notifications-add-chat = قائمة الانتظار أو منضدة العمل: إضافة العنصر الحالي
+settings-keybinding-action-notifications-toggle-unread = قائمة الانتظار: تبديل حالة قراءة العنصر المحدد
 settings-keybinding-action-notifications-toggle-preview = قائمة الانتظار: إظهار المعاينة أو إخفاؤها
 settings-keybinding-action-notifications-toggle-grouping = قائمة الانتظار: التجميع حسب الميزة أو المحادثة
-settings-keybinding-action-notifications-close-chat = قائمة الانتظار: إغلاق علامة تبويب الدردشة المحددة
+settings-keybinding-action-notifications-close-chat = قائمة الانتظار: إغلاق علامة تبويب المحادثة المحددة
 settings-keybinding-action-notifications-toggle-all = قائمة الانتظار: توسيع كل البطاقات أو طيها
-settings-keybinding-action-notifications-mark-oldest = قائمة الانتظار / منضدة العمل: التأجيل أو الاستبعاد ثم المتابعة
-settings-keybinding-action-notifications-select-older = قائمة الانتظار / منضدة العمل: التنقل إلى الأقدم / التالي
-settings-keybinding-action-notifications-select-newer = قائمة الانتظار / منضدة العمل: التنقل إلى الأحدث / السابق
-settings-keybinding-action-notifications-go-to-source = قائمة الانتظار: فتح الدردشة المحددة
-settings-keybinding-action-notifications-dismiss = قائمة الانتظار: تجاهل العنصر المحدد
+settings-keybinding-action-notifications-mark-oldest = قائمة الانتظار أو منضدة العمل: التأجيل أو الاستبعاد ثم الانتقال إلى التالي
+settings-keybinding-action-notifications-select-older = قائمة الانتظار أو منضدة العمل: الانتقال إلى العنصر التالي
+settings-keybinding-action-notifications-select-newer = قائمة الانتظار أو منضدة العمل: الانتقال إلى العنصر السابق
+settings-keybinding-action-notifications-go-to-source = قائمة الانتظار: فتح المحادثة المحددة
+settings-keybinding-action-notifications-dismiss = قائمة الانتظار: استبعاد المحدد
 settings-keybinding-action-notifications-remind = قائمة الانتظار: ذكّرني
-settings-keybinding-action-notifications-remove-current-chat = قائمة الانتظار: إزالة الدردشة الحالية
+settings-keybinding-action-notifications-remove-current-chat = قائمة الانتظار أو منضدة العمل: إزالة العنصر الحالي
 settings-keybinding-action-toggle-workbench = إظهار أو إخفاء منضدة العمل
 settings-keybinding-action-focus-workbench = منضدة العمل: التركيز
 settings-keybinding-action-focus-workbench-next = منضدة العمل: التركيز على العنصر النشط التالي
-settings-keybinding-action-submit-and-focus-workbench = منضدة العمل: إرسال والانتقال / البقاء
+settings-keybinding-action-submit-and-focus-workbench = منضدة العمل: الإرسال ثم الانتقال إلى التالي أو البقاء
 settings-keybinding-action-workbench-next = منضدة العمل: العنصر التالي
 settings-keybinding-action-workbench-prev = منضدة العمل: العنصر السابق
 settings-keybinding-action-workbench-prev-section = منضدة العمل: القسم السابق
 settings-keybinding-action-workbench-next-section = منضدة العمل: القسم التالي
-settings-keybinding-action-workbench-open = منضدة العمل: فتح العنصر المحدد
-settings-keybinding-action-workbench-escape = منضدة العمل: إغلاق الطبقة العلوية أو الخروج من التركيز
+settings-keybinding-action-workbench-open = منضدة العمل: فتح العنصر المركّز عليه
+settings-keybinding-action-workbench-escape = منضدة العمل: إغلاق الطبقة العلوية أو الخروج
 settings-keybinding-action-workbench-dismiss = منضدة العمل: استبعاد أو استعادة
 settings-keybinding-action-workbench-dismiss-below = منضدة العمل: استبعاد كل ما بالأسفل
 settings-keybinding-action-workbench-toggle-expand = منضدة العمل: توسيع البطاقة أو طيها
-settings-keybinding-action-workbench-toggle-peek = منضدة العمل: تشغيل النظرة المباشرة أو إيقافها
+settings-keybinding-action-workbench-toggle-peek = منضدة العمل: إظهار النظرة المباشرة أو إخفاؤها
 settings-keybinding-action-workbench-toggle-preview = منضدة العمل: إظهار بطاقة المعاينة أو إخفاؤها
 settings-keybinding-action-workbench-toggle-view-mode = منضدة العمل: التبديل بين عرض أشجار العمل والمحادثات
-settings-keybinding-action-workbench-toggle-grouping = منضدة العمل: تشغيل التجميع حسب المشروع أو إيقافه
-settings-keybinding-action-workbench-open-filter = منضدة العمل: فتح عامل تصفية النطاق
+settings-keybinding-action-workbench-toggle-grouping = منضدة العمل: تفعيل التجميع حسب المشروع أو تعطيله
+settings-keybinding-action-workbench-open-filter = منضدة العمل: التصفية حسب النطاق
 settings-keybinding-action-workbench-toggle-pin = منضدة العمل: تثبيت العنصر أو إلغاء تثبيته
 settings-keybinding-action-workbench-remind = منضدة العمل: ذكّرني
 settings-keybinding-action-workbench-undo-dismiss = منضدة العمل: التراجع عن الاستبعاد
-settings-keybinding-action-open-default-app = فتح في التطبيق الافتراضي
-settings-keybinding-action-settings = الإعدادات
+settings-keybinding-action-open-default-app = فتح في آخر تطبيق مستخدم
+settings-keybinding-action-settings = فتح الإعدادات
 settings-keybinding-action-open-issue-settings = مصادر المشكلات (GitHub، Linear)…
-settings-keybinding-action-run = تشغيل إجراء
-settings-keybinding-action-run-new-tab = تشغيل الإجراء في علامة تبويب جديدة
-settings-keybinding-action-increase-app-zoom = زيادة تكبير التطبيق
-settings-keybinding-action-decrease-app-zoom = تقليل تكبير التطبيق
-settings-keybinding-action-reset-app-zoom = إعادة ضبط تكبير التطبيق
-settings-keybinding-action-increase-chat-text = زيادة حجم نص الدردشة
-settings-keybinding-action-decrease-chat-text = تقليل حجم نص الدردشة
-settings-keybinding-action-reset-chat-text = إعادة ضبط حجم نص الدردشة
+settings-keybinding-action-run = تشغيل إجراء Git الحالي
+settings-keybinding-action-run-new-tab = تشغيل إجراء Git الحالي في علامة تبويب جديدة
+settings-keybinding-action-increase-app-zoom = تكبير
+settings-keybinding-action-decrease-app-zoom = تصغير
+settings-keybinding-action-reset-app-zoom = إعادة تعيين التكبير
+settings-keybinding-action-increase-chat-text = زيادة حجم نص المحادثات
+settings-keybinding-action-decrease-chat-text = تقليل حجم نص المحادثات
+settings-keybinding-action-reset-chat-text = إعادة تعيين حجم نص المحادثات
 settings-keybinding-action-increase-editor-text = زيادة حجم نص المحرر
 settings-keybinding-action-decrease-editor-text = تقليل حجم نص المحرر
-settings-keybinding-action-reset-editor-text = إعادة ضبط حجم نص المحرر
+settings-keybinding-action-reset-editor-text = إعادة تعيين حجم نص المحرر
 settings-keybinding-action-increase-terminal-tab-text = زيادة حجم نص علامة تبويب الطرفية
 settings-keybinding-action-decrease-terminal-tab-text = تقليل حجم نص علامة تبويب الطرفية
-settings-keybinding-action-reset-terminal-tab-text = إعادة ضبط حجم نص علامة تبويب الطرفية
-settings-keybinding-action-increase-sidebar-terminal-text = زيادة حجم نص طرفية الشريط الجانبي الأيمن
-settings-keybinding-action-decrease-sidebar-terminal-text = تقليل حجم نص طرفية الشريط الجانبي الأيمن
-settings-keybinding-action-reset-sidebar-terminal-text = إعادة ضبط حجم نص الطرفية في الشريط الجانبي الأيمن
-settings-keybinding-action-toggle-terminal = إظهار أو إخفاء الطرفية
+settings-keybinding-action-reset-terminal-tab-text = إعادة تعيين حجم نص علامة تبويب الطرفية
+settings-keybinding-action-increase-sidebar-terminal-text = زيادة حجم نص طرفية اللوحة اليمنى
+settings-keybinding-action-decrease-sidebar-terminal-text = تقليل حجم نص طرفية اللوحة اليمنى
+settings-keybinding-action-reset-sidebar-terminal-text = إعادة تعيين حجم نص طرفية اللوحة اليمنى
+settings-keybinding-action-toggle-terminal = إظهار أو إخفاء طرفية اللوحة اليمنى
 action-forward = تقدّم
 custom-actions-show-more = + { $count } أكثر
 custom-actions-untitled = بدون عنوان
@@ -2885,10 +3569,10 @@ workspace-remote-forge-cli-missing-hint = نصيحة: قم بتثبيت { $cli }
 workspace-review-request-url-copied = تم نسخ { $kind } URL
 workspace-review-request-none-yet = لا يوجد { $kind } لهذا الفرع بعد
 
-common-no-matches = لا توجد مباريات
+common-no-matches = لا نتائج مطابقة
 
-remote-cli-install-succeeded = تم تثبيت { $app_name } CLI { $package } (api={ $api }، watch={ $watch }، hooks={ $hooks }) على جهاز التحكم عن بعد.
-remote-cli-install-failed = فشل CLI التثبيت: { $error }
+remote-cli-install-succeeded = ثُبّت الإصدار ⁨{ $package }⁩.
+remote-cli-install-failed = تعذّر التثبيت: { $error }
 chat-composer-placeholder-active = اكتب رسالة...
 chat-composer-placeholder-focus-fallback = التركيز على الدردشة على الكتابة
 chat-composer-placeholder-focus-shortcut = { $shortcut } التركيز على الدردشة
@@ -3237,9 +3921,9 @@ time-days-compact = { $count } ي
 time-weeks-compact = { $count } أ
 time-months-compact = { $count } ش
 time-years-compact = { $count } ع
-git-action-checks = الشيكات
-git-action-commit-and-push = الالتزام والدفع
-git-action-commit = الالتزام
+git-action-checks = الفحوصات
+git-action-commit-and-push = التزام ودفع
+git-action-commit = التزام
 git-force-with-lease = دفع قسري مع lease
 git-force-confirm = هل تريد استبدال ⁨origin/{ $branch }⁩ بفرعك المحلي؟ سيفشل الدفع إذا لم يعد الفرع البعيد عند ⁨{ $lease }⁩.
 git-clean-worktree-required = نفّذ التزامًا بالتغييرات المحلية أو تجاهلها قبل إعادة التأسيس أو الدمج.
@@ -3249,42 +3933,42 @@ git-rebase = إعادة التأسيس
 git-rebase-onto = إعادة التأسيس على…
 git-rebase-confirm = هل تريد إعادة تطبيق ⁨{ $branch }⁩ فوق ⁨{ $target }⁩؟ يعيد هذا كتابة السجل المحلي.
 git-operation-complete = اكتملت العملية: { $action }
-git-action-push = ادفع
+git-action-push = دفع
 git-action-pull-and-push = سحب ودفع
-git-action-pull = اسحب
-git-action-resolve = العزم
-git-action-fix = الإصلاح
-git-action-investigate = التحقيق
+git-action-pull = سحب
+git-action-resolve = حل
+git-action-fix = إصلاح
+git-action-investigate = تحقيق
 git-action-update = تحديث
 git-action-ready = جاهز
-git-action-merge = الاندماج
-git-action-create = اصنع
+git-action-merge = دمج
+git-action-create = إنشاء
 git-action-create-review-request = إنشاء { $kind }
 git-action-create-draft-review-request = إنشاء مسودة { $kind }
-git-action-create-review-request-manually = أنشئ { $kind } يدويا
+git-action-create-review-request-manually = إنشاء { $kind } يدويًا
 git-action-fix-ci = إصلاح CI
-git-action-investigate-merge-blocker = التحقيق في حاجز الدمج
+git-action-investigate-merge-blocker = تحقيق فيما يمنع الدمج
 git-action-fix-comments = إصلاح التعليقات
-git-action-fix-changes = تغييرات الإصلاح
-git-action-failing-context = ({ $count } فشل)
-git-action-checking = التحقق
+git-action-fix-changes = إصلاح التغييرات
+git-action-failing-context = (الفاشلة: { $count })
+git-action-checking = جارٍ التحقق
 git-review-status-unavailable = حالة { $kind } غير متاحة
 git-review-next-retry = المحاولة التالية في { $time }
 git-action-no-changes = لا توجد تغييرات
-git-action-prepared = مستعد
-git-action-creating = الإبداع
-git-action-committing-and-pushing = الالتزام والدفع
-git-action-committing = الالتزام
-git-action-pushing = الدفع
+git-action-prepared = تم التحضير
+git-action-creating = جارٍ الإنشاء
+git-action-committing-and-pushing = جارٍ الالتزام والدفع
+git-action-committing = جارٍ الالتزام
+git-action-pushing = جارٍ الدفع
 git-action-pulling-and-pushing = جارٍ السحب والدفع
-git-action-resolving = التسوية
-git-action-fixing = التثبيت
-git-action-investigating = التحقيق
-git-action-updating = التحديث
-git-action-marking-ready = العلامة جاهزة
-git-action-merging = الاندماج
-git-action-deleting = الحذف
-git-action-preparing-review-request = التحضير { $kind }
+git-action-resolving = جارٍ الحل
+git-action-fixing = جارٍ الإصلاح
+git-action-investigating = جارٍ التحقيق
+git-action-updating = جارٍ التحديث
+git-action-marking-ready = جارٍ وضع علامة جاهز
+git-action-merging = جارٍ الدمج
+git-action-deleting = جارٍ الحذف
+git-action-preparing-review-request = جارٍ تحضير { $kind }
 git-issue-status-unavailable = تعذّر التحقق من حالتها
 git-issue-status-connect-linear = اربط Linear لترى حالتها
 git-issue-assignee-you = أنت
@@ -3360,7 +4044,7 @@ git-status-no-review-open = لا { $kind } مفتوح
 git-status-unpushed-count = غير مدفوع: { $count }
 git-status-behind-target = خلف { $target }: { $count }
 git-status-working-tree-clean = تنظيف الشجرة العامل
-git-merge-strategy-squash = الاسكو والاندماج
+git-merge-strategy-squash = دمج مضغوط (Squash)
 git-merge-strategy-merge = إنشاء التزام دمج
 git-merge-strategy-rebase = إعادة القاعدة والدمج
 checks-status-passed = تم النجاح
@@ -3394,7 +4078,7 @@ palette-footer-filter = تصفية
 palette-footer-close = إغلاق
 palette-footer-back = رجوع
 palette-action-restore = الاستعادة
-sidebar-rename-worktree-label = أعد تسمية تسمية شجرة العمل...
+sidebar-rename-worktree-label = تغيير تسمية شجرة العمل…
 group-branch-rename-title = إعادة تسمية الفرع
 secret-http-confirm-title = هل أصدرت خدمة { $issuer } العامة هذا الرمز؟
 secret-http-confirm-hosts = ينتهي الرمز بـ ⁨{ $ending }⁩. اسمح للوكلاء الذين يستخدمونه بإرساله إلى ⁨{ $hosts }⁩ حتى تنتهي صلاحيته. ألغِ إذا كان الرمز يخص تثبيتًا آخر.
@@ -3422,7 +4106,37 @@ file-menu-open-in-terminal = فتح في المحطة
 shared-context-edit-projects = تعديل المشاريع...
 history-load-backfill = استيراد السجل من المزوّد
 history-current-worktree = شجرة العمل الحالية
+settings-history-import-label = استيراد المحادثات السابقة
+settings-history-import-button = استيراد…
+settings-history-import-description = يعثر على محادثات { $agent } التي بدأتها خارج super.engineering.
+settings-history-import-known = يستطيع { $agent } إعادة فتح محادثاته لكن لا يستطيع إدراجها للاستيراد.
+settings-history-import-unavailable = لا يدعم { $agent } ذلك.
+settings-history-import-no-target = افتح شجرة عمل أولًا، ثم استورد.
+settings-history-import-title = استيراد محادثات { $agent } السابقة
+settings-history-import-body = اختر شجرة العمل التي شغّلت { $agent } فيها. ستظهر المحادثات في سجلها.
 settings-history-import-confirm = استيراد
+settings-history-import-running = جارٍ الاستيراد إلى { $target }…
+settings-history-import-result =
+    { $count ->
+        [0] لا شيء جديد لـ { $target }.
+        [zero] لا شيء جديد لـ { $target }.
+        [one] استُوردت محادثة واحدة إلى { $target }.
+        [two] استُوردت محادثتان إلى { $target }.
+        [few] استُوردت { $count } محادثات إلى { $target }.
+        [many] استُوردت { $count } محادثة إلى { $target }.
+       *[other] استُوردت { $count } محادثة إلى { $target }.
+    }
+settings-history-import-result-partial =
+    { $count ->
+        [0] لا شيء جديد لـ { $target }. تعذّرت قراءة بعض المحادثات.
+        [zero] لا شيء جديد لـ { $target }. تعذّرت قراءة بعض المحادثات.
+        [one] استُوردت محادثة واحدة إلى { $target }. تعذّرت قراءة بعضها.
+        [two] استُوردت محادثتان إلى { $target }. تعذّرت قراءة بعضها.
+        [few] استُوردت { $count } محادثات إلى { $target }. تعذّرت قراءة بعضها.
+        [many] استُوردت { $count } محادثة إلى { $target }. تعذّرت قراءة بعضها.
+       *[other] استُوردت { $count } محادثة إلى { $target }. تعذّرت قراءة بعضها.
+    }
+settings-history-import-failed = تعذّر الاستيراد إلى { $target }. تحقق من أن شجرة العمل لا تزال موجودة وأن { $agent } يبدأ، ثم أعد المحاولة.
 workspace-separate-tab-from-split = فصل التبويب عن التقسيم
 workspace-rename-tab = تبويب إعادة التسمية
 workspace-copy-full-transcript = نسخة كاملة من النص
@@ -3439,7 +4153,7 @@ palette-command-add-project = إضافة مشروع
 palette-command-new-worktree-from = شجرة عمل جديدة من...
 palette-command-toggle-left-sidebar = إظهار أو إخفاء الشريط الجانبي الأيسر
 palette-command-toggle-right-panel = إظهار أو إخفاء اللوحة اليمنى
-palette-command-rename-feature-label = إعادة تسمية وسم الميزة
+palette-command-rename-feature-label = تغيير تسمية شجرة العمل
 palette-command-rename-branch = إعادة تسمية الفرع
 palette-command-rename-tab = إعادة تسمية التبويب
 palette-command-toggle-plan-mode = تبديل وضع الخطة
@@ -3447,6 +4161,9 @@ palette-command-toggle-model-picker = إظهار أو إخفاء منتقي ال
 palette-command-switch-branch = تبديل الفرع
 palette-command-view-review-request = عرض طلب المراجعة
 palette-command-create-review-request = إنشاء طلب مراجعة
+palette-command-create-mr = إنشاء MR
+palette-command-view-mr = عرض MR
+palette-command-copy-mr-url = نسخ رابط MR
 palette-command-mark-ready-for-review = وضع علامة «جاهز للمراجعة»
 palette-command-merge-review-request = دمج طلب المراجعة (squash)
 palette-command-address-review-comments = معالجة تعليقات المراجعة
@@ -3622,18 +4339,72 @@ workspace-unpin-tab = فك التثبيت
 workspace-copy-concise-transcript = نسخ النص المختصر
 workspace-current-tab-split-disabled = افصل هذا التبويب قبل نقله إلى تقسيم آخر.
 
-settings-remote-testing-connection = اختبار...
-settings-remote-test-connection = اتصال الاختبار
+settings-remote-test-connection = اختبار
 
-settings-keybindings-add = إضافة
-settings-keybindings-clear-search = مسح الاختصار المسجّل
-settings-repository-script-variable-root-path = مسار مطلق إلى جذر المستودع الرئيسي.
-settings-repository-script-variable-workspace-name = اسم مساحة العمل الحالية (اسم مجلد Worktree).
-settings-repository-script-variable-workspace-path = المسار المطلق إلى مجلد مساحة العمل الحالي.
-settings-remote-target-label = SSH الهدف
-settings-remote-target-description = رمز وجهة SSH واحد، مثل user@host.
-settings-remote-preconnect-label = أوامر ما قبل الاتصال
-settings-remote-preconnect-description = تعمل محليًا على هذا الجهاز قبل الاتصال. تُنفَّذ الأوامر بالتسلسل، وينتظر الاتصال انتهاءها.
+settings-keybindings-add = إضافة مفاتيح
+settings-keybindings-clear-search = مسح المفاتيح
+settings-keybindings-anywhere = يعمل في أي مكان.
+settings-keybindings-topic-app = التطبيق والنافذة
+settings-keybindings-topic-tabs = علامات التبويب والتقسيم
+settings-keybindings-topic-worktrees = أشجار العمل والمشاريع ومساحات العمل
+settings-keybindings-topic-chats = المحادثات والتعليقات
+settings-keybindings-topic-run-and-git = التشغيل وGit والتطبيقات
+settings-keybindings-topic-queue-and-workbench = قائمة الانتظار ومنضدة العمل
+settings-keybindings-topic-zoom = التكبير وحجم النص
+settings-keybindings-topic-other = أخرى
+settings-keybindings-series-navigation-slot = شجرة العمل أو علامة التبويب 1 إلى 9
+settings-keybindings-series-workspace = مساحة العمل 1 إلى 10
+settings-keybindings-series-to = إلى
+settings-keybindings-or = أو
+settings-keybindings-filter-all = الكل
+settings-keybindings-filter-changed = المُغيَّرة
+settings-keybindings-filter-off = المعطّلة
+settings-keybindings-filter-unset = دون مفاتيح
+settings-keybindings-none-changed = لم تغيّر أي اختصارات
+settings-keybindings-none-off = لا اختصارات معطّلة
+settings-keybindings-none-unset = لكل الأوامر مفاتيح
+settings-keybindings-no-keys = دون مفاتيح
+settings-keybindings-press-keys = اضغط المفاتيح الجديدة
+settings-keybindings-change = تغيير ⁨{ $keys }⁩
+settings-keybindings-turn-off = تعطيل
+settings-keybindings-turn-on = تفعيل
+settings-keybindings-terminal-info = عند التعطيل، تتلقى الطرفية ⁨{ $keys }⁩، لكل الأوامر التي تستخدمها.
+settings-keybindings-reset-terminal = إعادة تعيين خيار الطرفية
+settings-keybindings-reset-blocked = لا يمكن إعادة التعيين بعد
+settings-keybindings-reset-blocked-info = المفاتيح ⁨{ $keys }⁩ يستخدمها الأمر «{ $command }».
+settings-keybindings-keeps = يحتفظ بـ ⁨{ $keys }⁩
+settings-keybindings-loses-all = يبقى دون مفاتيح
+settings-keybindings-save-failed = تعذّر حفظ هذا التغيير، لذا لا تزال اختصاراتك القديمة مستخدمة.
+settings-keybindings-reset-failed = تعذّرت إعادة تعيين اختصاراتك، لذا بقيت كما هي.
+settings-keybindings-reset-all-title = إعادة تعيين كل الاختصارات؟
+settings-keybindings-reset-all-count =
+    { $count ->
+        [zero] لا اختصارات لإعادتها إلى مفاتيحها الأصلية.
+        [one] يعود اختصار واحد إلى مفاتيحه الأصلية، بما في ذلك ما عطّلته أو استثنيته من الطرفيات.
+        [two] يعود اختصاران إلى مفاتيحهما الأصلية، بما في ذلك ما عطّلته أو استثنيته من الطرفيات.
+        [few] تعود { $count } اختصارات إلى مفاتيحها الأصلية، بما في ذلك ما عطّلته أو استثنيته من الطرفيات.
+        [many] يعود { $count } اختصارًا إلى مفاتيحها الأصلية، بما في ذلك ما عطّلته أو استثنيته من الطرفيات.
+       *[other] يعود { $count } اختصار إلى مفاتيحها الأصلية، بما في ذلك ما عطّلته أو استثنيته من الطرفيات.
+    }
+settings-keybindings-reset-all-file = يؤدي هذا إلى حذف ⁨keymap.json⁩ مع كل ما أضفته إليه يدويًا. تبقى إعدادات مفاتيح الأرقام. لا يمكن التراجع عن ذلك.
+settings-keybindings-reset-all-confirm = إعادة تعيين الكل
+settings-keybindings-digits-label-macos = ⁨⌘1⁩ إلى ⁨⌘9⁩ للتبديل بين
+settings-keybindings-digits-label-other = ⁨Ctrl+1⁩ إلى ⁨Ctrl+9⁩ للتبديل بين
+settings-keybindings-digits-description-macos = أثناء فتح منضدة العمل، يحدد خيار «أشجار العمل» عناصرها بدلًا من ذلك. تبدّل المفاتيح ⁨⌃1⁩ إلى ⁨⌃0⁩ بين مساحات العمل.
+settings-keybindings-digits-description-other = أثناء فتح منضدة العمل، يحدد خيار «أشجار العمل» عناصرها بدلًا من ذلك. تبدّل المفاتيح ⁨Ctrl+Shift+1⁩ إلى ⁨0⁩ بين مساحات العمل.
+settings-keybindings-digits-worktrees = أشجار العمل
+settings-keybindings-digits-tabs = علامات التبويب
+settings-keybindings-digit-hints-label-macos = إظهار الأرقام أثناء الضغط على ⌘
+settings-keybindings-digit-hints-label-other = إظهار الأرقام أثناء الضغط على ⁨Ctrl⁩
+settings-repository-script-variable-root-path = مجلد شجرة العمل الرئيسية.
+settings-repository-script-variable-workspace-name = اسم شجرة العمل هذه.
+settings-repository-script-variable-workspace-path = مجلد شجرة العمل هذه.
+settings-remote-target-label = عنوان SSH
+settings-remote-target-description = مضيف من تكوين SSH لديك، أو ⁨user@host⁩.
+chat-ssh-queued-attachment-unavailable = لم يعد أحد مرفقات الرسالة المنتظرة متاحًا بعد تغيّر عنوان SSH. حرّر الرسالة لإزالته أو إرفاقه مجددًا.
+chat-ssh-turn-stopped = توقف الدور بسبب تغيّر عنوان SSH.
+chat-ssh-probe-required = في الإعدادات، افتح مساحة عمل SSH هذه واختر «اختبار». بعد نجاح الاتصال يمكنك الإرسال.
+settings-remote-preconnect-label = أوامر قبل الاتصال
 remote-preconnect-running-title = جارٍ تنفيذ أوامر ما قبل الاتصال
 remote-preconnect-running-description = سيستأنف الاتصال عند انتهاء هذه الأوامر المحلية.
 remote-preconnect-failed-title = فشلت أوامر ما قبل الاتصال
@@ -3645,48 +4416,386 @@ remote-preconnect-retry = إعادة المحاولة
 remote-preconnect-skip = تخطٍّ واتصال
 remote-preconnect-edit = تحرير الأوامر
 remote-restore-invalid-target = هدف الاتصال البعيد لمساحة العمل هذه غير صالح. تحقّق من الهدف البعيد في إعدادات مساحة العمل.
-settings-remote-connection-test-label = اختبار الاتصال
-settings-remote-invalid-target-description = الهدف غير الصالح: { $error }
-settings-remote-test-not-run = لم يتم إجراء اختبار اتصال حتى الآن.
-settings-remote-test-succeeded = اختبار الاتصال نجح.
-settings-remote-test-failed = فشل اختبار الاتصال.
-settings-remote-status-invalid = غير صالح
-settings-remote-status-unknown = غير معروف
-settings-remote-status-testing = الاختبار
-settings-remote-status-failed = فشل
-settings-remote-probe-os = نظام التشغيل
-settings-remote-probe-architecture = العمارة
-settings-remote-probe-home = المنزل
-settings-remote-probe-shell = شل
-settings-remote-probe-temp = مؤقت
+settings-remote-connection-test-label = اتصال SSH
+settings-remote-test-not-run = اختبره لمعرفة ما هو موجود على المضيف.
+settings-remote-status-unknown = لم يُختبر
+settings-remote-status-testing = جارٍ الاختبار…
+settings-remote-status-failed = تعذّر الاتصال
+settings-remote-probe-os = النظام
+settings-remote-probe-architecture = المعالج
+settings-remote-probe-home = المجلد الرئيسي
+settings-remote-probe-shell = Shell
+settings-remote-probe-temp = المجلد المؤقت
 settings-remote-probe-git = Git
-settings-remote-removing-ssh-key = إزالة...
-settings-remote-remove-ssh-key = إزالة المفتاح SSH
-settings-remote-invalid-target-config-preview = أدخل SSH الهدف الصحيح لمعاينة تكوينه.
-settings-remote-ssh-config-caption = "تثبيت SSH المفتاح" يكتب هذا التكوين للمضيف:
-settings-storage-status-compacting = ضغط قاعدة البيانات...
-settings-storage-status-trimming-snapshots = تقليم لقطات الاستعادة...
+settings-remote-remove-ssh-key = إزالة المفتاح…
+settings-remote-ssh-config-caption = يحفظ إعداد مفتاح هذا في ⁨~/.ssh/super.engineering_config⁩، ويضيف له سطر ⁨Include⁩ واحدًا إلى ⁨~/.ssh/config⁩.
+settings-storage-status-compacting = جارٍ ضغط قاعدة البيانات…
+settings-storage-status-trimming-snapshots = جارٍ تقليص لقطات الاستعادة…
 settings-storage-status-optimizing = جارٍ تحسين حمولات الأدوات والسجل…
-settings-storage-status-pruning-empty = تقليم المحادثات الفارغة...
-settings-storage-status-compacted = انتهى الضغط. استعاد حوالي { $size }.
-settings-storage-status-compacted-refreshing = انتهى الضغط. معلومات تخزين منعشة.
+settings-storage-status-pruning-empty = جارٍ إزالة المحادثات الفارغة…
+settings-storage-status-compacted = انتهى الضغط. تحررت مساحة { $size } تقريبًا.
+settings-storage-status-compacted-refreshing = انتهى الضغط. جارٍ تحديث معلومات التخزين.
 settings-storage-status-trimmed-snapshots = تم تقليص لقطات استعادة من محادثات { $count }، مما أتاح تحريره حوالي { $size } قبل الضغط.
 settings-storage-status-optimized = انتهى التحسين: ضُغطت أصول ({ $assets })، وأُزيلت عناصر يتيمة ({ $orphans }) وأوامر قديمة ({ $commands })، مما حرّر نحو { $size } قبل الضغط. انقر «المضغوط» لاستعادة مساحة القرص.
-settings-storage-status-pruned-empty = تم تقليم { $count } محادثات فارغة من الإرث.
+settings-storage-status-pruned-empty = أُزيلت { $count } من المحادثات الفارغة القديمة.
+settings-storage-status-tidying = جارٍ الترتيب…
+settings-storage-status-tidied-freed = تحررت مساحة { $size }. لم تُفقد أي رسائل أو ملفات.
+settings-storage-status-tidied-clean = لا شيء يحتاج إلى ترتيب.
+settings-storage-status-clearing = جارٍ مسح المحادثات…
+settings-storage-status-reclaiming = جارٍ تحرير المساحة…
+settings-storage-status-background-hint = يمكنك إغلاق الإعدادات. يستمر العمل.
+settings-storage-status-cleared-freed =
+    { $count ->
+        [zero] لم تُمسح أي محادثات، وتحررت مساحة { $size }.
+        [one] مُسحت محادثة واحدة وتحررت مساحة { $size }.
+        [two] مُسحت محادثتان وتحررت مساحة { $size }.
+        [few] مُسحت { $shown } محادثات وتحررت مساحة { $size }.
+        [many] مُسحت { $shown } محادثة وتحررت مساحة { $size }.
+       *[other] مُسحت { $shown } محادثة وتحررت مساحة { $size }.
+    }
+settings-storage-status-cleared =
+    { $count ->
+        [zero] لم تُمسح أي محادثات.
+        [one] مُسحت محادثة واحدة.
+        [two] مُسحت محادثتان.
+        [few] مُسحت { $shown } محادثات.
+        [many] مُسحت { $shown } محادثة.
+       *[other] مُسحت { $shown } محادثة.
+    }
+settings-storage-keep-history-label = الاحتفاظ بالمحادثات لمدة
+settings-storage-keep-history-description = تُحسب من آخر استخدام. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-keep-history-active = تُحسب من آخر استخدام. يجري الفحص عند بدء التطبيق ومرة كل يوم. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-age-forever = للأبد
+settings-storage-age-1y = سنة واحدة
+settings-storage-age-6m = 6 أشهر
+settings-storage-age-days =
+    { $count ->
+        [zero] أقل من يوم
+        [one] يوم واحد
+        [two] يومان
+        [few] { $count } أيام
+        [many] { $count } يومًا
+       *[other] { $count } يوم
+    }
 settings-storage-deleted-worktrees-policy-label = عند حذف شجرة عمل
+settings-storage-deleted-worktrees-policy-description = ما يحدث للمحادثات التي كانت فيها.
+settings-storage-deleted-policy-active = يُطبَّق الحد الأقرب. تُحسب المدة من وقت ملاحظة التطبيق اختفاء شجرة العمل. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-deleted-policy-general = اتباع «الاحتفاظ بالمحادثات لمدة»
+settings-storage-deleted-policy-days =
+    { $count ->
+        [zero] مسحها فورًا
+        [one] مسحها بعد يوم واحد
+        [two] مسحها بعد يومين
+        [few] مسحها بعد { $count } أيام
+        [many] مسحها بعد { $count } يومًا
+       *[other] مسحها بعد { $count } يوم
+    }
+settings-storage-clear-chats-label = مسح المحادثات
+settings-storage-older-detail =
+    { $count ->
+        [zero] لا محادثات في كل المشاريع، نحو { $size }.
+        [one] محادثة واحدة في كل المشاريع، نحو { $size }.
+        [two] محادثتان في كل المشاريع، نحو { $size }.
+        [few] { $shown } محادثات في كل المشاريع، نحو { $size }.
+        [many] { $shown } محادثة في كل المشاريع، نحو { $size }.
+       *[other] { $shown } محادثة في كل المشاريع، نحو { $size }.
+    }
+settings-storage-older-none = لا محادثات لمسحها.
+settings-storage-clear-usage-label = مسح سجل الاستخدام والتكلفة
+settings-storage-clear-usage-older = نحو { $size }، أقدم من { $age }. تبقى المحادثات.
+settings-storage-clear-usage-before = نحو { $size }، من قبل { $date }. تبقى المحادثات.
+settings-storage-clear-usage-all = نحو { $size }، السجل كله. تبقى المحادثات.
+settings-storage-clear-usage-none = لا شيء من تلك الفترة لمسحه.
+settings-search-entry-storage-free-up-space-clear-usage-and-cost-history-label = مسح سجل الاستخدام والتكلفة
+settings-search-entry-storage-free-up-space-clear-usage-and-cost-history-description = مسح أرقام الاستخدام والتكلفة القديمة. تبقى المحادثات.
+settings-storage-usage-title-all = مسح سجل الاستخدام والتكلفة؟
+settings-storage-usage-title-before = مسح سجل الاستخدام والتكلفة من قبل { $date }؟
+settings-storage-usage-title-older = مسح سجل الاستخدام والتكلفة الأقدم من { $age }؟
+settings-storage-body-usage-only = نحو { $size }، بما في ذلك نشاط المحادثات التي تحتفظ بها. لا تُحذف أي محادثات. لا يمكن التراجع عن ذلك.
+settings-storage-total-note = المحادثات وبيانات التطبيق. لا تُحسب أشجار العمل.
+settings-changed-dot = مُغيَّر عن الافتراضي
+settings-storage-date-invalid = أدخل تاريخًا بصيغة ⁨YYYY-MM-DD⁩.
+settings-storage-older-30 = غير مستخدمة منذ 30 يومًا
+settings-storage-older-90 = غير مستخدمة منذ 90 يومًا
+settings-storage-older-180 = غير مستخدمة منذ 6 أشهر
+settings-storage-older-365 = غير مستخدمة منذ سنة واحدة
+settings-storage-older-date = آخر استخدام قبل…
+settings-storage-older-all = كل المحادثات
+settings-storage-count-failed = تعذّر عدّ المحادثات.
+settings-storage-count-error = تعذّر عدّ المحادثات. { $error }
 settings-storage-clear-action = مسح…
 settings-storage-clear-menu-action = مسح
+settings-storage-filter-placeholder = البحث في المشاريع وأشجار العمل
 settings-storage-filter-all = كل أشجار العمل
+settings-storage-filter-deleted = المحذوفة أو المفقودة
+settings-storage-projects-none = لا محادثات محفوظة بعد.
+settings-storage-projects-nomatch = لا مشاريع أو أشجار عمل مطابقة.
+settings-storage-projects-loading = جارٍ عدّ المحادثات…
+settings-storage-chats =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    }
+settings-storage-chats-sized =
+    { $count ->
+        [zero] لا محادثات، نحو { $size }
+        [one] محادثة واحدة، نحو { $size }
+        [two] محادثتان، نحو { $size }
+        [few] { $shown } محادثات، نحو { $size }
+        [many] { $shown } محادثة، نحو { $size }
+       *[other] { $shown } محادثة، نحو { $size }
+    }
+settings-storage-project-meta =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    } في { $worktrees ->
+        [zero] أي شجرة عمل
+        [one] شجرة عمل واحدة
+        [two] شجرتَي عمل
+        [few] { $worktrees } أشجار عمل
+        [many] { $worktrees } شجرة عمل
+       *[other] { $worktrees } شجرة عمل
+    }
+settings-storage-project-meta-deleted = { $count } محذوفة، { $size }
+settings-storage-project-meta-deleted-unsized = { $count } محذوفة
+settings-storage-active-today = آخر استخدام اليوم
+settings-storage-active-yesterday = آخر استخدام أمس
+settings-storage-active-days =
+    { $count ->
+        [zero] آخر استخدام اليوم
+        [one] آخر استخدام قبل يوم واحد
+        [two] آخر استخدام قبل يومين
+        [few] آخر استخدام قبل { $count } أيام
+        [many] آخر استخدام قبل { $count } يومًا
+       *[other] آخر استخدام قبل { $count } يوم
+    }
+settings-storage-active-months =
+    { $count ->
+        [zero] آخر استخدام قبل أقل من شهر
+        [one] آخر استخدام قبل شهر واحد
+        [two] آخر استخدام قبل شهرين
+        [few] آخر استخدام قبل { $count } أشهر
+        [many] آخر استخدام قبل { $count } شهرًا
+       *[other] آخر استخدام قبل { $count } شهر
+    }
+settings-storage-active-years =
+    { $count ->
+        [zero] آخر استخدام قبل أقل من سنة
+        [one] آخر استخدام قبل سنة واحدة
+        [two] آخر استخدام قبل سنتين
+        [few] آخر استخدام قبل { $count } سنوات
+        [many] آخر استخدام قبل { $count } سنة
+       *[other] آخر استخدام قبل { $count } سنة
+    }
+settings-storage-tag-main = شجرة العمل الرئيسية
+settings-storage-tag-deleted = محذوفة
+settings-storage-tag-missing = مفقودة
+settings-storage-tag-open = { $count } مفتوحة
+settings-storage-other-folders-detail =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    }، { $folders ->
+        [zero] لا مجلدات خارج مشاريعك
+        [one] مجلد واحد خارج مشاريعك
+        [two] مجلدان خارج مشاريعك
+        [few] { $folders } مجلدات خارج مشاريعك
+        [many] { $folders } مجلدًا خارج مشاريعك
+       *[other] { $folders } مجلد خارج مشاريعك
+    }
+settings-storage-missing-folders-detail =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    }، { $folders ->
+        [zero] لا مجلدات مفقودة من القرص
+        [one] مجلد واحد لم يعد على القرص
+        [two] مجلدان لم يعودا على القرص
+        [few] { $folders } مجلدات لم تعد على القرص
+        [many] { $folders } مجلدًا لم تعد على القرص
+       *[other] { $folders } مجلد لم تعد على القرص
+    }
+settings-storage-unscoped = محادثات دون شجرة عمل
+settings-storage-menu-deleted = مسح محادثات أشجار العمل المحذوفة…
+settings-storage-menu-90 = مسح المحادثات غير المستخدمة منذ 90 يومًا…
+settings-storage-menu-90-detail = في هذا المشروع فقط
+settings-storage-menu-all = مسح كل المحادثات…
 settings-storage-clearing-action = جارٍ المسح…
+settings-storage-reclaiming-action = جارٍ تحرير المساحة…
+settings-storage-deleted-worktrees-label = مسح محادثات أشجار العمل المحذوفة
+settings-storage-deleted-worktrees-detail =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    } من { $worktrees ->
+        [zero] أشجار العمل المحذوفة
+        [one] شجرة عمل محذوفة واحدة
+        [two] شجرتَي عمل محذوفتين
+        [few] { $worktrees } أشجار عمل محذوفة
+        [many] { $worktrees } شجرة عمل محذوفة
+       *[other] { $worktrees } شجرة عمل محذوفة
+    }، نحو { $size }.
+settings-storage-deleted-worktrees-unsized =
+    { $count ->
+        [zero] لا محادثات
+        [one] محادثة واحدة
+        [two] محادثتان
+        [few] { $shown } محادثات
+        [many] { $shown } محادثة
+       *[other] { $shown } محادثة
+    } من { $worktrees ->
+        [zero] أشجار العمل المحذوفة
+        [one] شجرة عمل محذوفة واحدة
+        [two] شجرتَي عمل محذوفتين
+        [few] { $worktrees } أشجار عمل محذوفة
+        [many] { $worktrees } شجرة عمل محذوفة
+       *[other] { $worktrees } شجرة عمل محذوفة
+    }.
+settings-storage-deleted-worktrees-none = لا محادثات من أشجار عمل محذوفة.
 settings-storage-tidy-label = ترتيب التخزين
+settings-storage-tidy-description = يضغط المرفقات ويزيل المخلفات. لا تُفقد أي رسائل أو ملفات.
+settings-storage-tidy-amount = يحرر نحو { $size } من المساحة غير المستخدمة ويضغط المرفقات. لا تُفقد أي رسائل أو ملفات.
+settings-storage-tidy-action = ترتيب
+settings-storage-title-older = مسح المحادثات غير المستخدمة منذ { $age }؟
+settings-storage-title-before = مسح المحادثات التي كان آخر استخدام لها قبل { $date }؟
+settings-storage-title-all = مسح كل المحادثات؟
+settings-storage-title-deleted = مسح محادثات أشجار العمل المحذوفة؟
+settings-storage-title-retention = الاحتفاظ بالمحادثات لمدة { $age }؟
+settings-storage-title-project-deleted = مسح محادثات أشجار العمل المحذوفة في { $project }؟
+settings-storage-title-project-older = مسح المحادثات غير المستخدمة منذ { $age } في { $project }؟
+settings-storage-title-project-all = مسح كل المحادثات في { $project }؟
+settings-storage-title-worktree = مسح كل المحادثات في { $worktree }؟
+settings-storage-title-unscoped = مسح كل المحادثات دون شجرة عمل؟
+settings-storage-title-deleted-policy =
+    { $count ->
+        [zero] مسح المحادثات فور حذف شجرة عمل؟
+        [one] مسح المحادثات بعد يوم واحد من حذف شجرة عمل؟
+        [two] مسح المحادثات بعد يومين من حذف شجرة عمل؟
+        [few] مسح المحادثات بعد { $count } أيام من حذف شجرة عمل؟
+        [many] مسح المحادثات بعد { $count } يومًا من حذف شجرة عمل؟
+       *[other] مسح المحادثات بعد { $count } يوم من حذف شجرة عمل؟
+    }
+settings-storage-where-all = من كل مشروع ومجلد.
+settings-storage-where-deleted =
+    { $count ->
+        [zero] من أشجار العمل المحذوفة.
+        [one] من شجرة عمل محذوفة واحدة.
+        [two] من شجرتَي عمل محذوفتين.
+        [few] من { $count } أشجار عمل محذوفة.
+        [many] من { $count } شجرة عمل محذوفة.
+       *[other] من { $count } شجرة عمل محذوفة.
+    }
+settings-storage-where-project =
+    { $count ->
+        [zero] من أشجار العمل في { $project }.
+        [one] من شجرة عمل واحدة في { $project }.
+        [two] من شجرتَي عمل في { $project }.
+        [few] من { $count } أشجار عمل في { $project }.
+        [many] من { $count } شجرة عمل في { $project }.
+       *[other] من { $count } شجرة عمل في { $project }.
+    }
+settings-storage-where-worktree = من شجرة العمل هذه فقط، وهي تبقى.
+settings-storage-where-gone = من هذا المجلد فقط، ولم يعد موجودًا على القرص.
+settings-storage-where-unscoped = المحادثات غير المرتبطة بشجرة عمل أو مجلد فقط.
+settings-storage-body = لا يمكن التراجع عن ذلك.
+settings-storage-body-retention = لا يمكن التراجع عن ذلك. بعد اليوم، يستمر مسح المحادثات كلما بلغت { $age } دون استخدام.
+settings-storage-body-retention-none = لا شيء قديم بما يكفي لمسحه الآن. من الآن فصاعدًا، تُمسح المحادثات نهائيًا إذا لم تستخدمها لمدة { $age }. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-body-none = لا محادثات لمسحها هنا. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-body-loading = جارٍ عدّ ما سيُمسح…
+settings-storage-body-error = تعذّر عدّ ما سيُمسح، لذا لم يُمسح شيء. { $error }
+settings-storage-body-deleted-policy = بعد ذلك تُمسح محادثاتها نهائيًا. قد تُمسح المحادثات التي تجاوزت الحد نهائيًا عند الفحص التالي. تبقى المحادثات المفتوحة والمضافة إلى الإشارات المرجعية والتي لها تذكير.
+settings-storage-goes = يُمسح
+settings-storage-stays = يبقى
+settings-storage-goes-chats =
+    { $count ->
+        [zero] لا محادثات، نحو { $size }، مع مرفقاتها وعناصرها وملاحظات تسليمها
+        [one] محادثة واحدة، نحو { $size }، مع مرفقاتها وعناصرها وملاحظات تسليمها
+        [two] محادثتان، نحو { $size }، مع مرفقاتهما وعناصرهما وملاحظات تسليمهما
+        [few] { $shown } محادثات، نحو { $size }، مع مرفقاتها وعناصرها وملاحظات تسليمها
+        [many] { $shown } محادثة، نحو { $size }، مع مرفقاتها وعناصرها وملاحظات تسليمها
+       *[other] { $shown } محادثة، نحو { $size }، مع مرفقاتها وعناصرها وملاحظات تسليمها
+    }
+settings-storage-stays-chats = المحادثات: { $kept }
+settings-storage-kept-open = { $count } مفتوحة
+settings-storage-kept-bookmarked = { $count } في الإشارات المرجعية
+settings-storage-kept-reminder = { $count } لها تذكير
+settings-storage-stays-runs = عمليات تشغيل الأتمتة وفرق الوكلاء وسجل لوحة الأوامر
+settings-storage-stays-transcripts = نسخة كل وكيل في مجلده الخاص. لن يستوردها التطبيق مجددًا.
+settings-storage-stays-files = مستودعاتك وأشجار عملك وإعداداتك
+settings-storage-usage-option = مسح سجل الاستخدام والتكلفة أيضًا، نحو { $size }
+settings-storage-usage-option-unsized = مسح سجل الاستخدام والتكلفة أيضًا
+settings-storage-usage-note = يشمل استخدام المحادثات التي تبقى.
+settings-storage-usage-note-retention = هذه المرة فقط، ويشمل استخدام المحادثات التي تبقى.
+settings-storage-type = اكتب ⁨CLEAR⁩ للتأكيد
+settings-storage-primary =
+    { $count ->
+        [zero] مسح المحادثات
+        [one] مسح محادثة واحدة
+        [two] مسح محادثتين
+        [few] مسح { $shown } محادثات
+        [many] مسح { $shown } محادثة
+       *[other] مسح { $shown } محادثة
+    }
+settings-storage-primary-retention-clear = مسح { $shown } والاحتفاظ لمدة { $age }
+settings-storage-primary-retention = الاحتفاظ لمدة { $age }
+settings-storage-primary-usage = مسح سجل الاستخدام
+settings-storage-primary-retention-usage = الاحتفاظ لمدة { $age } ومسح سجل الاستخدام
+settings-storage-primary-retry = إعادة المحاولة
+settings-storage-primary-deleted-policy =
+    { $count ->
+        [zero] المسح فورًا
+        [one] المسح بعد يوم واحد
+        [two] المسح بعد يومين
+        [few] المسح بعد { $count } أيام
+        [many] المسح بعد { $count } يومًا
+       *[other] المسح بعد { $count } يوم
+    }
+settings-storage-measuring =
+    { $count ->
+        [zero] لا محادثات. جارٍ قياس الحجم…
+        [one] محادثة واحدة. جارٍ قياس حجمها…
+        [two] محادثتان. جارٍ قياس حجمهما…
+        [few] { $shown } محادثات. جارٍ قياس حجمها…
+        [many] { $shown } محادثة. جارٍ قياس حجمها…
+       *[other] { $shown } محادثة. جارٍ قياس حجمها…
+    }
+settings-storage-no-chats = لا محادثات محفوظة
+settings-storage-bar-chats = المحادثات
+settings-storage-bar-deleted = أشجار العمل المحذوفة
+settings-storage-bar-unused = المساحة غير المستخدمة
+settings-storage-bar-other = بيانات التطبيق
+settings-storage-status-busy = لا تزال عملية تنظيف أخرى جارية. أعد المحاولة عند انتهائها.
+settings-storage-status-clear-failed = توقف المسح قبل اكتماله. ربما مُسحت بعض المحادثات بالفعل. { $error }
+settings-storage-status-tidy-failed = توقف الترتيب قبل اكتماله. لم تُفقد أي رسائل أو ملفات. { $error }
 settings-storage-tidying-action = جارٍ الترتيب…
 settings-storage-missing-folders-label = المجلدات المفقودة
 settings-storage-other-folders-label = مجلدات أخرى
-settings-storage-database-initializing = قاعدة البيانات لا تزال في مرحلة التهيئة.
-settings-storage-database-unavailable = قاعدة البيانات غير متوفرة.
-settings-diagnostics-helper-cleaning = تنظيف Codex المساعدين...
-settings-diagnostics-created-bundle = حزمة التشخيص التي أنشأتها: { $path }
-settings-loading-indicator-spinner = سبينر
+settings-storage-database-initializing = لا تزال محادثاتك قيد التحميل.
+settings-storage-database-unavailable = تعذّر فتح محادثاتك المحفوظة. أعد تشغيل super.engineering لإعادة المحاولة.
+settings-diagnostics-helper-cleaning = جارٍ إيقاف العمليات المساعدة وCodex…
+settings-diagnostics-created-bundle = حُفظ في ⁨{ $folder }⁩. راجعه قبل مشاركته.
+settings-loading-indicator-spinner = دوّار
 settings-loading-indicator-style-spinner = سبينر
 settings-loading-indicator-style-arrow = آرو
 settings-loading-indicator-style-double-arrow = السهم المزدوج
@@ -3756,31 +4865,117 @@ settings-loading-indicator-style-thinking-orb-shaping = Shaping
 settings-loading-indicator-style-thinking-orb-focusing = Focusing
 settings-loading-indicator-style-thinking-orb-reasoning = Reasoning
 settings-loading-indicator-style-thinking-orb-recalling = Recalling
-settings-left-sidebar-layout-compact = المضغوط
-settings-left-sidebar-layout-detailed = تفصيل
+settings-left-sidebar-layout-compact = مضغوط
+settings-left-sidebar-layout-detailed = مفصّل
+settings-sidebar-rows-custom = مخصص
 settings-preview-sidebar-cards = عرض بطاقات المعاينة في الإعدادات
-settings-preview-hover-position = إصلاح وضع القفز المتحرك
+settings-preview-hover-position = إصلاح موضع النافذة المنبثقة عند المرور
 settings-preview-flaky-login = إصلاح اختبار تسجيل الدخول غير المستقر
+settings-rows-title = تخصيص
+settings-rows-sidebar = صفوف الشريط الجانبي
+settings-rows-cards = بطاقات منضدة العمل
+settings-rows-fields = الحقول
+settings-rows-buttons = الأزرار عند المرور
+settings-rows-cards-standard = قياسي
+settings-rows-shown = الظاهرة
+settings-rows-shown-hint = اسحب للنقل، أو انقر للخيارات
+settings-rows-hidden = المخفية
+settings-rows-hidden-hint = اسحب إلى سطر، أو انقر لاختيار سطر
+settings-rows-title-always-shown = العنوان ظاهر دائمًا
+settings-rows-nothing-hidden = لا شيء مخفي. اسحب حقلًا إلى هنا لإخفائه.
+settings-rows-empty-line = فارغ، لا يشغل مساحة
+settings-rows-left = يسار
+settings-rows-right = يمين
+settings-rows-line = السطر { $line }
+settings-rows-hide = إخفاء
+settings-rows-preview = معاينة
+settings-rows-narrow = ضيق
+settings-rows-medium = متوسط
+settings-rows-wide = عريض
+settings-rows-hover-preview = معاينة صفوف الشريط الجانبي عند المرور فوقها
+settings-rows-hover-preview-description = حالة Git والأسطر المتغيّرة وطلب السحب.
+settings-rows-same-height = إبقاء كل البطاقات بالارتفاع نفسه
+settings-rows-same-height-description = الأسطر التي ليس فيها ما يُعرض تبقى كمساحة فارغة.
+settings-rows-key-next = الحقل التالي
+settings-rows-key-options = الخيارات
+settings-rows-key-move = نقل
+settings-rows-key-line = تغيير السطر
+settings-rows-key-hide = إخفاء
+settings-rows-on-phone = يُستخدم على هاتفك أيضًا
+settings-rows-field-with-form = { $field }، { $form }
+settings-rows-field-title = العنوان
+settings-rows-field-title-note = ظاهر دائمًا.
+settings-rows-field-project-icon = أيقونة المشروع
+settings-rows-field-project-name = اسم المشروع
+settings-rows-field-project-note-sidebar = فقط حيث يكون الصف خارج مشروعه، كما في القسم المثبّت.
+settings-rows-field-project-note-cards = مخفي عندما تكون البطاقات مجمّعة حسب المشروع أصلًا.
+settings-rows-field-branch = الفرع
+settings-rows-field-branch-note-cards = يفسح المجال للمشكلة المرتبطة عندما يكونان في سطر واحد.
+settings-rows-field-chat-icon = أيقونة المحادثة
+settings-rows-field-chat-icon-note = فقط على البطاقات الخاصة بمحادثة واحدة.
+settings-rows-field-git-status = حالة Git
+settings-rows-field-git-status-note = حالة الالتزام والدفع وطلب السحب.
+settings-rows-field-running = نقطة التشغيل
+settings-rows-field-running-note = خضراء أثناء عمل أمر التشغيل الخاص بالمشروع.
+settings-rows-field-pull-request = طلب السحب
+settings-rows-field-lines-changed = الأسطر المتغيّرة
+settings-rows-field-issue = المشكلة المرتبطة
+settings-rows-field-activity = آخر نشاط
+settings-rows-field-activity-note = يعرض حالة الوكيل أثناء عمله أو عندما يحتاج إليك.
+settings-rows-field-star-pin = النجمة والدبوس
+settings-rows-field-star-pin-note = نجمة لشجرة العمل الرئيسية، ودبوس للمثبّتة.
+settings-rows-field-chats = المحادثات
+settings-rows-field-chats-note-sidebar = يظهر عندما تشير إلى الصف. يفتح محادثاته.
+settings-rows-field-chats-note-cards = على البطاقات المشتركة، يفتح المشاريع أيضًا.
+settings-rows-form-description = الوصف
+settings-rows-form-branch-name = اسم الفرع
+settings-rows-form-one-line = سطر واحد
+settings-rows-form-two-lines = حتى سطرين
+settings-rows-form-name = الاسم
+settings-rows-form-icon = الأيقونة
+settings-rows-form-badge = شارة
+settings-rows-form-branch-badge = أيقونة الفرع مع شارة
+settings-rows-form-number = الرقم
+settings-rows-form-icon-number = الأيقونة والرقم
+settings-rows-form-short = قصير، 4 د
+settings-rows-form-long = طويل، قبل 4 د
+settings-rows-form-arrow = سهم
+settings-rows-form-count = العدد وسهم
+settings-rows-buttons-intro-sidebar = لا يعرض كل صف إلا الأزرار التي تنطبق عليه. الترتيب من اليسار إلى اليمين.
+settings-rows-buttons-intro-cards = لا تعرض كل بطاقة إلا الأزرار التي تنطبق عليها. الترتيب من اليسار إلى اليمين.
+settings-rows-buttons-reset = إعادة تعيين الأزرار
+settings-rows-action-run = تشغيل أو إيقاف
+settings-rows-action-pull = سحب الفرع أو تحديثه
+settings-rows-action-pull-note = فقط على الصفوف ذات سطرين أو أكثر
+settings-rows-action-run-options = خيارات التشغيل
+settings-rows-action-add-project = إضافة مشروع ناقص
+settings-rows-action-shared-note = الصفوف ذات المشاريع المتعددة، على سطرين أو أكثر
+settings-rows-action-copy = نسخ المسار
+settings-rows-action-copy-card = نسخ المسار أو رابط المحادثة
+settings-rows-action-pin = تثبيت أو إلغاء التثبيت
+settings-rows-action-delete = حذف
+settings-rows-action-remind = ذكّرني
+settings-rows-action-dismiss = استبعاد
+settings-rows-sample-card-layout = مزامنة تخطيط البطاقات مع تطبيق الهاتف
+settings-rows-sample-preview-bounds = إبقاء المعاينة داخل النافذة
 settings-preview-billing-tables = إعادة تسمية جداول الفوترة
 settings-preview-dark-mode = إضافة مفتاح الوضع الداكن
 settings-preview-search-index = تسريع فهرسة البحث
-settings-notifications-system-customized-description = السلوك الافتراضي لإشعارات macOS. تجاوزات مخصصة لكل نوع أدناه.
-settings-notifications-task-complete-overrides-label = المهمة مكتملة
-settings-notifications-task-complete-overrides-description = يتحكم في التوصيل والصوت في حال إكمال أو أخطاء في الجولات.
-settings-notifications-approval-needed-overrides-label = الموافقة / المدخلات
-settings-notifications-approval-needed-overrides-description = يتحكم في التسليم والصوت لطلبات الإذن وأوامر إدخال المستخدم.
-settings-palette-filter-shortcuts-description = داخل اللوحة، قم بتبديل الفلاتر مع اختصارات مفاتيح ل Global، Tabs، Worktrees، Files، وCommands. تدور Shift+Tab بينهما.
+settings-notifications-task-complete-overrides-label = عند انتهاء وكيل
+settings-notifications-task-complete-overrides-description = تتبعه أيضًا الأخطاء وتنبيهات «ذكّرني». الأخطاء تشغّل ⁨Basso⁩ دائمًا.
+settings-notifications-approval-needed-overrides-label = عندما يحتاج إليك وكيل
+settings-notifications-approval-needed-overrides-description = طلبات الموافقة والأسئلة.
 settings-ai-model-search-placeholder = ابحث عن النماذج أو أدخل معرّفًا مخصّصًا…
 settings-ai-model-search-enter-hint = اضغط على Enter لاستخدامه كمعرّف مخصّص للنموذج
-settings-branch-search-placeholder = ابحث عن الفروع أو أدخل اسمًا…
-settings-branch-search-enter-hint = اضغط على Enter لاستخدامه كاسم فرع مخصّص
+settings-branch-search-placeholder = البحث عن فرع أو إدخاله
+settings-branch-search-enter-hint = اضغط ⁨Return⁩ لاستخدام هذا الاسم
 settings-app-search-placeholder = ابحث عن التطبيقات…
 settings-app-search-enter-hint = اضغط على Enter لاستخدامه كاسم حزمة للتطبيق
-settings-ai-profile-spawned = تم الظهور بنجاح
-settings-ai-profile-provider-exited = خرج مزود الخدمة بسبب خطأ
-settings-ai-profile-home-error = لم أتمكن من حل مجلد منزلك: { $error }
-settings-ai-profile-path-error = لم أتمكن من حل مسار الملف الشخصي: { $error }
-settings-ai-profile-create-directory-error = لم أتمكن من إنشاء مجلد ملف الشخصي: { $error }
+settings-ai-profile-spawned = بدأ ⁨{ $command }⁩. لا يُتحقق من تسجيل الدخول.
+settings-ai-profile-provider-exited = بدأ { $agent } ثم توقف بسبب خطأ.
+settings-ai-profile-home-error = تعذّر العثور على مجلدك الرئيسي: { $error }
+settings-ai-profile-path-error = تعذّر فتح هذا المجلد: { $error }
+settings-ai-profile-create-directory-error = تعذّر إنشاء المجلد: { $error }
 settings-keybinding-action-quit = إنهاء
 settings-keybinding-action-paste = لصق
 settings-keybinding-action-copy = نسخ
@@ -3788,21 +4983,21 @@ settings-keybinding-action-toggle-right-panel = إظهار أو إخفاء ال�
 settings-keybinding-action-toggle-left-sidebar = إظهار أو إخفاء الشريط الجانبي الأيسر
 settings-keybinding-action-toggle-focus-mode = تبديل منضدة العمل
 settings-keybinding-action-toggle-both-sidebars = إظهار أو إخفاء الشريطين الجانبيين
-settings-keybinding-action-new-worktree = إنشاء شجرة عمل جديدة
-settings-keybinding-action-new-worktree-from = إنشاء شجرة عمل جديدة من
+settings-keybinding-action-new-worktree = شجرة عمل جديدة
+settings-keybinding-action-new-worktree-from = شجرة عمل جديدة من…
 settings-keybinding-action-new-shell-tab = علامة تبويب Shell جديدة
-settings-keybinding-action-command-palette = إظهار أو إخفاء لوحة الأوامر
-settings-keybinding-action-toggle-pip = إظهار أو إخفاء PiP
-settings-keybinding-action-create-pr = إنشاء PR / MR
-settings-keybinding-action-view-pr = عرض PR / MR
+settings-keybinding-action-command-palette = فتح لوحة الأوامر
+settings-keybinding-action-toggle-pip = إظهار أو إخفاء صورة داخل صورة
+settings-keybinding-action-create-pr = إنشاء PR
+settings-keybinding-action-view-pr = عرض PR
 settings-keybinding-action-add-project = إضافة مشروع
 settings-keybinding-action-copy-worktree-path = نسخ مسار شجرة العمل
 settings-keybinding-action-copy-selected-paths = نسخ المسارات المحددة
-settings-keybinding-action-copy-pr-url = نسخ عنوان URL لـ PR / MR
+settings-keybinding-action-copy-pr-url = نسخ رابط PR
 settings-keybinding-action-previous-tab = علامة التبويب السابقة
 settings-keybinding-action-next-tab = علامة التبويب التالية
-settings-keybinding-action-close-tab = إغلاق علامة التبويب النشطة
-settings-keybinding-action-toggle-terminal-chat = تبديل عرض الدردشة الطرفية
+settings-keybinding-action-close-tab = إغلاق علامة التبويب
+settings-keybinding-action-toggle-terminal-chat = التبديل بين الطرفية والمحادثة
 settings-keybinding-action-run-workspace = تشغيل مساحة العمل
 settings-keybinding-action-history-previous = الرجوع للخلف
 settings-keybinding-action-history-next = التقدّم للأمام
@@ -3812,12 +5007,12 @@ settings-keybinding-action-previous-project = المشروع السابق
 settings-keybinding-action-next-project = المشروع التالي
 settings-keybinding-action-previous-workspace = مساحة العمل السابقة
 settings-keybinding-action-next-workspace = مساحة العمل التالية
-settings-keybinding-action-activate-workspace = تنشيط مساحة العمل { $number }
-settings-keybinding-action-activate-worktree = تنشيط شجرة العمل { $number }
-settings-keybinding-action-activate-navigation-slot = تنشيط موضع التنقل { $number }
+settings-keybinding-action-activate-workspace = مساحة العمل { $number }
+settings-keybinding-action-activate-worktree = شجرة العمل { $number }
+settings-keybinding-action-activate-navigation-slot = شجرة العمل أو علامة التبويب { $number }
 settings-keybinding-action-next-comment = التعليق التالي
 settings-keybinding-action-previous-comment = التعليق السابق
-settings-keybinding-action-focus-chat-input = التركيز على حقل إدخال الدردشة
+settings-keybinding-action-focus-chat-input = التركيز على حقل إدخال المحادثة
 settings-keybinding-action-find = بحث
 find-placeholder = بحث...
 find-results-none = 0 نتائج
@@ -3827,36 +5022,36 @@ find-results-count = { $count ->
    *[other] { $count } نتائج
 }
 find-results-current = { $current } من { $count }
-settings-keybinding-action-dismiss-search = إغلاق البحث
+settings-keybinding-action-dismiss-search = إغلاق شريط البحث
 settings-keybinding-action-search-next = البحث عن التالي
 settings-keybinding-action-search-previous = البحث عن السابق
 settings-keybinding-action-focus-address-bar = التركيز على شريط العنوان
 settings-keybinding-action-reload = إعادة تحميل
-settings-keybinding-action-chat-model-picker = إظهار أو إخفاء محدد نموذج الدردشة
-settings-keybinding-action-chat-fast-mode = تبديل الوضع السريع للدردشة
-settings-keybinding-action-chat-plan-mode = تبديل وضع الخطة للدردشة
-settings-keybinding-action-chat-ultracode = تبديل Ultracode للدردشة
-settings-keybinding-action-chat-effort = التبديل بين مستويات جهد الدردشة
-settings-keybinding-action-chat-permission-picker = إظهار أو إخفاء محدد أذونات الدردشة
+settings-keybinding-action-chat-model-picker = إظهار أو إخفاء منتقي النماذج
+settings-keybinding-action-chat-fast-mode = تفعيل الوضع السريع أو تعطيله
+settings-keybinding-action-chat-plan-mode = تفعيل وضع الخطة أو تعطيله
+settings-keybinding-action-chat-ultracode = تفعيل Ultracode للمحادثة أو تعطيله
+settings-keybinding-action-chat-effort = مستوى التفكير التالي
+settings-keybinding-action-chat-permission-picker = إظهار أو إخفاء منتقي أذونات المحادثة
 settings-keybinding-action-split-pane-right = تقسيم الجزء إلى اليمين
 settings-keybinding-action-split-pane-down = تقسيم الجزء إلى أسفل
 settings-keybinding-action-split-view-right = تقسيم العرض إلى اليمين
 settings-keybinding-action-split-view-down = تقسيم العرض إلى أسفل
-settings-keybinding-action-close-split-view = إغلاق العرض المقسم
+settings-keybinding-action-close-split-view = إغلاق العرض المقسّم
 settings-keybinding-action-autofill-selected = إكمال العنصر المحدد تلقائيًا
-settings-keybinding-action-cycle-palette-mode = الانتقال إلى وضع لوحة الأوامر التالي
-settings-keybinding-action-toggle-ignored-files = تضمين أو استبعاد الملفات المتجاهلة
+settings-keybinding-action-cycle-palette-mode = عامل التصفية التالي
+settings-keybinding-action-toggle-ignored-files = إظهار أو إخفاء الملفات المتجاهلة
 settings-keybinding-action-open-in-editor = فتح في المحرر
-settings-keybinding-action-open-worktree-pr = فتح PR / MR لشجرة العمل
-settings-keybinding-action-editor-picker-back = الرجوع في محدد المحرر
-settings-keybinding-action-palette-global = لوحة الأوامر: الوضع العام
-settings-keybinding-action-palette-worktrees = لوحة الأوامر: أشجار العمل
-settings-keybinding-action-palette-tabs = لوحة الأوامر: علامات التبويب
-settings-keybinding-action-palette-files = لوحة الأوامر: الملفات
-settings-keybinding-action-palette-commands = لوحة الأوامر: الأوامر
-settings-keybinding-action-palette-conversations = اللوحة: المحادثات
-settings-keybinding-action-palette-issues = اللوحة: المشكلات
-settings-keybinding-action-palette-pull-requests = اللوحة: طلبات السحب
+settings-keybinding-action-open-worktree-pr = فتح طلب السحب لشجرة العمل
+settings-keybinding-action-editor-picker-back = الرجوع من قائمة المحررات
+settings-keybinding-action-palette-global = التصفية: الكل
+settings-keybinding-action-palette-worktrees = التصفية: أشجار العمل
+settings-keybinding-action-palette-tabs = التصفية: علامات التبويب
+settings-keybinding-action-palette-files = التصفية: الملفات
+settings-keybinding-action-palette-commands = التصفية: الأوامر
+settings-keybinding-action-palette-conversations = التصفية: المحادثات
+settings-keybinding-action-palette-issues = التصفية: المشكلات
+settings-keybinding-action-palette-pull-requests = التصفية: طلبات السحب
 settings-keybinding-action-enhance-prompt = تحسين المطالبة
 settings-keybinding-action-close-selected-tab = إغلاق علامة التبويب المحددة
 settings-keybinding-action-select-next = تحديد التالي
@@ -3865,14 +5060,14 @@ settings-keybinding-action-copy-concise-transcript = نسخ النص المخت�
 settings-keybinding-action-copy-selection = نسخ التحديد
 settings-keybinding-action-select-all-text = تحديد النص بالكامل
 settings-keybinding-action-steer = توجيه
-settings-keybinding-action-queue-or-steer = الإضافة إلى قائمة الانتظار أو التوجيه
+settings-keybinding-action-queue-or-steer = انتظار أو توجيه
 settings-keybinding-action-save = حفظ
 settings-keybinding-action-rename-tab = إعادة تسمية علامة التبويب
 settings-keybinding-action-rename-branch = إعادة تسمية الفرع
-settings-keybinding-action-rename-feature-label = إعادة تسمية تسمية الميزة
+settings-keybinding-action-rename-feature-label = تغيير تسمية شجرة العمل
 
 settings-ai-session = الجلسة
-settings-font-size-example = مثلا: { $size }
+settings-font-size-example = مثل { $size }
 file-tree-symbolic-link = رابط رمزي
 file-tree-symlink-target = رابط رمزي إلى { $target }
 
@@ -3886,13 +5081,14 @@ review-add-comment-extend-hint = انقر مع الضغط على Shift على س
 chat-queued-waiting-for-answer = في انتظار إجابتك أعلاه
 chat-show-full-plan = عرض الخطة كاملة
 
-settings-search-entry-appearance-layout-usage-meter-extended-label = عرض نسب الاستخدام
-settings-search-entry-appearance-layout-usage-meter-extended-description = اعرض النسبة المتبقية بدلاً من مقياس استخدام المزوّد.
-settings-search-entry-appearance-layout-usage-meter-window-label = نافذة مقياس الاستخدام
-settings-search-entry-appearance-layout-usage-meter-window-description = اختر نافذة حد المعدل التي يعرضها المقياس في شريط التطبيق.
-settings-usage-meter-window-smart = ذكي
-settings-usage-meter-window-session = تفضيل الجلسة
-settings-usage-meter-window-weekly = تفضيل الأسبوع
+settings-search-entry-appearance-layout-usage-meter-extended-label = إظهار النسبة المتبقية
+settings-search-entry-appearance-layout-usage-meter-extended-description = رقم داخل حلقة مقياس الاستخدام.
+settings-search-entry-appearance-layout-usage-meter-window-label = يعرض مقياس الاستخدام
+settings-usage-meter-window-smart = الحد الأقرب إلى النفاد
+settings-usage-meter-window-session = الحد الأقصر
+settings-usage-meter-window-weekly = الحد الأطول
+settings-usage-meter-window-session-description = مثل 5 ساعات.
+settings-usage-meter-window-weekly-description = مثل أسبوع.
 usage-meter-unavailable = الاستخدام غير متاح لـ { $provider }
 usage-meter-signed-out = لم يتم تسجيل الدخول
 usage-meter-api-key = يعمل مفتاح API الخاص بك كالمعتاد. قد تُطبَّق حدود المزوّد.
@@ -3984,22 +5180,18 @@ tool-verb-writing = يكتب
 settings-search-section-appearance = { settings-category-appearance }
 settings-section-appearance = { settings-category-appearance }
 
-settings-claude-key-title = مفتاح API من إعدادات Claude
-settings-claude-key-enabled = تم تفعيل مفتاح API من إعدادات Claude
-settings-claude-key-checking = جارٍ فحص إعدادات Claude لهذا الملف التعريفي…
-settings-claude-key-missing = لم يُعثر على مفتاح API في ملف الإعدادات هذا.
-settings-claude-key-unreadable = تعذّرت قراءة هذا الملف. تحقق من أذوناته ثم حدّث.
-settings-claude-key-invalid = لا يحتوي هذا الملف على كائن إعدادات JSON صالح.
-settings-claude-key-detected = تم اكتشاف مفتاح API — لم يتم التحقق من صلاحيته.
-settings-claude-key-description = اسمح للجلسات الجديدة التي تستخدم هذا الملف التعريفي باستخدام مفتاح API المُعدّ فيه. تُحتسب رسوم استخدام API بشكل منفصل عن اشتراك Claude. قد يطلب Claude موافقتك على المفتاح؛ استخدم /status في Claude لتأكيد طريقة المصادقة. تظل لبيانات الاعتماد المحددة صراحةً في الإعداد المسبق الأولوية.
-settings-claude-key-enable = استخدام مفتاح API لهذا الملف التعريفي
-settings-claude-key-disable = إيقاف استخدام مفتاح API من الإعدادات
-settings-claude-key-refresh = تحديث
-settings-claude-key-open = فتح إعدادات Claude
-settings-claude-key-token-conflict = يحتوي هذا الملف أيضًا على رمز مصادقة. عالج تعارض بيانات الاعتماد قبل تفعيل مفتاح API.
-settings-claude-key-custom-endpoint = يضبط هذا الملف نقطة نهاية مخصصة. سيُمرّر المفتاح إلى تلك الخدمة. يجب أن تطابق نقطة النهاية الموروثة ما في هذا الملف.
+settings-claude-key-title = استخدام مفتاح API من إعدادات Claude
+settings-claude-key-checking = جارٍ البحث عن مفتاح API…
+settings-claude-key-missing = لم يعد هناك مفتاح API في ⁨{ $path }⁩.
+settings-claude-key-unreadable = تعذّرت قراءة ⁨{ $path }⁩. راجع أذوناته، ثم تحقق مجددًا.
+settings-claude-key-invalid = لا يحتوي ⁨{ $path }⁩ على JSON صالح.
+settings-claude-key-detected = عُثر عليه في ⁨{ $path }⁩، ولم يُختبر.
+settings-claude-key-description = تستخدمه المحادثات والطرفيات الجديدة بهذا الحساب وتُحتسب تكلفتها بشكل منفصل. قد يطلب منك Claude الموافقة عليه. يظل للمفتاح المحدد في بيئة Claude الأولوية.
+settings-claude-key-refresh = التحقق مجددًا
+settings-claude-key-open = فتح ملف الإعدادات
+settings-claude-key-token-conflict = يحتوي هذا الملف أيضًا على رمز مصادقة. أزل أحدهما لاستخدام مفتاح API.
+settings-claude-key-custom-endpoint = يرسل هذا الملف الطلبات إلى عنوان مخصص، لذا يذهب المفتاح إليه. يجب أن يطابقه أي عنوان موروث.
 
-chat-model-detected = النموذج المكتشف: { $model }
 chat-model-no-override = بدون تجاوز اختيار النموذج
 
 chat-model-next-turn = الدور التالي
@@ -4132,21 +5324,17 @@ launched-agent-activity-web-search = جارٍ البحث في الويب
 launched-agent-activity-writing = جارٍ كتابة ملف
 launched-agent-answer = إجابة
 launched-agent-not-started = لم يبدأ
-settings-orchestrated-worktrees-auto = أوتو
-settings-orchestrated-worktrees-auto-description = تُفتح عندما يعمل وكيل بداخلها أو يحتاج إليك.
-settings-orchestrated-worktrees-collapsed = مطوية
-settings-orchestrated-worktrees-collapsed-description = تبقى مطوية حتى تفتحها.
-settings-project-header-click-toggle = توسيع/طي
-settings-project-header-click-toggle-description = يعرض أشجار العمل الخاصة بالمشروع أو يخفيها.
-settings-project-header-click-open-primary = فتح شجرة العمل الأساسية
-settings-project-header-click-open-primary-description = يفتح النسخة الرئيسية للمشروع.
+settings-orchestrated-worktrees-auto = تلقائي
+settings-orchestrated-worktrees-auto-description = تُفتح عندما يعمل وكيل فيها أو يحتاج إليك. تبقى مفتوحة ما دام هناك شيء غير مقروء.
+settings-orchestrated-worktrees-collapsed = مغلقة
+settings-project-header-click-toggle = يوسّعه أو يطويه
+settings-project-header-click-open-primary = يفتح شجرة العمل الرئيسية
 settings-project-header-click-auto = تلقائي
-settings-project-header-click-auto-description = يفتح شجرة العمل الأساسية إذا كانت الوحيدة، وإلا يوسّع أو يطوي.
-settings-orchestrated-worktrees-expanded = موسعة
-settings-orchestrated-worktrees-expanded-description = مفتوحة دائمًا.
-settings-search-entry-appearance-layout-orchestrated-worktrees-description = اختر كيفية فتح أشجار العمل التي فوّضت إليها المحادثة مهامًا، أسفل المحادثة في الشريط الجانبي.
-settings-search-entry-appearance-layout-orchestrated-worktrees-label = أشجار العمل المنسَّقة
-settings-search-entry-general-behavior-link-previews-description = جلب عنوان الموقع وملخصه وصورته عند تمرير المؤشر فوق رابط. سيرى الموقع عنوان IP الخاص بك.
+settings-project-header-click-auto-description = يفتح شجرة العمل الرئيسية عندما لا توجد غيرها. وإلا يوسّعه أو يطويه.
+settings-orchestrated-worktrees-expanded = مفتوحة
+settings-search-entry-appearance-layout-orchestrated-worktrees-description = مفتوحة أو مغلقة تحت تلك المحادثة في الشريط الجانبي.
+settings-search-entry-appearance-layout-orchestrated-worktrees-label = أشجار العمل التي بدأتها محادثة
+settings-search-entry-general-behavior-link-previews-description = المرور فوق رابط يتصل بالموقع، فيرى عنوان IP الخاص بك. تأتي أيقونات المواقع من Google، التي ترى اسم الموقع. لا تُرسل العناوين المحلية إلى Google أبدًا.
 settings-search-entry-general-behavior-link-previews-label = إظهار معاينات الروابط
 shared-parent-git-pill-label = { $action } في { $targets }
 shared-parent-git-menu-tooltip = إجراءات Git لكل مستودع
@@ -4231,7 +5419,7 @@ simulator-consent-description = طلب { $asked_by } تشغيل ⁨se simulator 
 browser-consent-title = السماح للوكلاء بالتحكم في المتصفح في «{ $workspace_name }»؟
 browser-consent-asked-by-agent = وكيل
 browser-consent-asked-by-worktree = وكيل يعمل في «{ $caller_label }»
-browser-consent-description = طلب { $asked_by } تشغيل ⁨se browser { $spelling }⁩ في علامة تبويب المتصفح لمساحة العمل هذه. تمنح الموافقة جميع وكلاء مساحة العمل إذنًا دائمًا — لهذا الأمر وكل أوامر ⁨act⁩ المستقبلية، وليس لهذا الأمر وحده — للنقر والكتابة والتنقل وتشغيل النصوص البرمجية على أي صفحة مفتوحة، بما فيها الجلسات المسجّل دخولها. لا تحتاج معظم أوامر القراءة فقط إلى موافقة، لكن قراءة قيم ملفات تعريف الارتباط تحتاج إليها. يبقى الإذن محفوظًا لمساحة العمل ويمكن سحبه في أي وقت من الإعدادات › المتصفح › تحكم الوكلاء.
+browser-consent-description = يريد { $asked_by } تشغيل ⁨se browser { $spelling }⁩. إذا سمحت بذلك، يمكن لوكلاء مساحة العمل هذه النقر والكتابة وفتح الصفحات وتشغيل النصوص البرمجية وقراءة ملفات تعريف الارتباط واستجابات الشبكة دون سؤال، حتى في المواقع التي سجّلت الدخول إليها. يمكنك تعطيل ذلك من الإعدادات، ضمن «المتصفح».
 launch-permission-caller-unknown = وكيل
 launch-permission-title-single = السماح لـ { $provider } بالبدء في { $mode }؟
 launch-permission-title-unlimited = السماح لـ { $provider } بالبدء دون حد للأذونات؟
@@ -4341,7 +5529,7 @@ close-tab-working-children = { $count ->
        *[other] لا يزال { $count } من الوكلاء الذين أطلقتهم يعملون.
     }
 common-dont-ask-again = عدم السؤال مجددًا
-project-modal-rename-feature-label = إعادة تسمية وسم الميزة
+project-modal-rename-feature-label = تغيير تسمية شجرة العمل
 project-risk-creates-git = يُنشئ ⁨.git⁩
 section-editor-behavior = السلوك
 section-editor-focus = تركيز
@@ -4352,231 +5540,269 @@ section-editor-organize-description = يجمع أشجار العمل المطا�
 section-editor-organize-priority-description = عند تطابق عدة أقسام تنظيم، يفوز القسم الأعلى أولوية. تبقى الأسبقية للتركيز والمواضع اليدوية.
 workspace-update-agents-description = تغيرت مشاريع مساحة العمل. حلّل المستودعات لتحديث ⁨AGENTS.md⁩، أو تخطّ ذلك للاحتفاظ بالملف الحالي.
 workspace-update-agents-title = تحديث إرشادات مساحة العمل؟
-settings-sidebar-group-mobile = الهاتف
-settings-category-routing = التوجيه
+settings-category-routing = النماذج
 settings-category-terminal = الطرفية
-settings-category-routing-description = اختر الموفر والملف الشخصي والنموذج والجهد وسلوك التشغيل لإجراءات الوكيل.
-settings-category-terminal-description = مظهر الطرفية وبثها وسلوك سجل التمرير.
-settings-category-mobile-description = أقرن جهاز Mac هذا بتطبيق super.engineering للهاتف.
+settings-category-routing-description = اختر الوكيل والنموذج لكل نوع من العمل.
+settings-category-terminal-description = الخط والألوان وحجم النص وسجل التمرير.
+settings-category-mobile-description = استخدم super.engineering من هاتفك.
 settings-mobile-access-label = الوصول عبر الهاتف
-settings-mobile-access-detail-off = الوصول عبر الهاتف معطّل. لا يقبل جهاز Mac اتصالات الهواتف.
-settings-mobile-access-detail-starting = جارٍ بدء الوصول عبر الهاتف…
-settings-mobile-access-detail-ready = الوصول عبر الهاتف جاهز على المنفذ { $port }.
+settings-mobile-access-detail-off = فعّله لإقران هاتف. تبقى الهواتف المقترنة مقترنة، لكن لا يمكنها الاتصال ما دام معطّلًا.
+settings-mobile-access-detail-starting = جارٍ تفعيل الوصول عبر الهاتف…
 settings-mobile-access-detail-stopping = جارٍ تعطيل الوصول عبر الهاتف…
-settings-mobile-setup-action = إعداد الهاتف
-settings-mobile-disable-action = تعطيل الوصول عبر الهاتف
 settings-mobile-retry-action = إعادة المحاولة
 settings-mobile-host-name-label = اسم الكمبيوتر
-settings-mobile-host-name-description = الاسم الذي يظهر به جهاز Mac هذا على هواتفك المقترنة. اتركه فارغًا لاستخدام اسمه في macOS.
-settings-mobile-host-name-placeholder = اسم جهاز Mac هذا
+settings-mobile-host-name-description = الاسم الذي يظهر به هذا الكمبيوتر على هاتفك. اتركه فارغًا لاستخدام اسمه في النظام.
+settings-mobile-host-name-placeholder = اسم هذا الكمبيوتر
 settings-mobile-rename-action = إعادة تسمية
 settings-mobile-save-name-action = حفظ
 settings-mobile-device-name-placeholder = استخدام اسم الهاتف
 settings-mobile-copy-install-link = نسخ رابط التثبيت
+settings-mobile-countdown = يعمل مرة واحدة. تنتهي صلاحيته خلال { $time }.
 settings-mobile-pair-another = إقران هاتف آخر
+settings-mobile-idle-summary =
+    { $count ->
+        [0] فورًا
+       *[other] بعد غياب { $count } د
+    }
+settings-mobile-needs-access = فعّل الوصول عبر الهاتف لاستخدام هذه الخيارات.
 settings-mobile-status-unreachable = يتعذّر الوصول
+settings-mobile-unreachable-title = لا يمكن لهاتفك الوصول إلى هذا الكمبيوتر
 settings-mobile-check-again = التحقق مجددًا
 settings-mobile-new-code = رمز جديد
+settings-mobile-expired-title = انتهت صلاحية هذا الرمز
 settings-mobile-local-and-remote = محليًا وعن بُعد
+settings-mobile-remote-only = عن بُعد فقط
 settings-mobile-testflight-label = الحصول على تطبيق الهاتف
-settings-mobile-testflight-description = امسح بكاميرا iPhone لتثبيت إصدار TestFlight قبل الإقران.
+settings-mobile-testflight-description = امسح الرمز بكاميرا iPhone لتثبيت التطبيق من TestFlight، ثم عد إلى هنا للإقران.
 settings-mobile-local-network-label = الشبكة المحلية
-settings-mobile-local-network-unavailable = لم يُكتشف عنوان محلي صالح للاستخدام. صِل الجهازين بشبكة Wi-Fi نفسها وأعد المحاولة.
-settings-mobile-away-label = خارج المنزل
-settings-mobile-tailscale-ready-detail = ⁨{ $address }⁩ · استخدم شبكة Tailscale نفسها على جهاز Mac والهاتف.
-settings-mobile-tailscale-optional-detail = Tailscale اختياري ولم يُكتشف. سجّل الدخول إلى شبكة tailnet نفسها على جهاز Mac والهاتف للوصول من خارج المنزل.
-settings-mobile-tailscale-help-action = تنزيل Tailscale
-settings-mobile-failure-persist = تعذر حفظ إعدادات الوصول عبر الهاتف. تحقق من إمكانية الوصول إلى القرص وأعد المحاولة.
-settings-mobile-failure-port-in-use = المنفذ { $port } مستخدم بالفعل. أغلق التطبيق الذي يستخدم المنفذ { $port } ثم أعد المحاولة.
-settings-mobile-failure-start = تعذر بدء الوصول عبر الهاتف. تحقق من الشبكة ثم أعد المحاولة.
-settings-mobile-failure-stop = تعذر تعطيل الوصول عبر الهاتف بالكامل. قد يظل متاحًا؛ أعد المحاولة.
-settings-mobile-failure-not-ready = الوصول عبر الهاتف غير جاهز بعد. انتظر اكتمال الإعداد ثم أعد المحاولة.
-settings-mobile-failure-no-reachable-endpoint = لا يتوفر عنوان يمكن للهاتف الوصول إليه. استخدم شبكة Wi-Fi نفسها، أو سجّل اختياريًا الدخول إلى شبكة Tailscale نفسها على الجهازين، ثم أعد المحاولة.
-settings-mobile-failure-device-not-found = لم يعد هذا الهاتف مقترنًا. ستُحدّث قائمة الأجهزة تلقائيًا.
+settings-mobile-local-network-unavailable = لم يُعثر على عنوان محلي. صِل الجهازين بالشبكة نفسها، ثم تحقق مجددًا.
+settings-mobile-tailscale-label = Tailscale
+settings-mobile-tailscale-ready-detail = ⁨{ $address }⁩. يجب تسجيل دخول هاتفك إلى شبكة Tailscale نفسها.
+settings-mobile-tailscale-optional-detail = اختياري، للاستخدام خارج المنزل. سجّل الدخول إلى شبكة Tailscale نفسها على هذا الكمبيوتر وعلى هاتفك.
+settings-mobile-tailscale-help-action = الحصول على Tailscale
+settings-mobile-failure-persist = تعذّر حفظ هذا التغيير. تحقق من مساحة القرص والأذونات، ثم أعد المحاولة.
+settings-mobile-failure-port-in-use = يستخدم تطبيق آخر المنفذ { $port }. أغلقه، ثم أعد المحاولة.
+settings-mobile-failure-start = تعذّر بدء الوصول عبر الهاتف. تحقق من الشبكة، ثم أعد المحاولة.
+settings-mobile-failure-stop = لم يُعطَّل الوصول عبر الهاتف بالكامل، لذا قد تظل الهواتف قادرة على الاتصال. أعد المحاولة.
+settings-mobile-failure-not-ready = الوصول عبر الهاتف غير جاهز بعد. انتظر لحظة، ثم أعد المحاولة.
+settings-mobile-failure-no-reachable-endpoint = صِل الجهازين بالشبكة نفسها، أو سجّل الدخول إلى شبكة Tailscale نفسها على كليهما.
+settings-mobile-failure-device-not-found = لم يعد هذا الهاتف مقترنًا. ستُحدَّث القائمة تلقائيًا.
 settings-mobile-status-off = معطّل
-settings-mobile-status-starting = جارٍ البدء…
+settings-mobile-status-starting = جارٍ التفعيل…
 settings-mobile-status-ready = جاهز
-settings-mobile-status-stopping = جارٍ الإيقاف…
+settings-mobile-status-stopping = جارٍ التعطيل…
 settings-mobile-status-failed = يتطلب الانتباه
-settings-mobile-status-optional = اختياري
 settings-mobile-status-unavailable = غير متوفر
 settings-mobile-status-not-checked = لم يُفحص
-settings-mobile-connection-not-checked = يُفحص بعد تشغيل الوصول عبر الهاتف.
+settings-mobile-connection-not-checked = يُفحص بعد تفعيل الوصول عبر الهاتف.
 settings-mobile-pair-label = إقران هاتف
-settings-mobile-pair-description = أنشئ رمز إقران آمنًا للاستخدام مرة واحدة باستخدام عناوين الشبكة المحلية الحالية وعناوين Tailscale الاختيارية.
-settings-mobile-pair-action = إنشاء رمز إقران
-settings-mobile-pairing-action = جارٍ الإنشاء…
-settings-mobile-regenerate-action = إنشاء رمز جديد
-settings-mobile-scan-instruction = افتح super.engineering على هاتفك وامسح هذا الرمز
+settings-mobile-pair-description = برمز يعمل مرة واحدة ويدوم 10 دقائق.
+settings-mobile-pairing-action = جارٍ إنشاء رمز…
+settings-mobile-regenerate-action = رمز جديد
+settings-mobile-scan-instruction = افتح super.engineering على هاتفك وامسح هذا الرمز.
 settings-mobile-copy-link = نسخ رابط الإقران
-settings-mobile-expires = تنتهي صلاحية هذا الرمز في { $time }.
-settings-mobile-pairing-expired = انتهت صلاحية رمز الإقران هذا. أنشئ رمزًا جديدًا وأعد المحاولة.
-settings-mobile-pairing-qr-error = تعذر تجهيز رمز الإقران: { $error }. أعد المحاولة.
-settings-mobile-devices-label = الهواتف المقترنة
-settings-mobile-device-count = { $count ->
-        [zero] لا توجد هواتف مقترنة.
-        [one] هاتف واحد مقترن.
-        [two] هاتفان مقترنان.
-        [few] { $count } هواتف مقترنة.
-        [many] { $count } هاتفًا مقترنًا.
-       *[other] { $count } هاتف مقترن.
-    }
-settings-mobile-no-devices = لم تقترن أي هواتف بجهاز Mac هذا بعد.
-settings-mobile-devices-observed = تظهر الهواتف المقترنة حديثًا هنا تلقائيًا.
-settings-mobile-device-trust-paired = مقترن
-settings-mobile-device-detail = { $status } · تاريخ الإقران { $paired } · آخر ظهور { $last_seen }
-settings-mobile-revoke-action = سحب الإذن
-settings-mobile-revoking-action = جارٍ سحب الإذن…
-settings-mobile-confirm-revoke-action = تأكيد سحب الإذن
+settings-mobile-pairing-expired = تدوم الرموز 10 دقائق. أنشئ رمزًا جديدًا لإقران هاتفك.
+settings-mobile-pairing-qr-error = تعذّر إنشاء رمز إقران: { $error }
+settings-mobile-last-seen = آخر ظهور: { $time }
+settings-mobile-paired-on = وقت الإقران: { $time }
+settings-mobile-revoke-action = إزالة
+settings-mobile-revoking-action = جارٍ الإزالة…
+settings-mobile-confirm-revoke-action = إزالة الهاتف
+settings-mobile-revoke-detail = لن يتمكن من الاتصال بعد ذلك. لاستخدامه مجددًا، أقرنه برمز جديد.
 settings-mobile-status-connected = متصل
 settings-mobile-status-connecting = جارٍ الاتصال…
 settings-mobile-remote-access-label = الوصول عن بُعد
+settings-mobile-remote-access-description = الوصول إلى هذا الكمبيوتر من أي شبكة دون VPN. الاتصال مشفّر من طرف إلى طرف: يرى خادم الترحيل العناوين والتوقيت والأحجام، ولا يرى المحتوى أبدًا.
+settings-mobile-remote-access-url-label = خادم ترحيل مخصص
+settings-mobile-remote-access-url-description = عنوان ⁨ws://⁩ أو ⁨wss://⁩ لخادم تشغّله بنفسك. اتركه فارغًا لاستخدام خادم super.engineering.
+settings-mobile-remote-access-url-invalid = استخدم عنوان ⁨ws://⁩ أو ⁨wss://⁩ دون اسم مستخدم أو مسافات أو ⁨?⁩ أو ⁨#⁩، أو اتركه فارغًا.
+settings-mobile-remote-access-url-placeholder = خادم ترحيل super.engineering
+settings-mobile-remote-access-hosted-name = خادم ترحيل super.engineering
 settings-mobile-remote-access-status-on = مفعّل
 settings-mobile-remote-access-status-waiting = في الانتظار
+settings-mobile-remote-access-detail-waiting = يبدأ عند تفعيل الوصول عبر الهاتف.
 settings-mobile-remote-access-detail-turning-on = جارٍ التفعيل…
 settings-mobile-remote-access-detail-connecting = جارٍ الاتصال بخادم الترحيل…
+settings-mobile-remote-access-detail-data-limit =
+    نفدت بيانات الاتصال عن بُعد لهذا اليوم. تتجدد خلال { $hours ->
+        [zero] أقل من ساعة
+        [one] ساعة تقريبًا
+        [two] ساعتين تقريبًا
+        [few] { $hours } ساعات تقريبًا
+        [many] { $hours } ساعة تقريبًا
+       *[other] { $hours } ساعة تقريبًا
+    }. لا تزال الشبكة المحلية وTailscale يعملان.
+settings-mobile-remote-access-detail-in-use = قد يكون كمبيوتر آخر يستخدم عنوان الوصول عن بُعد لهذا الكمبيوتر، كجهاز أُعدّ من نسخته الاحتياطية مثلًا. أعد التعيين ليحصل هذا الكمبيوتر على عنوان خاص به.
+settings-mobile-remote-access-detail-key-damaged = مفتاح الوصول عن بُعد لهذا الكمبيوتر تالف. أعد التعيين لإنشاء مفتاح جديد.
+settings-mobile-remote-access-detail-storage = تعذّرت قراءة مفتاح الوصول عن بُعد أو حفظه. تحقق من مساحة القرص والأذونات، ثم عطّل هذا الخيار وفعّله من جديد.
 settings-mobile-remote-access-detail-update = هذا الإصدار أقدم من أن يدعم الوصول عن بُعد. حدّث super.engineering.
+settings-mobile-remote-access-detail-not-admitted = غير متاح لهذا الكمبيوتر حاليًا. ستُعاد المحاولة لاحقًا.
+settings-mobile-remote-access-detail-daily-limit = نضيف عددًا محدودًا من أجهزة الكمبيوتر كل يوم. سيُضاف جهازك تلقائيًا.
+settings-mobile-remote-access-detail-unreachable = تعذّر الوصول إلى خادم الترحيل. تحقق من اتصالك بالإنترنت. المحاولة مستمرة.
 settings-mobile-remote-access-detail-custom-connected = متصل بخادم الترحيل الخاص بك على ⁨{ $address }⁩.
 settings-mobile-remote-access-detail-custom-connecting = جارٍ الاتصال بخادم الترحيل الخاص بك على ⁨{ $address }⁩…
+settings-mobile-remote-access-detail-custom-unreachable = تعذّر الوصول إلى خادم الترحيل الخاص بك على ⁨{ $address }⁩. المحاولة مستمرة.
 settings-mobile-remote-access-reset-action = إعادة تعيين…
+settings-mobile-remote-access-reset-confirm = إعادة تعيين
 settings-mobile-remote-access-resetting = جارٍ إعادة التعيين…
-settings-project-icon-paste-clipboard = لصق صورة من الحافظة
-settings-project-icon-paste-empty = لا تحتوي الحافظة على صورة
-settings-workspace-automation-section = أتمتة المتصفح
-settings-workspace-browser-automation-label = السماح للوكلاء بالتحكم في المتصفح
-settings-workspace-browser-automation-description = يمكن للوكلاء النقر والكتابة وتشغيل النصوص البرمجية في علامة تبويب المتصفح لمساحة العمل هذه.
-settings-repository-config-source-title = إعدادات المستودع
-settings-repository-config-source-description = أتمتة وخوادم MCP للقراءة فقط، محمّلة من هذا المستودع. تظل الإعدادات الشخصية قابلة للتحرير أدناه.
-settings-repository-config-status-missing = لم يُعثر على إعدادات للمستودع
-settings-repository-config-status-loaded = تم التحميل
-settings-repository-config-status-invalid = تعذر تحميل إعدادات المستودع
-settings-repository-config-path = المسار
-settings-repository-config-open = فتح الإعدادات
+settings-mobile-remote-access-reset-warning = تقطع إعادة التعيين اتصال الهواتف المتصلة عن بُعد، وتمنح هذا الكمبيوتر عنوانًا جديدًا للوصول عن بُعد. تتعرف الهواتف المقترنة على العنوان الجديد في المرة القادمة التي تتصل فيها عبر الشبكة المحلية أو Tailscale.
+settings-mobile-remote-access-reset-failed = تعذّرت إعادة تعيين الوصول عن بُعد. تحقق من مساحة القرص والأذونات، ثم أعد المحاولة.
+settings-project-icon-paste-clipboard = لصق صورة
+settings-project-icon-paste-empty = لا توجد صورة في الحافظة
+settings-workspace-automation-section = وصول الوكلاء
+settings-workspace-browser-automation-label = التحكم في المتصفح
+settings-workspace-browser-automation-description = يمكن للوكلاء النقر والكتابة وفتح الصفحات وتشغيل النصوص البرمجية دون سؤال، حتى في المواقع التي سجّلت الدخول إليها. عند التعطيل، يظل بإمكانهم قراءة الصفحات المفتوحة وتخزين المواقع والتقاط صور للشاشة. السماح لوكيل حين يسأل يفعّل هذا الخيار لمساحة العمل.
+settings-workspace-simulator-control-off = فعّل «{ $setting }» في صفحة «تجريبي» لاستخدام هذا الخيار.
+settings-workspace-delete-shared-description = تُحذف أشجار عملها المشتركة من القرص. تبقى مستودعاتك.
+settings-workspace-delete-remote-description = تُزال من التطبيق. يبقى كل ما على المضيف.
+settings-remote-target-empty = أدخل عنوان SSH.
+settings-remote-target-hyphen = لا يمكن أن يبدأ عنوان SSH بشرطة.
+settings-remote-target-spaces = أدخل عنوانًا واحدًا دون مسافات أو خيارات.
+settings-remote-target-strands-accounts = تتوقف الحسابات المحفوظة للعنوان ⁨{ $address }⁩ عن العمل. أضفها مجددًا للعنوان الجديد.
+settings-remote-before-connecting-label = أوامر قبل الاتصال
+settings-remote-before-connecting-description = تعمل على هذا الكمبيوتر. ينتظر الاتصال انتهاءها 5 دقائق كحد أقصى.
+settings-remote-status-connected = متصل
+settings-remote-status-passed = نجح الاختبار
+settings-remote-key-label = مفتاح SSH
+settings-remote-key-description = يتيح لـ super.engineering الاتصال دون طلب كلمة مرور. تخطّه إذا كان إعداد SSH لديك يتيح ذلك أصلًا.
+settings-remote-key-working = جارٍ العمل…
+settings-remote-key-install-done = أُعدّ المفتاح.
+settings-remote-key-install-failed = تعذّر إعداد المفتاح: { $error }
+settings-remote-key-remove-done = أُزيل المفتاح.
+settings-remote-key-remove-failed = تعذّرت إزالة المفتاح: { $error }
+settings-remote-host-section = على المضيف
+settings-remote-cli-needs-test = اختبر الاتصال أولًا
+settings-remote-cli-signed-out = لم يُسجَّل الدخول
+settings-remote-cli-sign-in = شغّل ⁨{ $cli } auth login⁩ على المضيف، ثم أعد الاختبار.
+settings-remote-pull-requests-label = إنشاء طلبات السحب
+settings-remote-pull-requests-description = إذا سُجّل الدخول هنا إلى الأداة المناسبة، ينفّذ الوكيل على المضيف الالتزام ويفتح طلب السحب. وإلا فتكتب أنت الالتزام في التطبيق ويفتح هذا الكمبيوتر الطلب.
+settings-dynamic-search-project-merge-description = كيف يُدمج دون طلب سحب.
+settings-dynamic-search-project-config-description = نصوص برمجية وأوامر وخوادم MCP مشتركة عبر المستودع.
+settings-dynamic-search-before-connecting-description = أوامر يشغّلها هذا الكمبيوتر قبل الاتصال بمساحة العمل { $workspace }.
+settings-repository-config-source-title = ملف التكوين المشترك
+settings-repository-config-source-description = الملف ⁨{ $file }⁩ في شجرة عملك الرئيسية. إذا كانت لشجرة عمل نسختها الخاصة، فستستخدمها بدلًا منه.
+settings-repository-config-status-missing = لا يوجد بعد. نفّذ التزامًا بالملف ⁨.super.engineering/config.json⁩ لمشاركة أوامر الإعداد والتشغيل والتنظيف.
+settings-repository-config-status-invalid = لا يمكن استخدام ⁨{ $file }⁩ حتى يُصلح هذا الخطأ. تعمل نصوصك البرمجية الخاصة بدلًا منه.
 settings-repository-config-refresh = تحديث
-settings-repository-config-setup = التحضير
-settings-repository-config-run = تشغيل
-settings-repository-config-teardown = التفكيك
-settings-repository-config-commands = أوامر مشتركة
+settings-repository-config-commands = الأوامر المخصصة
 settings-repository-config-mcp-servers = خوادم MCP
 settings-repository-config-id = المعرّف
-settings-repository-config-start-command = أمر البدء
-settings-repository-config-stop-command = أمر الإيقاف
-settings-repository-config-not-default = غير افتراضي
-settings-repository-config-empty = لا توجد أوامر أو خوادم MCP معرّفة في هذا الملف.
-settings-repository-config-cleanup-ignored = تُتجاهل أوامر المستودع قبل التنظيف وبعده؛ تبقى إعدادات التنظيف ضمن إعدادات التطبيق الشخصية.
-settings-repository-config-precedence = تتجاوز إعدادات التحضير والتشغيل والتفكيك في المستودع القيم الشخصية عند وجودها. تُضاف الأوامر المشتركة إلى الأوامر الشخصية.
-settings-ai-search-providers-placeholder = البحث عن موفرين...
-settings-ai-search-profiles-placeholder = البحث عن ملفات شخصية...
+settings-repository-config-empty = لا يحدد ⁨{ $file }⁩ أي شيء بعد.
+settings-repository-config-cleanup-ignored = يُتجاهل ⁨pre_cleanup⁩ و⁨post_cleanup⁩ في هذا الملف. لا يمكن لأحد سواك إضافتهما.
+settings-ai-search-providers-placeholder = البحث في الوكلاء
+settings-ai-search-profiles-placeholder = البحث في الحسابات
 settings-ai-changes-apply-immediately = تُطبّق التغييرات فورًا.
-settings-ai-back-to-models = العودة إلى النماذج
-settings-ai-customized-here = مخصّص هنا
 settings-ai-use-inherited-settings = استخدام الإعدادات الموروثة
-settings-ai-use-global-settings = استخدام الإعدادات العامة
-settings-ai-use-workspace-settings = استخدام إعدادات مساحة العمل
-settings-ai-use-session-settings = استخدام إعدادات الجلسة الافتراضية
-settings-ai-use-fast-settings = استخدام إعدادات السريع
-settings-ai-use-thorough-settings = استخدام إعدادات الدقيق
-settings-ai-undo-routing = التراجع عن آخر تغيير في التوجيه
-settings-ai-default-profiles = الملفات الشخصية الافتراضية
-settings-ai-apply-profile-to-routes = تطبيق على جميع المسارات
-settings-ai-provider-default-profile = الملف الشخصي الافتراضي لـ{ $provider }
-settings-ai-provider-default-profile-description = يُستخدم للمحادثات والطرفيات الجديدة. يستبدل «تطبيق على جميع المسارات» تخصيصات الملف الشخصي لهذا الموفر في النطاق المحدد.
-settings-ai-routing-start-here = ابدأ بالإعداد الافتراضي للجلسة. يتبعه السريع والدقيق حتى تختار إعدادات مختلفة. خصّص الإجراءات الفردية أدناه عند الحاجة فقط.
-settings-ai-default-impact = يتبع { $following } من الإجراءات هذا الإعداد الافتراضي · ولدى { $customized } تخصيصات. تبقى التخصيصات كما هي.
+settings-ai-use-session-settings = اتباع الوكيل والنموذج الافتراضيين
+settings-ai-use-fast-settings = اتباع المهام السريعة
+settings-ai-use-thorough-settings = اتباع المهام الدقيقة
+settings-ai-provider-default-profile = حساب { $agent }
+settings-ai-provider-default-profile-description = للمهام التي ليس لها حساب خاص.
 settings-ai-search-thinking-placeholder = البحث عن مستويات التفكير...
-settings-ai-no-model-matches = لا توجد نماذج مطابقة. جرّب اسمًا أقصر أو غيّر الموفر.
-settings-ai-no-provider-matches = لا يوجد موفرون مطابقون. جرّب اسمًا آخر أو فعّل موفرًا في «الوكلاء».
-settings-ai-no-profile-matches = لا توجد ملفات شخصية مطابقة. جرّب اسمًا آخر أو أدر ملفاتك في «الملفات الشخصية».
-settings-ai-routing-no-models = لا توجد نماذج مدرجة بعد. يمكنك استخدام الإعداد الافتراضي للموفر أو تحديث النماذج في «الوكلاء».
-settings-ai-hidden-models-hint = قد تكون بعض النماذج مخفية وفق إعدادات ظهور النماذج.
-settings-ai-provider-hidden-hint = هذا الموفر غير مفعّل في هذا النطاق. لم يتغير المسار المحفوظ.
-settings-ai-cli-default-explanation = يستخدم الإعداد الافتراضي لـCLI حساب الموفر وإعداداته الخاصة، دون ملف شخصي مسمّى.
-settings-ai-open-provider-settings = فتح إعدادات الموفر
-settings-ai-edit-followed-default = تحرير الإعداد الافتراضي المتّبع
+settings-ai-no-model-matches = لا نماذج مطابقة. جرّب اسمًا أقصر أو وكيلًا آخر.
+settings-ai-no-provider-matches = لا وكلاء مطابقون. فعّل المزيد في «الوكلاء».
+settings-ai-no-profile-matches = لا حسابات مطابقة.
+settings-ai-routing-no-models = لا نماذج مدرجة بعد لـ { $agent }.
+settings-ai-hidden-models-hint = بعض النماذج مخفية.
+settings-ai-cli-default-explanation = «الإعداد الافتراضي للنظام» هو الحساب الذي سُجّل به الدخول في الأمر ⁨{ $command }⁩.
+settings-ai-edit-followed-default = تغيير «{ $task }» بدلًا من ذلك
 settings-ai-inherited-from-name = موروث من { $name }
-settings-ai-follows-fast = يتبع السريع
-settings-ai-follows-thorough = يتبع الدقيق
-settings-ai-automatic-naming-route = يتبع السريع
-settings-ai-use-automatic-naming = استخدام النموذج السريع
+settings-ai-follows-fast = يتبع المهام السريعة
+settings-ai-follows-thorough = يتبع المهام الدقيقة
 settings-ai-profile-used-by = تستخدمه
-settings-ai-profile-shared-changes = تُطبّق تغييرات هذا الملف الشخصي على المسارات أدناه والإجراءات التي ترثها.
-settings-ai-profile-no-route-uses = لا توجد تعيينات مباشرة في الإعدادات العامة أو إعدادات مساحة العمل أو المشروع.
-settings-ai-profile-in-use = يُستخدم هذا الملف الشخصي في «التوجيه». اختر بديلًا في «التوجيه» قبل إزالته.
+settings-ai-profile-no-route-uses = لا شيء بعد. اختره في «النماذج».
+settings-ai-profile-in-use = لا يزال { $account } قيد الاستخدام
 settings-ai-run-with-column = التشغيل باستخدام
 settings-ai-branch-naming-rule = قاعدة التسمية
 settings-ai-session-context-section = سياق الجلسة
-settings-ai-agent-session-context-label = سياق الجلسة للوكلاء
-settings-ai-agent-session-context-description = يمكن لـsuper.engineering إضافة سياق إلى جلسات الوكلاء ليساعدهم على العثور على واجهة ⁨se CLI⁩ للتطبيق واستخدامها بأمان.
-settings-ai-agent-session-context-standard-label = قياسي
-settings-ai-agent-session-context-standard-description = يتلقى الوكلاء تعليمات super.engineering القياسية لواجهة CLI وتوجيه التنسيق.
-settings-ai-agent-session-context-off-label = معطّل
-settings-ai-agent-session-context-off-description = لا يُضاف سياق جلسة ضمني أثناء التعطيل. لا تتأثر الإجراءات الصريحة مثل المراجعات وتسليم مهام أشجار العمل، وتظل ضوابط أوامر ⁨se⁩ سارية.
-settings-remote-key-install-action = تثبيت المفتاح
-settings-remote-key-install-authorize = التصريح به على ⁨{ $host }⁩
-settings-remote-key-install-body = سينشئ { $app_name } مفتاح SSH مخصصًا لمساحة العمل هذه.
+settings-ai-agent-session-context-label = تعريف الوكلاء بتطبيق super.engineering
+settings-ai-agent-session-context-description = ليتمكنوا من العثور على أدواته واستخدامها.
+settings-ai-agent-session-context-off-description = تظل المراجعات ومهام أشجار العمل ترسل تعليماتها الخاصة، وتظل قيود الأمر ⁨se⁩ سارية.
+settings-remote-key-install-action = إعداد المفتاح
+settings-remote-key-install-authorize = السماح به على المضيف
+settings-remote-key-install-body = ينشئ { $app_name } مفتاحًا للعنوان ⁨{ $address }⁩. قد تُطلب منك كلمة المرور مرة واحدة.
 settings-remote-key-install-create = إنشاء مفتاح دون عبارة مرور
-settings-remote-key-install-include = إضافة سطر Include واحد
-settings-remote-key-install-title = تثبيت مفتاح على ⁨{ $host }⁩؟
-settings-remote-key-install-undo-note = يتراجع «إزالة مفتاح SSH» عن الخطوات الثلاث.
+settings-remote-key-install-include = إضافة سطر ⁨Include⁩
+settings-remote-key-install-title = إعداد مفتاح SSH؟
 settings-remote-key-remove-action = إزالة المفتاح
-settings-remote-key-remove-body = تتصل مساحة العمل باستخدام مفاتيح SSH الأخرى بعد ذلك.
-settings-remote-key-remove-delete = حذف المفتاح المحلي
-settings-remote-key-remove-include = إزالة سطر Include
-settings-remote-key-remove-revoke = سحب التصريح به على ⁨{ $host }⁩
-settings-remote-key-remove-title = إزالة المفتاح من ⁨{ $host }⁩؟
+settings-remote-key-remove-body = ستحتاج كل مساحة عمل تتصل بالعنوان ⁨{ $address }⁩ إلى طريقة أخرى لتسجيل الدخول.
+settings-remote-key-remove-delete = حذفه من هذا الكمبيوتر
+settings-remote-key-remove-include = إزالة إدخال المضيف الخاص به
+settings-remote-key-remove-revoke = إبطاله على المضيف
+settings-remote-key-remove-title = إزالة مفتاح SSH؟
 settings-experimental-automations-label = الأتمتة
-settings-experimental-automations-description = إنشاء عمليات أتمتة مجدولة أو قائمة على الأحداث. معاينة مبكرة لم تُختبر بالكامل بعد.
+settings-experimental-automations-description = تشغيل الوكلاء وفق جدول أو عند حدوث شيء ما. لا يعمل أي منها عند التعطيل.
 settings-experimental-extensions-label = الإضافات
-settings-experimental-extensions-description = أنشئ عروضًا مع وكيلك وافتحها كعلامات تبويب وأجزاء ونوافذ حوار. معاينة مبكرة لم تُختبر بالكامل بعد. يسري بعد إعادة التشغيل.
-settings-experimental-extensions-restart = أعد تشغيل super.engineering لتطبيق هذا التغيير.
+settings-experimental-extensions-description = عروض تبنيها مع وكيل، وتُفتح كعلامات تبويب أو أجزاء أو نوافذ حوار. يتطلب التفعيل أو التعطيل إعادة التشغيل.
 settings-experimental-ios-simulator-label = iOS Simulator
+settings-experimental-ios-simulator-description = يظهر في قائمة «علامة تبويب جديدة» وشريط التشغيل. للتفاعل معه، تحتاج إلى معالج Apple silicon و⁨Xcode 26⁩ أو أحدث. تبقى علامات التبويب المفتوحة مفتوحة عند التعطيل.
+settings-experimental-simulator-automation-label = السماح للوكلاء باستخدام Simulator
+settings-experimental-simulator-automation-description = يمكنهم رؤية الشاشة والتقاط صور لها دون سؤال. تُسأل عند أول نقرة أو تغيير، والسماح يشمل مساحة العمل كلها. يعمل حتى لو كان iOS Simulator معطّلًا.
 settings-experimental-notes-label = الملاحظات
-settings-experimental-notes-description = يومية مع صفحات مرتبطة، محفوظة كملفات Markdown يمكنك فتحها أيضًا في Obsidian.
+settings-experimental-notes-description = يوميات فيها صفحات مرتبطة، محفوظة كملفات Markdown.
+settings-notes-bullet-after-heading-label = بدء قائمة بعد العنوان
+settings-notes-bullet-after-heading-description = يبدأ السطر الجديد بعد عنوان بنقطة قائمة.
 settings-experimental-chat-artifacts-label = عناصر الدردشة
-settings-experimental-chat-artifacts-description = يسمح للوكلاء بنشر صفحات HTML تُعرض مباشرة في الدردشة. تعمل الصفحات دون اتصال داخل بيئة معزولة.
-settings-search-section-typography = تنسيق الخطوط
+settings-experimental-chat-artifacts-description = يمكن للوكلاء عرض صفحات حية ومخططات وعروض توضيحية في المحادثة. تعمل دون اتصال في بيئة معزولة.
+settings-search-section-typography = النص والشيفرة
 settings-search-section-terminal = الطرفية
-settings-search-section-session-context = سياق الجلسة
-settings-search-entry-general-updates-automatic-network-update-checks-label = فحص التحديثات تلقائيًا عبر الشبكة
-settings-search-entry-general-updates-automatic-network-update-checks-description = يفحص إصدارات CLI للموفرين كل ساعة وكتالوج تسعير المحادثات يوميًا. عطّله لاستخدام الكتالوج المضمّن دون اتصال.
-settings-search-entry-general-behavior-inactive-browser-timeout-label = مهلة خمول المتصفح
-settings-search-entry-general-behavior-inactive-browser-timeout-description = إلغاء تحميل علامات تبويب المتصفح البعيدة الخاملة بعد هذا العدد من الدقائق. اضبطه على 0 للتعطيل. تظل علامات التطوير المحلي وعلامات التعليقات التوضيحية نشطة.
-settings-search-entry-appearance-theme-default-theme-label = السمة الافتراضية
-settings-search-entry-appearance-theme-default-theme-description = السمة التي تستخدمها مساحات العمل الجديدة والتي يعيدها خيار إعادة الضبط لمساحة العمل.
+settings-search-section-session-context = ما يمكن للوكلاء فعله
+settings-search-entry-general-updates-automatic-network-update-checks-label = التحقق من تحديثات الوكلاء وأسعار النماذج
+settings-search-entry-general-updates-automatic-network-update-checks-description = إصدارات الوكلاء كل ساعة، والأسعار كل يوم. عند التعطيل، تستخدم التكاليف آخر أسعار نُزّلت، أو الأسعار التي جاءت مع التطبيق.
+settings-search-entry-general-behavior-inactive-browser-timeout-label = إلغاء تحميل علامات تبويب المتصفح الخاملة بعد
+settings-search-entry-general-behavior-inactive-browser-timeout-description = يحرر الذاكرة. يُعاد تحميل علامة التبويب عند العودة إليها. تبقى المواقع المحلية وعلامات التبويب ذات التعليقات التوضيحية محمّلة.
+settings-search-entry-appearance-theme-default-theme-label = السمة الافتراضية لمساحات العمل
+settings-search-entry-appearance-theme-default-theme-description = لمساحات العمل التي ليست لها سمة خاصة. حددها من قائمة ⋯ في منتقي السمات.
 settings-search-entry-appearance-theme-background-image-label = صورة الخلفية
-settings-search-entry-appearance-theme-background-image-description = تعيين صورة خلفية زجاجية سائلة للتطبيق بأكمله، ترثها مساحات العمل التي لا تملك صورة خاصة بها.
+settings-background-image-replace = استبدال…
+settings-background-image-opening = جارٍ فتح الصورة…
+settings-background-image-invalid = تعذّر استخدام هذا الملف. اختر صورة PNG أو JPEG أو WebP أو GIF أو BMP أو TIFF بحجم 50 ميغابايت كحد أقصى.
+settings-background-image-blur = تمويه الصورة
+settings-background-image-strength = قوة الصورة
+settings-background-image-strength-description = مدى ظهور الصورة من خلال النافذة.
+settings-background-image-sidebar = إظهار الصورة خلف الشريط الجانبي
+settings-background-image-match = مطابقة الألوان مع الصورة
+settings-background-image-match-description = يستبدل السمة الافتراضية لمساحات العمل، الفاتحة والداكنة، ولونها البارز.
+settings-background-image-match-action = مطابقة
+settings-background-image-match-failed = تعذّرت قراءة ألوان الصورة. لم يتغيّر شيء.
+settings-undo-background-removed = أُزيلت صورة الخلفية.
+settings-undo-colors-matched = أصبحت السمة الافتراضية لمساحات العمل مطابقة للصورة.
+settings-search-entry-appearance-theme-background-image-description = لمساحات العمل التي لا تحدد صورة خاصة.
 settings-search-entry-appearance-fonts-terminal-streaming-label = بث الطرفية
-settings-search-entry-appearance-fonts-terminal-streaming-description = اختر استخدامًا متكيفًا للموارد أو بثًا أكثر سلاسة قريبًا من معدل تحديث الشاشة. يستهلك الوضع السلس مزيدًا من المعالج والبطارية، لكنه يخفف الحمل عندما يصبح العرض مكلفًا.
-settings-terminal-repaint-adaptive = متكيف (موصى به)
+settings-search-entry-appearance-fonts-terminal-streaming-description = يبقى «سلس» أقرب إلى معدل تحديث شاشتك. يستهلك قدرًا أكبر من CPU والبطارية.
+settings-terminal-repaint-adaptive = متكيّف
 settings-terminal-repaint-smooth = سلس
 settings-search-entry-terminal-behavior-scrollback-lines-label = أسطر سجل التمرير
-settings-search-entry-terminal-behavior-scrollback-lines-description = أقصى عدد لأسطر المخرجات المحتفظ بها في الطرفيات المفتوحة حديثًا. اضبطه على 0 لتعطيل سجل التمرير.
-settings-search-entry-appearance-layout-markdown-files-label = ملفات Markdown
-settings-search-entry-appearance-layout-markdown-files-description = اختر فتح ملفات Markdown في المحرر المنسق أو محرر المصدر.
-settings-markdown-file-open-mode-rich = منسق
+settings-search-entry-terminal-behavior-scrollback-lines-description = مقدار المخرجات التي تحتفظ بها كل طرفية جديدة. القيمة 0 لا تحتفظ بشيء.
+settings-search-entry-appearance-layout-markdown-files-label = فتح ملفات Markdown في
+settings-markdown-file-open-mode-rich = المحرر المنسّق
+settings-search-entry-appearance-layout-hide-current-chats-label = إخفاء المحادثات تحت شجرة العمل الحالية
+settings-search-entry-appearance-layout-hide-current-chats-description = إخفاء القائمة عندما تكون لكل محادثة علامة تبويبها.
 settings-markdown-file-open-mode-source = المصدر
-settings-search-entry-appearance-layout-full-width-markdown-editor-label = محرر Markdown بكامل العرض
-settings-search-entry-appearance-layout-full-width-markdown-editor-description = استخدام كامل عرض اللوحة لملفات Markdown المنسّقة بدلًا من عمود قراءة في المنتصف.
-settings-search-entry-appearance-layout-full-width-chat-text-label = نص المحادثة بعرض كامل
-settings-search-entry-appearance-layout-full-width-chat-text-description = استخدام عرض لوحة المحادثة بالكامل للرسائل ومحرر الرسائل. يبقى هامش جانبي صغير خاليًا من شريط السجل في اللوحات العريضة.
+settings-search-entry-appearance-layout-full-width-markdown-editor-label = استخدام العرض الكامل لملفات Markdown
+settings-search-entry-appearance-layout-full-width-markdown-editor-description = في المحرر المنسّق.
+settings-search-entry-appearance-layout-full-width-chat-text-label = استخدام عرض المحادثة الكامل
+settings-search-entry-appearance-layout-full-width-chat-text-description = للرسائل ومحرر الرسائل.
 settings-search-entry-chat-composer-send-messages-with-label = إرسال الرسائل باستخدام
-settings-search-entry-chat-composer-send-messages-with-description = اختر ما إذا كان ⁨Enter⁩ أو ⁨⌘Enter⁩ (⁨Ctrl+Enter⁩ على Linux وWindows) يرسل رسالة الدردشة. مع ⁨⌘Enter⁩، يبدأ ⁨Enter⁩ سطرًا جديدًا.
-settings-chat-send-key-description-macos = اختر المفتاح الذي يرسل رسالة الدردشة. مع ⁨⌘Enter⁩، يبدأ ⁨Enter⁩ سطرًا جديدًا.
-settings-chat-send-key-description-other = اختر المفتاح الذي يرسل رسالة الدردشة. مع ⁨Ctrl+Enter⁩، يبدأ ⁨Enter⁩ سطرًا جديدًا.
+settings-search-entry-chat-composer-send-messages-with-description = ⁨Enter⁩ أو ⁨⌘Enter⁩ (⁨Ctrl+Enter⁩ على Windows وLinux).
+settings-chat-send-key-description-macos = يبدأ ⁨Enter⁩ سطرًا جديدًا.
+settings-chat-send-key-description-other = يبدأ ⁨Enter⁩ سطرًا جديدًا.
+settings-chat-send-key-enter-description-macos = يرسل ⁨⌘Enter⁩ ويفتح المحادثة المنتظرة التالية.
+settings-chat-send-key-enter-description-other = يرسل ⁨Ctrl+Enter⁩ ويفتح المحادثة المنتظرة التالية.
 settings-chat-send-key-enter = Enter
 settings-chat-send-key-cmd-enter-macos = ⌘Enter
 settings-chat-send-key-cmd-enter-other = Ctrl+Enter
-settings-search-entry-chat-composer-send-while-streaming-label = الإرسال أثناء البث
-settings-search-entry-chat-composer-send-while-streaming-description = يعيد «التوجيه» توجيه الدور الجاري عند دعمه، ويضيف Tab إلى قائمة الانتظار. تحتفظ «قائمة الانتظار» بالرسائل حتى ينتهي الدور، ويوجّه Tab.
+settings-search-entry-chat-composer-send-while-streaming-label = الإرسال أثناء عمل وكيل
+settings-search-entry-chat-composer-send-while-streaming-description = «توجيه» يغيّر مسار الدور الحالي، إذا كان الوكيل يدعم ذلك. «قائمة الانتظار» تنتظر انتهاءه. يفعل ⁨Tab⁩ الخيار الآخر.
 settings-chat-streaming-send-steer = توجيه
 settings-chat-streaming-send-queue = قائمة الانتظار
-settings-search-entry-appearance-layout-show-conversation-cost-label = إظهار تكلفة المحادثة
-settings-search-entry-appearance-layout-show-conversation-cost-description = إظهار نطاق تكلفة المحادثة المحدد في شريط عنوان مساحة العمل.
-settings-search-entry-appearance-layout-conversation-cost-scope-label = نطاق تكلفة المحادثة
-settings-search-entry-appearance-layout-conversation-cost-scope-description = اختر إجمالي التكلفة المُبرَز في شريط عنوان مساحة العمل. تعرض النافذة المنبثقة دائمًا جميع النطاقات وكل علامة تبويب.
-settings-conversation-cost-scope-active = المحادثة النشطة
-settings-conversation-cost-scope-workspace = مساحة العمل الحالية
-conversation-cost-current-worktree = شجرة العمل الحالية
+settings-search-entry-appearance-layout-show-conversation-cost-label = إظهار التكلفة في شريط العنوان
+settings-search-entry-appearance-layout-conversation-cost-scope-label = إظهار تكلفة
+settings-search-entry-appearance-layout-conversation-cost-scope-description = انقر على التكلفة لرؤية كل المجاميع.
+settings-conversation-cost-scope-active = هذه المحادثة
+settings-chat-cost-scope-off-description = فعّل «إظهار التكلفة في شريط العنوان» لاستخدام هذا الخيار.
+settings-conversation-cost-scope-workspace = مساحة العمل هذه
+conversation-cost-current-worktree = شجرة العمل هذه
 settings-conversation-cost-scope-all-open = جميع النوافذ المفتوحة
 settings-conversation-cost-scope-lifetime = السجل الكامل
 conversation-cost-title = تكلفة المحادثة
@@ -4614,91 +5840,155 @@ cost-popover-other-owner = أخرى
 settings-search-entry-experimental-feature-flags-workspace-mentions-label = الإشارات في مساحة العمل
 settings-search-entry-experimental-feature-flags-workspace-mentions-description = أشر إلى النصوص البرمجية والطرفيات وأشجار العمل والمحادثات والوكلاء باستخدام @ في المحادثة.
 settings-search-entry-experimental-feature-flags-automations-label = الأتمتة
-settings-search-entry-experimental-feature-flags-automations-description = إنشاء عمليات أتمتة مجدولة أو قائمة على الأحداث. معاينة مبكرة لم تُختبر بالكامل بعد.
+settings-search-entry-experimental-feature-flags-automations-description = تشغيل الوكلاء وفق جدول أو عند حدوث شيء ما. لا يعمل أي منها عند التعطيل.
 settings-search-entry-experimental-feature-flags-extensions-label = الإضافات
-settings-search-entry-experimental-feature-flags-extensions-description = أنشئ عروضًا مع وكيلك وافتحها كعلامات تبويب وأجزاء ونوافذ حوار. يسري بعد إعادة التشغيل.
+settings-search-entry-experimental-feature-flags-extensions-description = عروض تبنيها مع وكيل، وتُفتح كعلامات تبويب أو أجزاء أو نوافذ حوار. يتطلب التفعيل أو التعطيل إعادة التشغيل.
 settings-search-entry-experimental-feature-flags-notes-label = الملاحظات
-settings-search-entry-experimental-feature-flags-notes-description = يومية مع صفحات مرتبطة، محفوظة كملفات Markdown يمكنك فتحها أيضًا في Obsidian.
-settings-search-entry-agents-session-context-session-context-for-agents-label = سياق الجلسة للوكلاء
-settings-search-entry-agents-session-context-session-context-for-agents-description = إضافة سياق super.engineering إلى جلسات الوكلاء الجديدة أو تعطيل الحقن الضمني للسياق.
-settings-section-typography = تنسيق الخطوط
+settings-search-entry-experimental-feature-flags-notes-description = يوميات فيها صفحات مرتبطة، محفوظة كملفات Markdown.
+settings-search-entry-agents-session-context-session-context-for-agents-label = تعريف الوكلاء بتطبيق super.engineering
+settings-search-entry-agents-session-context-session-context-for-agents-description = ليتمكنوا من العثور على أدواته واستخدامها.
+settings-section-typography = النص والشيفرة
 settings-section-terminal = الطرفية
-settings-section-routes = المسارات
 settings-section-git-buttons = أزرار Git
-settings-section-other-actions = إجراءات أخرى
-settings-section-session-context = سياق الجلسة
+settings-section-other-actions = الكتابة والمراجعة
+settings-section-session-context = ما يمكن للوكلاء فعله
 settings-account-add = إضافة حساب
-settings-account-more = المزيد…
-settings-account-subscription = اشتراك
+settings-account-more = المزيد
 settings-account-saving-key = جارٍ حفظ مفتاح API…
-settings-account-use-api-key = إضافة ملف شخصي بمفتاح API…
-settings-account-existing-profile = استخدام ملف شخصي موجود…
-settings-account-refresh = تحديث
+settings-account-use-api-key = إضافة مفتاح API…
+settings-account-existing-profile = استخدام تكوين موجود…
+settings-account-refresh = تحديث الحسابات
 settings-account-system-default = الإعداد الافتراضي للنظام
-settings-account-advanced = متقدم
-settings-account-reauthenticate = إعادة المصادقة
-settings-account-description = استخدم تسجيل دخول CLI الحالي أو أضف حسابًا لتسجيل الدخول باشتراكك. تُدعم أيضًا مفاتيح API والملفات الشخصية المخصصة.
-settings-account-routing = مواضع استخدام الملفات الشخصية
-settings-account-routing-description = في «التوجيه»، اختر «عام» أو «مساحة العمل» أو «المشروع»، ثم حدد ملفًا شخصيًا للإعداد الافتراضي للجلسة أو للإجراءات الفردية. يتجاوز الملف المحدد في «التوجيه» الإعداد العام الافتراضي المحدد هنا.
-settings-account-email-unavailable = البريد الإلكتروني للحساب غير متاح
-settings-account-api-key-label = مفتاح API · تُحتسب تكلفته بشكل منفصل
-settings-account-signing-in = أكمل تسجيل الدخول في المتصفح…
+settings-account-routing = اختيار الحساب المستخدم
+settings-account-routing-description = اختر حسب مساحة العمل أو المشروع أو المهمة. إضافة حساب لا تنقل أي شيء إليه.
+settings-account-email-unavailable = سُجّل الدخول، لكن تعذّرت قراءة البريد الإلكتروني
+settings-account-api-key-label = مفتاح API، تكلفته منفصلة
+settings-account-signing-in = أكمل تسجيل الدخول إلى { $agent } في متصفحك
 settings-account-api-key-placeholder = ألصق مفتاح API الخاص بك لـ{ $provider }
-settings-account-api-key-description = أنشئ ملفًا شخصيًا باستخدام مفتاح API الخاص بك لـ{ $provider }. تُحتسب تكلفة استخدام API بشكل منفصل عن الاشتراكات. يُخزن المفتاح محليًا؛ ولا يتحقق حفظه من صلاحيته.
-settings-account-save-key = إضافة الملف الشخصي
-settings-account-unsupported = لا يدعم هذا الموفر الملفات الشخصية للحسابات.
-settings-account-storage-error = تعذر حفظ الإعدادات المحلية للحساب.
-settings-account-cli-unavailable = تعذر بدء CLI للموفر. تحقق من تثبيته وتوفره في ⁨PATH⁩.
-settings-account-login-failed = لم يكتمل تسجيل الدخول. أعد المحاولة أو استخدم ملفًا شخصيًا موجودًا.
+settings-account-api-key-description =
+    تُحتسب تكلفته بشكل منفصل عن اشتراكك. يُحفظ على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }، ولا يُختبر أولًا.
+settings-account-api-key-description-checked =
+    تُحتسب تكلفته بشكل منفصل عن اشتراكك. يُحفظ على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }. يجب أن يقبله Codex قبل إضافة الحساب.
+settings-account-api-key-label-for = مفتاح API لـ { $provider }
+settings-account-use-api-key-here =
+    إضافة مفتاح API على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }…
+settings-account-existing-profile-here =
+    استخدام تكوين موجود على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }…
+settings-account-added-after = يُضاف الحساب بعد تسجيل دخولك.
+settings-account-cli-login-email = ⁨{ $email }⁩، تسجيل الدخول الخاص بواجهة CLI
+settings-account-host-address = ⁨{ $host }⁩ على ⁨{ $address }⁩
+settings-account-not-connected = غير متصل بمضيف
+settings-account-host-moved = حُفظ هذا الحساب للمضيف ⁨{ $host }⁩ على ⁨{ $address }⁩، وقد تغيّر عنوانه الآن. أضف حسابًا هناك مجددًا، أو أزل هذا الحساب.
+settings-account-host-gone = حُفظ هذا الحساب للعنوان ⁨{ $address }⁩، الذي لم يعد ضمن مساحات عملك. أزله، أو أضف حسابًا مجددًا إذا أعدت المضيف.
+settings-account-older-rule = قاعدة أقدم
+settings-account-use-in = { $use } في { $place }
+settings-account-unused-lost = لا شيء. لا يمكن استخدامه ما دام مضيفه غير مطابق.
+settings-account-unused-host = لا شيء بعد. اختره في «النماذج» ضمن مساحة عمل على ⁨{ $host }⁩، أو في محادثة هناك.
+settings-account-check-connection = التحقق من الاتصال
+settings-account-check-started = بدأ ⁨{ $command }⁩: { $version }. لا يُتحقق من تسجيل الدخول.
+settings-account-in-use-body = اختر حسابًا آخر لهذه أولًا:
+settings-account-remove-title = إزالة { $account }؟
+settings-account-remove-body =
+    يخرج من قائمة super.engineering. يبقى مجلده وتسجيل دخوله على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }، لذا يمكنك إضافته مجددًا من «المزيد».
+settings-account-remove-body-host = يخرج من قائمة super.engineering. يبقى مجلده وتسجيل دخوله على ⁨{ $host }⁩.
+settings-account-save-key = إضافة الحساب
+settings-account-unsupported = لا يدعم هذا الوكيل حسابات منفصلة.
+settings-account-storage-error =
+    تعذّر حفظ الحساب على { $platform ->
+        [mac] جهاز Mac هذا
+       *[other] هذا الكمبيوتر
+    }. تحقق من إمكانية الكتابة في مجلدك الرئيسي.
+settings-account-cli-unavailable = تعذّر بدء { $agent }. تحقق من تثبيت الأمر ⁨{ $command }⁩ ووجوده في ⁨PATH⁩.
+settings-account-login-failed = لم يكتمل تسجيل الدخول، لذا لم يُضف أي حساب. أعد المحاولة، أو استخدم تكوينًا موجودًا من «المزيد».
 settings-account-timeout = استغرق تسجيل الدخول وقتًا طويلًا. أعد المحاولة.
 settings-account-cancelled = أُلغي تسجيل الدخول.
-settings-account-identity-unavailable = اكتمل تسجيل الدخول، لكن تعذرت قراءة الحساب المحفوظ. أعد المحاولة أو استخدم ملفًا شخصيًا موجودًا.
-settings-account-invalid-key = أدخل مفتاح API غير فارغ ودون فواصل أسطر.
+settings-account-identity-unavailable = سجّلت الدخول، لكن تعذّرت قراءة الحساب. أعد المحاولة، أو استخدم تكوينًا موجودًا من «المزيد».
+settings-account-invalid-key = أدخل مفتاح API في سطر واحد.
 settings-section-mobile-access = الوصول عبر الهاتف
 settings-section-connection-status = الاتصالات
+settings-section-mobile-details = الاتصال والتنبيهات
 settings-section-pairing = الإقران
 settings-ai-default-routes = المسارات الافتراضية
 settings-ai-default-routes-description = ترث الإجراءات خيارات الموفر والنموذج هذه ما لم تخصّص مسارًا أدناه.
-settings-ai-fast-model-route = النموذج السريع
-settings-ai-fast-model-route-description = للمهام السريعة، مثل عمليات الالتزام وتحسين المطالبات.
-settings-ai-thorough-model-route = النموذج الدقيق
-settings-ai-thorough-model-route-description = للتحقيق والإصلاح والمراجعات.
+settings-ai-fast-model-route = المهام السريعة
+settings-ai-fast-model-route-description = الالتزامات وطلبات السحب والأسماء والمطالبات.
+settings-ai-thorough-model-route = المهام الدقيقة
+settings-ai-thorough-model-route-description = الإصلاحات والنزاعات وردود المراجعة.
 settings-ai-git-button-routes = أزرار Git
 settings-ai-git-button-routes-description = اضبط كل زر Git مدعوم بالذكاء الاصطناعي. تعمل إجراءات الدفع وتحديث الفرع وجاهز للمراجعة وجاهز للدمج وحذف شجرة العمل مباشرة دون مسار وكيل.
 settings-ai-other-routes = مسارات أخرى
 settings-ai-other-routes-description = اضبط التسمية ورسائل الالتزام المضمنة وتحسين المطالبات وردود المراجعة. تبقى مسارات الأوامر المخصصة مع كل أمر في «الأوامر».
-settings-ai-follows-session-default = يتبع الإعداد الافتراضي للجلسة
-settings-ai-model-routing = توجيه النماذج
-settings-ai-model-routing-description = اختر النماذج والملفات الشخصية ومستويات التفكير الافتراضية، أو خصّصها لإجراءات محددة.
-settings-ai-manage-routing = فتح التوجيه
+settings-ai-follows-session-default = يتبع الافتراضي
 settings-ai-predictions-label = التنبؤات
-settings-ai-predictions-description = رسالتك التالية، مكتوبة قبل أن تكتبها: من الرد، أو مما تحتاجه شجرة العمل هذه، أو من نموذجك. اضغط Tab للقبول، ثم Enter للإرسال.
-settings-ai-free-predictions-label = التنبؤ من شجرة العمل هذه
-settings-ai-free-predictions-description = إكمال الملفات المتغيرة والمحادثات والسكربتات وأشجار العمل وطلبات السحب والطرفيات أثناء الكتابة. اقتراح الخطوة التالية التي يعرضها الرد، أو فحص فاشل، أو تعليقات مراجعة جديدة. لا يستهلك أي رموز.
-settings-ai-model-predictions-label = التنبؤ باستخدام نموذجك
-settings-ai-model-predictions-description = يستخدم Claude وCodex خطتك لاقتراح رسائل المتابعة. ويتشاركان ميزانية يومية قدرها 100 طلب ومليونا رمز تقديريًا، بما في ذلك المدخلات المخزّنة مؤقتًا. تُعاد الميزانية عند منتصف الليل بتوقيت UTC.
-settings-ai-prediction-spend-asked = مطلوبة
+settings-ai-free-predictions-label = التنبؤ بالأسماء والخطوات التالية
+settings-ai-free-predictions-description = يكمل أسماء الملفات والمحادثات والنصوص البرمجية وأشجار العمل والطرفيات وطلبات السحب. يقترح خطوات تالية من الردود والفحوصات الفاشلة وتعليقات المراجعة. اضغط ⁨Tab⁩ للقبول. لا يستهلك رموزًا.
+settings-ai-model-predictions-label = التنبؤ باستخدام Claude وCodex
+settings-ai-model-predictions-description = يكتبان رسالتك التالية باستخدام خطتك. اضغط ⁨Tab⁩ للقبول. يتشاركان 100 طلب ومليونَي رمز تقديريًا في اليوم، بما في ذلك الإدخال المخزّن مؤقتًا. يتجدد الحد عند منتصف الليل بتوقيت ⁨UTC⁩.
+settings-ai-prediction-spend-asked = الطلبات
 settings-ai-prediction-spend-accepted = مقبولة
 settings-ai-prediction-spend-tokens = الرموز
 settings-ai-prediction-spend-cost = التكلفة
-settings-ai-prediction-useful =
-    { $count ->
-        [zero] لم تُرسل أي رسالة بتعديلات قليلة أو دون تعديل
-        [one] أُرسلت رسالة واحدة بتعديلات قليلة أو دون تعديل
-        [two] أُرسلت رسالتان بتعديلات قليلة أو دون تعديل
-        [few] أُرسلت { $count } رسائل بتعديلات قليلة أو دون تعديل
-        [many] أُرسلت { $count } رسالة بتعديلات قليلة أو دون تعديل
-       *[other] أُرسلت { $count } رسالة بتعديلات قليلة أو دون تعديل
-    } · متوسط التكلفة لكل رسالة مرسلة ⁨{ $cost }⁩
-settings-ai-prediction-spend-note = آخر 7 أيام بأسعار API. ≈ لا يُبلغ Claude عن رموز التنبؤات، لذا أرقامه تقديرية.
-settings-ai-provider-fx-description = تفعيل دعم محادثات fx والطرفية (يتطلب تثبيت واجهة fx CLI المسماة ⁨`fx`⁩).
+settings-ai-prediction-spend-title = آخر 7 أيام
+settings-ai-prediction-spend-summary = قُبل { $accepted } من { $asked }، نحو { $cost } بأسعار API
+settings-ai-prediction-spend-summary-no-price = قُبل { $accepted } من { $asked }
+settings-ai-prediction-no-price = لا سعر
+settings-ai-prediction-useful = أُرسل { $count } بتعديلات قليلة أو دونها، نحو { $cost } لكل منها
+settings-ai-prediction-useful-no-price = أُرسل { $count } بتعديلات قليلة أو دونها
+settings-ai-prediction-useful-none = لم يُرسل أي منها بعد بتعديلات قليلة أو دونها
+settings-ai-prediction-spend-note = ما كان سيكلفه هذا بأسعار API. لا يبلغ Claude عن رموز التنبؤ، لذا أرقامه تقديرية (≈).
 workspace-fx-remote-history-unsupported = لا تدعم طرفيات FX البعيدة سجل الجلسات أو استئنافها بعد.
 settings-keybinding-action-rename-selected-entry = إعادة تسمية العنصر المحدد
-settings-keybinding-action-chat-effort-backward = التنقل للخلف بين مستويات جهد المحادثة
+settings-keybinding-action-chat-effort-backward = مستوى التفكير السابق
 worktree-preparing = جارٍ تجهيز شجرة العمل…
 chat-queued-until-worktree-ready = يُرسَل عند الاستعداد
 chat-delivery-unconfirmed = التسليم غير مؤكد
 chat-delivery-unconfirmed-retry = تحقق من المحادثة قبل إعادة المحاولة؛ ربما سُلّمت هذه الرسالة بالفعل.
+chat-image-generation = إنشاء صورة
+chat-image-generated = أُنشئت الصورة
+chat-image-unavailable = الصورة غير متاحة
+chat-image-generation-failed = فشل إنشاء الصورة
+chat-images-generated =
+    { $count ->
+        [zero] لم تُنشأ أي صور
+        [one] أُنشئت صورة واحدة
+        [two] أُنشئت صورتان
+        [few] أُنشئت { $count } صور
+        [many] أُنشئت { $count } صورة
+       *[other] أُنشئت { $count } صورة
+    }
+chat-image-failed-tile = تعذّر إنشاء الصورة
+chat-image-retry-prompt = أعد محاولة إنشاء الصورة { $position } فقط من أصل { $total } في طلبي السابق، باستخدام تعليماتها الأصلية. اترك الصور الأخرى دون تغيير.
+chat-image-retry-single = أعد محاولة إنشاء الصورة من طلبي السابق.
+chat-image-try-again = إعادة المحاولة
+chat-image-retry-number = إعادة محاولة الصورة { $position }
+chat-images-failed =
+    { $ready ->
+        [0] الصور الفاشلة: { $failed }
+        [zero] الصور الفاشلة: { $failed }
+        [one] أُنشئت صورة واحدة · فشل { $failed }
+        [two] أُنشئت صورتان · فشل { $failed }
+        [few] أُنشئت { $ready } صور · فشل { $failed }
+        [many] أُنشئت { $ready } صورة · فشل { $failed }
+       *[other] أُنشئت { $ready } صورة · فشل { $failed }
+    }
+chat-images-available = الصور المتاحة: { $ready } من { $total }
+chat-generating-images = جارٍ إنشاء الصور · الجاهز { $ready } من { $total }
+chat-generating-image = جارٍ إنشاء الصورة…
 chat-writing-equation = جارٍ رسم المعادلة…
 chat-answer-pending-delivery = بانتظار التسليم
 input-recommended-by = موصى به من { $agent }
@@ -4873,7 +6163,7 @@ worktree-delete-unpushed = { $count ->
     }
 worktree-delete-unrecognized-entries = يحتوي المجلد أيضًا على عناصر لم يُنشئها التطبيق: { $items }
 toast-retired-codex-models-title = أُزيلت نماذج Codex المتقاعدة
-toast-retired-codex-models-message = لم تعد GPT-5.3 Codex وGPT-5.3 Codex Spark وGPT-5.4 وGPT-5.4 Mini متاحة. تستخدم اختياراتك المحفوظة لهذه النماذج الآن التوجيه الموروث أو الإعدادات الافتراضية للموفر. راجع إعدادات التوجيه والأتمتة وإعداد الذكاء الاصطناعي لمساحة العمل لاختيار بدائل.
+toast-retired-codex-models-message = لم تعد النماذج GPT-5.3 Codex وGPT-5.3 Codex Spark وGPT-5.4 وGPT-5.4 Mini متاحة. تستخدم اختياراتك المحفوظة لهذه النماذج الآن التوجيه الموروث أو الإعدادات الافتراضية للموفّر. راجع إعدادات «النماذج» و«الأتمتة» وإعداد AI لمساحة العمل لاختيار بدائل.
 toast-delete-shared-worktree-failed = فشل في حذف شجرة العمل
 toast-shared-worktree-not-found = لم يُعثر على شجرة العمل المشتركة.
 toast-file-picker-failed = تعذر فتح منتقي الملفات: { $error }
@@ -4890,22 +6180,90 @@ theme-restore-builtin-default = استعادة المدمجة
 theme-share-copied = تم النسخ
 theme-share-pasted = تم اللصق
 theme-share-invalid = لا توجد سمة في الحافظة
-sidebar-rename-feature-label = إعادة تسمية وسم الميزة…
+sidebar-rename-feature-label = تغيير تسمية شجرة العمل…
 sidebar-rename-branch = إعادة تسمية الفرع…
 palette-command-archive-codex-threads-for-deleted-worktrees = أرشفة سلاسل محادثات Codex لأشجار العمل المحذوفة
 workspace-delete-confirm-title = حذف «{ $name }»؟
-workspace-delete-description = تُحذف علامات تبويبها وجلسات الطرفية والتخطيط المحفوظ. تبقى المشاريع وملفاتها.
-workspace-delete-description-with-contents = تُحذف علامات تبويبها وجلسات الطرفية والتخطيط المحفوظ، وكل ما يلي أيضًا.
-workspace-delete-project-leaves-app = يغادر التطبيق
-workspace-delete-shared-worktrees = { $count ->
-        [zero] تُحذف { $count } من أشجار العمل المشتركة
-        [one] تُحذف شجرة عمل مشتركة واحدة
-        [two] تُحذف شجرتا عمل مشتركتان
-        [few] تُحذف { $count } من أشجار العمل المشتركة
-        [many] تُحذف { $count } من أشجار العمل المشتركة
-       *[other] تُحذف { $count } من أشجار العمل المشتركة
+workspace-delete-description = تُحذف علامات تبويبها وطرفياتها وتخطيطها. لا يمكن التراجع عن ذلك.
+workspace-delete-description-with-automations = تُحذف علامات تبويبها وطرفياتها وعمليات أتمتتها وتخطيطها. لا يمكن التراجع عن ذلك.
+workspace-delete-from-disk = يُحذف من القرص
+workspace-delete-shared-worktrees =
+    { $count ->
+        [zero] لا أشجار عمل مشتركة
+        [one] شجرة عمل مشتركة واحدة، مع أي تغييرات غير ملتزم بها
+        [two] شجرتا عمل مشتركتان، مع أي تغييرات غير ملتزم بها
+        [few] { $count } أشجار عمل مشتركة، مع أي تغييرات غير ملتزم بها
+        [many] { $count } شجرة عمل مشتركة، مع أي تغييرات غير ملتزم بها
+       *[other] { $count } شجرة عمل مشتركة، مع أي تغييرات غير ملتزم بها
     }
-workspace-delete-shared-worktrees-unknown = تُحذف أشجار عملها المشتركة أيضًا
+workspace-delete-shared-worktrees-unknown = أشجار عملها المشتركة، مع أي تغييرات غير ملتزم بها
+workspace-delete-tracking-refs = مراجع التتبع البعيد، على هذا الكمبيوتر فقط
+workspace-delete-branches-too =
+    { $count ->
+        [zero] حذف فروعها المحلية أيضًا
+        [one] حذف فروعها المحلية أيضًا
+        [two] حذف فروعهما المحلية أيضًا
+        [few] حذف فروعها المحلية أيضًا
+        [many] حذف فروعها المحلية أيضًا
+       *[other] حذف فروعها المحلية أيضًا
+    }
+workspace-delete-branches-warning = قد يحذف هذا النسخة الوحيدة من التزامات لم تدفعها. تبقى الفروع على المستودع البعيد.
+workspace-delete-leaves-app = يُزال من التطبيق ويبقى على القرص
+workspace-delete-leaves-app-host = يُزال من التطبيق ويبقى على المضيف
+workspace-delete-project-stays = المشروع { $project } موجود أيضًا في { $workspace }، لذا يبقى في التطبيق.
+workspace-delete-strands-accounts = تبقى الحسابات المسجّل دخولها على { $workspace } في «الحسابات»، لكن لا يمكن استخدامها حتى تضيف هذا المضيف مجددًا.
+workspace-delete-try-again = إعادة المحاولة
+workspace-delete-failed = لم تُحذف مساحة العمل.
+workspace-delete-failed-check = في { $worktree }، فشل التحقق قبل الحذف للمشروع { $project }: { $error }
+workspace-delete-partly-gone = حُذف منها بالفعل: { $projects }.
+workspace-delete-failed-removal = تعذّر حذف { $name }: { $error }
+workspace-delete-already-gone =
+    { $count ->
+        [zero] لم تُحذف أشجار عمل مشتركة أخرى.
+        [one] حُذفت بالفعل شجرة عمل مشتركة أخرى.
+        [two] حُذفت بالفعل شجرتا العمل المشتركتان الأخريان.
+        [few] حُذفت بالفعل أشجار العمل المشتركة الأخرى ({ $count }).
+        [many] حُذفت بالفعل أشجار العمل المشتركة الأخرى ({ $count }).
+       *[other] حُذفت بالفعل أشجار العمل المشتركة الأخرى ({ $count }).
+    }
+shared-delete-list-missing = تعذّر العثور على ما كان سيُحذف.
+shared-delete-list-changed = تغيّرت أشجار العمل أو أوامرها بعد أن فتحت هذا، لذا لم يُحذف شيء.
+delete-commands-title = الأوامر التي تعمل
+delete-commands-title-count =
+    { $count ->
+        [zero] لا أوامر تعمل
+        [one] يعمل أمر واحد
+        [two] يعمل أمران
+        [few] تعمل { $count } أوامر
+        [many] يعمل { $count } أمرًا
+       *[other] يعمل { $count } أمر
+    }
+delete-commands-loading = جارٍ فحص كل شجرة عمل…
+delete-commands-check = التحقق أولًا. إذا فشل أمر، تبقى شجرة العمل.
+delete-commands-clean-up = التنظيف قبل الحذف
+delete-commands-after = بعد الحذف
+delete-commands-all-worktrees =
+    { $count ->
+        [zero] ⁨{ $project }⁩ في كل أشجار العمل
+        [one] ⁨{ $project }⁩ في شجرة العمل الوحيدة
+        [two] ⁨{ $project }⁩ في شجرتَي العمل كلتيهما
+        [few] ⁨{ $project }⁩ في كل أشجار العمل ({ $count })
+        [many] ⁨{ $project }⁩ في كل أشجار العمل ({ $count })
+       *[other] ⁨{ $project }⁩ في كل أشجار العمل ({ $count })
+    }
+delete-commands-some-worktrees =
+    { $count ->
+        [zero] ⁨{ $project }⁩ دون أشجار عمل
+        [one] ⁨{ $project }⁩ في شجرة عمل واحدة
+        [two] ⁨{ $project }⁩ في شجرتَي عمل
+        [few] ⁨{ $project }⁩ في { $count } أشجار عمل
+        [many] ⁨{ $project }⁩ في { $count } شجرة عمل
+       *[other] ⁨{ $project }⁩ في { $count } شجرة عمل
+    }
+delete-commands-one-worktree = ⁨{ $project }⁩ في { $worktree }
+delete-commands-yours = أوامرك
+delete-commands-repository = من المستودع
+delete-commands-worktree = من ملف التكوين الخاص بها
 chat-pill-card-open-worktree = فتح شجرة العمل
 chat-pill-card-setup-script = نص التحضير
 chat-pill-card-run-script = نص التشغيل
@@ -5463,12 +6821,14 @@ issue-report-action-email = إرسال بالبريد الإلكتروني بش�
 browser-dialog-title = يقول { $host }
 browser-dialog-title-page = تقول هذه الصفحة
 section-rule-path = نمط مطابقة المسار
-settings-search-entry-agents-providers-jcode-provider-label = مزوّد jcode
-settings-search-entry-agents-providers-jcode-provider-description = تفعيل jcode وضبط نماذجه وخيارات تشغيله.
-settings-search-entry-agents-providers-devin-provider-label = مزوّد Devin
-settings-search-entry-agents-providers-devin-provider-description = فعّل Devin واضبط نماذجه وخيارات التشغيل.
-settings-ai-provider-jcode-description = تفعيل jcode كمزوّد للمحادثة والطرفية (يتطلب تثبيت واجهة سطر أوامر jcode المسماة ⁨`jcode`⁩). تشغّل المحادثات كل أداة تسمح بها إعدادات jcode؛ ولا يستطيع jcode طلب الموافقة أولًا.
-settings-ai-provider-devin-description = تفعيل دعم Devin في المحادثة والطرفية (يتطلب تثبيت Devin CLI ⁨`devin`⁩). تسجّل حالة الطرفية إضافة خطافات محلية لـ super.engineering لدى Devin.
+settings-search-entry-agents-providers-jcode-provider-label = jcode
+settings-search-entry-agents-providers-jcode-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-devin-provider-label = Devin
+settings-search-entry-agents-providers-devin-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-search-entry-agents-providers-fx-provider-label = fx (Vercel)
+settings-search-entry-agents-providers-fx-provider-description = النماذج والأمر وخيارات بدء التشغيل.
+settings-ai-provider-jcode-description = يتطلب الأمر ⁨jcode⁩. لا يمكنه السؤال أولًا. يشغّل كل أداة تسمح بها إعداداته.
+settings-ai-provider-devin-description = يتطلب الأمر ⁨devin⁩. يثبّت إضافة صغيرة في Devin لعرض الحالة المباشرة.
 workspace-devin-remote-lifecycle-unsupported = لا تُبلغ طرفيات Devin البعيدة عن الحالة المباشرة ولا تستأنف الجلسات بعد.
 settings-keybinding-action-paste-as-secret = لصق كسرّ
 settings-keybinding-action-insert-saved-secret = إدراج سر محفوظ…
@@ -5526,47 +6886,50 @@ secret-request-no-saved = لا توجد أسرار محفوظة لهذا الم�
 secret-request-use-suggested = استخدام { $name } المحفوظ
 secret-request-suggested = مقترح
 secret-request-remember = تذكّره كسر محفوظ
-saved-secret-save-title = حفظ السر
+saved-secret-save-title = إضافة سر
 saved-secret-rename-title = إعادة تسمية السر
 saved-secret-replace-title = استبدال القيمة
-saved-secret-delete-title = حذف السر
+saved-secret-delete-title = حذف هذا السر؟
 saved-secret-save = حفظ
 saved-secret-replace = استبدال
 saved-secret-save-pill-detail = يبقى في سلسلة مفاتيح النظام حتى تحذفه، لتتمكن من استخدامه في أي محادثة.
 saved-secret-save-typed-detail = يبقى في سلسلة مفاتيح النظام حتى تحذفه. لا يحصل عليه الوكلاء إلا عندما تعطيهم إياه.
-saved-secret-delete-detail = حذف { $name } من سلسلة المفاتيح؟ يحتفظ الوكلاء الذين أعطيتهم إياه بالوصول لبقية ساعاتهم الـ 24.
-saved-secret-replace-detail = يحتفظ الوكلاء الذين أعطيتهم إياه بالقيمة القديمة لبقية ساعاتهم الـ 24.
+saved-secret-save-detail-linux = يبقى في سلسلة مفاتيح نظامك حتى تحذفه. على Linux، يمكن لأي تطبيق يعمل باسمك قراءته، بما في ذلك الوكلاء.
+saved-secret-delete-detail = يُزال من سلسلة مفاتيحك، ولا يمكن التراجع عن ذلك. يمكن للوكلاء الذين أعطيتهم إياه مواصلة استخدامه لمدة تصل إلى 24 ساعة. يظل المفتاح نفسه يعمل حتى تبطله لدى الخدمة.
+saved-secret-replace-detail = لا يمكن استعادة القيمة القديمة. يمكن للوكلاء الذين أعطيتهم إياها مواصلة استخدامها لمدة تصل إلى 24 ساعة.
 saved-secret-name-label = الاسم
 saved-secret-name-placeholder = OPENAI_API_KEY
-saved-secret-name-hint = أحرف وأرقام وشرطات سفلية، مثل متغير البيئة
+saved-secret-name-hint = أحرف وأرقام وشرطات سفلية، على أن يبدأ الاسم بحرف.
 saved-secret-saved-as = محفوظ باسم
 saved-secret-value-label = القيمة
 saved-secret-value-empty = أدخل قيمة السر.
 saved-secret-scope-label = الاستخدام في
-saved-secret-scope-project = هذا المشروع ({ $project })
+saved-secret-scope-project = المشروع { $project }
 saved-secret-scope-global = كل المشاريع
 saved-secret-scope-removed-project = مشروع محذوف
 saved-secret-name-empty = أعطِ السر اسمًا.
 saved-secret-name-too-long = يمكن أن تصل الأسماء إلى 64 حرفًا.
 saved-secret-name-invalid = استخدم أحرفًا وأرقامًا وشرطات سفلية، على أن يبدأ الاسم بحرف.
-saved-secret-name-looks-like-secret = يبدو هذا سرًا وليس اسمًا. اكتب اسمًا له بدلًا من ذلك.
-saved-secret-name-taken = يوجد سر محفوظ بهذا الاسم هنا بالفعل. احفظ مجددًا لاستبدال قيمته.
+saved-secret-name-looks-like-secret = يبدو هذا سرًا لا اسمًا. استخدم اسمًا يصفه.
+saved-secret-name-taken = يوجد سر بهذا الاسم هنا بالفعل. اختر «استبدال» لاستبدال قيمته.
 saved-secret-name-in-use = يوجد سر محفوظ بهذا الاسم هنا بالفعل.
-saved-secret-name-is-value = هذا الاسم يكشف السر نفسه. اكتب اسمًا يصفه بدلًا من ذلك.
-saved-secret-ambiguous = تحتوي سلسلة المفاتيح على أكثر من عنصر لهذا السر المحفوظ. احذفه من الإعدادات ← الأسرار، ثم احفظه مجددًا.
-saved-secret-name-taken-in-request = يوجد سر محفوظ بهذا الاسم هنا بالفعل. اختر اسمًا آخر، أو استخدم السر المحفوظ.
-saved-secret-not-found = لم يعد هذا السر المحفوظ موجودًا. ربما حُذف من سلسلة المفاتيح.
-saved-secret-keyring-unavailable = لا تتوفر سلسلة مفاتيح للنظام. تحتاج الأسرار المحفوظة إلى سلسلة مفاتيح macOS أو سلسلة مفاتيح Secret Service مثل GNOME Keyring أو KWallet.
+saved-secret-name-is-value = هذا الاسم هو السر نفسه. استخدم اسمًا يصفه.
+saved-secret-ambiguous = في سلسلة مفاتيحك أكثر من نسخة من هذا السر. احذفه من الإعدادات، ضمن «الأسرار»، ثم احفظه مجددًا.
+saved-secret-name-taken-in-request = يوجد سر بهذا الاسم هنا بالفعل. استخدم اسمًا آخر، أو السر المحفوظ.
+saved-secret-not-found = لم يعد هذا السر في سلسلة مفاتيحك.
+saved-secret-keyring-unavailable = لم يُعثر على سلسلة مفاتيح للنظام. تحتاج الأسرار المحفوظة إلى سلسلة مفاتيح macOS، أو على Linux إلى سلسلة مفاتيح Secret Service مثل GNOME Keyring أو KWallet.
+saved-secret-keyring-windows = الأسرار المحفوظة غير متاحة على Windows بعد. لا يزال بإمكانك لصق سر في محادثة.
+saved-secret-try-again = إعادة المحاولة
 saved-secret-keyring-locked = سلسلة المفاتيح مقفلة. افتح قفلها وحاول مرة أخرى.
-saved-secret-keyring-canceled = أُغلقت مطالبة سلسلة المفاتيح أو رُفضت.
+saved-secret-keyring-canceled = أُغلق طلب سلسلة المفاتيح أو رُفض.
 saved-secret-keyring-failed = تعذّر استخدام سلسلة المفاتيح: { $error }
-saved-secret-remember-failed = حصل الوكيل على السر، لكن تعذّر حفظه
+saved-secret-remember-failed = حصل الوكيل على السر، لكن تعذّر حفظه.
 saved-secret-loading = جارٍ قراءة الأسرار المحفوظة…
 saved-secret-picker-title = إدراج سر محفوظ
-saved-secret-picker-detail = يمكن للوكيل استخدام بيانات اعتماد مدعومة لمدة 24 ساعة بينما يُبقي التطبيق قيمتها خاصة.
+saved-secret-picker-detail = يمكن للوكيل استخدام المفاتيح والرموز المدعومة لمدة 24 ساعة دون أن يُعطى القيمة.
 saved-secret-picker-insert = إدراج
 saved-secret-picker-empty = لا توجد أسرار محفوظة لهذا المشروع بعد
-saved-secret-picker-empty-detail = احفظ واحدًا من زر «حفظ…» لسرٍّ ملصق، أو عندما يطلب وكيل، أو من الإعدادات ← الأسرار.
+saved-secret-picker-empty-detail = احفظ سرًا عند لصقه في محادثة، أو عندما يطلبه وكيل، أو من الإعدادات، ضمن «الأسرار».
 saved-secret-picker-move = التنقّل بين العناصر
 saved-secret-picker-add = إضافة سر محفوظ…
 chat-secret-pill-token = رمز { $issuer }
@@ -5619,11 +6982,10 @@ exit-restart-without-saving = إعادة التشغيل دون حفظ
 exit-quit-without-saving = إنهاء دون حفظ
 
 settings-experimental-resource-monitor-label = مراقب الموارد
-settings-experimental-resource-monitor-description = إظهار زر الموارد في شريط العنوان، مع الذاكرة والمعالج (CPU) لكل شجرة عمل وتبويب وعملية مساعدة.
-settings-search-section-resources = الموارد
-settings-search-entry-appearance-resources-show-freeable-memory-label = إظهار الذاكرة القابلة للتحرير
-settings-search-entry-appearance-resources-show-freeable-memory-description = إظهار مقدار الذاكرة التي يحرّرها تنويم التبويبات الخاملة على زر الموارد، وتلوينه عندما تكون ذاكرة جهاز Mac تحت الضغط.
-settings-section-resources = الموارد
+settings-experimental-resource-monitor-description = الذاكرة وCPU لكل شجرة عمل وعلامة تبويب وعملية مساعدة، في شريط العنوان.
+settings-search-entry-appearance-resources-show-freeable-memory-label = الإظهار عند إمكانية تحرير ذاكرة
+settings-resource-hint-description-macos = نقطة على زر «الموارد» عندما يؤدي تنويم علامات التبويب الخاملة إلى تحرير ذاكرة. ويتغيّر لون أيقونته أيضًا عندما تقل الذاكرة المتاحة على جهاز Mac.
+settings-search-entry-appearance-resources-show-freeable-memory-description = نقطة على زر «الموارد» عندما يؤدي تنويم علامات التبويب الخاملة إلى تحرير ذاكرة.
 chat-queued-waiting-to-steer = بانتظار التوجيه
 chat-queued-action-no-longer-queued = لم تعد هذه الرسالة في قائمة الانتظار.
 chat-queued-steer-failed = تعذّر توجيه هذه الرسالة.
@@ -5722,8 +7084,8 @@ checks-step-unpushed =
        *[other] { $count } التزام للدفع
     }
 checks-step-review-open = { $kind } مفتوح
-checks-step-checks = عمليات التحقق
-checks-step-running = عمليات التحقق قيد التشغيل
+checks-step-checks = الفحوصات
+checks-step-running = الفحوصات قيد التشغيل
 checks-behind-target =
     { $count ->
         [zero] لا تأخر عن { $target }
@@ -6065,7 +7427,7 @@ chat-edit-failed-draft-conflict = احتفظ بمسودتك الحالية أو 
 
 chat-notice-mcp-disable = تعطيل
 chat-notice-mcp-disable-confirm = هل تريد تعطيل خادم MCP ‏{ $name }؟
-chat-notice-mcp-disable-confirm-detail = لن تتاح أدواته حتى تفعّله مجددًا. في الإعدادات > الوكلاء > خوادم MCP في Codex، اختر تحديث، ثم تفعيل أو تحرير الإعدادات. لإخفاء هذه الرسالة فقط، استخدم كتم التنبيهات.
+chat-notice-mcp-disable-confirm-detail = لن تتاح أدواته حتى تفعّله مجددًا. للقيام بذلك، افتح الإعدادات، ثم الوكلاء، ثم خوادم MCP، واختر «فحص». لإخفاء هذه الرسالة فقط، استخدم «كتم» بدلًا من ذلك.
 chat-notice-mcp-disable-tooltip = تعطيل هذا الخادم في إعدادات الموفّر. لن تعود أدواته متاحة.
 chat-notice-mcp-edit-config = تحرير الإعدادات
 chat-notice-mcp-edit-config-tooltip = فتح ملف الإعدادات الذي يعرّف هذا الخادم
@@ -6077,13 +7439,19 @@ chat-notice-mcp-offline-count = { $count ->
     [many] { $count } خادم MCP غير مشغّل
    *[other] { $count } من خوادم MCP غير مشغّلة
     }
-chat-notice-mcp-quiet = كتم التنبيهات
+chat-notice-mcp-quiet = كتم
 chat-notice-mcp-quiet-tooltip = عدم ذكر هذا الخادم عندما لا يكون قيد التشغيل. ستستمر محاولة تشغيله وستظل أدواته متاحة، وستظل الأعطال الفعلية تُظهر تحذيرًا.
 chat-notice-mcp-retry = إعادة تحميل خوادم MCP
 chat-notice-mcp-retry-tooltip = إعادة تحميل جميع خوادم MCP المُهيأة
-chat-notice-mcp-unquiet = إظهار التنبيهات
+chat-notice-mcp-unquiet = إلغاء الكتم
 chat-notice-mcp-unquiet-tooltip = ذكر هذا الخادم مجددًا عندما لا يكون قيد التشغيل
-settings-mcp-config-caption = خوادم MCP في Codex — الملف الشخصي وشجرة العمل المحددان. حدّث القائمة للعثور على الخوادم المعطّلة. يسري التفعيل في المحادثات الجديدة.
+settings-mcp-config-caption = مقروءة من { $worktree }. يسري التفعيل على المحادثات الجديدة.
+settings-mcp-config-caption-own = مقروءة من تكوين Codex نفسه. يسري التفعيل على المحادثات الجديدة.
+settings-mcp-codex-off = خوادم MCP المعطّلة في Codex
+settings-mcp-turn-on-note = يسري التفعيل على المحادثات الجديدة.
+settings-mcp-none-off = لا خوادم معطّلة.
+settings-mcp-config-error = تعذّرت قراءة تكوين Codex. تحقق من أن Codex يبدأ، ثم أعد المحاولة.
+settings-mcp-config-check-again = التحقق مجددًا
 settings-mcp-config-enable = تفعيل
 extension-approval-title = السماح لـ { $name }؟
 extension-approval-source-shared = تأتي مع المستودع في ⁨{ $path }⁩، لذا تشغّل شيفرة شخص آخر.
@@ -6105,6 +7473,7 @@ extension-fix-with-ai = الإصلاح بالذكاء الاصطناعي
 extension-html-unsupported = إضافات HTML متاحة على macOS.
 extension-open-failed = تعذّر فتح الإضافة
 extension-delete-failed = تعذّر حذف الإضافة
+extension-delete-data-left = حُذفت، لكن تعذّر مسح بياناتها المحفوظة
 extension-command-failed = لم يُنفَّذ أمر الإضافة
 extension-palette-open = الإضافات › { $name }
 extension-palette-open-split = الإضافات › { $name } في عرض مقسّم
@@ -6112,6 +7481,7 @@ extension-palette-open-sidebar = الإضافات › { $name } في الشري�
 extension-palette-command = الإضافات › { $name } › { $command }
 extension-chrome-tooltip = الإضافات
 extension-new = إضافة جديدة
+settings-extensions-add = إضافة جديدة…
 extension-manage = إدارة الإضافات…
 extension-popover-empty-title = لا توجد إضافات بعد
 extension-popover-empty = صِف عرضًا في محادثة وسيبنيه وكيلك مباشرةً بجانبك.
@@ -6144,15 +7514,12 @@ extension-persistent-tab-move-sidebar = نقل إلى الشريط الجانب�
 extension-persistent-tab-pop-out = فصل (نافذة عائمة)
 extension-persistent-tab-more = المزيد من علامات التبويب الدائمة
 extension-persistent-tab-section = دائمة
-extension-placement-default = الافتراضي
-extension-placement-persistent-tab = علامة تبويب دائمة
-extension-placement-sidebar = الشريط الجانبي
 extension-persistent-scope-workspaces = مساحات العمل
 extension-persistent-scope-projects = المشاريع
 extension-edit-with-ai = تحرير
 extension-window-move-to-tab = نقل إلى علامة تبويب
 extension-change-icon = تغيير الأيقونة…
-extension-icon-automatic = تلقائية
+extension-icon-automatic = استخدام أيقونة الإضافة نفسها
 extension-annotate = تعليق توضيحي
 extension-annotate-hint = انقر على ما تريد تغييره
 extension-annotate-count = { $count ->
@@ -6168,36 +7535,73 @@ extension-annotate-add = إضافة تعليق
 extension-annotate-remove = إزالة
 extension-show-folder = إظهار المجلد
 extension-revoke = سحب الموافقة
-extension-delete = حذف
-extension-delete-confirm = تأكيد الحذف
+extension-delete = حذف…
+extension-delete-confirm = حذف
+extension-delete-detail = حذف { $name }؟ يُحذف مجلدها وبياناتها المحفوظة وتثبيتاتها، وتُغلق عروضها المفتوحة. لا يمكن التراجع عن ذلك.
+extension-delete-shared-detail = حذف { $name }؟ يُحذف مجلدها من شجرة العمل هذه مع بياناتها المحفوظة وتثبيتاتها، وتُغلق عروضها المفتوحة. يمكن لـ Git استعادة ما نفّذت التزامًا به. لا يمكن التراجع عن الباقي.
 extension-scope-global = في كل مكان
-extension-scope-workspace = مساحة العمل هذه
-extension-scope-project = هذا المشروع
-extension-scope-shared = مشتركة مع المستودع
+extension-scope-workspace = في مساحة عمل واحدة فقط
+extension-scope-project = في مشروع واحد فقط
 extension-scope-workspace-short = مساحة العمل
 extension-scope-project-short = المشروع
 extension-scope-shared-short = المستودع
-extension-scope-builtin = مدمجة
 extension-scope-builtin-short = مدمجة
-extension-fork = اشتقاق
-extension-fork-tooltip = أنشئ نسختك الخاصة لتعديلها
+extension-fork = الاستبدال بنسختي الخاصة
+extension-fork-tooltip = يحتفظ بتثبيتاتها وبياناتها. يمكنك إعادة تعيينها لاحقًا
 extension-fork-failed = تعذّر اشتقاق الإضافة
 extension-scope-builtin-modified = مدمجة، مُعدّلة
 extension-hide = إخفاء
+extension-hide-ask = إخفاء…
+extension-hide-info = يغلق عروضها. يمكنك إظهارها مجددًا من هنا
+extension-hide-detail = إخفاء { $name }؟ تُغلق عروضها وتُزال تثبيتاتها. تبقى بياناتها. إظهارها مجددًا لا يعيد التثبيتات.
+settings-extension-edit = التحرير مع وكيل
+settings-extension-edit-builtin = يستبدلها بنسختك الخاصة أولًا
+settings-extension-delete = حذف…
+extension-home-builtin = تأتي مع التطبيق
+extension-home-modified = نسختك من إضافة مدمجة
+extension-home-everywhere = متاحة في كل مكان
+extension-home-repository = تأتي مع هذا المستودع
+extension-home-place = في { $place } فقط
+extension-facts = { $home }. { $opens }.
+extension-manage-pins = تثبيتات { $name }
+extension-pin-tab-label = تثبيت كعلامة تبويب
+extension-pin-tab-description = تبقى في شريط علامات التبويب، في الأماكن التي تختارها.
+extension-pin-panel-label = تثبيت في اللوحة اليمنى
+extension-pin-panel-description = تبقى إحدى صفحاتها، في الأماكن التي تختارها.
+extension-pin-none = غير مثبّتة
+extension-pin-everywhere = في كل مكان
+extension-pin-included = مشمولة في { $place }
+extension-pin-replaces =
+    { $count ->
+        [zero] لا يستبدل أي تثبيت
+        [one] يستبدل التثبيت في { $place }
+        [two] يستبدل تثبيتين
+        [few] يستبدل { $count } تثبيتات
+        [many] يستبدل { $count } تثبيتًا
+       *[other] يستبدل { $count } تثبيت
+    }
+extension-pin-gone = لم يعد موجودًا هنا
+extension-pin-two = ⁨{ $first }⁩ و{ $second }
+extension-pin-many = ⁨{ $first }⁩ و{ $count } غيرها
+extension-pin-summary-tab = علامة تبويب في { $place }
+extension-pin-summary-tab-everywhere = علامة تبويب في كل مكان
+extension-pin-summary-panel = اللوحة اليمنى في { $place }
+extension-pin-summary-panel-everywhere = اللوحة اليمنى في كل مكان
+extension-pin-summary-both = علامة تبويب واللوحة اليمنى
 extension-show = إظهار
 extension-hidden-heading = المخفية
-extension-reset = إعادة التعيين إلى الأصل
-extension-reset-confirm = تأكيد إعادة التعيين
+extension-reset = إعادة التعيين إلى الأصل…
+extension-reset-confirm = إعادة تعيين
+extension-reset-detail = إعادة تعيين { $name }؟ يُحذف مجلد نسختك مع كل تغييراتك، وتعود الإضافة المدمجة. تبقى البيانات المحفوظة والتثبيتات والعروض المفتوحة. لا يمكن التراجع عن ذلك.
 extension-reset-failed = تعذّرت إعادة تعيين الإضافة
-extension-more = المزيد
 extension-modified = مُعدّلة
 extension-rename = إعادة تسمية…
-extension-rename-builtin = اشتقّها لإعادة تسميتها
+extension-rename-builtin = استبدلها بنسختك الخاصة أولًا
 extension-rename-placeholder = الاسم
 extension-rename-save = إعادة تسمية
-extension-rename-empty = أعطها اسمًا
-extension-rename-moves-folder = يصبح مجلدها { $to }؛ وتنتقل معه العروض المفتوحة والتثبيتات والبيانات المحفوظة
-extension-rename-keeps-folder = يتغيّر العنوان فقط؛ ويبقى مجلدها { $from }
+extension-rename-empty = أعطها اسمًا.
+extension-rename-moves-folder = يصبح مجلدها ⁨{ $to }⁩. تنتقل معه التثبيتات والبيانات المحفوظة والعروض المفتوحة.
+extension-rename-keeps-folder = يتغيّر الاسم فقط. يبقى مجلدها ⁨{ $from }⁩.
 extension-rename-failed = تعذّرت إعادة تسمية الإضافة
 extension-intro-title = ماذا يجب أن تفعل إضافتك؟
 extension-intro-body = صِف عرضًا وسيبنيه وكيلك بجانب هذه المحادثة، حيث يمكنك مشاهدته وهو يتشكّل. يمكن للإضافات عرض وكلائك وأشجار العمل وحالة git، وتشغيل الأوامر، والجلب من الويب، والاحتفاظ بملاحظاتها الخاصة.
@@ -6224,19 +7628,18 @@ extension-example-scratchpad-prompt = مسودة ملاحظات في الشري�
 extension-example-script-runner = مشغّل السكربتات
 extension-example-script-runner-prompt = أزرار لسكربتات التشغيل في هذا المشروع تُظهر ما إذا كان كل منها قيد التشغيل وتبث أحدث مخرجاته.
 settings-category-chat = المحادثة
-settings-category-chat-description = محرر الرسائل والتنبؤات وعرض المحادثات لجميع الموفرين.
+settings-category-chat-description = الكتابة والردود والتخطيط والتكلفة والتنبؤات.
 settings-search-section-predictions = التنبؤات
-settings-section-composer = محرر الرسائل
-settings-search-section-composer = محرر الرسائل
+settings-section-composer = الكتابة
+settings-search-section-composer = الكتابة
 settings-search-entry-experimental-feature-flags-ghost-composer-label = تنبؤات الرسالة التالية
-settings-search-entry-experimental-feature-flags-ghost-composer-description = اقتراح رسالتك التالية كنص باهت وإكمال الأسماء أثناء الكتابة. يقبلها Tab. اضبطها بدقة في المحادثة › التنبؤات.
-settings-search-entry-experimental-feature-flags-prediction-inspector-label = مفتش التنبؤات
-settings-search-entry-experimental-feature-flags-prediction-inspector-description = عرض نافذة مثبتة بمصادر التنبؤ المباشرة وترتيبها وأهليتها للمحادثة النشطة. لا يرسل أي طلبات إلى النموذج.
+settings-search-entry-experimental-feature-flags-ghost-composer-description = يكمل الأسماء أثناء الكتابة دون استهلاك رموز. يقترح رسالتك التالية، ويستخدم لذلك خطة Claude أو Codex الخاصة بك.
+settings-search-entry-experimental-feature-flags-prediction-inspector-label = فاحص التنبؤات
+settings-search-entry-experimental-feature-flags-prediction-inspector-description = نافذة تعرض سبب ظهور كل تنبؤ. لا تستهلك رموزًا.
 prediction-inspector-title = مفتش التنبؤات
 prediction-inspector-copy = نسخ لقطة
-settings-sidebar-group-app = التطبيق
 settings-category-browser = المتصفح
-settings-category-browser-description = توجيه الروابط، وذاكرة علامات التبويب، ووصول الوكلاء إلى المتصفح.
+settings-category-browser-description = مكان فتح الروابط، وعلامات تبويب المتصفح، وما يمكن للوكلاء فعله هناك.
 settings-section-links = الروابط
 settings-search-section-links = الروابط
 settings-section-tabs = علامات التبويب
@@ -6244,12 +7647,38 @@ settings-search-section-tabs = علامات التبويب
 settings-section-agent-control = تحكم الوكلاء
 settings-section-imported-sign-ins = الجلسات المستوردة
 settings-search-section-agent-control = تحكم الوكلاء
-settings-section-usage-meter = مقياس الاستخدام
-settings-search-section-usage-meter = مقياس الاستخدام
-settings-browser-agent-control-intro = تعمل معظم أوامر ⁨se browser⁩ للقراءة فقط دون موافقة، باستثناء قراءة ملفات تعريف الارتباط ومحتوى استجابات الشبكة. يمنح تفعيل مساحة عمل الوكلاءَ إذنًا دائمًا بالنقر والكتابة والتنقل وتشغيل النصوص البرمجية وقراءة ملفات تعريف الارتباط في علامات تبويب المتصفح لتلك المساحة حتى يُسحب الإذن.
+settings-section-usage-meter = الاستخدام
+settings-search-section-usage-meter = الاستخدام
+settings-browser-agent-control-intro = عند التفعيل، يمكن للوكلاء النقر والكتابة وفتح الصفحات وتشغيل النصوص البرمجية دون سؤال، حتى في المواقع التي سجّلت الدخول إليها. عند التعطيل، يظل بإمكانهم قراءة الصفحات المفتوحة وتخزين المواقع والتقاط صور للشاشة. السماح لوكيل حين يسأل يفعّل هذا الخيار لمساحة العمل.
 settings-browser-agent-control-empty = لا مساحات عمل بعد.
-settings-browser-agent-control-workspace-description = السماح للوكلاء بالتحكم في علامات تبويب المتصفح في { $workspace }.
-settings-browser-profiles-description = تُبقي ملفات المتصفح الشخصية المنفصلة ملفات تعريف الارتباط وتسجيلات الدخول والصفحات الأخيرة معزولة. اختر ملفًا شخصيًا لكل علامة تبويب أو عيّن ملفًا افتراضيًا لكل مساحة عمل.
+settings-browser-agent-control-named = السماح للوكلاء بالتحكم في المتصفح في { $workspace }
+settings-browser-unsupported = المتصفح المدمج متاح على Mac فقط حاليًا. تُفتح الروابط في متصفحك الافتراضي.
+settings-browser-idle-minutes = { $minutes } د
+settings-browser-idle-never = أبدًا
+settings-browser-profiles-heading = ملفات تعريف المتصفح
+settings-browser-profiles-add = إضافة ملف تعريف…
+settings-browser-profiles-create = إضافة
+settings-browser-profiles-edit = تحرير
+settings-browser-profiles-name-placeholder = الاسم، مثل العمل أو العميل أ
+settings-browser-profiles-delete-detail =
+    حذف «{ $name }»؟ تُحذف ملفات تعريف الارتباط وعمليات تسجيل الدخول وبيانات المواقع والصفحات الأخيرة الخاصة به{ $tabs ->
+        [0] { "" }
+        [zero] { "" }
+        [one] ، وتُغلق علامة تبويبه المفتوحة
+        [two] ، وتُغلق علامتا تبويبه المفتوحتان
+        [few] ، وتُغلق علامات تبويبه المفتوحة ({ $tabs })
+        [many] ، وتُغلق علامات تبويبه المفتوحة ({ $tabs })
+       *[other] ، وتُغلق علامات تبويبه المفتوحة ({ $tabs })
+    }.{ $workspaces ->
+        [0] { "" }
+        [zero] { "" }
+        [one] { " " }تعود مساحة العمل التي تستخدمه إلى «الافتراضي».
+        [two] { " " }تعود مساحتا العمل اللتان تستخدمانه إلى «الافتراضي».
+        [few] { " " }تعود { $workspaces } مساحات عمل تستخدمه إلى «الافتراضي».
+        [many] { " " }تعود { $workspaces } مساحة عمل تستخدمه إلى «الافتراضي».
+       *[other] { " " }تعود { $workspaces } مساحة عمل تستخدمه إلى «الافتراضي».
+    } لا يمكن التراجع عن ذلك.
+settings-browser-profiles-description = يحتفظ كل ملف تعريف بملفات تعريف الارتباط وعمليات تسجيل الدخول والصفحات الأخيرة الخاصة به. اختر واحدًا من زر ملف التعريف في علامة تبويب متصفح، لتلك العلامة أو لعلامات التبويب الجديدة في مساحة العمل.
 settings-browser-profiles-builtin = مدمج
 settings-browser-profiles-workspace-count = { $count ->
     [zero] ليس افتراضيًا لأي مساحة عمل
@@ -6259,44 +7688,68 @@ settings-browser-profiles-workspace-count = { $count ->
     [many] افتراضي لـ { $count } مساحة عمل
    *[other] افتراضي لـ { $count } مساحة عمل
 }
-settings-browser-profiles-delete-confirm = حذف «{ $name }»؟ ستُزال ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-settings-browser-profiles-delete-confirm-tabs = { $count ->
-    [zero] حذف «{ $name }»؟ ستُزال ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-    [one] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق علامة تبويب مفتوحة واحدة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-    [two] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق علامتَي تبويب مفتوحتين وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-    [few] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامات تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-    [many] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامة تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-   *[other] حذف «{ $name }»؟ سيؤدي هذا إلى إغلاق { $count } علامة تبويب مفتوحة وإزالة ملفات تعريف الارتباط وبيانات المواقع الخاصة به.
-}
-settings-browser-imported-description = مواقع نسختَ ملفات تعريف الارتباط الخاصة بها من متصفح آخر. يؤدي زر «إزالة» إلى تسجيل خروجك من ذلك الموقع هنا. للاستيراد، اختر «استيراد الجلسات…» من قائمة ⋯ في علامة تبويب المتصفح.
+settings-browser-imported-description = مواقع نسختَ ملفات تعريف الارتباط الخاصة بها من متصفح آخر. لإضافة المزيد، افتح علامة تبويب متصفح واختر «استيراد الجلسات…» من قائمة ⋯ فيها.
 settings-browser-imported-empty = لم يُستورد أي شيء بعد.
-settings-browser-imported-record = { $count ->
-    [zero] { $browser } { $profile }، { $count } موقع، { $date }
-    [one] { $browser } { $profile }، موقع واحد، { $date }
-    [two] { $browser } { $profile }، موقعان، { $date }
-    [few] { $browser } { $profile }، { $count } مواقع، { $date }
-    [many] { $browser } { $profile }، { $count } موقعًا، { $date }
-   *[other] { $browser } { $profile }، { $count } موقع، { $date }
-}
+settings-browser-imported-loading = جارٍ التحميل…
+settings-browser-imported-unreadable = تعذّرت قراءة جلساتك المستوردة.
+settings-browser-imported-detail =
+    { $count ->
+        [zero] لا مواقع، تاريخ الاستيراد { $date }، في { $profile }
+        [one] موقع واحد، تاريخ الاستيراد { $date }، في { $profile }
+        [two] موقعان، تاريخ الاستيراد { $date }، في { $profile }
+        [few] { $count } مواقع، تاريخ الاستيراد { $date }، في { $profile }
+        [many] { $count } موقعًا، تاريخ الاستيراد { $date }، في { $profile }
+       *[other] { $count } موقع، تاريخ الاستيراد { $date }، في { $profile }
+    }
+settings-browser-imported-confirm-site = إزالة ⁨{ $site }⁩؟ تُحذف كل ملفات تعريف الارتباط الخاصة به في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+settings-browser-imported-confirm-all =
+    { $count ->
+        [zero] لا مواقع لإزالتها من { $profile } و{ $browser }.
+        [one] إزالة هذا الموقع؟ تُحذف كل ملفات تعريف الارتباط الخاصة به في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+        [two] إزالة هذين الموقعين؟ تُحذف كل ملفات تعريف الارتباط الخاصة بهما في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+        [few] إزالة هذه المواقع ({ $count })؟ تُحذف كل ملفات تعريف الارتباط الخاصة بها في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+        [many] إزالة هذه المواقع ({ $count })؟ تُحذف كل ملفات تعريف الارتباط الخاصة بها في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+       *[other] إزالة هذه المواقع ({ $count })؟ تُحذف كل ملفات تعريف الارتباط الخاصة بها في { $profile }، بما فيها الأحدث، لذا سيُسجَّل خروجك عادةً. لا يمكن التراجع عن ذلك. يمكنك الاستيراد مجددًا من { $browser }.
+    }
+settings-browser-imported-remove-failed = تعذّرت إزالة ملفات تعريف الارتباط هذه. لا يزال دخولك مسجّلًا هنا. أعد المحاولة.
+settings-browser-imported-record-failed = أُزيلت ملفات تعريف الارتباط، لكن تعذّر تحديث هذه القائمة. أعد المحاولة.
 settings-browser-imported-remove = إزالة
 settings-browser-imported-remove-all = إزالة الكل
 settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-label = السماح للوكلاء بالتحكم في المتصفح
-settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = إدارة مساحات العمل التي تمنح الوكلاء إذنًا دائمًا بالنقر والكتابة والتنقل وتشغيل النصوص البرمجية في علامات تبويب المتصفح.
-settings-search-entry-mobile-mobile-access-mobile-access-description = فعّل الوصول عبر الهاتف لتتمكن هواتفك المقترنة من الاتصال بجهاز Mac هذا.
-settings-mcp-config-loading = جارٍ قراءة إعدادات Codex…
-settings-mcp-config-refresh = تحديث خوادم MCP في Codex
-settings-mcp-quieted-servers = خوادم MCP في Codex
-settings-mcp-quieted-servers-caption = لا تُذكر هذه الخوادم في المحادثة عندما لا تكون قيد التشغيل. تستمر محاولة تشغيلها وتظل أدواتها متاحة.
+settings-search-entry-browser-agent-control-allow-agents-to-control-the-browser-description = يمكن للوكلاء استخدام المتصفح دون سؤال، بما في ذلك المواقع التي سجّلت الدخول إليها.
+settings-search-entry-mobile-mobile-access-mobile-access-description = السماح للهواتف المقترنة بالاتصال بهذا الكمبيوتر.
+settings-search-entry-mobile-remote-access-description = الوصول إلى هذا الكمبيوتر من أي شبكة دون VPN.
+settings-mcp-config-loading = جارٍ قراءة تكوين Codex…
+settings-mcp-config-refresh = فحص
+settings-mcp-quieted-servers = خوادم MCP
+settings-mcp-quieted-servers-caption = مكتومة لـ { $agent }. لا تخبرك المحادثات عندما لا تكون قيد التشغيل.
 
 review-delete-thread-confirm = حذف هذه السلسلة وكل ردودها، بما فيها ردود الآخرين؟
 notes-toggle = الملاحظات
 automations-page-title = الأتمتة
 automations-run-now = تشغيل الآن
 settings-keybinding-action-toggle-notes = إظهار الملاحظات أو إخفاؤها
-settings-keybinding-action-open-worktree-note = فتح ملاحظة شجرة العمل
-settings-keybinding-action-reveal-notes-vault = إظهار خزنة الملاحظات في Finder
+settings-keybinding-action-open-worktree-note = فتح ملاحظة الميزة
+settings-keybinding-action-reveal-notes-vault = إظهار مجلد الملاحظات في Finder
+settings-keybinding-action-notes-new-page = الملاحظات: ملاحظة جديدة
+settings-keybinding-action-notes-navigate-back = الملاحظات: الرجوع للخلف
+settings-keybinding-action-notes-navigate-forward = الملاحظات: التقدّم للأمام
+settings-keybinding-action-notes-jump-to-today = الملاحظات: الانتقال إلى اليوم
+settings-keybinding-action-notes-toggle-calendar = الملاحظات: إظهار التقويم أو إخفاؤه
 settings-keybinding-action-notes-focus-search = الملاحظات: البحث في الملاحظات
+settings-keybinding-action-notes-show-timeline = الملاحظات: إظهار الخط الزمني
+settings-keybinding-action-notes-show-pages = الملاحظات: إظهار الصفحات
 settings-keybinding-action-notes-show-todos = الملاحظات: إظهار المهام
+settings-keybinding-action-notes-toggle-outline = الملاحظات: إظهار المخطط أو إخفاؤه
+settings-keybinding-action-notes-rename-page = الملاحظات: إعادة تسمية الملاحظة
+settings-keybinding-action-notes-toggle-pin-page = الملاحظات: تثبيت الملاحظة أو إلغاء تثبيتها
+settings-keybinding-action-notes-copy-page-link = الملاحظات: نسخ رابط الويكي
+settings-keybinding-action-notes-reveal-page = الملاحظات: إظهار الملاحظة في Finder
+settings-keybinding-action-notes-delete-page = الملاحظات: نقل الملاحظة إلى سلة المهملات
+settings-keybinding-action-toggle-fold = طي أو توسيع
+settings-keybinding-action-toggle-task = تحديد خانة المهمة أو إلغاء تحديدها
+settings-keybinding-action-move-block-up = نقل الكتلة لأعلى
+settings-keybinding-action-move-block-down = نقل الكتلة لأسفل
 notes-today = اليوم
 notes-calendar = التقويم
 notes-timeline = الخط الزمني
@@ -6609,27 +8062,117 @@ local-merge-undone = تم التراجع عن الدمج.
 local-merge-clean-up = تنظيف شجرة العمل
 palette-command-merge-into-target = الدمج في الفرع الهدف (محليًا)
 palette-command-undo-local-merge = التراجع عن الدمج المحلي
-settings-search-entry-worktrees-merging-local-merge-strategy-label = استراتيجية الدمج المحلي
-settings-search-entry-worktrees-merging-local-merge-strategy-description = كيف يدمج «الدمج في الهدف» شجرة عمل مع فرعها الهدف دون طلب سحب.
-settings-repository-local-merge-label = استراتيجية الدمج المحلي
-settings-repository-local-merge-description = يتجاوز الإعداد الافتراضي العام لهذا المستودع.
-settings-repository-local-merge-inherit = وراثة ({ $strategy })
+settings-search-entry-worktrees-merging-local-merge-strategy-label = الدمج محليًا باستخدام
+settings-search-entry-worktrees-merging-local-merge-strategy-description = عند الدمج دون طلب سحب. ينشئ الدمج المضغوط (Squash) التزامًا واحدًا. يمكنك تغييره في نافذة الدمج.
+settings-repository-local-merge-label = الدمج محليًا باستخدام
+settings-repository-local-merge-inherit = اتباع كل مساحات العمل ({ $strategy })
 settings-search-section-merging = الدمج
 settings-section-merging = الدمج
 toast-issue-ambiguous = يطابق #{ $number } عدة متتبعات؛ حدّد واحدًا من: { $choices }
 settings-category-notes = الملاحظات
-settings-category-notes-description = خزنة Markdown شخصية وذاكرة مشتركة بين المزوّدين.
+settings-category-notes-description = مجلد ملاحظاتك، وذاكرة للوكلاء.
+settings-search-section-vault = الملفات
 settings-search-section-memory = الذاكرة
 settings-notes-choose = اختيار…
+settings-notes-vault-default = ~/Documents/super.engineering Notes
+settings-notes-vault-choose-prompt = اختر مجلدًا لملاحظاتك
+settings-search-entry-notes-vault-personal-vault-folder-label = مجلد الملاحظات
+settings-search-entry-notes-vault-personal-vault-folder-description = ملفات Markdown عادية، لذا يمكن لتطبيقات أخرى فتحها. تُحفظ الذاكرة هنا أيضًا. اختيار مجلد آخر لا ينقل ملاحظاتك.
+settings-search-entry-notes-memory-cross-provider-memory-label = الاحتفاظ بذاكرة المشروع
+settings-search-entry-notes-memory-cross-provider-memory-description = يرسل محادثاتك مع كل وكيل إلى Claude في الخلفية، بدءًا من وقت تفعيل هذا الخيار. يحتفظ Claude بملاحظة لكل ميزة، وعند دمج العمل يحفظ ما يهم المشروع.
+settings-search-entry-notes-memory-session-handoff-injection-label = تضمين الذاكرة في المحادثات والطرفيات الجديدة
+settings-search-entry-notes-memory-session-handoff-injection-description = تبدأ بملاحظة الميزة والردود الأحدث وملاحظات المشروع وتفضيلاتك. لا يمكن لمحادثات Cursor وOpenCode تلقيها.
+settings-memory-include-needs-memory = تبدأ بملاحظة الميزة والردود الأحدث وملاحظات المشروع وتفضيلاتك. يتطلب «الاحتفاظ بذاكرة المشروع».
+settings-memory-unavailable = لا يمكن الوصول إلى Claude، لذا لا تُحدَّث الملاحظات.
+settings-memory-sends-label = ما ترسله الذاكرة إلى Claude
+settings-memory-sends-description = ما يُرسل، ومتى، وأي حساب Claude يُستخدم.
+settings-memory-sends-reply-when = بعد رد وكيل، عندما تصبح شجرة العمل خاملة
+settings-memory-sends-reply-what = كل رسالة منك وكل رد نهائي منذ تفعيل الذاكرة لا تغطيه ملاحظة الميزة بعد، وأسماء الملفات المتغيّرة، وما إذا اكتمل كل دور، والملاحظة نفسها. بالنسبة إلى بعض وكلاء الطرفية، ملخص فقط.
+settings-memory-sends-merge-when = عند دمج العمل
+settings-memory-sends-merge-what = أي شيء لم يُغطَّ بعد، وملاحظة الميزة، وعنوان طلب السحب ورابطه، والفرع الهدف، والملاحظات ذات الصلة بالمشروع أو مساحة العمل، وعناوين الملاحظات الأخرى.
+settings-memory-sends-draft-when = عندما تطلب من Claude المساعدة في كتابة ذاكرة
+settings-memory-sends-draft-what = المسودة وعنوانها ونطاقها وتلك المحادثة.
+settings-memory-sends-footer = تُزال أنواع الأسرار المعروفة أولًا، لكن قد تمر أنواع أخرى. يُختصر النص الطويل. تُستثنى المحادثات التي بدأتها الأتمتة. تستخدم التحديثات في الخلفية Claude { $model } دون أدوات. يُستخدم حساب Claude المخصص لأسماء أشجار العمل، أو حسابك الافتراضي. لعمل SSH، يُستخدم حساب «كل مساحات العمل»، على هذا الكمبيوتر.
 settings-account-connected = متصل
 settings-account-sign-in-on = تسجيل الدخول على
 settings-account-local-mac = جهاز Mac هذا
 settings-account-local-host = هذا الكمبيوتر
+settings-account-cli-login = يستخدم تسجيل الدخول الخاص بواجهة CLI
 settings-account-sign-in-again = تسجيل الدخول مجددًا
+settings-account-unreadable = تعذّرت قراءة تفاصيل الحساب. تحقق من مجلد التكوين.
 settings-account-ssh-unavailable = تعذّر الوصول إلى المضيف أو قراءة تفاصيل حسابه.
 settings-account-ssh-default-name = حساب ⁨{ $host }⁩
 settings-account-ssh-login-title = تسجيل الدخول إلى { $provider } على ⁨{ $host }⁩
 settings-account-location-mac = تسجيل دخولك محفوظ على ⁨{ $host }⁩، وليس على جهاز Mac هذا.
 settings-account-location = تسجيل دخولك محفوظ على ⁨{ $host }⁩، وليس على هذا الكمبيوتر.
+settings-account-ssh-host-missing = لم يعد هذا المضيف ضمن مساحات عملك.
 chat-accounts-on-host = حسابات { $provider } على ⁨{ $host }⁩
 chat-add-account-on-host = إضافة حساب على ⁨{ $host }⁩…
+settings-account-ssh-path-invalid = استخدم مسارًا مطلقًا، أو مسارًا يبدأ بـ ⁨~/⁩.
+settings-keybinding-action-copy-active-location = نسخ مرجع المحادثة أو مسار شجرة العمل
+settings-keybinding-action-choose-run-script = اختيار نص التشغيل
+settings-keybinding-action-focus-terminal = التركيز على طرفية اللوحة اليمنى
+settings-keybinding-action-reveal-active-file = إظهار الملف الحالي في «الملفات»
+settings-keybinding-action-hide-app = إخفاء التطبيق
+settings-keybinding-action-hide-other-apps = إخفاء التطبيقات الأخرى
+settings-keybinding-action-next-change = التغييرات: الملف التالي
+settings-keybinding-action-previous-change = التغييرات: الملف السابق
+settings-keybinding-action-extend-changes-down = التغييرات: توسيع التحديد لأسفل
+settings-keybinding-action-extend-changes-up = التغييرات: توسيع التحديد لأعلى
+settings-keybinding-action-open-change = التغييرات: فتح الملف المحدد
+settings-keybinding-action-toggle-change-viewed = التغييرات: تبديل حالة المشاهدة
+settings-keybinding-action-next-unviewed-change = التغييرات: الملف التالي غير المُشاهَد
+settings-keybinding-action-toggle-change-grouping = التغييرات: تبديل التجميع
+settings-keybinding-action-palette-actions = إظهار الإجراءات أو إخفاؤها
+settings-keybinding-action-palette-copy-worktree-path = نسخ مسار شجرة العمل المحددة
+settings-keybinding-action-palette-open-branch-from = اختيار فرع البداية
+settings-keybinding-action-inspect-prompt-improvement = فحص تحسين المطالبة
+settings-keybinding-action-scroll-to-top = التمرير إلى الأعلى
+settings-keybinding-action-scroll-to-bottom = التمرير إلى الأسفل
+settings-keybinding-action-toggle-bold = تبديل الخط الغامق
+settings-keybinding-action-toggle-italic = تبديل الخط المائل
+settings-keybinding-action-toggle-code = تبديل تنسيق الشيفرة
+settings-keybinding-action-toggle-strikethrough = تبديل الخط الأوسط
+settings-keybinding-action-attachment-zoom-in = المرفق: تكبير
+settings-keybinding-action-attachment-zoom-out = المرفق: تصغير
+settings-keybinding-action-attachment-zoom-to-fit = المرفق: ملاءمة الحجم
+settings-keybinding-action-browser-open-start-page = فتح صفحة البداية
+settings-keybinding-action-browser-copy-page-url = نسخ رابط الصفحة
+settings-keybinding-action-browser-open-web-inspector = فتح مفتش الويب
+chat-usage-reset = بُلغ حد الاستخدام. يتجدد في { $time }.
+chat-usage-available = تجدد حد استخدامك.
+chat-usage-arm = الاستئناف حينها
+chat-usage-armed = يُستأنف في { $time }، عندما يتجدد استخدامك.
+chat-usage-unknown = بُلغ حد الاستخدام. لم يُبلَّغ عن وقت التجدد.
+chat-usage-waiting = في انتظار توفر الاستخدام.
+chat-usage-checking = لم يُبلَّغ عن وقت التجدد. يجري التحقق كل 30 دقيقة لمدة تصل إلى 24 ساعة.
+chat-usage-resumed = استُؤنف بعد حد الاستخدام
+settings-dynamic-search-claude-key-label = مفتاح API للحساب { $account }
+settings-dynamic-search-claude-key-description = ضمن «تحرير» على الحساب. تُحتسب تكلفته بشكل منفصل عن الخطة.
+settings-agents-power-browser = التحكم في المتصفح
+settings-agents-power-simulator = استخدام iOS Simulator
+settings-agents-power-off = معطّل
+settings-agents-power-on = مفعّل
+settings-agents-power-workspaces =
+    { $count ->
+        [zero] غير مفعّل في أي مساحة عمل
+        [one] مفعّل في مساحة عمل واحدة
+        [two] مفعّل في مساحتَي عمل
+        [few] مفعّل في { $count } مساحات عمل
+        [many] مفعّل في { $count } مساحة عمل
+       *[other] مفعّل في { $count } مساحة عمل
+    }
+settings-agents-switch-tooltip = عرض { $agent } في القوائم وعلامات التبويب الجديدة
+settings-agents-permission-tooltip = إذن البدء
+settings-claude-key-none = لا يوجد مفتاح API في ⁨{ $path }⁩.
+settings-search-agent-permission = إذن بدء { $agent }
+settings-search-agent-permission-reach = للمحادثات والطرفيات الجديدة في كل مساحات العمل.
+settings-search-more-projects =
+    { $count ->
+        [zero] لا مشاريع أخرى
+        [one] عرض مشروع آخر
+        [two] عرض مشروعين آخرين
+        [few] عرض { $count } مشاريع أخرى
+        [many] عرض { $count } مشروعًا آخر
+       *[other] عرض { $count } مشروع آخر
+    }
