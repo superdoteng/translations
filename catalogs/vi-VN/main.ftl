@@ -491,6 +491,22 @@ notification-remind-mode-datetime = Ngày và giờ
 notification-remind-unit-minutes = Phút
 notification-remind-unit-hours = Giờ
 notification-remind-unit-days = Ngày
+notification-remind-in-minutes =
+    { $count ->
+       *[other] Sau { $count } phút
+    }
+notification-remind-in-hours =
+    { $count ->
+       *[other] Sau { $count } giờ
+    }
+notification-remind-in-days =
+    { $count ->
+       *[other] Sau { $count } ngày
+    }
+notification-remind-later-today = Lát nữa hôm nay
+notification-remind-this-afternoon = Chiều nay
+notification-remind-this-evening = Tối nay
+notification-remind-next-week = Tuần sau
 notification-remind-date-label = Ngày
 notification-remind-time-label = Giờ
 notification-remind-preview = Sẽ nhắc { $time }

@@ -501,6 +501,25 @@ notification-remind-mode-datetime = [!! Dàţë & ţïmë !!]
 notification-remind-unit-minutes = [!! Mïñüţëš !!]
 notification-remind-unit-hours = [!! Ħôüŕš !!]
 notification-remind-unit-days = [!! Dàÿš !!]
+notification-remind-in-minutes =
+    { $count ->
+        [one] [!! Îñ 1 ɱîñûţë !!]
+       *[other] [!! Îñ { $count } ɱîñûţëš !!]
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] [!! Îñ 1 ħôûŕ !!]
+       *[other] [!! Îñ { $count } ħôûŕš !!]
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] [!! Îñ 1 ðàý !!]
+       *[other] [!! Îñ { $count } ðàýš !!]
+    }
+notification-remind-later-today = [!! Ļàţëŕ ţôðàý !!]
+notification-remind-this-afternoon = [!! Ţħîš àƒţëŕñôôñ !!]
+notification-remind-this-evening = [!! Ţħîš ëṽëñîñğ !!]
+notification-remind-next-week = [!! Ñëẋţ ŵëëķ !!]
 notification-remind-date-label = [!! Dàţë !!]
 notification-remind-time-label = [!! Ţïmë !!]
 notification-remind-preview = [!! Ŕëmïñđëŕ: { $time } !!]

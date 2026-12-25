@@ -494,6 +494,22 @@ notification-remind-mode-datetime = Tanggal & waktu
 notification-remind-unit-minutes = Menit
 notification-remind-unit-hours = Jam
 notification-remind-unit-days = Hari
+notification-remind-in-minutes =
+    { $count ->
+       *[other] Dalam { $count } menit
+    }
+notification-remind-in-hours =
+    { $count ->
+       *[other] Dalam { $count } jam
+    }
+notification-remind-in-days =
+    { $count ->
+       *[other] Dalam { $count } hari
+    }
+notification-remind-later-today = Nanti hari ini
+notification-remind-this-afternoon = Siang ini
+notification-remind-this-evening = Malam ini
+notification-remind-next-week = Minggu depan
 notification-remind-date-label = Tanggal
 notification-remind-time-label = Waktu
 notification-remind-preview = Pengingat: { $time }

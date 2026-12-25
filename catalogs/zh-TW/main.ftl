@@ -524,6 +524,22 @@ notification-remind-mode-datetime = 日期和時間
 notification-remind-unit-minutes = 分鐘
 notification-remind-unit-hours = 小時
 notification-remind-unit-days = 天
+notification-remind-in-minutes =
+    { $count ->
+       *[other] { $count } 分鐘後
+    }
+notification-remind-in-hours =
+    { $count ->
+       *[other] { $count } 小時後
+    }
+notification-remind-in-days =
+    { $count ->
+       *[other] { $count } 天後
+    }
+notification-remind-later-today = 今天稍晚
+notification-remind-this-afternoon = 今天下午
+notification-remind-this-evening = 今天晚上
+notification-remind-next-week = 下週
 notification-remind-date-label = 日期
 notification-remind-time-label = 時間
 notification-remind-preview = 提醒時間：{ $time }

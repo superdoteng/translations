@@ -523,6 +523,22 @@ notification-remind-mode-datetime = 날짜 및 시간
 notification-remind-unit-minutes = 분
 notification-remind-unit-hours = 시간
 notification-remind-unit-days = 일
+notification-remind-in-minutes =
+    { $count ->
+       *[other] { $count }분 후
+    }
+notification-remind-in-hours =
+    { $count ->
+       *[other] { $count }시간 후
+    }
+notification-remind-in-days =
+    { $count ->
+       *[other] { $count }일 후
+    }
+notification-remind-later-today = 오늘 나중에
+notification-remind-this-afternoon = 오늘 오후
+notification-remind-this-evening = 오늘 저녁
+notification-remind-next-week = 다음 주
 notification-remind-date-label = 날짜
 notification-remind-time-label = 시간
 notification-remind-preview = { $time }에 알림

@@ -523,6 +523,22 @@ notification-remind-mode-datetime = 日時
 notification-remind-unit-minutes = 分
 notification-remind-unit-hours = 時間
 notification-remind-unit-days = 日
+notification-remind-in-minutes =
+    { $count ->
+       *[other] { $count } 分後
+    }
+notification-remind-in-hours =
+    { $count ->
+       *[other] { $count } 時間後
+    }
+notification-remind-in-days =
+    { $count ->
+       *[other] { $count } 日後
+    }
+notification-remind-later-today = 今日このあと
+notification-remind-this-afternoon = 今日の午後
+notification-remind-this-evening = 今日の夕方
+notification-remind-next-week = 来週
 notification-remind-date-label = 日付
 notification-remind-time-label = 時刻
 notification-remind-preview = { $time } にリマインド
