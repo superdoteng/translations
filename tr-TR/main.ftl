@@ -497,6 +497,25 @@ notification-remind-mode-datetime = Tarih ve saat
 notification-remind-unit-minutes = Dakika
 notification-remind-unit-hours = Saat
 notification-remind-unit-days = Gün
+notification-remind-in-minutes =
+    { $count ->
+        [one] 1 dakika sonra
+       *[other] { $count } dakika sonra
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] 1 saat sonra
+       *[other] { $count } saat sonra
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] 1 gün sonra
+       *[other] { $count } gün sonra
+    }
+notification-remind-later-today = Bugün daha sonra
+notification-remind-this-afternoon = Bu öğleden sonra
+notification-remind-this-evening = Bu akşam
+notification-remind-next-week = Gelecek hafta
 notification-remind-date-label = Tarih
 notification-remind-time-label = Saat
 notification-remind-preview = Hatırlatma: { $time }

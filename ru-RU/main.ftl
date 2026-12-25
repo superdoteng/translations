@@ -517,6 +517,31 @@ notification-remind-mode-datetime = Дата и время
 notification-remind-unit-minutes = Минуты
 notification-remind-unit-hours = Часы
 notification-remind-unit-days = Дни
+notification-remind-in-minutes =
+    { $count ->
+        [one] Через { $count } минуту
+        [few] Через { $count } минуты
+        [many] Через { $count } минут
+       *[other] Через { $count } минуты
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] Через { $count } час
+        [few] Через { $count } часа
+        [many] Через { $count } часов
+       *[other] Через { $count } часа
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] Через { $count } день
+        [few] Через { $count } дня
+        [many] Через { $count } дней
+       *[other] Через { $count } дня
+    }
+notification-remind-later-today = Сегодня позже
+notification-remind-this-afternoon = Сегодня днём
+notification-remind-this-evening = Сегодня вечером
+notification-remind-next-week = На следующей неделе
 notification-remind-date-label = Дата
 notification-remind-time-label = Время
 notification-remind-preview = Напоминание: { $time }

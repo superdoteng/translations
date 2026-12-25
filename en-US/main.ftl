@@ -1269,6 +1269,25 @@ notification-remind-mode-datetime = Date & time
 notification-remind-unit-minutes = Minutes
 notification-remind-unit-hours = Hours
 notification-remind-unit-days = Days
+notification-remind-in-minutes =
+    { $count ->
+        [one] In 1 minute
+       *[other] In { $count } minutes
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] In 1 hour
+       *[other] In { $count } hours
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] In 1 day
+       *[other] In { $count } days
+    }
+notification-remind-later-today = Later today
+notification-remind-this-afternoon = This afternoon
+notification-remind-this-evening = This evening
+notification-remind-next-week = Next week
 notification-remind-date-label = Date
 notification-remind-time-label = Time
 notification-remind-preview = Reminder: { $time }
