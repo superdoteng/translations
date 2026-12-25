@@ -502,6 +502,28 @@ notification-remind-mode-datetime = תאריך ושעה
 notification-remind-unit-minutes = דקות
 notification-remind-unit-hours = שעות
 notification-remind-unit-days = ימים
+notification-remind-in-minutes =
+    { $count ->
+        [one] בעוד דקה
+        [two] בעוד שתי דקות
+       *[other] בעוד { $count } דקות
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] בעוד שעה
+        [two] בעוד שעתיים
+       *[other] בעוד { $count } שעות
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] בעוד יום
+        [two] בעוד יומיים
+       *[other] בעוד { $count } ימים
+    }
+notification-remind-later-today = מאוחר יותר היום
+notification-remind-this-afternoon = היום אחר הצהריים
+notification-remind-this-evening = הערב
+notification-remind-next-week = בשבוע הבא
 notification-remind-date-label = תאריך
 notification-remind-time-label = שעה
 notification-remind-preview = תזכורת { $time }

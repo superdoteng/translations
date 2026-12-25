@@ -497,6 +497,25 @@ notification-remind-mode-datetime = तारीख और समय
 notification-remind-unit-minutes = मिनट
 notification-remind-unit-hours = घंटे
 notification-remind-unit-days = दिन
+notification-remind-in-minutes =
+    { $count ->
+        [one] { $count } मिनट में
+       *[other] { $count } मिनट में
+    }
+notification-remind-in-hours =
+    { $count ->
+        [one] { $count } घंटे में
+       *[other] { $count } घंटे में
+    }
+notification-remind-in-days =
+    { $count ->
+        [one] { $count } दिन में
+       *[other] { $count } दिन में
+    }
+notification-remind-later-today = आज बाद में
+notification-remind-this-afternoon = आज दोपहर
+notification-remind-this-evening = आज शाम
+notification-remind-next-week = अगले सप्ताह
 notification-remind-date-label = तारीख
 notification-remind-time-label = समय
 notification-remind-preview = { $time } याद दिलाएगा
